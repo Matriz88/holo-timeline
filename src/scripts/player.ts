@@ -8,6 +8,7 @@ import {
   railSpan,
   trackToBar,
   yearMarks,
+  yearPosition,
   type Branch,
 } from '../lib/timeline';
 import { watchImages } from './images';
@@ -44,6 +45,7 @@ const narrow = matchMedia('(max-width: 700px)');
 let shown = all;
 let dates = allDates;
 let points = allPoints;
+let marks = yearMarks(allDates, Number(years.dataset.gap));
 /** null forces the next render to refresh the readout, even with nothing on screen. */
 let current: HTMLLIElement | null | undefined;
 let target: number | undefined;
@@ -61,7 +63,10 @@ const currentIndex = () => Math.round(progress() * Math.max(0, shown.length - 1)
 function render() {
   const k = reduced.matches ? 1 : 0.55;
   years.style.setProperty('--k', String(k));
-  years.style.transform = `translate${narrow.matches ? 'Y' : 'X'}(${-offset() * k}px)`;
+  const last = Math.max(0, shown.length - 1);
+  const step = last > 0 ? maxScroll() / last : 0;
+  const shift = -yearPosition(progress() * last, marks) * step * k;
+  years.style.transform = `translate${narrow.matches ? 'Y' : 'X'}(${shift}px)`;
   const at = trackToBar(progress(), points);
   const width = bar.clientWidth;
   playhead.style.transform = `translateX(${at * width}px)`;
@@ -263,8 +268,9 @@ function applyFilters() {
     path.setAttribute('d', dates.length ? railPath(branch, branches, dates) : '');
     path.classList.toggle('off', byBranch.size > 0 && !byBranch.has(branch.id));
   }
+  marks = yearMarks(dates, Number(years.dataset.gap));
   years.replaceChildren(
-    ...yearMarks(dates, Number(years.dataset.gap)).map(({ year, x }) => {
+    ...marks.map(({ year, x }) => {
       const span = document.createElement('span');
       span.textContent = year;
       span.style.setProperty('--x', String(x));

@@ -10,6 +10,7 @@ import {
   railSpan,
   trackIndex,
   yearMarks,
+  yearPosition,
   dateToPosition,
   imageCandidates,
   monthlyDensity,
@@ -199,12 +200,39 @@ describe('railSpan', () => {
 });
 
 describe('yearMarks', () => {
-  it('marks the first event of each year and keeps a minimum gap', () => {
-    expect(yearMarks(['2016', '2017-01', '2017-02', '2018'], 3)).toEqual([
-      { year: '2016', x: 0 },
-      { year: '2017', x: 3 },
-      { year: '2018', x: 6 },
+  it('gives every year the same room and remembers its events', () => {
+    expect(yearMarks(['2016', '2017-01', '2017-02', '2018'], 8)).toEqual([
+      { year: '2016', x: 0, from: 0, to: 0 },
+      { year: '2017', x: 8, from: 1, to: 2 },
+      { year: '2018', x: 16, from: 3, to: 3 },
     ]);
+  });
+});
+
+describe('yearPosition', () => {
+  const marks = yearMarks(['2016', '2017-01', '2017-02', '2018'], 8);
+
+  it('keeps the year of the current event in view, however few events it has', () => {
+    expect(yearPosition(0, marks)).toBe(0);
+    expect(yearPosition(1, marks)).toBe(7.5);
+    expect(yearPosition(2, marks)).toBe(8.5);
+    expect(yearPosition(3, marks)).toBe(16);
+  });
+
+  it('slides from one year to the next between their events', () => {
+    expect(yearPosition(0.5, marks)).toBe(3.75);
+    expect(yearPosition(1.5, marks)).toBe(8);
+  });
+
+  it('lets a long year drift only a little', () => {
+    const long = yearMarks(Array<string>(101).fill('2020'), 8);
+    expect(yearPosition(0, long)).toBe(-2);
+    expect(yearPosition(50, long)).toBe(0);
+    expect(yearPosition(100, long)).toBe(2);
+  });
+
+  it('copes with no events', () => {
+    expect(yearPosition(0, [])).toBe(0);
   });
 });
 

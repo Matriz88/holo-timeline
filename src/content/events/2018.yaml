@@ -46,15 +46,18 @@ events:
       - date: "2018-06-01"
         title: "Shirakami Fubuki debut"
         talents: [shirakami-fubuki]
+        youtubeExternal: "X53mU_mxCDQ"
       - date: "2018-06-01"
         title: "Natsuiro Matsuri debut"
         talents: [natsuiro-matsuri]
+        youtubeExternal: "dJ-8EGi5zCs"
       - date: "2018-06-01"
         title: "Aki Rosenthal debut"
         talents: [aki-rosenthal]
       - date: "2018-06-02"
         title: "Akai Haato debut"
         talents: [akai-haato]
+        youtubeExternal: "ZDoyb3CWQnE"
       - date: "2018-06-03"
         title: "Hitomi Chris debut"
         talents: [hitomi-chris]
@@ -93,6 +96,7 @@ events:
       - date: "2018-08-08"
         title: "Minato Aqua debut"
         talents: [minato-aqua]
+        youtube: "S3CAGeeMRvo"
       - date: "2018-08-17"
         title: "Murasaki Shion debut"
         talents: [murasaki-shion]
@@ -102,9 +106,11 @@ events:
       - date: "2018-09-04"
         title: "Yuzuki Choco debut"
         talents: [yuzuki-choco]
+        youtube: "9btrd2rcJX8"
       - date: "2018-09-16"
         title: "Oozora Subaru debut"
         talents: [oozora-subaru]
+        youtubeExternal: "xlc5BJn-GXo"
     sources:
       - "https://hololive-5th-anniversary.hololivepro.com/en/"
       - "https://hololive.wiki/wiki/Hololive_Production/History"

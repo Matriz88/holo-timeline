@@ -67,6 +67,8 @@ const date = formatDate(event.date, lang);
                 <span>{m.title}</span>
                 {m.youtube ? (
                   <a href={videoUrl(m.youtube)} data-video={m.youtube}>{t('watch')}</a>
+                ) : m.youtubeExternal ? (
+                  <a href={videoUrl(m.youtubeExternal)}>{t('watch')}</a>
                 ) : (
                   <span class="no-video">{t('noVideo')}</span>
                 )}

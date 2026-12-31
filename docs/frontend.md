@@ -16,6 +16,7 @@ The whole history is one video and the visitor holds the playback bar: a horizon
 - Calculations live in `src/lib/timeline.ts` as pure functions with tests. `src/scripts/player.ts` handles the DOM only.
 - The stage uses native horizontal scrolling, never simulated. On mobile, swipe works with the same layout.
 - Events are evenly spaced on the track and on the scrubber, so dragging the bar scrolls the stage at a constant rate; a year with very few events is widened to keep its label readable. `timeline.ts` places dates (years, density) on that scale.
+- The large years are evenly spaced. `yearPosition` moves their layer so that the year of the current event stays in view, with any filter.
 - Every internal link and asset goes through `import.meta.env.BASE_URL`: on GitHub Pages the site lives at `/REPO-NAME/`.
 - The footer is always present: unofficial fan site, not affiliated with COVER Corp., rights belong to their owners, wiki credit and licence.
 

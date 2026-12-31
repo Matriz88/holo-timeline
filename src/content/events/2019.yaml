@@ -124,9 +124,11 @@ events:
       - date: "2019-06-08"
         title: "Hanasaki Miyabi debut"
         talents: [hanasaki-miyabi]
+        youtubeExternal: "Ddf7dvXqhbw"
       - date: "2019-06-09"
         title: "Kagami Kira debut"
         talents: [kagami-kira]
+        youtubeExternal: "VK0AkfOFGLI"
       - date: "2019-06-22"
         title: "Kanade Izuru debut"
         talents: [kanade-izuru]
@@ -141,6 +143,7 @@ events:
       - date: "2019-10-20"
         title: "Rikka debut"
         talents: [rikka]
+        youtubeExternal: "tltmt30TQGk"
     sources:
       - "https://prtimes.jp/main/html/rd/p/000000077.000030268.html"
       - "https://prtimes.jp/main/html/rd/p/000000150.000030268.html"
@@ -156,6 +159,7 @@ events:
       - date: "2019-06-16"
         title: "Ookami Mio 3D debut"
         talents: [ookami-mio]
+        youtubeExternal: "T-4B_hiiRlQ"
       - date: "2019-09-14"
         title: "Inugami Korone 3D debut"
         talents: [inugami-korone]
@@ -186,6 +190,7 @@ events:
       - date: "2019-07-17"
         title: "Usada Pekora debut"
         talents: [usada-pekora]
+        youtubeExternal: "i8gf-tM13ao"
       - date: "2019-07-18"
         title: "Uruha Rushia debut"
         talents: [uruha-rushia]
@@ -195,6 +200,7 @@ events:
       - date: "2019-08-08"
         title: "Shirogane Noel debut"
         talents: [shirogane-noel]
+        youtubeExternal: "wKfiJ-jAJUk"
       - date: "2019-08-11"
         title: "Houshou Marine debut"
         talents: [houshou-marine]
@@ -336,9 +342,11 @@ events:
       - date: "2019-12-14"
         title: "Kishido Temma debut"
         talents: [kishido-temma]
+        youtubeExternal: "CIi5d2uXb50"
       - date: "2019-12-24"
         title: "Yukoku Roberu debut"
         talents: [yukoku-roberu]
+        youtubeExternal: "ilrCIIH0MGI"
     sources:
       - "https://prtimes.jp/main/html/rd/p/000000180.000030268.html"
       - "https://hololive.wiki/wiki/Hololive_Production/History"
@@ -353,9 +361,11 @@ events:
       - date: "2019-12-27"
         title: "Amane Kanata debut"
         talents: [amane-kanata]
+        youtubeExternal: "XYLTUUrFeu0"
       - date: "2019-12-28"
         title: "Kiryu Coco debut"
         talents: [kiryu-coco]
+        youtubeExternal: "0ngDDHw45AM"
       - date: "2019-12-29"
         title: "Tsunomaki Watame debut"
         talents: [tsunomaki-watame]

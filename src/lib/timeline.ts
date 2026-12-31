@@ -7,6 +7,7 @@ export interface Moment {
   title: string;
   talents: string[];
   youtube?: string;
+  youtubeExternal?: string;
 }
 
 export interface TimelineEvent {
@@ -218,15 +219,44 @@ export function railPath(
   return `${birth} L ${n(bendStart)} ${y} ${curve(Math.max(to, bendStart + BEND), y, lane(branch.mergesInto))}`;
 }
 
-export function yearMarks(dates: readonly string[], minGap: number): { year: string; x: number }[] {
-  const marks: { year: string; x: number }[] = [];
+/** `from` and `to` are the indexes of the first and last event of the year. */
+export interface YearMark {
+  year: string;
+  x: number;
+  from: number;
+  to: number;
+}
+
+/** Labels are evenly spaced so they never overlap: `yearPosition` keeps them in step with the events. */
+export function yearMarks(dates: readonly string[], gap: number): YearMark[] {
+  const marks: YearMark[] = [];
   dates.forEach((date, i) => {
     const year = date.slice(0, 4);
     const previous = marks.at(-1);
-    if (previous?.year === year) return;
-    marks.push({ year, x: previous ? Math.max(i, previous.x + minGap) : i });
+    if (previous?.year === year) previous.to = i;
+    else marks.push({ year, x: marks.length * gap, from: i, to: i });
   });
   return marks;
+}
+
+/** How far a year label may move from the centre while its events go by, in events. */
+const YEAR_DRIFT = 2;
+
+/** The point of the year labels to centre while `index` is the current, fractional, event. */
+export function yearPosition(index: number, marks: readonly YearMark[]): number {
+  const stops = marks.flatMap(({ x, from, to }) => {
+    const drift = Math.min((to - from) / 2, YEAR_DRIFT);
+    return [
+      { index: from, x: x - drift },
+      { index: to, x: x + drift },
+    ];
+  });
+  const next = stops.findIndex((stop) => stop.index > index);
+  if (next === -1) return stops.at(-1)?.x ?? 0;
+  if (next === 0) return stops[0]!.x;
+  const a = stops[next - 1]!;
+  const b = stops[next]!;
+  return a.x + ((b.x - a.x) * (index - a.index)) / (b.index - a.index);
 }
 
 export function chapters(dates: readonly string[]): { year: number; from: number; to: number }[] {
