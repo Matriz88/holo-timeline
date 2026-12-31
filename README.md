@@ -1,4 +1,9 @@
-# holo-timeline
+<h1 align="center">
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="src/assets/logo-dark.svg">
+    <img src="src/assets/logo.svg" alt="holoTimeline" width="420">
+  </picture>
+</h1>
 
 An interactive timeline of hololive production's history, from the founding of COVER to today.
 

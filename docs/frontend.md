@@ -5,7 +5,7 @@
 The whole history is one video and the visitor holds the playback bar: a horizontal stage of event "frames" with large years behind them, and a fixed scrubber with years as chapters, an event density curve and one track per branch. Any user gesture stops autoplay.
 
 - A bright control room. Colours and fonts are set in `src/styles/global.css`: `--live` red is for the playhead and play state, every other accent comes from the branch.
-- Dela Gothic One for years and titles, Zen Kaku Gothic New for text. Both cover Japanese.
+- The logo is `src/assets/logo.svg`, lettering drawn as paths. Dela Gothic One for years and event titles, Zen Kaku Gothic New for text; these two cover Japanese.
 - One strong motion, the frame expanding into the event card; the rest is discreet.
 - `highlight` events get a large frame, the others a small one.
 - Departures are sober: muted colour, no festive effects.

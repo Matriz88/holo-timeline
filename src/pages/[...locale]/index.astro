@@ -12,6 +12,7 @@ import { translateEvent } from '../../i18n/format';
 import { useUi } from '../../i18n/ui';
 import { loadTimeline } from '../../lib/load';
 import { laneOrder } from '../../lib/timeline';
+import Logo from '../../assets/logo.svg';
 import '../../styles/global.css';
 
 export function getStaticPaths() {
@@ -48,7 +49,9 @@ const localeUrl = (l: string) => (l === i18n!.defaultLocale ? base : `${base}${l
   </head>
   <body data-branches={JSON.stringify(list)}>
     <header class="top">
-      <h1><span class="brand">{t('siteTitlePrefix')}</span>{t('siteTitleName')}</h1>
+      <h1>
+        <Logo class="logo" role="img" aria-label={`${t('siteTitlePrefix')}${t('siteTitleName')}`} />
+      </h1>
       {
         locales.length > 1 && (
           <nav aria-label={t('languageSelector')}>
