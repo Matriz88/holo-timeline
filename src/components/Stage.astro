@@ -1,0 +1,51 @@
+---
+import { useUi } from '../i18n/ui';
+import { laneOrder, railPath, yearMarks, type Branch, type TimelineEvent } from '../lib/timeline';
+import EventCard from './EventCard.astro';
+
+interface Props {
+  lang: string;
+  events: TimelineEvent[];
+  talents: Map<string, { name: string; url?: string | undefined; image?: string | undefined }>;
+  branches: Map<string, Branch & { name: string; color: string }>;
+}
+
+const { lang, events, talents, branches } = Astro.props;
+const t = useUi(lang);
+const list = [...branches.values()];
+const lanes = laneOrder(list);
+const dates = events.map((e) => e.date);
+const YEAR_GAP = 7.5;
+---
+
+<main class="stage" style={`--count: ${events.length}; --lanes: ${lanes.length}`}>
+  <div class="years" aria-hidden="true" data-gap={YEAR_GAP}>
+    {yearMarks(dates, YEAR_GAP).map(({ year, x }) => <span style={`--x: ${x}`}>{year}</span>)}
+  </div>
+  <div class="viewport" tabindex="-1">
+    <div class="track">
+      <p class="intro"><span>{t('intro')}</span> <span>{t('introHint')}</span></p>
+      <svg class="rails" viewBox={`0 0 ${events.length - 1} ${lanes.length}`} preserveAspectRatio="none" aria-hidden="true">
+        {list.map((branch) => (
+          <path data-branch={branch.id} style={`--branch: ${branch.color}`} d={railPath(branch, list, dates)} />
+        ))}
+      </svg>
+      <ol class="events" aria-label={t('eventList')}>
+        {events.map((event, i) => (
+          <EventCard
+            event={event}
+            lang={lang}
+            index={i}
+            lane={lanes.indexOf(event.branch)}
+            branch={branches.get(event.branch)!}
+            talents={talents}
+          />
+        ))}
+      </ol>
+    </div>
+  </div>
+  <div class="head" aria-hidden="true"></div>
+  <p class="empty" hidden>
+    {t('noMatches')} <button type="button" data-reset>{t('showAll')}</button>
+  </p>
+</main>

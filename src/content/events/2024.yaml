@@ -1,0 +1,305 @@
+year: 2024
+events:
+  - id: yozora-mel-contract-termination
+    date: "2024-01-16"
+    title: "Yozora Mel's contract is terminated"
+    summary: "COVER ends its contract with Yozora Mel over a breach involving information shared with third parties."
+    type: departure
+    branch: hololive
+    talents: [yozora-mel]
+    highlight: true
+    sources:
+      - "https://cover-corp.com/en/news/detail/20240116"
+      - "https://hololive.wiki/wiki/Hololive_Production/History"
+  - id: soraz-major-debut-live
+    date: "2024-01-27"
+    title: "SorAZ Major Debut Live \"First Gravity\""
+    summary: "Tokino Sora and AZKi mark the major debut of their unit SorAZ."
+    type: live
+    branch: hololive
+    talents: [tokino-sora, azki]
+    image: "https://hololive.hololivepro.com/wp-content/uploads/2023/10/sorazlive.png"
+    sources:
+      - "https://hololive.hololivepro.com/events/sorazlive/"
+  - id: watame-second-live
+    date: "2024-01-31"
+    title: "Tsunomaki Watame 2nd Live"
+    summary: "Watame holds a second solo concert at Tokyo Garden Theater."
+    type: live
+    branch: hololive
+    talents: [tsunomaki-watame]
+    highlight: true
+    image: "https://hololive.hololivepro.com/wp-content/uploads/2023/11/watame_2ndlive_1920_1080_RGB-1.png"
+    sources:
+      - "https://hololive.hololivepro.com/events/watame-2nd-live/"
+  - id: hololive-5th-fes-capture-the-moment
+    date: "2024-03-16"
+    title: "SUPER EXPO 2024 and 5th fes. \"Capture the Moment\""
+    summary: "The yearly expo and the fifth hololive concert are held over two days at Makuhari Messe."
+    type: live
+    branch: hololive-production
+    highlight: true
+    image: https://hololive.hololivepro.com/wp-content/uploads/2023/10/231017_ENmain.png
+    sources:
+      - "https://cover-corp.com/en/news/detail/20231017"
+  - id: holostars-movin-on
+    date: "2024-06-08"
+    title: "HOLOSTARS 5th Anniversary Live \"Movin' On!\""
+    summary: "HOLOSTARS celebrates five years with a group concert."
+    type: live
+    branch: holostars
+    highlight: true
+    image: "https://holostars.hololivepro.com/wp-content/uploads/2024/03/HOLOSTARS5thlive_main-1.png"
+    sources:
+      - "https://holostars.hololivepro.com/events/movinon/"
+  - id: hololive-english-justice-debut
+    date: "2024-06-22"
+    title: "hololive English -Justice- debuts"
+    summary: "Elizabeth, Gigi, Cecilia and Raora form the fourth wave of hololive English."
+    type: debut
+    branch: hololive-english
+    highlight: true
+    image: https://hololive.hololivepro.com/wp-content/uploads/2024/06/240619_main.webp
+    moments:
+      - date: "2024-06-22"
+        title: "Elizabeth Rose Bloodflame debut"
+        talents: [elizabeth-rose-bloodflame]
+      - date: "2024-06-22"
+        title: "Gigi Murin debut"
+        talents: [gigi-murin]
+      - date: "2024-06-23"
+        title: "Cecilia Immergreen debut"
+        talents: [cecilia-immergreen]
+      - date: "2024-06-23"
+        title: "Raora Panthera debut"
+        talents: [raora-panthera]
+    sources:
+      - "https://hololive.hololivepro.com/en/news/20240619-01-84/"
+      - "https://hololive.wiki/wiki/Hololive_Production/History"
+  - id: hololive-night-dodgers
+    date: "2024-07-05"
+    title: "First hololive night at Dodger Stadium"
+    summary: "hololive teams up with the Los Angeles Dodgers for a night at the ballpark."
+    type: milestone
+    branch: hololive-production
+    highlight: true
+    sources:
+      - "https://hololive.hololivepro.com/en/news/20240601-01-79/"
+      - "https://hololive.hololivepro.com/en/news/20240731-01-92/"
+  - id: hizaki-gamma-contract-termination
+    date: "2024-07-19"
+    title: "Hizaki Gamma's contract is terminated"
+    summary: "COVER ends its contract with Hizaki Gamma of UPROAR!!."
+    type: departure
+    branch: holostars
+    talents: [hizaki-gamma]
+    sources:
+      - "https://cover-corp.com/en/news/detail/20240719-01"
+  - id: hololive-en-advent-3d-showcases
+    date: "2024-08-02"
+    title: "hololive English -Advent- goes 3D"
+    summary: "Individual 3D showcases for every Advent member, followed by a group collaboration."
+    type: live
+    branch: hololive-english
+    highlight: true
+    moments:
+      - date: "2024-08-02"
+        title: "Shiori Novella 3D debut"
+        talents: [shiori-novella]
+        youtube: tIKQMFtbgOA
+      - date: "2024-08-03"
+        title: "Koseki Bijou 3D debut"
+        talents: [koseki-bijou]
+      - date: "2024-08-09"
+        title: "Nerissa Ravencroft 3D debut"
+        talents: [nerissa-ravencroft]
+      - date: "2024-08-10"
+        title: "Fuwawa Abyssgard 3D debut"
+        talents: [fuwawa-abyssgard]
+      - date: "2024-08-10"
+        title: "Mococo Abyssgard 3D debut"
+        talents: [mococo-abyssgard]
+    sources:
+      - "https://hololive.hololivepro.com/en/news/20240712-01-90/"
+  - id: minato-aqua-graduation
+    date: "2024-08-06"
+    title: "Minato Aqua graduates"
+    summary: "Minato Aqua announces a graduation in August and holds a final live on August 28."
+    type: departure
+    branch: hololive
+    talents: [minato-aqua]
+    highlight: true
+    moments:
+      - date: "2024-08-06"
+        title: "Graduation announcement"
+        talents: [minato-aqua]
+      - date: "2024-08-28"
+        title: "Graduation live"
+        talents: [minato-aqua]
+    sources:
+      - "https://cover-corp.com/en/news/detail/20240806-01"
+      - "https://hololive.wiki/wiki/Hololive_Production/History"
+  - id: holoplus-app-release
+    date: "2024-08-21"
+    title: "The holoplus app is released worldwide"
+    summary: "The official fan app gets its global release."
+    type: media
+    branch: hololive-production
+    sources:
+      - "https://hololive.hololivepro.com/en/news/20240821-01-289/"
+  - id: hololive-world-tour-soar
+    date: "2024-08-23"
+    title: "First world tour: \"hololive STAGE World Tour '24 -Soar!-\""
+    summary: "hololive takes its first 3D concert world tour on the road, starting in New York."
+    type: live
+    branch: hololive-production
+    highlight: true
+    image: https://hololive.hololivepro.com/wp-content/uploads/2024/06/Hololive_SOAR_KV_Graphic_WEB.png
+    sources:
+      - "https://cover-corp.com/en/news/detail/20240611-01"
+  - id: hololive-en-breaking-dimensions
+    date: "2024-08-24"
+    title: "hololive English 2nd Concert \"Breaking Dimensions\""
+    summary: "Myth, Promise and Advent perform for two days in Brooklyn, with guests from Japan and Indonesia."
+    type: live
+    branch: hololive-english
+    highlight: true
+    image: https://hololive.hololivepro.com/wp-content/uploads/2024/06/en2nd_teaserKV_web.jpg
+    sources:
+      - "https://cover-corp.com/en/news/detail/20240608-01"
+      - "https://hololive.wiki/wiki/Hololive_Production/History"
+  - id: hololive-en-enigmatic-recollection
+    date: "2024-09-01"
+    title: "ENigmatic Recollection"
+    summary: "hololive English runs a week long, branch-wide roleplaying story on a modded Minecraft server."
+    type: media
+    branch: hololive-english
+    sources:
+      - "https://hololive.wiki/wiki/Hololive_Production/History"
+  - id: watson-amelia-conclusion
+    date: "2024-09-20"
+    title: "Watson Amelia concludes channel activities"
+    summary: "Amelia announces the end of regular streaming and becomes an affiliate after a final stream on September 30."
+    type: departure
+    branch: hololive-english
+    talents: [watson-amelia]
+    highlight: true
+    moments:
+      - date: "2024-09-20"
+        title: "Announcement"
+        talents: [watson-amelia]
+      - date: "2024-09-30"
+        title: "Final stream"
+        talents: [watson-amelia]
+    sources:
+      - "https://hololivepro.com/news_en/20240920-01-115/"
+      - "https://cover-corp.com/en/news/detail/20240920-01"
+  - id: regloss-3d-debut-live
+    date: "2024-09-28"
+    title: "ReGLOSS holds its 3D live"
+    summary: "ReGLOSS performs in 3D and reveals new outfits."
+    type: live
+    branch: hololive-dev-is
+    talents: [otonose-kanade, hiodoshi-ao, ichijou-ririka, juufuutei-raden, todoroki-hajime]
+    highlight: true
+    youtube: wIYvks57cQA
+    sources:
+      - "https://hololive.wiki/wiki/Otonose_Kanade"
+  - id: sakura-miko-first-live
+    date: "2024-10-26"
+    title: "Sakura Miko 1st Live \"flower fantasista!\""
+    summary: "Miko holds a first solo concert at Ariake Arena."
+    type: live
+    branch: hololive
+    talents: [sakura-miko]
+    highlight: true
+    image: "https://hololive.hololivepro.com/wp-content/uploads/2024/07/mikolive_KV_fix.webp"
+    sources:
+      - "https://hololive.hololivepro.com/events/flower-fantasista/"
+  - id: flow-glow-debut
+    date: "2024-11-09"
+    title: "FLOW GLOW debuts"
+    summary: "The second unit of hololive DEV_IS arrives with Riona, Niko, Su, Chihaya and Vivi."
+    type: debut
+    branch: hololive-dev-is
+    highlight: true
+    image: https://hololive.hololivepro.com/wp-content/uploads/2024/11/flowglow_bnr_schedule.webp
+    moments:
+      - date: "2024-11-09"
+        title: "Isaki Riona debut"
+        talents: [isaki-riona]
+      - date: "2024-11-09"
+        title: "Koganei Niko debut"
+        talents: [koganei-niko]
+      - date: "2024-11-09"
+        title: "Mizumiya Su debut"
+        talents: [mizumiya-su]
+      - date: "2024-11-09"
+        title: "Rindo Chihaya debut"
+        talents: [rindo-chihaya]
+      - date: "2024-11-09"
+        title: "Kikirara Vivi debut"
+        talents: [kikirara-vivi]
+    sources:
+      - "https://hololive.hololivepro.com/en/news/20241107-01-108/"
+      - "https://hololive.wiki/wiki/Hololive_Production/History"
+  - id: suisei-spectra-of-nova-tour
+    date: "2024-11-14"
+    title: "Suisei Live Tour \"Spectra of Nova\""
+    summary: "Suisei takes to the road on a first live tour, with three venues."
+    type: live
+    branch: hololive
+    talents: [hoshimachi-suisei]
+    highlight: true
+    image: "https://hololive.hololivepro.com/wp-content/uploads/2024/09/20240831_main_02.webp"
+    sources:
+      - "https://hololive.hololivepro.com/events/spectra-of-nova/"
+  - id: bibbidiba-100m-views
+    date: "2024-11-15"
+    title: "BIBBIDIBA passes 100 million views"
+    summary: "Suisei's original song becomes the first hololive video to reach 100 million views."
+    type: milestone
+    branch: hololive
+    talents: [hoshimachi-suisei]
+    highlight: true
+    sources:
+      - "https://cover-corp.com/en/news/detail/c2026032201"
+      - "https://hololive.wiki/wiki/Hololive_Production/History"
+  - id: sakamata-chloe-conclusion
+    date: "2024-11-29"
+    title: "Sakamata Chloe concludes channel activities"
+    summary: "COVER announces that Chloe will step back from regular activities and remain as an affiliate from January 2025."
+    type: departure
+    branch: hololive
+    talents: [sakamata-chloe]
+    highlight: true
+    moments:
+      - date: "2024-11-29"
+        title: "Announcement"
+        talents: [sakamata-chloe]
+      - date: "2025-01-26"
+        title: "Final activities"
+        talents: [sakamata-chloe]
+    sources:
+      - "https://hololivepro.com/news_en/20241129-01-137/"
+      - "https://hololive.wiki/wiki/Hololive_Production/History"
+  - id: marine-first-live
+    date: "2024-12-07"
+    title: "Houshou Marine 1st Live \"Ahoy!!\""
+    summary: "Marine holds a first solo concert over two days."
+    type: live
+    branch: hololive
+    talents: [houshou-marine]
+    highlight: true
+    image: "https://hololive.hololivepro.com/wp-content/uploads/2024/09/0915_main.png"
+    sources:
+      - "https://hololive.hololivepro.com/events/ahoy-youre-all-pirates/"
+  - id: countdown-live-2024
+    date: "2024-12-31"
+    title: "COUNTDOWN LIVE 2024-2025"
+    summary: "Talents see in the new year with an online concert."
+    type: live
+    branch: hololive-production
+    highlight: true
+    sources:
+      - "https://hololive.wiki/wiki/Hololive_Production/History"

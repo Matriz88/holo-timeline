@@ -1,0 +1,12 @@
+year: 2016
+events:
+  - id: cover-corporation-founded
+    date: "2016-06-13"
+    title: "COVER Corporation is founded"
+    summary: "The company that will create hololive is established in Japan."
+    type: company
+    branch: hololive-production
+    highlight: true
+    sources:
+      - "https://cover-corp.com/en/company"
+      - "https://hololive.wiki/wiki/Hololive_Production/History"

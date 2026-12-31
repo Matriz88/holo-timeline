@@ -1,0 +1,23 @@
+{
+  "name": "holo-timeline",
+  "type": "module",
+  "private": true,
+  "packageManager": "yarn@4.19.0",
+  "scripts": {
+    "dev": "astro dev",
+    "test": "vitest run",
+    "build": "astro check && astro build",
+    "preview": "astro preview"
+  },
+  "dependencies": {
+    "@fontsource/dela-gothic-one": "^6.0.1",
+    "@fontsource/zen-kaku-gothic-new": "^6.0.1",
+    "astro": "^7.5.5",
+    "motion": "^15.0.4"
+  },
+  "devDependencies": {
+    "@astrojs/check": "^0.9.12",
+    "typescript": "6",
+    "vitest": "^5.1.2"
+  }
+}

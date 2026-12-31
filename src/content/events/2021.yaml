@@ -1,0 +1,260 @@
+year: 2021
+events:
+  - id: hololive-gen5-3d-debuts
+    date: "2021-01-10"
+    title: "hololive 5th Generation goes 3D"
+    summary: "Polka, Botan, Lamy and Nene reveal their 3D models in early 2021."
+    type: live
+    branch: hololive
+    highlight: true
+    moments:
+      - date: "2021-01-10"
+        title: "Omaru Polka 3D debut"
+        talents: [omaru-polka]
+        youtube: GnW76d1A3YQ
+      - date: "2021-01-16"
+        title: "Shishiro Botan 3D debut"
+        talents: [shishiro-botan]
+        youtube: tUJ0atwgQ48
+      - date: "2021-01-24"
+        title: "Yukihana Lamy 3D debut"
+        talents: [yukihana-lamy]
+        youtube: nb8fsoN8Wvo
+      - date: "2021-04-18"
+        title: "Momosuzu Nene 3D debut"
+        talents: [momosuzu-nene]
+        youtube: YeUkeAq1Dqg
+    sources:
+      - "https://hololive.wiki/wiki/Omaru_Polka"
+      - "https://hololive.wiki/wiki/Shishiro_Botan"
+      - "https://hololive.wiki/wiki/Yukihana_Lamy"
+      - "https://hololive.wiki/wiki/Momosuzu_Nene"
+  - id: gawr-gura-2m
+    date: "2021-01-18"
+    title: "Gawr Gura reaches 2 million subscribers"
+    summary: "Gawr Gura passes two million subscribers while streaming Skyrim."
+    type: milestone
+    branch: hololive-english
+    talents: [gawr-gura]
+    highlight: true
+    youtube: "Fn_-41k38DE"
+    sources:
+      - "https://hololive.wiki/wiki/Hololive_Production/History"
+  - id: hololive-official-youtube-1m
+    date: "2021-02-15"
+    title: "The official hololive channel reaches 1 million"
+    summary: "The group's own YouTube channel passes one million subscribers."
+    type: milestone
+    branch: hololive
+    highlight: true
+    sources:
+      - "https://hololive-5th-anniversary.hololivepro.com/en/"
+  - id: hololive-idol-project-bloom
+    date: "2021-02-17"
+    title: "hololive IDOL PROJECT 1st Live \"Bloom,\""
+    summary: "The idol project of hololive holds its first concert."
+    type: live
+    branch: hololive
+    highlight: true
+    sources:
+      - "https://hololive-5th-anniversary.hololivepro.com/en/"
+  - id: hololive-alternative-launch
+    date: "2021-02-17"
+    title: "hololive Alternative is announced"
+    summary: "A project that places the talents in an alternate fictional world opens."
+    type: media
+    branch: hololive
+    highlight: true
+    sources:
+      - "https://hololive-5th-anniversary.hololivepro.com/en/"
+  - id: holo-no-graffiti-100
+    date: "2021-04-04"
+    title: "holo no graffiti airs episode 100"
+    summary: "The short anime series reaches its hundredth episode."
+    type: media
+    branch: hololive
+    youtube: "Hs5wAN_AeBo"
+    sources:
+      - "https://hololive.wiki/wiki/Hololive_Production/History"
+  - id: holoid-entity-voices
+    date: "2021-04-06"
+    title: "hololive Indonesia releases \"id:entity voices\""
+    summary: "The branch releases a song sung by all of its members."
+    type: media
+    branch: hololive-indonesia
+    sources:
+      - "https://hololive-5th-anniversary.hololivepro.com/en/"
+  - id: azki-7th-live
+    date: "2021-04-11"
+    title: "AZKi 7th live \"Stand at the crossroads\""
+    summary: "AZKi holds the 7th solo live of the INNK Music era."
+    type: live
+    branch: inonaka-music
+    talents: [azki]
+    image: "https://hololive.hololivepro.com/wp-content/uploads/2022/02/Stand-at-the-crossroads_01.jpg"
+    sources:
+      - "https://hololive.hololivepro.com/events/stand-at-the-crossroads/"
+  - id: hololive-gen1-from-1st
+    date: "2021-05-28"
+    title: "1st Generation 3rd Anniversary Live \"from 1st\""
+    summary: "The 1st Generation marks three years with its own anniversary concert."
+    type: live
+    branch: hololive
+    highlight: true
+    image: "https://hololive.hololivepro.com/wp-content/uploads/2021/04/210402_from1st-kv_fix_B.png"
+    sources:
+      - "https://hololive.hololivepro.com/events/from1st/"
+  - id: kiryu-coco-graduation
+    date: "2021-06-09"
+    title: "Kiryu Coco graduates"
+    summary: "Kiryu Coco announces a graduation on stream in June and says goodbye with a final live on July 1."
+    type: departure
+    branch: hololive
+    talents: [kiryu-coco]
+    highlight: true
+    moments:
+      - date: "2021-06-09"
+        title: "Graduation announcement"
+        talents: [kiryu-coco]
+        youtube: "6Q-fX1E6B_s"
+      - date: "2021-07-01"
+        title: "Graduation live"
+        talents: [kiryu-coco]
+    sources:
+      - "https://cover-corp.com/en/news/detail/20210609b"
+      - "https://hololive.wiki/wiki/Hololive_Production/History"
+  - id: gawr-gura-3m
+    date: "2021-07-04"
+    title: "Gawr Gura reaches 3 million subscribers"
+    summary: "Gawr Gura becomes the first VTuber to pass three million subscribers."
+    type: milestone
+    branch: hololive-english
+    talents: [gawr-gura]
+    sources:
+      - "https://hololive.wiki/wiki/Hololive_Production/History"
+  - id: irys-debut
+    date: "2021-07-11"
+    title: "IRyS debuts"
+    summary: "IRyS joins hololive English as the VSinger of Project: HOPE."
+    type: debut
+    branch: hololive-english
+    talents: [irys]
+    highlight: true
+    youtube: "WTU3TIZRUCM"
+    sources:
+      - "https://hololive-5th-anniversary.hololivepro.com/en/"
+      - "https://hololive.wiki/wiki/Hololive_Production/History"
+  - id: hololive-english-council-debut
+    date: "2021-08-23"
+    title: "hololive English -Council- debuts"
+    summary: "Sana, Fauna, Kronii, Mumei and Baelz form the second wave of hololive English."
+    type: debut
+    branch: hololive-english
+    highlight: true
+    moments:
+      - date: "2021-08-23"
+        title: "Tsukumo Sana debut"
+        talents: [tsukumo-sana]
+      - date: "2021-08-23"
+        title: "Ceres Fauna debut"
+        talents: [ceres-fauna]
+      - date: "2021-08-23"
+        title: "Ouro Kronii debut"
+        talents: [ouro-kronii]
+      - date: "2021-08-23"
+        title: "Nanashi Mumei debut"
+        talents: [nanashi-mumei]
+      - date: "2021-08-23"
+        title: "Hakos Baelz debut"
+        talents: [hakos-baelz]
+    sources:
+      - "https://hololive-5th-anniversary.hololivepro.com/en/"
+      - "https://hololive.wiki/wiki/Hololive_Production/History"
+  - id: hololive-official-shop
+    date: "2021-09-06"
+    title: "The hololive production Official Shop opens"
+    summary: "COVER opens its own official online shop."
+    type: company
+    branch: hololive-production
+    highlight: true
+    sources:
+      - "https://hololive-5th-anniversary.hololivepro.com/en/"
+  - id: azki-8th-live
+    date: "2021-09-12"
+    title: "AZKi 8th live \"Rewind & Reunion\""
+    summary: "AZKi holds the 8th solo live of the INNK Music era."
+    type: live
+    branch: inonaka-music
+    talents: [azki]
+    image: "https://hololive.hololivepro.com/wp-content/uploads/2021/09/new-azki_8th_kv_logo.png"
+    sources:
+      - "https://hololive.hololivepro.com/events/azki-8th-live/"
+  - id: watame-first-live
+    date: "2021-10-12"
+    title: "Tsunomaki Watame 1st Live \"Watame Night Fever!!\""
+    summary: "Watame holds a first solo concert at Zepp Tokyo."
+    type: live
+    branch: hololive
+    talents: [tsunomaki-watame]
+    highlight: true
+    image: "https://hololive.hololivepro.com/wp-content/uploads/2021/08/watame_event_wnf_img.png"
+    sources:
+      - "https://hololive.hololivepro.com/en/events/watame1stlive/"
+  - id: suisei-first-solo-live
+    date: "2021-10-21"
+    title: "Suisei holds the solo live \"STELLAR into the GALAXY\""
+    summary: "Hoshimachi Suisei performs a first solo concert at Toyosu PIT, with AZKi among the guests."
+    type: live
+    branch: hololive
+    talents: [hoshimachi-suisei]
+    highlight: true
+    image: https://hololive.hololivepro.com/wp-content/uploads/2021/09/news_210910_STELLAR-into-the-GALAXY_1.png
+    sources:
+      - "https://hololive.hololivepro.com/en/news/20210910-1-5/"
+  - id: hololive-fantasy-first-live
+    date: "2021-11-25"
+    title: "hololive Fantasy 1st Live \"FAN FUN ISLAND\""
+    summary: "The 3rd Generation holds its first live as a group."
+    type: live
+    branch: hololive
+    highlight: true
+    image: "https://hololive.hololivepro.com/wp-content/uploads/2021/09/news_2109020-1_fanfunisland.png"
+    sources:
+      - "https://hololive.hololivepro.com/en/events/fanfunisland/"
+  - id: hololive-holox-debut
+    date: "2021-11-26"
+    title: "hololive 6th Generation holoX debuts"
+    summary: "Secret Society holoX debuts over five nights: La+, Lui, Koyori, Chloe and Iroha."
+    type: debut
+    branch: hololive
+    highlight: true
+    image: https://hololive.hololivepro.com/wp-content/uploads/2021/11/news_211126_1_%E7%A7%98%E5%AF%86%E7%B5%90%E7%A4%BEholoX.png
+    moments:
+      - date: "2021-11-26"
+        title: "La+ Darknesss debut"
+        talents: [la-darknesss]
+      - date: "2021-11-27"
+        title: "Takane Lui debut"
+        talents: [takane-lui]
+      - date: "2021-11-28"
+        title: "Hakui Koyori debut"
+        talents: [hakui-koyori]
+      - date: "2021-11-29"
+        title: "Sakamata Chloe debut"
+        talents: [sakamata-chloe]
+      - date: "2021-11-30"
+        title: "Kazama Iroha debut"
+        talents: [kazama-iroha]
+    sources:
+      - "https://hololive.hololivepro.com/en/news/20211126-1-41/"
+      - "https://hololive.wiki/wiki/Hololive_Production/History"
+  - id: holostars-1st-act
+    date: "2021-12-26"
+    title: "HOLOSTARS 1st ACT \"JOURNEY to FIND STARS!!\""
+    summary: "HOLOSTARS holds its first concert as a whole group."
+    type: live
+    branch: holostars
+    highlight: true
+    image: "https://holostars.hololivepro.com/wp-content/uploads/2021/12/holostars_1st_kv_1920_fix_1207update.jpg"
+    sources:
+      - "https://holostars.hololivepro.com/events/holostars-1st-act%e3%80%8cjourney-to-find-stars%e3%80%8d/"

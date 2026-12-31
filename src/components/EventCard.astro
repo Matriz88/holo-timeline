@@ -1,0 +1,118 @@
+---
+import { formatDate } from '../i18n/format';
+import { useUi } from '../i18n/ui';
+import { imageCandidates, type TimelineEvent } from '../lib/timeline';
+import EventImage from './EventImage.astro';
+
+interface Talent {
+  name: string;
+  url?: string | undefined;
+  image?: string | undefined;
+  icon?: string | undefined;
+}
+
+interface Props {
+  event: TimelineEvent;
+  lang: string;
+  index: number;
+  lane: number;
+  branch: { name: string; color: string };
+  talents: Map<string, Talent>;
+}
+
+const { event, lang, index, lane, branch, talents } = Astro.props;
+const t = useUi(lang);
+const videoUrl = (id: string) => `https://www.youtube.com/watch?v=${id}`;
+const cast = [...new Set([...event.talents, ...event.moments.flatMap((m) => m.talents)])];
+const video = event.youtube ?? event.moments.find((m) => m.youtube)?.youtube;
+const date = formatDate(event.date, lang);
+---
+
+<li
+  id={event.id}
+  class:list={['event', index % 2 ? 'down' : 'up', { big: event.highlight }]}
+  style={`--i: ${index}; --lane: ${lane}; --branch: ${branch.color}`}
+  data-date={event.date}
+  data-label={date}
+  data-branch={event.branch}
+  data-type={event.type}
+  data-video={video}
+>
+  <article>
+    <a class="card" href={`#${event.id}`}>
+      <EventImage candidates={imageCandidates(event, (id) => talents.get(id)?.image)} label={event.title} />
+      <time class="card-date" datetime={event.date}>{date}</time>
+      <h2 class="card-title">{event.title}</h2>
+    </a>
+
+    <div class="details">
+      <p class="meta">
+        <span class="chip">{branch.name}</span>
+        <span>{t(`type.${event.type}`)}</span>
+      </p>
+      <p class="summary">{event.summary}</p>
+      {event.youtube && (
+        <p>
+          <a href={videoUrl(event.youtube)} data-video={event.youtube}>{t('watch')}</a>
+        </p>
+      )}
+
+      {event.moments.length > 0 && (
+        <section>
+          <h3>{t('moments')}</h3>
+          <ol class="moments">
+            {event.moments.map((m) => (
+              <li>
+                <time datetime={m.date}>{formatDate(m.date, lang)}</time>
+                <span>{m.title}</span>
+                {m.youtube && (
+                  <a href={videoUrl(m.youtube)} data-video={m.youtube}>{t('watch')}</a>
+                )}
+              </li>
+            ))}
+          </ol>
+        </section>
+      )}
+
+      {cast.length > 0 && (
+        <section>
+          <h3>{t('talents')}</h3>
+          <ul class="cast">
+            {cast.map((id) => {
+              const talent = talents.get(id)!;
+              const avatar = talent.icon ?? talent.image;
+              const portrait = avatar && (
+                <span class="portrait">
+                  <img src={avatar} data-fallbacks="[]" alt="" width="56" height="56" loading="lazy" />
+                </span>
+              );
+              return (
+                <li>
+                  {talent.url ? (
+                    <a href={talent.url}>{portrait}{talent.name}</a>
+                  ) : (
+                    <span>{portrait}{talent.name}</span>
+                  )}
+                </li>
+              );
+            })}
+          </ul>
+        </section>
+      )}
+
+      <section>
+        <h3>{t('sources')}</h3>
+        <ul class="sources">
+          {event.sources.map((url, i) => (
+            <li>
+              <a href={url}>{t('source').replace('{n}', String(i + 1))}</a>
+              <span>{new URL(url).hostname.replace(/^www\./, '')}</span>
+            </li>
+          ))}
+        </ul>
+      </section>
+    </div>
+  </article>
+  <span class="stem" aria-hidden="true"></span>
+  <span class="dot" aria-hidden="true"></span>
+</li>

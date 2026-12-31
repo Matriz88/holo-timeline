@@ -1,0 +1,42 @@
+---
+import { useUi } from '../i18n/ui';
+import type { EventType } from '../lib/timeline';
+
+interface Props {
+  lang: string;
+  branches: { id: string; name: string; color: string }[];
+  types: EventType[];
+}
+
+const { lang, branches, types } = Astro.props;
+const t = useUi(lang);
+---
+
+<button type="button" class="control filters-toggle" popovertarget="filters">
+  {t('filters')} <span class="filters-on" hidden></span>
+</button>
+<div id="filters" popover data-count={t('eventCount')}>
+  <fieldset>
+    <legend>{t('branches')}</legend>
+    {branches.map((b) => (
+      <label style={`--branch: ${b.color}`}>
+        <input type="checkbox" name="branch" value={b.id} />
+        <span class="swatch"></span>
+        {b.name}
+      </label>
+    ))}
+  </fieldset>
+  <fieldset>
+    <legend>{t('types')}</legend>
+    {types.map((type) => (
+      <label>
+        <input type="checkbox" name="type" value={type} />
+        {t(`type.${type}`)}
+      </label>
+    ))}
+  </fieldset>
+  <p class="filters-foot">
+    <span class="filters-count" aria-live="polite"></span>
+    <button type="button" data-reset>{t('showAll')}</button>
+  </p>
+</div>

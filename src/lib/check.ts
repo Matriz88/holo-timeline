@@ -1,0 +1,64 @@
+/** Cross-file checks that the schema cannot do. Pure, so it can be tested. */
+
+export interface CheckInput {
+  years: {
+    file: string;
+    year: number;
+    events: {
+      id: string;
+      date: string;
+      branch: string;
+      talents: string[];
+      moments: { talents: string[] }[];
+    }[];
+  }[];
+  talents: { id: string; branch: string }[];
+  branches: { id: string; mergesInto?: string | undefined }[];
+}
+
+const TALENTS_FILE = 'src/data/talents.yaml';
+const BRANCHES_FILE = 'src/data/branches.yaml';
+
+export function findDataErrors({ years, talents, branches }: CheckInput): string[] {
+  const errors: string[] = [];
+  const branchIds = new Set(branches.map((b) => b.id));
+  const talentIds = new Set(talents.map((t) => t.id));
+  const eventFiles = new Map<string, string>();
+
+  for (const branch of branches) {
+    if (branch.mergesInto && !branchIds.has(branch.mergesInto)) {
+      errors.push(`${BRANCHES_FILE}: branch "${branch.id}" merges into unknown branch "${branch.mergesInto}"`);
+    }
+  }
+  for (const talent of talents) {
+    if (!branchIds.has(talent.branch)) {
+      errors.push(`${TALENTS_FILE}: talent "${talent.id}" has unknown branch "${talent.branch}"`);
+    }
+  }
+
+  for (const { file, year, events } of years) {
+    if (!file.endsWith(`/${year}.yaml`)) {
+      errors.push(`${file}: the file declares year ${year}, which does not match its name`);
+    }
+    for (const event of events) {
+      const where = `${file}: event "${event.id}"`;
+      const other = eventFiles.get(event.id);
+      if (other) errors.push(`${where}: duplicate id, already used in ${other}`);
+      eventFiles.set(event.id, file);
+
+      if (Number(event.date.slice(0, 4)) !== year) {
+        errors.push(`${where}: date ${event.date} is outside year ${year}`);
+      }
+      if (!branchIds.has(event.branch)) errors.push(`${where}: unknown branch "${event.branch}"`);
+      for (const id of event.talents) {
+        if (!talentIds.has(id)) errors.push(`${where}: unknown talent "${id}"`);
+      }
+      event.moments.forEach((moment, i) => {
+        for (const id of moment.talents) {
+          if (!talentIds.has(id)) errors.push(`${where}, moment ${i + 1}: unknown talent "${id}"`);
+        }
+      });
+    }
+  }
+  return errors;
+}

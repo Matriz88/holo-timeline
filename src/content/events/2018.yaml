@@ -1,0 +1,177 @@
+year: 2018
+events:
+  - id: roboco-debut
+    date: "2018-03-04"
+    title: "Roboco debuts"
+    summary: "Roboco-san joins as the second talent of hololive."
+    type: debut
+    branch: hololive
+    talents: [roboco-san]
+    highlight: true
+    youtube: "6CY6ydoRaCI"
+    sources:
+      - "https://hololive-5th-anniversary.hololivepro.com/en/"
+      - "https://hololive.wiki/wiki/Hololive_Production/History"
+  - id: tokino-sora-100k
+    date: "2018-03-09"
+    title: "Tokino Sora reaches 100,000 subscribers"
+    summary: "Six months after her debut, Tokino Sora passes 100,000 subscribers on YouTube."
+    type: milestone
+    branch: hololive
+    talents: [tokino-sora]
+    sources:
+      - "https://hololive.wiki/wiki/Hololive_Production/History"
+  - id: suisei-independent-debut
+    date: "2018-03-22"
+    title: "Hoshimachi Suisei debuts as an independent"
+    summary: "Hoshimachi Suisei starts out as an independent VTuber, more than a year before joining the company."
+    type: debut
+    branch: hololive-production
+    talents: [hoshimachi-suisei]
+    highlight: true
+    youtube: "7KTDR2frhLk"
+    sources:
+      - "https://cover-corp.com/en/news/detail/c2026032201"
+      - "https://hololive.wiki/wiki/Hololive_Production/History"
+  - id: hololive-gen1-debut
+    date: "2018-05-13"
+    title: "hololive 1st Generation debuts"
+    summary: "Yozora Mel opens the first generation in May; Fubuki, Matsuri, Aki, Haato and Hitomi Chris follow in early June."
+    type: debut
+    branch: hololive
+    highlight: true
+    moments:
+      - date: "2018-05-13"
+        title: "Yozora Mel debut"
+        talents: [yozora-mel]
+      - date: "2018-06-01"
+        title: "Shirakami Fubuki debut"
+        talents: [shirakami-fubuki]
+        youtube: "X53mU_mxCDQ"
+      - date: "2018-06-01"
+        title: "Natsuiro Matsuri debut"
+        talents: [natsuiro-matsuri]
+      - date: "2018-06-01"
+        title: "Aki Rosenthal debut"
+        talents: [aki-rosenthal]
+        youtube: "rYc2RChPrB4"
+      - date: "2018-06-02"
+        title: "Akai Haato debut"
+        talents: [akai-haato]
+        youtube: "ZDoyb3CWQnE"
+      - date: "2018-06-03"
+        title: "Hitomi Chris debut"
+        talents: [hitomi-chris]
+    sources:
+      - "https://hololive-5th-anniversary.hololivepro.com/en/"
+      - "https://hololive.wiki/wiki/Hololive_Production/History"
+  - id: hitomi-chris-contract-end
+    date: "2018-06-26"
+    title: "Hitomi Chris leaves hololive"
+    summary: "COVER ends the contract with Hitomi Chris a few weeks after the debut."
+    type: departure
+    branch: hololive
+    talents: [hitomi-chris]
+    sources:
+      - "https://twitter.com/i/web/status/1011442661713051648"
+      - "https://hololive.wiki/wiki/Hololive_Production/History"
+  - id: sakura-miko-debut
+    date: "2018-08-01"
+    title: "Sakura Miko debuts"
+    summary: "Sakura Miko starts as an independent VTuber managed by COVER."
+    type: debut
+    branch: hololive-production
+    talents: [sakura-miko]
+    highlight: true
+    youtube: "lMPhHXJbPEQ"
+    sources:
+      - "https://hololive.wiki/wiki/Hololive_Production/History"
+  - id: hololive-gen2-debut
+    date: "2018-08-08"
+    title: "hololive 2nd Generation debuts"
+    summary: "Five members arrive between August and September: Aqua, Shion, Ayame, Choco and Subaru."
+    type: debut
+    branch: hololive
+    highlight: true
+    moments:
+      - date: "2018-08-08"
+        title: "Minato Aqua debut"
+        talents: [minato-aqua]
+        youtube: "sNQ9ZSFVOGQ"
+      - date: "2018-08-17"
+        title: "Murasaki Shion debut"
+        talents: [murasaki-shion]
+        youtube: "6iPJBM1xY44"
+      - date: "2018-09-03"
+        title: "Nakiri Ayame debut"
+        talents: [nakiri-ayame]
+      - date: "2018-09-04"
+        title: "Yuzuki Choco debut"
+        talents: [yuzuki-choco]
+      - date: "2018-09-16"
+        title: "Oozora Subaru debut"
+        talents: [oozora-subaru]
+    sources:
+      - "https://hololive-5th-anniversary.hololivepro.com/en/"
+      - "https://hololive.wiki/wiki/Hololive_Production/History"
+  - id: hololive-gen1-3d-debuts
+    date: "2018-10-17"
+    title: "hololive 1st Generation goes 3D"
+    summary: "Fubuki is first in 2018; Haato, Mel, Matsuri and Aki receive their 3D models during 2019."
+    type: live
+    branch: hololive
+    highlight: true
+    moments:
+      - date: "2018-10-17"
+        title: "Shirakami Fubuki 3D debut"
+        talents: [shirakami-fubuki]
+      - date: "2019-01-25"
+        title: "Akai Haato 3D debut"
+        talents: [akai-haato]
+        youtube: Ag-RB-z9LWU
+      - date: "2019-04-02"
+        title: "Yozora Mel 3D debut"
+        talents: [yozora-mel]
+      - date: "2019-04-14"
+        title: "Natsuiro Matsuri 3D debut"
+        talents: [natsuiro-matsuri]
+      - date: "2019-06-29"
+        title: "Aki Rosenthal 3D debut"
+        talents: [aki-rosenthal]
+        youtube: 0s5J7dHK5Lo
+    sources:
+      - "https://hololive.wiki/wiki/Shirakami_Fubuki"
+      - "https://hololive.wiki/wiki/Akai_Haato"
+      - "https://hololive.wiki/wiki/Yozora_Mel"
+      - "https://hololive.wiki/wiki/Natsuiro_Matsuri"
+      - "https://hololive.wiki/wiki/Aki_Rosenthal"
+  - id: azki-debut
+    date: "2018-11-15"
+    title: "AZKi debuts"
+    summary: "AZKi starts as an independent, music-focused VTuber managed by COVER."
+    type: debut
+    branch: hololive-production
+    talents: [azki]
+    highlight: true
+    sources:
+      - "https://hololive.wiki/wiki/Hololive_Production/History"
+  - id: hololive-gamers-debut
+    date: "2018-12-07"
+    title: "hololive GAMERS is formed"
+    summary: "A gaming unit is created with Shirakami Fubuki as leader, and Ookami Mio debuts as its second member."
+    type: debut
+    branch: hololive
+    talents: [ookami-mio, shirakami-fubuki]
+    highlight: true
+    sources:
+      - "https://prtimes.jp/main/html/rd/p/000000011.000030268.html"
+      - "https://hololive-5th-anniversary.hololivepro.com/en/"
+  - id: sakura-miko-joins-hololive
+    date: "2018-12-25"
+    title: "Sakura Miko joins hololive"
+    summary: "Sakura Miko moves from independent activities into hololive."
+    type: company
+    branch: hololive
+    talents: [sakura-miko]
+    sources:
+      - "https://hololive.wiki/wiki/Hololive_Production/History"

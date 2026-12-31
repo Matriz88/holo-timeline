@@ -1,0 +1,19 @@
+---
+import { useUi } from '../i18n/ui';
+
+interface Props {
+  lang: string;
+}
+
+const t = useUi(Astro.props.lang);
+---
+
+<dialog class="sheet" aria-labelledby="sheet-title" data-play-label={t('playVideo')}>
+  <button type="button" class="sheet-close" autofocus>{t('close')}</button>
+  <div class="sheet-media"></div>
+  <div class="sheet-text">
+    <p class="sheet-date"></p>
+    <h1 id="sheet-title"></h1>
+    <div class="sheet-body"></div>
+  </div>
+</dialog>

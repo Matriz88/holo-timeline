@@ -1,0 +1,405 @@
+year: 2023
+events:
+  - id: holostars-english-vanguard-debut
+    date: "2023-01-08"
+    title: "TEMPUS Vanguard debuts"
+    summary: "Bettel, Flayon, Hakka and Shinri join HOLOSTARS English -TEMPUS-."
+    type: debut
+    branch: holostars-english
+    highlight: true
+    moments:
+      - date: "2023-01-08"
+        title: "Gavis Bettel debut"
+        talents: [gavis-bettel]
+      - date: "2023-01-08"
+        title: "Machina X Flayon debut"
+        talents: [machina-x-flayon]
+      - date: "2023-01-08"
+        title: "Banzoin Hakka debut"
+        talents: [banzoin-hakka]
+      - date: "2023-01-08"
+        title: "Josuiji Shinri debut"
+        talents: [josuiji-shinri]
+    sources:
+      - "https://hololivepro.com/news_en/20230105-01-4/"
+      - "https://hololive.wiki/wiki/Hololive_Production/History"
+  - id: suisei-second-solo-live
+    date: "2023-01-28"
+    title: "Hoshimachi Suisei 2nd Solo Live \"Shout in Crisis\""
+    summary: "Suisei returns with a second solo concert."
+    type: live
+    branch: hololive
+    talents: [hoshimachi-suisei]
+    highlight: true
+    image: "https://hololive.hololivepro.com/wp-content/uploads/2022/11/SiC_KV_design_RGB_01_1080p.jpg"
+    sources:
+      - "https://hololive.hololivepro.com/en/events/hoshimachi-suisei_shout-in-crisis/"
+  - id: hololive-id-kimono-outfits
+    date: "2023-02-03"
+    title: "hololive Indonesia unveils kimono outfits"
+    summary: "All Indonesian members reveal new kimono outfits over three days."
+    type: media
+    branch: hololive-indonesia
+    youtube: "bfwtCOG68dM"
+    sources:
+      - "https://hololive.hololivepro.com/en/news/20230130-01-18/"
+      - "https://hololive.wiki/wiki/Hololive_Production/History"
+  - id: hololive-en-myth-3d-showcases
+    date: "2023-02-18"
+    title: "hololive English -Myth- goes 3D"
+    summary: "A showcase relay, postponed by COVID-19, gives all five Myth members their 3D stage."
+    type: live
+    branch: hololive-english
+    highlight: true
+    moments:
+      - date: "2023-02-18"
+        title: "Ninomae Ina'nis 3D debut"
+        talents: [ninomae-inanis]
+        youtube: 9Cc16ZBW0GY
+      - date: "2023-02-24"
+        title: "Takanashi Kiara 3D debut"
+        talents: [takanashi-kiara]
+      - date: "2023-02-25"
+        title: "Mori Calliope 3D debut"
+        talents: [mori-calliope]
+      - date: "2023-03-02"
+        title: "Gawr Gura 3D debut"
+        talents: [gawr-gura]
+      - date: "2023-03-03"
+        title: "Watson Amelia 3D debut"
+        talents: [watson-amelia]
+    sources:
+      - "https://hololive.hololivepro.com/en/news/20230215-01-132/"
+  - id: hololive-4th-fes-our-bright-parade
+    date: "2023-03-18"
+    title: "SUPER EXPO 2023 and 4th fes. \"Our Bright Parade\""
+    summary: "The second company-wide expo and the fourth hololive concert fill a weekend at Makuhari Messe."
+    type: live
+    branch: hololive-production
+    highlight: true
+    image: https://hololive.hololivepro.com/wp-content/uploads/2022/12/1202_EXPO2023_4thfes-TeaserKV_FullHD-RGB_fix_olmae.jpg
+    sources:
+      - "https://hololive.hololivepro.com/en/news/20221202-01-15/"
+  - id: holo-no-graffiti-200
+    date: "2023-03-19"
+    title: "holo no graffiti airs episode 200"
+    summary: "The short anime series reaches its two hundredth episode."
+    type: media
+    branch: hololive
+    youtube: "2gC-m5rfmIU"
+    sources:
+      - "https://hololive.wiki/wiki/Hololive_Production/History"
+  - id: cover-stock-exchange-listing
+    date: "2023-03-27"
+    title: "COVER is listed on the Tokyo Stock Exchange"
+    summary: "COVER Corporation becomes a publicly traded company."
+    type: company
+    branch: hololive-production
+    highlight: true
+    sources:
+      - "https://twitter.com/achan_UGA/status/1640261311031549953"
+      - "https://hololive.wiki/wiki/Hololive_Production/History"
+  - id: kobo-kanaeru-2m
+    date: "2023-04-20"
+    title: "Kobo Kanaeru reaches 2 million subscribers"
+    summary: "Kobo Kanaeru is the first in hololive Indonesia to pass two million subscribers."
+    type: milestone
+    branch: hololive-indonesia
+    talents: [kobo-kanaeru]
+    sources:
+      - "https://hololive.wiki/wiki/Hololive_Production/History"
+  - id: cover-second-mocap-studio
+    date: "2023-05-11"
+    title: "COVER completes a second motion capture studio"
+    summary: "A new studio with over 200 cameras, a chroma key stage and recording rooms is announced."
+    type: company
+    branch: hololive-production
+    sources:
+      - "https://note.com/cover_corp/n/nefc047ddc6ee"
+      - "https://hololive.wiki/wiki/Hololive_Production/History"
+  - id: inugami-korone-2m
+    date: "2023-06-28"
+    title: "Inugami Korone reaches 2 million subscribers"
+    summary: "Inugami Korone passes two million subscribers on YouTube."
+    type: milestone
+    branch: hololive
+    talents: [inugami-korone]
+    youtube: "ge9kpGBgnBA"
+    sources:
+      - "https://hololive.wiki/wiki/Hololive_Production/History"
+  - id: hololive-en-connect-the-world
+    date: "2023-07-02"
+    title: "hololive English 1st Concert \"Connect the World\""
+    summary: "Myth, Council and IRyS perform in Los Angeles with guests from Japan and Indonesia."
+    type: live
+    branch: hololive-english
+    highlight: true
+    image: https://hololive.hololivepro.com/wp-content/uploads/2023/04/low_ConnecttheWorld_KV_1920x1080_RGB_FIX.jpg
+    sources:
+      - "https://hololive.hololivepro.com/en/news/20230406-01-26/"
+      - "https://hololive.wiki/wiki/Hololive_Production/History"
+  - id: hololive-gen5-twinkle-4-you
+    date: "2023-07-07"
+    title: "5th Generation Live \"Twinkle 4 You\""
+    summary: "The 5th Generation holds its first concert of its own."
+    type: live
+    branch: hololive
+    talents: [yukihana-lamy, momosuzu-nene, shishiro-botan, omaru-polka]
+    highlight: true
+    image: "https://hololive.hololivepro.com/wp-content/uploads/2023/05/Twinkle4You_KV.png"
+    sources:
+      - "https://hololive.hololivepro.com/en/events/twinkle-4-you/"
+  - id: holoid-gen2-3d-showcase
+    date: "2023-07-14"
+    title: "hololive Indonesia Gen 2 goes 3D"
+    summary: "Reine, Ollie and Anya hold solo 3D showcases, followed by a group stream."
+    type: live
+    branch: hololive-indonesia
+    highlight: true
+    moments:
+      - date: "2023-07-14"
+        title: "Pavolia Reine 3D showcase"
+        talents: [pavolia-reine]
+        youtube: "aBgFX_2oIU4"
+      - date: "2023-07-21"
+        title: "Kureiji Ollie 3D showcase"
+        talents: [kureiji-ollie]
+        youtube: "qk0HSjgN5LQ"
+      - date: "2023-07-28"
+        title: "Anya Melfissa 3D showcase"
+        talents: [anya-melfissa]
+        youtube: "QVxgwstf-Aw"
+      - date: "2023-07-29"
+        title: "Gen 2 mini 3D live"
+        youtube: "0YRpIeIsSn8"
+    sources:
+      - "https://hololive.hololivepro.com/en/news/20230711-01-35/"
+      - "https://hololive.wiki/wiki/Hololive_Production/History"
+  - id: hololive-english-advent-debut
+    date: "2023-07-30"
+    title: "hololive English -Advent- debuts"
+    summary: "Shiori, Bijou, Nerissa and FUWAMOCO form the third wave of hololive English."
+    type: debut
+    branch: hololive-english
+    highlight: true
+    image: https://hololive.hololivepro.com/wp-content/uploads/2023/07/230726_03.png
+    moments:
+      - date: "2023-07-30"
+        title: "Shiori Novella debut"
+        talents: [shiori-novella]
+      - date: "2023-07-30"
+        title: "Koseki Bijou debut"
+        talents: [koseki-bijou]
+      - date: "2023-07-31"
+        title: "Nerissa Ravencroft debut"
+        talents: [nerissa-ravencroft]
+      - date: "2023-07-31"
+        title: "FUWAMOCO debut"
+        talents: [fuwawa-abyssgard, mococo-abyssgard]
+    sources:
+      - "https://hololive.hololivepro.com/en/news/20230726-01-37/"
+      - "https://hololive.wiki/wiki/Hololive_Production/History"
+  - id: irys-3d-showcase
+    date: "2023-08-20"
+    title: "IRyS 3D showcase"
+    summary: "IRyS performs in 3D for the first time."
+    type: live
+    branch: hololive-english
+    talents: [irys]
+    highlight: true
+    youtube: "dR9q_J-8mfM"
+    sources:
+      - "https://hololive.hololivepro.com/en/news/20230814-01-41/"
+      - "https://hololive.wiki/wiki/Hololive_Production/History"
+  - id: noir-vesper-magni-dezmond-graduation
+    date: "2023-08-31"
+    title: "Noir Vesper and Magni Dezmond graduate"
+    summary: "After a hiatus, the two TEMPUS members graduate without a farewell stream."
+    type: departure
+    branch: holostars-english
+    talents: [noir-vesper, magni-dezmond]
+    sources:
+      - "https://cover-corp.com/en/news/detail/20230824"
+      - "https://hololive.wiki/wiki/Hololive_Production/History"
+  - id: hololive-dev-is-regloss-debut
+    date: "2023-09-09"
+    title: "hololive DEV_IS opens with ReGLOSS"
+    summary: "A new branch debuts with Ao, Kanade, Ririka, Raden and Hajime."
+    type: debut
+    branch: hololive-dev-is
+    highlight: true
+    moments:
+      - date: "2023-09-09"
+        title: "Hiodoshi Ao debut"
+        talents: [hiodoshi-ao]
+      - date: "2023-09-09"
+        title: "Otonose Kanade debut"
+        talents: [otonose-kanade]
+      - date: "2023-09-09"
+        title: "Ichijou Ririka debut"
+        talents: [ichijou-ririka]
+      - date: "2023-09-10"
+        title: "Juufuutei Raden debut"
+        talents: [juufuutei-raden]
+      - date: "2023-09-10"
+        title: "Todoroki Hajime debut"
+        talents: [todoroki-hajime]
+    sources:
+      - "https://hololive.hololivepro.com/news/20230904-01-202/"
+      - "https://hololive.wiki/wiki/Hololive_Production/History"
+  - id: blue-journey-first-live
+    date: "2023-09-13"
+    title: "Blue Journey 1st Live"
+    summary: "The Blue Journey music project holds its first concert."
+    type: live
+    branch: hololive
+    image: "https://hololive.hololivepro.com/wp-content/uploads/2023/07/230510_main_02.jpg"
+    sources:
+      - "https://hololive.hololivepro.com/events/bluejourney1stlive/"
+  - id: hololive-en-council-3d-promise
+    date: "2023-09-17"
+    title: "Council goes 3D and becomes -Promise-"
+    summary: "Solo 3D showcases lead to a group stream where Council and IRyS are reunited as hololive English -Promise-."
+    type: live
+    branch: hololive-english
+    highlight: true
+    moments:
+      - date: "2023-09-17"
+        title: "Ceres Fauna 3D showcase"
+        talents: [ceres-fauna]
+        youtube: "d4CLpVz7m4Q"
+      - date: "2023-09-18"
+        title: "Ouro Kronii 3D showcase"
+        talents: [ouro-kronii]
+        youtube: "-GQKQ5vAskA"
+      - date: "2023-09-24"
+        title: "Nanashi Mumei 3D showcase"
+        talents: [nanashi-mumei]
+        youtube: "HTgzc9_uAaY"
+      - date: "2023-10-01"
+        title: "Hakos Baelz 3D showcase"
+        talents: [hakos-baelz]
+        youtube: "Qd5HBpoOIJA"
+      - date: "2023-10-09"
+        title: "Council and IRyS 3D collab, -Promise- revealed"
+        talents: [irys]
+        youtube: "sEnjWtbnUj4"
+    sources:
+      - "https://hololive.hololivepro.com/en/news/20231009-01-211/"
+      - "https://hololive.wiki/wiki/Hololive_Production/History"
+  - id: hoshimachi-suisei-2m
+    date: "2023-09-27"
+    title: "Hoshimachi Suisei reaches 2 million subscribers"
+    summary: "Hoshimachi Suisei passes two million subscribers on YouTube."
+    type: milestone
+    branch: hololive
+    talents: [hoshimachi-suisei]
+    sources:
+      - "https://x.com/suisei_hosimati/status/1707006998926307429"
+      - "https://hololive.wiki/wiki/Hololive_Production/History"
+  - id: towa-first-solo-live
+    date: "2023-10-13"
+    title: "Tokoyami Towa 1st Solo Live \"Break your ×××\""
+    summary: "Towa holds a first solo concert."
+    type: live
+    branch: hololive
+    talents: [tokoyami-towa]
+    highlight: true
+    image: "https://hololive.hololivepro.com/wp-content/uploads/2023/07/230723_sub1.png"
+    sources:
+      - "https://hololive.hololivepro.com/events/break-your-xxx/"
+  - id: holoid-gen3-3d-showcase
+    date: "2023-10-15"
+    title: "hololive Indonesia Gen 3 goes 3D"
+    summary: "Zeta, Kaela and Kobo hold solo 3D showcases, followed by a group stream."
+    type: live
+    branch: hololive-indonesia
+    highlight: true
+    moments:
+      - date: "2023-10-15"
+        title: "Vestia Zeta 3D showcase"
+        talents: [vestia-zeta]
+        youtube: "6-PlITA_VWg"
+      - date: "2023-10-20"
+        title: "Kaela Kovalskia 3D showcase"
+        talents: [kaela-kovalskia]
+        youtube: "uMc2xEMA5Ek"
+      - date: "2023-10-27"
+        title: "Kobo Kanaeru 3D showcase"
+        talents: [kobo-kanaeru]
+        youtube: "8xF1xccpc98"
+      - date: "2023-10-28"
+        title: "Gen 3 3D collab"
+    sources:
+      - "https://hololive.hololivepro.com/en/news/20231012-01-43/"
+      - "https://hololive.wiki/wiki/Hololive_Production/History"
+  - id: holo-indie-established
+    date: "2023-11-15"
+    title: "COVER launches holo Indie"
+    summary: "A label for publishing fan-made games based on hololive is created."
+    type: company
+    branch: hololive-production
+    sources:
+      - "https://cover-corp.com/en/news/detail/20231115-02"
+      - "https://hololive.wiki/wiki/Hololive_Production/History"
+  - id: holostars-english-armis-debut
+    date: "2023-11-18"
+    title: "HOLOSTARS English -ARMIS- debuts"
+    summary: "Jurard, Goldbullet, Octavio and Crimzon form the second unit of HOLOSTARS English."
+    type: debut
+    branch: holostars-english
+    highlight: true
+    moments:
+      - date: "2023-11-18"
+        title: "Jurard T Rexford debut"
+        talents: [jurard-t-rexford]
+      - date: "2023-11-18"
+        title: "Goldbullet debut"
+        talents: [goldbullet]
+      - date: "2023-11-19"
+        title: "Octavio debut"
+        talents: [octavio]
+      - date: "2023-11-19"
+        title: "Crimzon Ruze debut"
+        talents: [crimzon-ruze]
+    sources:
+      - "https://cover-corp.com/en/news/detail/20231116-02"
+      - "https://hololive.wiki/wiki/Hololive_Production/History"
+  - id: pekora-first-solo-live
+    date: "2023-12-06"
+    title: "Usada Pekora 1st Live \"Usagi the MEGAMI!!\""
+    summary: "Pekora holds a first solo concert at Ariake Arena."
+    type: live
+    branch: hololive
+    talents: [usada-pekora]
+    highlight: true
+    image: "https://hololive.hololivepro.com/wp-content/uploads/2023/09/230920_pekolive-KV_FullHD_fix-RGB.png"
+    sources:
+      - "https://hololive.hololivepro.com/events/1st-usada-pekolive/"
+  - id: r-hololive-1m-members
+    date: "2023-12-07"
+    title: "r/Hololive reaches 1 million members"
+    summary: "The official subreddit passes one million members."
+    type: milestone
+    branch: hololive-production
+    sources:
+      - "https://www.reddit.com/r/Hololive/comments/18cryrm/one_million_subscriber_milestone_thank_you/"
+      - "https://hololive.wiki/wiki/Hololive_Production/History"
+  - id: hololive-xmas-ar-live-2023
+    date: "2023-12-24"
+    title: "Xmas AR Live \"Sweet Happy Holiday\""
+    summary: "A Christmas concert staged in augmented reality."
+    type: live
+    branch: hololive
+    image: "https://hololive.hololivepro.com/wp-content/uploads/2023/12/hololive_Chistmas_KV-scaled.webp"
+    sources:
+      - "https://hololive.hololivepro.com/en/events/sweet-happy-holiday/"
+  - id: countdown-live-2023
+    date: "2023-12-31"
+    title: "COUNTDOWN LIVE 2023-2024"
+    summary: "Sixty-five talents welcome the new year in an online concert."
+    type: live
+    branch: hololive-production
+    highlight: true
+    sources:
+      - "https://cover-corp.com/en/news/detail/20231102-02"

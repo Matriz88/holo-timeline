@@ -1,0 +1,374 @@
+year: 2020
+events:
+  - id: hololive-1st-fes-nonstop-story
+    date: "2020-01-24"
+    title: "hololive 1st fes. \"Nonstop Story\""
+    summary: "hololive holds its first all-group concert."
+    type: live
+    branch: hololive
+    highlight: true
+    sources:
+      - "https://hololive-5th-anniversary.hololivepro.com/en/"
+  - id: suisei-3d-debut
+    date: "2020-03-01"
+    title: "Hoshimachi Suisei goes 3D"
+    summary: "Suisei reveals a first official 3D model on stream."
+    type: live
+    branch: hololive
+    highlight: true
+    moments:
+      - date: "2020-03-01"
+        title: "Hoshimachi Suisei 3D debut"
+        talents: [hoshimachi-suisei]
+        youtube: FZnG1t34wCs
+    sources:
+      - "https://hololive.wiki/wiki/Hoshimachi_Suisei"
+  - id: yakushiji-suzaku-graduation
+    date: "2020-03-06"
+    title: "Yakushiji Suzaku graduates"
+    summary: "Yakushiji Suzaku of HOLOSTARS 1st Generation concludes activities."
+    type: departure
+    branch: holostars
+    talents: [yakushiji-suzaku]
+    sources:
+      - "https://prtimes.jp/main/html/rd/p/000000232.000030268.html"
+      - "https://hololive.wiki/wiki/Hololive_Production/History"
+  - id: hololive-china-gen2-debut
+    date: "2020-04-03"
+    title: "hololive China 2nd Generation debuts"
+    summary: "Doris, Rosalyn and Artia join the Chinese branch."
+    type: debut
+    branch: hololive-china
+    highlight: true
+    moments:
+      - date: "2020-04-03"
+        title: "Doris debut"
+        talents: [doris]
+      - date: "2020-04-05"
+        title: "Rosalyn debut"
+        talents: [rosalyn]
+      - date: "2020-04-11"
+        title: "Artia debut"
+        talents: [artia]
+    sources:
+      - "https://prtimes.jp/main/html/rd/p/000000245.000030268.html"
+      - "https://hololive.wiki/wiki/Hololive_Production/History"
+  - id: hololive-id-gen1-debut
+    date: "2020-04-10"
+    title: "hololive Indonesia 1st Generation debuts"
+    summary: "The Indonesian branch opens with Risu, Moona and Iofi."
+    type: debut
+    branch: hololive-indonesia
+    highlight: true
+    moments:
+      - date: "2020-04-10"
+        title: "Ayunda Risu debut"
+        talents: [ayunda-risu]
+      - date: "2020-04-11"
+        title: "Moona Hoshinova debut"
+        talents: [moona-hoshinova]
+      - date: "2020-04-12"
+        title: "Airani Iofifteen debut"
+        talents: [airani-iofifteen]
+    sources:
+      - "https://hololive-5th-anniversary.hololivepro.com/en/"
+      - "https://hololive.wiki/wiki/Hololive_Production/History"
+  - id: fubuki-500k
+    date: "2020-04-19"
+    title: "Shirakami Fubuki reaches 500,000 subscribers"
+    summary: "Shirakami Fubuki passes half a million subscribers on YouTube."
+    type: milestone
+    branch: hololive
+    talents: [shirakami-fubuki]
+    sources:
+      - "https://twitter.com/i/web/status/1251772782183997443"
+      - "https://hololive.wiki/wiki/Hololive_Production/History"
+  - id: holostars-gen3-debut
+    date: "2020-04-29"
+    title: "HOLOSTARS 3rd Generation debuts"
+    summary: "Tsukishita Kaoru, Kageyama Shien and Aragami Oga join HOLOSTARS."
+    type: debut
+    branch: holostars
+    highlight: true
+    moments:
+      - date: "2020-04-29"
+        title: "Tsukishita Kaoru debut"
+        talents: [tsukishita-kaoru]
+      - date: "2020-04-30"
+        title: "Kageyama Shien debut"
+        talents: [kageyama-shien]
+      - date: "2020-05-01"
+        title: "Aragami Oga debut"
+        talents: [aragami-oga]
+    sources:
+      - "https://prtimes.jp/main/html/rd/p/000000254.000030268.html"
+      - "https://hololive-5th-anniversary.hololivepro.com/en/"
+  - id: r-holostars-subreddit-created
+    date: "2020-06-13"
+    title: "The official r/Holostars subreddit opens"
+    summary: "HOLOSTARS gets an official community space on Reddit."
+    type: milestone
+    branch: holostars
+    sources:
+      - "https://hololive.wiki/wiki/Hololive_Production/History"
+  - id: holostars-3d-debuts
+    date: "2020-06-21"
+    title: "HOLOSTARS members go 3D"
+    summary: "Rikka is first in 2020; Roberu, Shien, Oga, Temma and Astel follow in 2021."
+    type: live
+    branch: holostars
+    highlight: true
+    moments:
+      - date: "2020-06-21"
+        title: "Rikka 3D debut"
+        talents: [rikka]
+        youtube: OJWVFa-2ggY
+      - date: "2021-03-10"
+        title: "Yukoku Roberu 3D debut"
+        talents: [yukoku-roberu]
+        youtube: c4OSDfUJ0yk
+      - date: "2021-07-10"
+        title: "Kageyama Shien 3D debut"
+        talents: [kageyama-shien]
+        youtube: FUEHGqqOTFk
+      - date: "2021-07-24"
+        title: "Aragami Oga 3D debut"
+        talents: [aragami-oga]
+      - date: "2021-09-23"
+        title: "Kishido Temma 3D debut"
+        talents: [kishido-temma]
+      - date: "2021-12-12"
+        title: "Astel Leda 3D debut"
+        talents: [astel-leda]
+        youtube: qNRR8cyGMaY
+    sources:
+      - "https://hololive.wiki/wiki/Rikka"
+      - "https://hololive.wiki/wiki/Yukoku_Roberu"
+      - "https://hololive.wiki/wiki/Kageyama_Shien"
+      - "https://hololive.wiki/wiki/Aragami_Oga"
+      - "https://hololive.wiki/wiki/Kishido_Temma"
+      - "https://hololive.wiki/wiki/Astel_Leda"
+  - id: hololive-gen4-3d-debuts
+    date: "2020-06-27"
+    title: "hololive 4th Generation goes 3D"
+    summary: "Coco, Kanata, Watame, Luna and Towa debut in 3D one after another in summer 2020."
+    type: live
+    branch: hololive
+    highlight: true
+    moments:
+      - date: "2020-06-27"
+        title: "Kiryu Coco 3D debut"
+        talents: [kiryu-coco]
+        youtube: 9a7_lq72xlk
+      - date: "2020-07-05"
+        title: "Amane Kanata 3D debut"
+        talents: [amane-kanata]
+        youtube: ZUW6CcY-Yf0
+      - date: "2020-07-12"
+        title: "Tsunomaki Watame 3D debut"
+        talents: [tsunomaki-watame]
+        youtube: 25wGzLctaj0
+      - date: "2020-07-19"
+        title: "Himemori Luna 3D debut"
+        talents: [himemori-luna]
+      - date: "2020-07-26"
+        title: "Tokoyami Towa 3D debut"
+        talents: [tokoyami-towa]
+        youtube: UlemRwXYWHg
+    sources:
+      - "https://hololive.wiki/wiki/Kiryu_Coco"
+      - "https://hololive.wiki/wiki/Amane_Kanata"
+      - "https://hololive.wiki/wiki/Tsunomaki_Watame"
+      - "https://hololive.wiki/wiki/Himemori_Luna"
+      - "https://hololive.wiki/wiki/Tokoyami_Towa"
+  - id: azki-5th-live
+    date: "2020-07-25"
+    title: "AZKi 5th live \"R.I.P AZHOOD\""
+    summary: "AZKi holds the 5th solo live of the INNK Music era."
+    type: live
+    branch: inonaka-music
+    talents: [azki]
+    image: "https://hololive.hololivepro.com/wp-content/uploads/2022/02/R.I.P-AZHOOD_1.png"
+    sources:
+      - "https://hololive.hololivepro.com/events/r-i-p-azhood/"
+  - id: tsukishita-kaoru-contract-end
+    date: "2020-07-28"
+    title: "Tsukishita Kaoru leaves HOLOSTARS"
+    summary: "Tsukishita Kaoru ends the contract with COVER."
+    type: departure
+    branch: holostars
+    talents: [tsukishita-kaoru]
+    sources:
+      - "https://web.archive.org/web/20200728154506/https://cover-corp.com/2020/07/28/20200727/"
+      - "https://hololive.wiki/wiki/Hololive_Production/History"
+  - id: hololive-gen5-debut
+    date: "2020-08-12"
+    title: "hololive 5th Generation debuts"
+    summary: "Lamy, Nene, Botan, Aloe and Polka debut on five consecutive days."
+    type: debut
+    branch: hololive
+    highlight: true
+    moments:
+      - date: "2020-08-12"
+        title: "Yukihana Lamy debut"
+        talents: [yukihana-lamy]
+      - date: "2020-08-13"
+        title: "Momosuzu Nene debut"
+        talents: [momosuzu-nene]
+      - date: "2020-08-14"
+        title: "Shishiro Botan debut"
+        talents: [shishiro-botan]
+      - date: "2020-08-15"
+        title: "Mano Aloe debut"
+        talents: [mano-aloe]
+      - date: "2020-08-16"
+        title: "Omaru Polka debut"
+        talents: [omaru-polka]
+    sources:
+      - "https://hololive-5th-anniversary.hololivepro.com/en/"
+      - "https://hololive.wiki/wiki/Hololive_Production/History"
+  - id: minato-aqua-first-solo-live
+    date: "2020-08-21"
+    title: "Minato Aqua Anniversary Live \"AQUA IRO SUPER DREAM\""
+    summary: "Aqua holds a solo anniversary concert."
+    type: live
+    branch: hololive
+    talents: [minato-aqua]
+    highlight: true
+    sources:
+      - "https://hololive.wiki/wiki/Minato_Aqua"
+  - id: mano-aloe-graduation
+    date: "2020-08-31"
+    title: "Mano Aloe graduates"
+    summary: "After a two week suspension, Mano Aloe decides not to continue and graduates from hololive."
+    type: departure
+    branch: hololive
+    talents: [mano-aloe]
+    sources:
+      - "https://twitter.com/i/web/status/1300236867040882690"
+      - "https://hololive.wiki/wiki/Hololive_Production/History"
+  - id: hololive-english-myth-debut
+    date: "2020-09-12"
+    title: "hololive English -Myth- debuts"
+    summary: "Calliope, Kiara, Ina, Gura and Amelia open the English branch."
+    type: debut
+    branch: hololive-english
+    highlight: true
+    moments:
+      - date: "2020-09-12"
+        title: "Mori Calliope debut"
+        talents: [mori-calliope]
+      - date: "2020-09-12"
+        title: "Takanashi Kiara debut"
+        talents: [takanashi-kiara]
+      - date: "2020-09-13"
+        title: "Ninomae Ina'nis debut"
+        talents: [ninomae-inanis]
+      - date: "2020-09-13"
+        title: "Gawr Gura debut"
+        talents: [gawr-gura]
+      - date: "2020-09-13"
+        title: "Watson Amelia debut"
+        talents: [watson-amelia]
+    sources:
+      - "https://prtimes.jp/main/html/rd/p/000000296.000030268.html"
+      - "https://hololive-5th-anniversary.hololivepro.com/en/"
+  - id: soraz-special-live
+    date: "2020-09-26"
+    title: "SorAZ Special Live"
+    summary: "Tokino Sora and AZKi perform together as SorAZ."
+    type: live
+    branch: hololive
+    talents: [tokino-sora, azki]
+    image: "https://hololive.hololivepro.com/wp-content/uploads/2022/02/SorAZ-Special-Live-刹那的クロニクル_1.png"
+    sources:
+      - "https://hololive.hololivepro.com/events/soraz-special-live/"
+  - id: gawr-gura-1m
+    date: "2020-10-23"
+    title: "Gawr Gura reaches 1 million subscribers"
+    summary: "Gawr Gura is the first in hololive production to pass one million subscribers, weeks after debuting."
+    type: milestone
+    branch: hololive-english
+    talents: [gawr-gura]
+    highlight: true
+    sources:
+      - "https://twitter.com/i/web/status/1319328921305964544"
+      - "https://hololive.wiki/wiki/Hololive_Production/History"
+  - id: hololive-china-closure
+    date: "2020-11-12"
+    title: "hololive China comes to an end"
+    summary: "COVER announces that all members of hololive China will graduate; the branch closes by the end of December."
+    type: departure
+    branch: hololive-china
+    highlight: true
+    moments:
+      - date: "2020-11-18"
+        title: "Civia graduates"
+        talents: [civia]
+      - date: "2020-11-19"
+        title: "Artia graduates"
+        talents: [artia]
+      - date: "2020-11-21"
+        title: "Spade Echo graduates"
+        talents: [spade-echo]
+      - date: "2020-12-20"
+        title: "Yogiri graduates"
+        talents: [yogiri]
+      - date: "2020-12-26"
+        title: "Doris graduates"
+        talents: [doris]
+      - date: "2020-12-27"
+        title: "Rosalyn graduates"
+        talents: [rosalyn]
+    sources:
+      - "https://twitter.com/i/web/status/1326807285566382080"
+      - "https://hololive.wiki/wiki/Hololive_Production/History"
+  - id: kagami-kira-graduation
+    date: "2020-11-30"
+    title: "Kagami Kira graduates"
+    summary: "Kagami Kira concludes activities because of health concerns."
+    type: departure
+    branch: holostars
+    talents: [kagami-kira]
+    sources:
+      - "https://twitter.com/i/web/status/1328280551975911424"
+      - "https://hololive.wiki/wiki/Hololive_Production/History"
+  - id: hololive-id-gen2-debut
+    date: "2020-12-04"
+    title: "hololive Indonesia 2nd Generation debuts"
+    summary: "Ollie, Anya and Reine join on three consecutive days."
+    type: debut
+    branch: hololive-indonesia
+    highlight: true
+    moments:
+      - date: "2020-12-04"
+        title: "Kureiji Ollie debut"
+        talents: [kureiji-ollie]
+      - date: "2020-12-05"
+        title: "Anya Melfissa debut"
+        talents: [anya-melfissa]
+      - date: "2020-12-06"
+        title: "Pavolia Reine debut"
+        talents: [pavolia-reine]
+    sources:
+      - "https://cover-corp.com/en/news/detail/1201en"
+      - "https://prtimes.jp/main/html/rd/p/000000319.000030268.html"
+  - id: azki-6th-live
+    date: "2020-12-06"
+    title: "AZKi 6th live \"Re:Creating world\""
+    summary: "AZKi holds the 6th solo live of the INNK Music era."
+    type: live
+    branch: inonaka-music
+    talents: [azki]
+    image: "https://hololive.hololivepro.com/wp-content/uploads/2022/02/AZKi-6th-LiVE-ReCreating-world_01.png"
+    sources:
+      - "https://hololive.hololivepro.com/events/recreating-world/"
+  - id: hololive-2nd-fes-beyond-the-stage
+    date: "2020-12-21"
+    title: "hololive 2nd fes. \"Beyond the Stage\""
+    summary: "The second all-group concert is held over two days."
+    type: live
+    branch: hololive
+    highlight: true
+    sources:
+      - "https://hololive-5th-anniversary.hololivepro.com/en/"

@@ -1,0 +1,47 @@
+# Dates: first debut and last graduation or merge. Colors are a design choice of this site.
+# Merge: https://hololive.hololivepro.com/en/news/20260907-01-234/ (no exact date given)
+hololive-production:
+  name: "hololive production"
+  color: "#14213d"
+  start: "2016-06-13"
+hololive:
+  name: "hololive"
+  color: "#1fa9e0"
+  start: "2017-09-07"
+inonaka-music:
+  name: "INNK Music"
+  color: "#d6569b"
+  start: "2019-05-19"
+  end: "2022-04-01"
+  mergesInto: hololive
+holostars:
+  name: "HOLOSTARS"
+  color: "#2b4fc7"
+  start: "2019-06-08"
+hololive-china:
+  name: "hololive China"
+  color: "#d98200"
+  start: "2019-09-28"
+  end: "2020-12-27"
+hololive-indonesia:
+  name: "hololive Indonesia"
+  color: "#7b4fd6"
+  start: "2020-04-10"
+  end: "2026-09"
+  mergesInto: hololive
+hololive-english:
+  name: "hololive English"
+  color: "#0f9d78"
+  start: "2020-09-12"
+  end: "2026-09"
+  mergesInto: hololive
+holostars-english:
+  name: "HOLOSTARS English"
+  color: "#5b6b8f"
+  start: "2022-07-23"
+hololive-dev-is:
+  name: "hololive DEV_IS"
+  color: "#a63a78"
+  start: "2023-09-09"
+  end: "2026-09"
+  mergesInto: hololive

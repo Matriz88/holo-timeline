@@ -1,0 +1,39 @@
+---
+import { useUi } from '../i18n/ui';
+import { chapters, densityPath, timeRange } from '../lib/timeline';
+
+interface Props {
+  lang: string;
+  events: { date: string }[];
+}
+
+const { lang, events } = Astro.props;
+const t = useUi(lang);
+const range = timeRange(events.map((e) => e.date));
+---
+
+<div class="scrubber">
+  <p class="readout" aria-hidden="true"><span class="readout-date"></span> <span class="readout-title"></span></p>
+  <div
+    class="bar"
+    role="slider"
+    tabindex="0"
+    aria-label={t('timeline')}
+    aria-valuemin="0"
+    aria-valuemax={events.length - 1}
+    aria-valuenow="0"
+  >
+    <svg class="density" viewBox="0 0 1000 100" preserveAspectRatio="none" aria-hidden="true">
+      <path d={densityPath(events, range)} />
+    </svg>
+    <div class="chapters" aria-hidden="true">
+      {chapters(range).map(({ year, from, to }) => (
+        <span style={`left: ${from * 100}%; width: ${(to - from) * 100}%`}>
+          <span class="long">{year}</span>
+          <span class="short">{`’${String(year).slice(2)}`}</span>
+        </span>
+      ))}
+    </div>
+    <div class="playhead" aria-hidden="true"><span></span></div>
+  </div>
+</div>

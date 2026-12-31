@@ -1,0 +1,342 @@
+year: 2019
+events:
+  - id: hololive-gamers-okayu-korone
+    date: "2019-04-06"
+    title: "Okayu and Korone join hololive GAMERS"
+    summary: "Nekomata Okayu and Inugami Korone complete the GAMERS lineup, one week apart."
+    type: debut
+    branch: hololive
+    highlight: true
+    moments:
+      - date: "2019-04-06"
+        title: "Nekomata Okayu debut"
+        talents: [nekomata-okayu]
+      - date: "2019-04-13"
+        title: "Inugami Korone debut"
+        talents: [inugami-korone]
+    sources:
+      - "https://hololive-5th-anniversary.hololivepro.com/en/"
+      - "https://hololive.wiki/wiki/Hololive_Production/History"
+  - id: hololive-gen2-3d-debuts
+    date: "2019-04-08"
+    title: "hololive 2nd Generation goes 3D"
+    summary: "Aqua, Subaru, Shion, Ayame and Choco show their 3D models in spring 2019."
+    type: live
+    branch: hololive
+    highlight: true
+    moments:
+      - date: "2019-04-08"
+        title: "Minato Aqua 3D debut"
+        talents: [minato-aqua]
+        youtube: BacoqH2e86U
+      - date: "2019-05-05"
+        title: "Oozora Subaru 3D debut"
+        talents: [oozora-subaru]
+      - date: "2019-05-12"
+        title: "Murasaki Shion 3D debut"
+        talents: [murasaki-shion]
+        youtube: OZmYNcs7-wo
+      - date: "2019-05-17"
+        title: "Nakiri Ayame 3D debut"
+        talents: [nakiri-ayame]
+      - date: "2019-05-25"
+        title: "Yuzuki Choco 3D debut"
+        talents: [yuzuki-choco]
+    sources:
+      - "https://hololive.wiki/wiki/Minato_Aqua"
+      - "https://hololive.wiki/wiki/Oozora_Subaru"
+      - "https://hololive.wiki/wiki/Murasaki_Shion"
+      - "https://hololive.wiki/wiki/Nakiri_Ayame"
+      - "https://hololive.wiki/wiki/Yuzuki_Choco"
+  - id: holo-no-graffiti-first-episode
+    date: "2019-05-05"
+    title: "holo no graffiti begins"
+    summary: "The short 3D anime series starring hololive talents airs its first episode."
+    type: media
+    branch: hololive
+    highlight: true
+    sources:
+      - "https://hololive-5th-anniversary.hololivepro.com/en/"
+      - "https://hololive.wiki/wiki/Hololive_Production/History"
+  - id: inonaka-music-established
+    date: "2019-05-19"
+    title: "INNK Music is established"
+    summary: "A music label is created, with Hoshimachi Suisei and AZKi as its first artists."
+    type: company
+    branch: inonaka-music
+    talents: [hoshimachi-suisei, azki]
+    sources:
+      - "https://prtimes.jp/main/html/rd/p/000000067.000030268.html"
+      - "https://hololive-5th-anniversary.hololivepro.com/en/"
+  - id: azki-1st-live
+    date: "2019-05-19"
+    title: "AZKi 1st live \"The Shitest Start\""
+    summary: "AZKi holds the 1st solo live of the INNK Music era."
+    type: live
+    branch: inonaka-music
+    talents: [azki]
+    highlight: true
+    image: "https://hololive.hololivepro.com/wp-content/uploads/2022/02/The-Shitest-Start_1.jpg"
+    sources:
+      - "https://hololive.hololivepro.com/events/the-shitest-start/"
+  - id: holostars-gen1-debut
+    date: "2019-06-08"
+    title: "HOLOSTARS 1st Generation debuts"
+    summary: "The male group starts with Miyabi, Kira and Izuru in June; Suzaku, Arurandeisu and Rikka follow by October."
+    type: debut
+    branch: holostars
+    highlight: true
+    moments:
+      - date: "2019-06-08"
+        title: "Hanasaki Miyabi debut"
+        talents: [hanasaki-miyabi]
+      - date: "2019-06-09"
+        title: "Kagami Kira debut"
+        talents: [kagami-kira]
+      - date: "2019-06-22"
+        title: "Kanade Izuru debut"
+        talents: [kanade-izuru]
+      - date: "2019-09-07"
+        title: "Yakushiji Suzaku debut"
+        talents: [yakushiji-suzaku]
+      - date: "2019-09-08"
+        title: "Arurandeisu debut"
+        talents: [arurandeisu]
+      - date: "2019-10-20"
+        title: "Rikka debut"
+        talents: [rikka]
+    sources:
+      - "https://prtimes.jp/main/html/rd/p/000000077.000030268.html"
+      - "https://prtimes.jp/main/html/rd/p/000000150.000030268.html"
+      - "https://hololive.wiki/wiki/Hololive_Production/History"
+  - id: hololive-gamers-3d-debuts
+    date: "2019-06-16"
+    title: "hololive GAMERS goes 3D"
+    summary: "Mio, Korone and Okayu receive their 3D models."
+    type: live
+    branch: hololive
+    highlight: true
+    moments:
+      - date: "2019-06-16"
+        title: "Ookami Mio 3D debut"
+        talents: [ookami-mio]
+      - date: "2019-09-14"
+        title: "Inugami Korone 3D debut"
+        talents: [inugami-korone]
+        youtube: I9m2C_Vx1j4
+      - date: "2019-10-04"
+        title: "Nekomata Okayu 3D debut"
+        talents: [nekomata-okayu]
+    sources:
+      - "https://hololive.wiki/wiki/Ookami_Mio"
+      - "https://hololive.wiki/wiki/Inugami_Korone"
+      - "https://hololive.wiki/wiki/Nekomata_Okayu"
+  - id: hololive-official-fan-club
+    date: "2019-07-01"
+    title: "The official hololive fan club opens"
+    summary: "A hololive channel for fan club members starts on Niconico."
+    type: company
+    branch: hololive
+    sources:
+      - "https://hololive-5th-anniversary.hololivepro.com/en/"
+  - id: hololive-gen3-debut
+    date: "2019-07-17"
+    title: "hololive 3rd Generation debuts"
+    summary: "Pekora, Rushia, Flare, Noel and Marine join between July and August."
+    type: debut
+    branch: hololive
+    highlight: true
+    moments:
+      - date: "2019-07-17"
+        title: "Usada Pekora debut"
+        talents: [usada-pekora]
+      - date: "2019-07-18"
+        title: "Uruha Rushia debut"
+        talents: [uruha-rushia]
+      - date: "2019-08-07"
+        title: "Shiranui Flare debut"
+        talents: [shiranui-flare]
+      - date: "2019-08-08"
+        title: "Shirogane Noel debut"
+        talents: [shirogane-noel]
+      - date: "2019-08-11"
+        title: "Houshou Marine debut"
+        talents: [houshou-marine]
+    sources:
+      - "https://hololive-5th-anniversary.hololivepro.com/en/"
+      - "https://hololive.wiki/wiki/Hololive_Production/History"
+  - id: azki-2nd-live
+    date: "2019-07-27"
+    title: "AZKi 2nd live \"A GOODDAY TO DiE\""
+    summary: "AZKi holds the 2nd solo live of the INNK Music era."
+    type: live
+    branch: inonaka-music
+    talents: [azki]
+    image: "https://hololive.hololivepro.com/wp-content/uploads/2022/02/A-GOODDAY-TO-DiE_1.jpg"
+    sources:
+      - "https://hololive.hololivepro.com/events/a-goodday-to-die/"
+  - id: azki-3rd-live
+    date: "2019-09-21"
+    title: "AZKi 3rd live \"3rd one-man live\""
+    summary: "AZKi holds the 3rd solo live of the INNK Music era."
+    type: live
+    branch: inonaka-music
+    talents: [azki]
+    image: "https://hololive.hololivepro.com/wp-content/uploads/2022/02/レペゼンエンタス_1.jpg"
+    sources:
+      - "https://hololive.hololivepro.com/events/3rd-live/"
+  - id: hololive-china-debut
+    date: "2019-09-28"
+    title: "hololive China 1st Generation debuts"
+    summary: "Yogiri opens the Chinese branch, joined by Civia in November and Spade Echo in January 2020."
+    type: debut
+    branch: hololive-china
+    highlight: true
+    moments:
+      - date: "2019-09-28"
+        title: "Yogiri debut"
+        talents: [yogiri]
+      - date: "2019-11-02"
+        title: "Civia debut"
+        talents: [civia]
+      - date: "2020-01-30"
+        title: "Spade Echo debut"
+        talents: [spade-echo]
+    sources:
+      - "https://hololive.wiki/wiki/Hololive_Production/History"
+  - id: tokino-sora-first-solo-concert
+    date: "2019-10-06"
+    title: "Tokino Sora holds the solo concert \"Dream!\""
+    summary: "Tokino Sora stages a first solo concert."
+    type: live
+    branch: hololive
+    talents: [tokino-sora]
+    highlight: true
+    sources:
+      - "https://hololive-5th-anniversary.hololivepro.com/en/"
+  - id: hololive-gen3-3d-debuts
+    date: "2019-11-17"
+    title: "hololive 3rd Generation goes 3D"
+    summary: "From Noel in late 2019 to Flare in mid 2020, the 3rd Generation steps into 3D."
+    type: live
+    branch: hololive
+    highlight: true
+    moments:
+      - date: "2019-11-17"
+        title: "Shirogane Noel 3D debut"
+        talents: [shirogane-noel]
+        youtube: Pt4GlDfYwa0
+      - date: "2019-12-01"
+        title: "Uruha Rushia 3D debut"
+        talents: [uruha-rushia]
+      - date: "2019-12-14"
+        title: "Usada Pekora 3D debut"
+        talents: [usada-pekora]
+      - date: "2020-02-15"
+        title: "Houshou Marine 3D debut"
+        talents: [houshou-marine]
+        youtube: 5Nr41M9zk2c
+      - date: "2020-06-13"
+        title: "Shiranui Flare 3D debut"
+        talents: [shiranui-flare]
+        youtube: N5G5FlyPt9s
+    sources:
+      - "https://hololive.wiki/wiki/Shirogane_Noel"
+      - "https://hololive.wiki/wiki/Uruha_Rushia"
+      - "https://hololive.wiki/wiki/Usada_Pekora"
+      - "https://hololive.wiki/wiki/Houshou_Marine"
+      - "https://hololive.wiki/wiki/Shiranui_Flare"
+  - id: suisei-joins-hololive
+    date: "2019-12-01"
+    title: "Hoshimachi Suisei joins hololive"
+    summary: "Suisei moves from INNK Music to hololive."
+    type: company
+    branch: hololive
+    talents: [hoshimachi-suisei]
+    highlight: true
+    sources:
+      - "https://twitter.com/i/web/status/1200286537750962178"
+      - "https://hololive-5th-anniversary.hololivepro.com/en/"
+  - id: hololive-production-integration
+    date: "2019-12-02"
+    title: "hololive production is born"
+    summary: "hololive, INNK Music and HOLOSTARS are brought together under a single name: hololive production."
+    type: company
+    branch: hololive-production
+    highlight: true
+    sources:
+      - "https://prtimes.jp/main/html/rd/p/000000173.000030268.html"
+      - "https://hololive.wiki/wiki/Hololive_Production/History"
+  - id: hololy-app-release
+    date: "2019-12-03"
+    title: "The hololy app is released"
+    summary: "A smartphone app for following the talents goes live."
+    type: media
+    branch: hololive-production
+    sources:
+      - "https://hololive-5th-anniversary.hololivepro.com/en/"
+  - id: r-hololive-subreddit-created
+    date: "2019-12-04"
+    title: "The official r/Hololive subreddit opens"
+    summary: "An official community space for hololive is created on Reddit."
+    type: milestone
+    branch: hololive-production
+    sources:
+      - "https://prtimes.jp/main/html/rd/p/000000180.000030268.html"
+      - "https://hololive.wiki/wiki/Hololive_Production/History"
+  - id: holostars-gen2-debut
+    date: "2019-12-07"
+    title: "HOLOSTARS 2nd Generation debuts"
+    summary: "Astel Leda, Kishido Temma and Yukoku Roberu debut across December."
+    type: debut
+    branch: holostars
+    highlight: true
+    moments:
+      - date: "2019-12-07"
+        title: "Astel Leda debut"
+        talents: [astel-leda]
+      - date: "2019-12-14"
+        title: "Kishido Temma debut"
+        talents: [kishido-temma]
+      - date: "2019-12-24"
+        title: "Yukoku Roberu debut"
+        talents: [yukoku-roberu]
+    sources:
+      - "https://prtimes.jp/main/html/rd/p/000000180.000030268.html"
+      - "https://hololive.wiki/wiki/Hololive_Production/History"
+  - id: hololive-gen4-debut
+    date: "2019-12-27"
+    title: "hololive 4th Generation debuts"
+    summary: "Kanata, Coco and Watame start at the end of December; Towa and Luna follow in early January."
+    type: debut
+    branch: hololive
+    highlight: true
+    moments:
+      - date: "2019-12-27"
+        title: "Amane Kanata debut"
+        talents: [amane-kanata]
+      - date: "2019-12-28"
+        title: "Kiryu Coco debut"
+        talents: [kiryu-coco]
+      - date: "2019-12-29"
+        title: "Tsunomaki Watame debut"
+        talents: [tsunomaki-watame]
+      - date: "2020-01-03"
+        title: "Tokoyami Towa debut"
+        talents: [tokoyami-towa]
+      - date: "2020-01-04"
+        title: "Himemori Luna debut"
+        talents: [himemori-luna]
+    sources:
+      - "https://prtimes.jp/main/html/rd/p/000000196.000030268.html"
+      - "https://hololive-5th-anniversary.hololivepro.com/en/"
+  - id: azki-4th-live
+    date: "2019-12-29"
+    title: "AZKi 4th live \"REPEAT THiS LiFE WiTH U\""
+    summary: "AZKi holds the 4th solo live of the INNK Music era."
+    type: live
+    branch: inonaka-music
+    talents: [azki]
+    image: "https://hololive.hololivepro.com/wp-content/uploads/2022/02/REPEAT-THiS-LiFE-WiTH-U_1.png"
+    sources:
+      - "https://hololive.hololivepro.com/events/repeat-this-life-with-u/"

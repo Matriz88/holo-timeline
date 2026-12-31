@@ -1,0 +1,373 @@
+year: 2022
+events:
+  - id: tokino-sora-role-play
+    date: "2022-01-22"
+    title: "Tokino Sora Theatrical Cover Live \"Role:Play\""
+    summary: "Tokino Sora holds a theatrical concert of cover songs."
+    type: live
+    branch: hololive
+    talents: [tokino-sora]
+    image: "https://hololive.hololivepro.com/wp-content/uploads/2021/11/news_211101-4_ときのそらソロライブ.png"
+    sources:
+      - "https://hololive.hololivepro.com/en/events/roleplay/"
+  - id: minato-aqua-second-live
+    date: "2022-01-28"
+    title: "Minato Aqua Live \"Aqua Iro in Wonder Land\""
+    summary: "Minato Aqua holds a second solo concert."
+    type: live
+    branch: hololive
+    talents: [minato-aqua]
+    highlight: true
+    image: "https://hololive.hololivepro.com/wp-content/uploads/2021/11/main.png"
+    sources:
+      - "https://hololive.hololivepro.com/en/events/aqua2ndlive/"
+  - id: stars-collection-anime
+    date: "2022-01-28"
+    title: "HOLOSTARS 3D anime \"stars*collection\" begins"
+    summary: "HOLOSTARS gets its own short 3D anime series."
+    type: media
+    branch: holostars
+    sources:
+      - "https://hololive-5th-anniversary.hololivepro.com/en/"
+  - id: uruha-rushia-contract-termination
+    date: "2022-02-24"
+    title: "Uruha Rushia's contract is terminated"
+    summary: "COVER ends its contract with Uruha Rushia after finding a breach involving leaked information."
+    type: departure
+    branch: hololive
+    talents: [uruha-rushia]
+    highlight: true
+    sources:
+      - "https://cover-corp.com/en/news/detail/20220224b"
+      - "https://hololive.wiki/wiki/Hololive_Production/History"
+  - id: mori-calliope-2m
+    date: "2022-03-16"
+    title: "Mori Calliope reaches 2 million subscribers"
+    summary: "Mori Calliope is the second in hololive English to pass two million subscribers."
+    type: milestone
+    branch: hololive-english
+    talents: [mori-calliope]
+    sources:
+      - "https://hololive.wiki/wiki/Hololive_Production/History"
+  - id: hololive-3rd-fes-link-your-wish
+    date: "2022-03-19"
+    title: "SUPER EXPO 2022 and 3rd fes. \"Link Your Wish\""
+    summary: "The first company-wide expo takes place together with the two-day third hololive concert."
+    type: live
+    branch: hololive-production
+    highlight: true
+    sources:
+      - "https://hololive-5th-anniversary.hololivepro.com/en/"
+  - id: hololive-id-gen3-debut
+    date: "2022-03-25"
+    title: "hololive Indonesia 3rd Generation debuts"
+    summary: "Zeta, Kaela and Kobo join on three consecutive days."
+    type: debut
+    branch: hololive-indonesia
+    highlight: true
+    image: https://hololive.hololivepro.com/wp-content/uploads/2022/03/holoID3gen_Press_W1920H1080-1.png
+    moments:
+      - date: "2022-03-25"
+        title: "Vestia Zeta debut"
+        talents: [vestia-zeta]
+      - date: "2022-03-26"
+        title: "Kaela Kovalskia debut"
+        talents: [kaela-kovalskia]
+      - date: "2022-03-27"
+        title: "Kobo Kanaeru debut"
+        talents: [kobo-kanaeru]
+    sources:
+      - "https://hololive.hololivepro.com/en/news/20220324-01-20/"
+      - "https://hololive-5th-anniversary.hololivepro.com/en/"
+  - id: holostars-uproar-debut
+    date: "2022-03-29"
+    title: "HOLOSTARS UPROAR!! debuts"
+    summary: "A new HOLOSTARS unit arrives with Fuma, Uyu, Gamma and Rio."
+    type: debut
+    branch: holostars
+    highlight: true
+    moments:
+      - date: "2022-03-29"
+        title: "Yatogami Fuma debut"
+        talents: [yatogami-fuma]
+      - date: "2022-03-29"
+        title: "Utsugi Uyu debut"
+        talents: [utsugi-uyu]
+      - date: "2022-03-30"
+        title: "Hizaki Gamma debut"
+        talents: [hizaki-gamma]
+      - date: "2022-03-30"
+        title: "Minase Rio debut"
+        talents: [minase-rio]
+    sources:
+      - "https://cover-corp.com/news/detail/20220322"
+      - "https://hololive-5th-anniversary.hololivepro.com/en/"
+  - id: inonaka-music-disbanded
+    date: "2022-04-01"
+    title: "INNK Music closes and AZKi joins hololive"
+    summary: "The INNK Music label is disbanded and AZKi moves to hololive."
+    type: company
+    branch: inonaka-music
+    talents: [azki]
+    sources:
+      - "https://twitter.com/AZKi_VDiVA/status/1509666854444359682"
+      - "https://hololive-5th-anniversary.hololivepro.com/en/"
+  - id: hololive-meet-project
+    date: "2022-04-26"
+    title: "hololive Meet is launched"
+    summary: "COVER starts a project to bring hololive to events around the world."
+    type: company
+    branch: hololive-production
+    sources:
+      - "https://hololive.hololivepro.com/en/news/20220426-hololive-meet/"
+  - id: holox-3d-debuts
+    date: "2022-06-09"
+    title: "holoX goes 3D"
+    summary: "The five members of Secret Society holoX debut in 3D within three weeks."
+    type: live
+    branch: hololive
+    highlight: true
+    moments:
+      - date: "2022-06-09"
+        title: "Kazama Iroha 3D debut"
+        talents: [kazama-iroha]
+        youtube: ZQveWRj0u5E
+      - date: "2022-06-13"
+        title: "Sakamata Chloe 3D debut"
+        talents: [sakamata-chloe]
+        youtube: MOekZ-g5qJQ
+      - date: "2022-06-16"
+        title: "Hakui Koyori 3D debut"
+        talents: [hakui-koyori]
+        youtube: yOZxZy1HcJg
+      - date: "2022-06-21"
+        title: "Takane Lui 3D debut"
+        talents: [takane-lui]
+        youtube: jYWhdr73i6A
+      - date: "2022-06-27"
+        title: "La+ Darknesss 3D debut"
+        talents: [la-darknesss]
+        youtube: V0Zk55CpFEM
+    sources:
+      - "https://hololive.wiki/wiki/Kazama_Iroha"
+      - "https://hololive.wiki/wiki/Sakamata_Chloe"
+      - "https://hololive.wiki/wiki/Hakui_Koyori"
+      - "https://hololive.wiki/wiki/Takane_Lui"
+      - "https://hololive.wiki/wiki/La%2B_Darknesss"
+  - id: gawr-gura-4m
+    date: "2022-06-16"
+    title: "Gawr Gura reaches 4 million subscribers"
+    summary: "Gawr Gura becomes the first VTuber to pass four million subscribers."
+    type: milestone
+    branch: hololive-english
+    talents: [gawr-gura]
+    highlight: true
+    image: https://hololive.hololivepro.com/wp-content/uploads/2022/06/0617_en_main.jpg
+    sources:
+      - "https://hololive.hololivepro.com/en/news/20220616-02-2/"
+      - "https://hololive.wiki/wiki/Hololive_Production/History"
+  - id: tsukumo-sana-graduation
+    date: "2022-07-12"
+    title: "Tsukumo Sana graduates"
+    summary: "Tsukumo Sana announces a graduation in July and holds a final stream on July 31."
+    type: departure
+    branch: hololive-english
+    talents: [tsukumo-sana]
+    highlight: true
+    moments:
+      - date: "2022-07-12"
+        title: "Graduation announcement"
+        talents: [tsukumo-sana]
+        youtube: "UbqJ7JObVBM"
+      - date: "2022-07-31"
+        title: "Final stream"
+        talents: [tsukumo-sana]
+    sources:
+      - "https://cover-corp.com/en/news/detail/20220712b"
+      - "https://hololive.wiki/wiki/Hololive_Production/History"
+  - id: hololive-error-release
+    date: "2022-07-18"
+    title: "The horror game project hololive ERROR launches"
+    summary: "A horror themed media project set in a school releases to the public."
+    type: media
+    branch: hololive-production
+    sources:
+      - "https://hololive.wiki/wiki/Hololive_Production/History"
+  - id: mori-calliope-first-concert
+    date: "2022-07-21"
+    title: "Mori Calliope Major Debut Concert \"New Underworld Order\""
+    summary: "Calliope holds a first solo concert to mark a major label debut."
+    type: live
+    branch: hololive-english
+    talents: [mori-calliope]
+    highlight: true
+    image: "https://hololive.hololivepro.com/wp-content/uploads/2022/05/main_01.jpg"
+    sources:
+      - "https://hololive.hololivepro.com/en/events/new-underworld-order/"
+  - id: holostars-english-tempus-debut
+    date: "2022-07-23"
+    title: "HOLOSTARS English -TEMPUS- debuts"
+    summary: "The English male branch opens with Altare, Dezmond, Syrios and Vesper."
+    type: debut
+    branch: holostars-english
+    highlight: true
+    moments:
+      - date: "2022-07-23"
+        title: "Regis Altare debut"
+        talents: [regis-altare]
+      - date: "2022-07-23"
+        title: "Magni Dezmond debut"
+        talents: [magni-dezmond]
+      - date: "2022-07-24"
+        title: "Axel Syrios debut"
+        talents: [axel-syrios]
+      - date: "2022-07-24"
+        title: "Noir Vesper debut"
+        talents: [noir-vesper]
+    sources:
+      - "https://hololivepro.com/news_en/20220718-01-3/"
+      - "https://hololive.wiki/wiki/Hololive_Production/History"
+  - id: houshou-marine-2m
+    date: "2022-08-01"
+    title: "Houshou Marine reaches 2 million subscribers"
+    summary: "Houshou Marine is the first member of hololive in Japan to pass two million subscribers."
+    type: milestone
+    branch: hololive
+    talents: [houshou-marine]
+    sources:
+      - "https://hololive.wiki/wiki/Hololive_Production/History"
+  - id: usada-pekora-2m
+    date: "2022-08-05"
+    title: "Usada Pekora reaches 2 million subscribers"
+    summary: "Usada Pekora passes two million subscribers on YouTube."
+    type: milestone
+    branch: hololive
+    talents: [usada-pekora]
+    youtube: "4gisKCu30OI"
+    sources:
+      - "https://www.reddit.com/r/Hololive/comments/wgubn3/usada_pekora_celebrates_2000000_subscribers/"
+      - "https://hololive.wiki/wiki/Hololive_Production/History"
+  - id: hololive-id-7m-total
+    date: "2022-08-15"
+    title: "hololive Indonesia passes 7 million subscribers"
+    summary: "The combined subscriber count of the Indonesian members goes beyond seven million."
+    type: milestone
+    branch: hololive-indonesia
+    image: https://hololive.hololivepro.com/wp-content/uploads/2022/08/hololiveID_station_wallsticker_220804jpg.jpg
+    sources:
+      - "https://hololive.hololivepro.com/en/news/20220815-03/"
+      - "https://hololive.wiki/wiki/Hololive_Production/History"
+  - id: hololive-ondo-release
+    date: "2022-08-22"
+    title: "\"hololive ondo\" is released"
+    summary: "hololive production releases its first ondo, a festival dance song."
+    type: media
+    branch: hololive-production
+    sources:
+      - "https://hololive-5th-anniversary.hololivepro.com/en/"
+  - id: holoid-gen1-3d-showcase
+    date: "2022-09-16"
+    title: "hololive Indonesia Gen 1 goes 3D"
+    summary: "Three solo 3D showcases, followed by a group mini live."
+    type: live
+    branch: hololive-indonesia
+    highlight: true
+    moments:
+      - date: "2022-09-16"
+        title: "Moona Hoshinova 3D showcase"
+        talents: [moona-hoshinova]
+        youtube: "_VKWFWDGhSQ"
+      - date: "2022-09-17"
+        title: "Airani Iofifteen 3D showcase"
+        talents: [airani-iofifteen]
+        youtube: "YHMGdX1kC00"
+      - date: "2022-09-18"
+        title: "Ayunda Risu 3D showcase"
+        talents: [ayunda-risu]
+        youtube: "VxnwBm49egM"
+      - date: "2022-09-20"
+        title: "Gen 1 mini 3D live"
+        youtube: "oY0HSWOqV0s"
+    sources:
+      - "https://hololive.hololivepro.com/en/news/20220912-01-11/"
+      - "https://hololive.wiki/wiki/Hololive_Production/History"
+  - id: okayu-first-live
+    date: "2022-09-30"
+    title: "Nekomata Okayu 1st Live \"Poisonyan Syndrome\""
+    summary: "Okayu holds a first solo concert."
+    type: live
+    branch: hololive
+    talents: [nekomata-okayu]
+    highlight: true
+    image: "https://hololive.hololivepro.com/wp-content/uploads/2022/07/0724_main.jpg"
+    sources:
+      - "https://hololive.hololivepro.com/events/okayu1stlive/"
+  - id: holostars-2nd-act
+    date: "2022-10-20"
+    title: "HOLOSTARS 2nd ACT \"GREAT VOYAGE to UNIVERSE!!\""
+    summary: "The second concert by the whole of HOLOSTARS."
+    type: live
+    branch: holostars
+    highlight: true
+    image: "https://holostars.hololivepro.com/wp-content/uploads/2022/10/0822_main.jpg"
+    sources:
+      - "https://holostars.hololivepro.com/events/2ndact-holostars/"
+  - id: shirakami-fubuki-2m
+    date: "2022-10-25"
+    title: "Shirakami Fubuki reaches 2 million subscribers"
+    summary: "Shirakami Fubuki passes two million subscribers on YouTube."
+    type: milestone
+    branch: hololive
+    talents: [shirakami-fubuki]
+    sources:
+      - "https://twitter.com/shirakamifubuki/status/1584904563764912128"
+      - "https://hololive.wiki/wiki/Hololive_Production/History"
+  - id: holostars-uproar-3d-debuts
+    date: "2022-11-05"
+    title: "UPROAR!! goes 3D"
+    summary: "Rio, Gamma, Uyu and Fuma debut their 3D models in November 2022."
+    type: live
+    branch: holostars
+    highlight: true
+    moments:
+      - date: "2022-11-05"
+        title: "Minase Rio 3D debut"
+        talents: [minase-rio]
+      - date: "2022-11-12"
+        title: "Hizaki Gamma 3D debut"
+        talents: [hizaki-gamma]
+      - date: "2022-11-19"
+        title: "Utsugi Uyu 3D debut"
+        talents: [utsugi-uyu]
+        youtube: xg1mBPPZEkw
+      - date: "2022-11-25"
+        title: "Yatogami Fuma 3D debut"
+        talents: [yatogami-fuma]
+        youtube: IyYMElI9t_c
+    sources:
+      - "https://hololive.wiki/wiki/Minase_Rio"
+      - "https://hololive.wiki/wiki/Hizaki_Gamma"
+      - "https://hololive.wiki/wiki/Utsugi_Uyu"
+      - "https://hololive.wiki/wiki/Yatogami_Fuma"
+  - id: tokino-sora-5th-anniversary-live
+    date: "2022-11-19"
+    title: "Tokino Sora 5th Anniversary Live"
+    summary: "Tokino Sora celebrates five years with the concert \"Milky Way of Space and Time\"."
+    type: live
+    branch: hololive
+    talents: [tokino-sora]
+    highlight: true
+    image: "https://hololive.hololivepro.com/wp-content/uploads/2022/10/KeyVisual_YOKO-2-1.jpg"
+    sources:
+      - "https://hololive.hololivepro.com/events/tokinosora-5th/"
+  - id: irys-new-design
+    date: "2022-11-24"
+    title: "IRyS receives a new design"
+    summary: "IRyS unveils an updated look for the Live2D model."
+    type: media
+    branch: hololive-english
+    talents: [irys]
+    image: https://hololive.hololivepro.com/wp-content/uploads/2022/11/IRyS_NewDesign-1.png
+    sources:
+      - "https://hololive.hololivepro.com/en/news/20221124-02-6/"
+      - "https://hololive.wiki/wiki/Hololive_Production/History"

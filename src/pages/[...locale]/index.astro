@@ -1,0 +1,96 @@
+---
+import '@fontsource/dela-gothic-one/400.css';
+import '@fontsource/zen-kaku-gothic-new/400.css';
+import '@fontsource/zen-kaku-gothic-new/700.css';
+import { i18n } from 'astro:config/client';
+import { getEntry } from 'astro:content';
+import EventDialog from '../../components/EventDialog.astro';
+import Filters from '../../components/Filters.astro';
+import Scrubber from '../../components/Scrubber.astro';
+import Stage from '../../components/Stage.astro';
+import { translateEvent } from '../../i18n/format';
+import { useUi } from '../../i18n/ui';
+import { loadTimeline } from '../../lib/load';
+import { laneOrder } from '../../lib/timeline';
+import '../../styles/global.css';
+
+export function getStaticPaths() {
+  const locales = i18n!.locales.map((l) => (typeof l === 'string' ? l : l.path));
+  return locales.map((lang) => ({
+    params: { locale: lang === i18n!.defaultLocale ? undefined : lang },
+    props: { lang, locales },
+  }));
+}
+
+const { lang, locales } = Astro.props;
+const t = useUi(lang);
+const { events: raw, talents, branches } = await loadTimeline();
+const translations =
+  lang === i18n!.defaultLocale ? undefined : (await getEntry('translations', lang))?.data;
+const events = raw.map((event) => translateEvent(event, translations?.[event.id]));
+const list = [...branches.values()];
+
+const base = import.meta.env.BASE_URL.replace(/\/?$/, '/');
+const localeUrl = (l: string) => (l === i18n!.defaultLocale ? base : `${base}${l}/`);
+---
+
+<!doctype html>
+<html lang={lang}>
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <meta name="description" content={t('siteDescription')} />
+    <meta name="theme-color" content="#eaf6fb" />
+    <title>{t('siteTitle')}</title>
+    <script is:inline>
+      document.documentElement.classList.add('js');
+    </script>
+  </head>
+  <body data-branches={JSON.stringify(list)}>
+    <header class="top">
+      <h1><span class="brand">{t('siteTitlePrefix')}</span>{t('siteTitleName')}</h1>
+      {
+        locales.length > 1 && (
+          <nav aria-label={t('languageSelector')}>
+            {locales.map((l) => (
+              <a href={localeUrl(l)} lang={l} aria-current={l === lang ? 'page' : undefined}>
+                {useUi(l)('languageName')}
+              </a>
+            ))}
+          </nav>
+        )
+      }
+      <div class="controls">
+        <Filters
+          lang={lang}
+          branches={laneOrder(list).map((id) => branches.get(id)!)}
+          types={['debut', 'live', 'milestone', 'media', 'company', 'departure']}
+        />
+        <button type="button" class="control play" data-play={t('play')} data-pause={t('pause')} aria-pressed="false">
+          <span class="play-icon" aria-hidden="true"></span>
+          <span class="play-label">{t('play')}</span>
+        </button>
+      </div>
+    </header>
+
+    <Stage lang={lang} events={events} talents={talents} branches={branches} />
+    <Scrubber lang={lang} events={events} />
+
+    <footer>
+      <p>
+        {t('footer.disclaimer')}{' '}
+        {t('footer.credits')}{' '}
+        <a href="https://hololive.wiki/wiki/Hololive_Production/History">{t('footer.wiki')}</a>,{' '}
+        {t('footer.license')}{' '}
+        <a href="https://creativecommons.org/licenses/by-sa/4.0/" rel="license">CC BY-SA 4.0</a>.{' '}
+        {t('footer.rewritten')}
+      </p>
+    </footer>
+
+    <EventDialog lang={lang} />
+
+    <script>
+      import '../../scripts/player';
+    </script>
+  </body>
+</html>

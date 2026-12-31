@@ -1,0 +1,28 @@
+---
+import type { ImageCandidate } from '../lib/timeline';
+
+interface Props {
+  candidates: ImageCandidate[];
+  label: string;
+}
+
+const { candidates, label } = Astro.props;
+const [first, ...rest] = candidates;
+---
+
+<span class="frame">
+  <span class="frame-label" aria-hidden="true">{label}</span>
+  {
+    first && (
+      <img
+        src={first.src}
+        data-kind={first.kind}
+        data-fallbacks={JSON.stringify(rest)}
+        alt=""
+        width="480"
+        height="270"
+        loading="lazy"
+      />
+    )
+  }
+</span>

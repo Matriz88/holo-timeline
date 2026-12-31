@@ -1,0 +1,41 @@
+year: 2017
+events:
+  - id: ping-pong-league-release
+    date: "2017-02-28"
+    title: "COVER releases Ping Pong League"
+    summary: "COVER ships a virtual reality table tennis game on Steam, before its VTuber business takes shape."
+    type: media
+    branch: hololive-production
+    sources:
+      - "https://store.steampowered.com/app/495520/Ping_Pong_League/"
+      - "https://hololive.wiki/wiki/Hololive_Production/History"
+  - id: tokino-sora-debut
+    date: "2017-09-07"
+    title: "Tokino Sora debuts"
+    summary: "Tokino Sora goes live as the very first member of hololive."
+    type: debut
+    branch: hololive
+    talents: [tokino-sora]
+    highlight: true
+    youtube: "lvrGmIqRZg4"
+    sources:
+      - "https://hololive-5th-anniversary.hololivepro.com/en/"
+      - "https://hololive.wiki/wiki/Hololive_Production/History"
+  - id: hololive-app-release
+    date: "2017-12-21"
+    title: "The hololive app is released"
+    summary: "COVER publishes the first hololive smartphone app."
+    type: media
+    branch: hololive
+    sources:
+      - "https://hololive-5th-anniversary.hololivepro.com/en/"
+  - id: tokino-sora-10k
+    date: "2017-12-30"
+    title: "Tokino Sora reaches 10,000 subscribers"
+    summary: "The first member of hololive passes 10,000 subscribers on YouTube."
+    type: milestone
+    branch: hololive
+    talents: [tokino-sora]
+    youtube: "L-ZuZzTVMH8"
+    sources:
+      - "https://hololive.wiki/wiki/Hololive_Production/History"

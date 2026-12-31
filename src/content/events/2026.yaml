@@ -1,0 +1,260 @@
+year: 2026
+events:
+  - id: tokino-sora-new-year-party-2026
+    date: "2026-01-10"
+    title: "Tokino Sora New Year's Party \"Dreams in Motion\""
+    summary: "Tokino Sora opens the year with a live party."
+    type: live
+    branch: hololive
+    talents: [tokino-sora]
+    image: "https://hololive.hololivepro.com/wp-content/uploads/2025/12/Dreams-in-Motion_main.webp"
+    sources:
+      - "https://hololive.hololivepro.com/events/dreams-in-motion/"
+  - id: hololive-gen3-live-2026
+    date: "2026-01-17"
+    title: "3rd Generation Live \"Kyururun Daisakusen\""
+    summary: "The 3rd Generation holds a two-day group concert."
+    type: live
+    branch: hololive
+    talents: [usada-pekora, shiranui-flare, shirogane-noel, houshou-marine]
+    highlight: true
+    image: "https://hololive.hololivepro.com/wp-content/uploads/2025/10/251019ohc_main.webp"
+    sources:
+      - "https://hololive.hololivepro.com/events/operation-heartful-cuties/"
+  - id: suisei-supernova-reboot
+    date: "2026-02-21"
+    title: "Hoshimachi Suisei Live \"SuperNova: REBOOT\""
+    summary: "Suisei revisits SuperNova in a new solo concert."
+    type: live
+    branch: hololive
+    talents: [hoshimachi-suisei]
+    highlight: true
+    image: "https://hololive.hololivepro.com/wp-content/uploads/2025/11/251114_main.webp"
+    sources:
+      - "https://hololive.hololivepro.com/events/supernova-reboot/"
+  - id: hololive-7th-fes-ridin-on-dreams
+    date: "2026-03-06"
+    title: "SUPER EXPO 2026 and 7th fes. \"Ridin' on Dreams\""
+    summary: "Three days of expo and concerts at Makuhari Messe."
+    type: live
+    branch: hololive-production
+    highlight: true
+    image: https://hololive.hololivepro.com/wp-content/uploads/2025/12/fesEXPO26_main.webp
+    sources:
+      - "https://cover-corp.com/en/news/detail/20251208-03"
+      - "https://hololive.wiki/wiki/Hololive_Production/History"
+  - id: suisei-studio-stellar
+    date: "2026-03-22"
+    title: "Suisei's own agency, Studio STELLAR, is established"
+    summary: "Hoshimachi Suisei moves to a new support framework with a personal agency to grow as an artist."
+    type: company
+    branch: hololive
+    talents: [hoshimachi-suisei]
+    highlight: true
+    sources:
+      - "https://cover-corp.com/en/news/detail/c2026032201"
+      - "https://hololive.wiki/wiki/Hololive_Production/History"
+  - id: takanashi-kiara-ninomae-inanis-concert
+    date: "2026-03-27"
+    title: "Kiara and Ina hold a shared concert in Los Angeles"
+    summary: "Takanashi Kiara and Ninomae Ina'nis headline two nights at The Wiltern."
+    type: live
+    branch: hololive-english
+    talents: [takanashi-kiara, ninomae-inanis]
+    highlight: true
+    image: https://hololive.hololivepro.com/wp-content/uploads/2025/11/251124_main.webp
+    sources:
+      - "https://cover-corp.com/en/news/detail/20251124-01"
+  - id: hololive-harajuku-shop
+    date: "2026-04-24"
+    title: "An official shop opens in Harajuku"
+    summary: "hololive production opens a permanent shop in Harajuku, Tokyo."
+    type: company
+    branch: hololive-production
+    image: "https://hololive.hololivepro.com/wp-content/uploads/2026/03/officialshop_main_harajuku.webp"
+    sources:
+      - "https://hololive.hololivepro.com/en/events/shopharajuku/"
+  - id: holox-first-mission
+    date: "2026-04-29"
+    title: "holoX Live \"First MISSION\""
+    summary: "Secret Society holoX holds a concert of its own."
+    type: live
+    branch: hololive
+    talents: [la-darknesss, takane-lui, hakui-koyori, kazama-iroha]
+    highlight: true
+    image: "https://hololive.hololivepro.com/wp-content/uploads/2026/02/260213_main.jpg"
+    sources:
+      - "https://hololive.hololivepro.com/events/first-mission/"
+  - id: holostars-six-members-conclude
+    date: "2026-06-08"
+    title: "Six HOLOSTARS members conclude streaming"
+    summary: "After a change in how HOLOSTARS is managed, six members end their streaming activities between June and July."
+    type: departure
+    branch: holostars
+    highlight: true
+    moments:
+      - date: "2026-06-08"
+        title: "Hanasaki Miyabi"
+        talents: [hanasaki-miyabi]
+      - date: "2026-06-08"
+        title: "Kishido Temma"
+        talents: [kishido-temma]
+      - date: "2026-06-09"
+        title: "Rikka"
+        talents: [rikka]
+      - date: "2026-06-10"
+        title: "Arurandeisu"
+        talents: [arurandeisu]
+      - date: "2026-06-25"
+        title: "Minase Rio"
+        talents: [minase-rio]
+      - date: "2026-07-05"
+        title: "Kageyama Shien"
+        talents: [kageyama-shien]
+    sources:
+      - "https://cover-corp.com/en/news/detail/c2026052601"
+  - id: holoearth-service-ends
+    date: "2026-06-28"
+    title: "The Holoearth service closes"
+    summary: "COVER discontinues Holoearth, its virtual world project."
+    type: company
+    branch: hololive-production
+    sources:
+      - "https://cover-corp.com/en/news/detail/20260514-01"
+  - id: hololive-en-serendipity
+    date: "2026-07-03"
+    title: "hololive English 4th Concert \"Serendipity\""
+    summary: "Seven special units perform over two nights at the Shrine Auditorium in Los Angeles."
+    type: live
+    branch: hololive-english
+    highlight: true
+    image: https://hololive.hololivepro.com/wp-content/uploads/2026/04/EN4th_teaser.webp
+    sources:
+      - "https://cover-corp.com/en/news/detail/20260420-01"
+  - id: hololive-dreams-release
+    date: "2026-07-23"
+    title: "The mobile game \"hololive Dreams\" launches"
+    summary: "The first official smartphone game, made by QualiArts and COVER, is released."
+    type: media
+    branch: hololive-production
+    highlight: true
+    sources:
+      - "https://hololive.hololivepro.com/en/news/20260723-01-401/"
+  - id: nene-first-live
+    date: "2026-07-29"
+    title: "Momosuzu Nene 1st Live"
+    summary: "Nene holds a first solo concert."
+    type: live
+    branch: hololive
+    talents: [momosuzu-nene]
+    highlight: true
+    image: "https://hololive.hololivepro.com/wp-content/uploads/2026/05/260514_main.webp"
+    sources:
+      - "https://hololive.hololivepro.com/events/nenenenenenenene/"
+  - id: hololive-unified-brand
+    date: "2026-09-07"
+    title: "One hololive, across regions and groups"
+    summary: "hololive Indonesia, English and DEV_IS come together under a single hololive brand. A new logo and a first TV anime are announced too."
+    type: company
+    branch: hololive
+    highlight: true
+    image: https://hololive.hololivepro.com/wp-content/uploads/2026/09/260907_main.webp
+    sources:
+      - "https://hololive.hololivepro.com/en/news/20260907-01-234/"
+  - id: asobi-mawari-tai-debut
+    date: "2026-09-24"
+    title: "ASOBI★MAWARI-TAI! debuts"
+    summary: "The first new hololive unit in nearly two years arrives with Mela, Sopia, Tsuzuri and Kyoko."
+    type: debut
+    branch: hololive
+    highlight: true
+    moments:
+      - date: "2026-09-24"
+        title: "Achichi Mela debut"
+        talents: [achichi-mela]
+      - date: "2026-09-24"
+        title: "Sorashina Sopia debut"
+        talents: [sorashina-sopia]
+      - date: "2026-09-25"
+        title: "Suzuna Tsuzuri debut"
+        talents: [suzuna-tsuzuri]
+      - date: "2026-09-25"
+        title: "Hyakuto Kyoko debut"
+        talents: [hyakuto-kyoko]
+    sources:
+      - "https://hololive.hololivepro.com/en/news/20260907-01-234/"
+      - "https://hololive.hololivepro.com/en/talents/achichi-mela/"
+  - id: irys-first-concert
+    date: "2026-10-06"
+    title: "IRyS 1st Concert \"HOPE ||: Beyond the Stars\""
+    summary: "IRyS takes the stage for a first solo concert in Tokyo."
+    type: live
+    branch: hololive
+    talents: [irys]
+    highlight: true
+    image: https://hololive.hololivepro.com/wp-content/uploads/2026/07/260711_main.webp
+    sources:
+      - "https://hololive.hololivepro.com/en/news/20260711-01-395/"
+  - id: sakura-miko-second-live
+    date: "2026-10-29"
+    title: "Sakura Miko 2nd Live \"Blooming Parade!!\""
+    summary: "Miko holds a second solo concert."
+    type: live
+    branch: hololive
+    talents: [sakura-miko]
+    image: "https://hololive.hololivepro.com/wp-content/uploads/2026/08/260801_sub_06.webp"
+    sources:
+      - "https://hololive.hololivepro.com/events/blooming-parade/"
+  - id: tokino-sora-9th-anniversary-party
+    date: "2026-11-07"
+    title: "Tokino Sora 9th Anniversary Party \"Everyday of Light\""
+    summary: "Tokino Sora celebrates nine years with a live party."
+    type: live
+    branch: hololive
+    talents: [tokino-sora]
+    image: "https://hololive.hololivepro.com/wp-content/uploads/2026/04/everyday-of-light_main.webp"
+    sources:
+      - "https://hololive.hololivepro.com/events/everyday-of-light/"
+  - id: regloss-ar-live-x-rechord
+    date: "2026-11-29"
+    title: "ReGLOSS AR Live \"X-ReCHORD\""
+    summary: "ReGLOSS performs a concert in augmented reality."
+    type: live
+    branch: hololive-dev-is
+    talents: [otonose-kanade, ichijou-ririka, juufuutei-raden, todoroki-hajime]
+    image: "https://hololive.hololivepro.com/wp-content/uploads/2026/09/260912_main.webp"
+    sources:
+      - "https://hololive.hololivepro.com/events/x-rechord/"
+  - id: hakos-baelz-first-concert
+    date: "2026-12-01"
+    title: "Hakos Baelz 1st Concert \"REGALIA\""
+    summary: "Hakos Baelz holds a first solo concert at Kanadevia Hall."
+    type: live
+    branch: hololive
+    talents: [hakos-baelz]
+    highlight: true
+    image: https://hololive.hololivepro.com/wp-content/uploads/2026/09/260928_main.webp
+    sources:
+      - "https://hololive.hololivepro.com/en/news/20260928-01-412/"
+  - id: takane-lui-first-live
+    date: "2026-12-16"
+    title: "Takane Lui 1st Live \"REBELLION\""
+    summary: "Lui holds a first solo concert."
+    type: live
+    branch: hololive
+    talents: [takane-lui]
+    highlight: true
+    image: "https://hololive.hololivepro.com/wp-content/uploads/2026/10/261005_main.webp"
+    sources:
+      - "https://hololive.hololivepro.com/events/rebellion/"
+  - id: hakui-koyori-first-live
+    date: "2026-12-22"
+    title: "Hakui Koyori 1st Live \"Dream Spark\""
+    summary: "Koyori holds a first solo concert."
+    type: live
+    branch: hololive
+    talents: [hakui-koyori]
+    highlight: true
+    image: "https://hololive.hololivepro.com/wp-content/uploads/2026/10/261011_main.webp"
+    sources:
+      - "https://hololive.hololivepro.com/events/dream-spark/"
