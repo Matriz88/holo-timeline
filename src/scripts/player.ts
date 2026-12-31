@@ -24,8 +24,6 @@ const years = $('.years');
 const empty = $('.empty');
 const bar = $('.bar');
 const playhead = $('.playhead');
-const playButton = $<HTMLButtonElement>('.play');
-const startButton = $<HTMLButtonElement>('.play-start');
 const played = $('.played');
 const layers = $<SVGSVGElement>('.layers');
 const peek = $('.peek');
@@ -33,6 +31,7 @@ const side = $('.sheet-side');
 const dialog = $<HTMLDialogElement>('.sheet');
 const media = $('.sheet-media');
 const filters = $('#filters');
+const talent = $<HTMLSelectElement>('select[name="talent"]', filters);
 
 const branches = JSON.parse(document.body.dataset.branches!) as Branch[];
 const all = $$<HTMLLIElement>('.event');
@@ -166,47 +165,6 @@ bar.addEventListener('pointermove', (e) => {
 });
 bar.addEventListener('pointerleave', hidePeek);
 
-const SECONDS_PER_EVENT = 1.8;
-let playing = 0;
-
-function setPlaying(on: boolean) {
-  cancelAnimationFrame(playing);
-  playing = 0;
-  target = undefined;
-  playButton.setAttribute('aria-pressed', String(on));
-  $('.play-label').textContent = on ? playButton.dataset.pause! : playButton.dataset.play!;
-  if (!on || reduced.matches || shown.length < 2) return;
-
-  if (progress() > 0.999) scrollAlong(0);
-  let position = offset();
-  let last = performance.now();
-  const tick = (now: number) => {
-    const speed = maxScroll() / (shown.length - 1) / SECONDS_PER_EVENT;
-    position += (speed * Math.max(0, now - last)) / 1000;
-    last = now;
-    scrollAlong(position);
-    if (position >= maxScroll()) return setPlaying(false);
-    playing = requestAnimationFrame(tick);
-  };
-  playing = requestAnimationFrame(tick);
-}
-
-const isPlaying = () => playButton.getAttribute('aria-pressed') === 'true';
-playButton.addEventListener('click', () => setPlaying(!isPlaying()));
-startButton.addEventListener('click', () => setPlaying(true));
-
-for (const type of ['pointerdown', 'wheel', 'keydown']) {
-  addEventListener(
-    type,
-    (e) => {
-      if (!isPlaying() || (e.target as Element).closest?.('.play, .play-start')) return;
-      if (e instanceof KeyboardEvent && e.code === 'Space') return;
-      setPlaying(false);
-    },
-    { capture: true, passive: true },
-  );
-}
-
 addEventListener('keydown', (e) => {
   if (filters.matches(':popover-open') || e.altKey || e.ctrlKey || e.metaKey) return;
   if (dialog.open) {
@@ -214,15 +172,6 @@ addEventListener('keydown', (e) => {
     e.preventDefault();
     return browse(e.key === 'ArrowLeft' ? -1 : 1);
   }
-  const onControl = (e.target as Element).closest('button, input');
-
-  if (e.code === 'Space') {
-    if (onControl || reduced.matches) return;
-    e.preventDefault();
-    if (!e.repeat) setPlaying(!isPlaying());
-    return;
-  }
-
   const moves: Record<string, () => void> = {
     ArrowLeft: () => step(-1),
     ArrowRight: () => step(1),
@@ -236,7 +185,8 @@ addEventListener('keydown', (e) => {
   move();
 });
 
-function applyFilters() {
+/** `fromStart` shows the first match, so that a talent's story is read from the beginning. */
+function applyFilters(fromStart = false) {
   const checked = (name: string) =>
     new Set($$<HTMLInputElement>(`input[name="${name}"]:checked`, filters).map((i) => i.value));
   const byBranch = checked('branch');
@@ -246,7 +196,8 @@ function applyFilters() {
   shown = all.filter((li) => {
     const match =
       (byBranch.size === 0 || byBranch.has(li.dataset.branch!)) &&
-      (byType.size === 0 || byType.has(li.dataset.type!));
+      (byType.size === 0 || byType.has(li.dataset.type!)) &&
+      (!talent.value || li.dataset.talents!.split(' ').includes(talent.value));
     li.hidden = !match;
     return match;
   });
@@ -258,15 +209,23 @@ function applyFilters() {
     li.classList.toggle('down', i % 2 === 1);
   });
 
+  const active = byBranch.size + byType.size + (talent.value ? 1 : 0);
+  // Under a filter, a branch with nothing to show gives up its lane.
+  const lanes = laneOrder(branches).filter(
+    (id) => active === 0 || shown.some((li) => li.dataset.branch === id),
+  );
+  for (const li of shown) li.style.setProperty('--lane', String(lanes.indexOf(li.dataset.branch!)));
+
   stage.style.setProperty('--count', String(Math.max(1, shown.length)));
+  stage.style.setProperty('--lanes', String(Math.max(1, lanes.length)));
   $<SVGSVGElement>('.rails').setAttribute(
     'viewBox',
-    `0 0 ${Math.max(1, shown.length - 1)} ${branches.length}`,
+    `0 0 ${Math.max(1, shown.length - 1)} ${Math.max(1, lanes.length)}`,
   );
   for (const path of $$<SVGPathElement>('.rails path')) {
     const branch = branches.find((b) => b.id === path.dataset.branch)!;
-    path.setAttribute('d', dates.length ? railPath(branch, branches, dates) : '');
-    path.classList.toggle('off', byBranch.size > 0 && !byBranch.has(branch.id));
+    const drawn = dates.length > 0 && lanes.includes(branch.id);
+    path.setAttribute('d', drawn ? railPath(branch, branches, dates, lanes) : '');
   }
   marks = yearMarks(dates, Number(years.dataset.gap));
   years.replaceChildren(
@@ -284,16 +243,15 @@ function applyFilters() {
   }
   for (const name of $$('.rail-name')) {
     const branch = branches.find((b) => b.id === name.dataset.branch)!;
-    name.hidden = dates.length === 0;
+    name.hidden = dates.length === 0 || !lanes.includes(branch.id);
     const { from, to } = railSpan(branch, dates);
     name.style.setProperty('--x', String(from));
     name.style.setProperty('--to', String(to));
-    name.classList.toggle('off', byBranch.size > 0 && !byBranch.has(branch.id));
+    name.style.setProperty('--lane', String(lanes.indexOf(branch.id)));
   }
   peeked = undefined;
   hidePeek();
 
-  const active = byBranch.size + byType.size;
   const badge = $('.filters-on');
   badge.hidden = active === 0;
   badge.textContent = String(active);
@@ -302,7 +260,7 @@ function applyFilters() {
     .replace('{total}', String(all.length));
   empty.hidden = shown.length > 0;
 
-  const from = anchor?.dataset.date ?? '';
+  const from = fromStart ? '' : (anchor?.dataset.date ?? '');
   const next = shown.findIndex((li) => li.dataset.date! >= from);
   current?.classList.remove('is-current');
   current = null;
@@ -310,10 +268,32 @@ function applyFilters() {
   schedule();
 }
 
-filters.addEventListener('change', applyFilters);
+const talentInUrl = () => new URLSearchParams(location.search).get('talent') ?? '';
+
+function saveTalent() {
+  const url = new URL(location.href);
+  if (talent.value) url.searchParams.set('talent', talent.value);
+  else url.searchParams.delete('talent');
+  history.replaceState(history.state, '', url);
+}
+
+/** An unknown id in the address leaves every talent shown. */
+function restoreTalent() {
+  const before = talent.value;
+  talent.value = talentInUrl();
+  if (talent.selectedIndex === -1) talent.value = '';
+  if (talent.value !== before) applyFilters(true);
+}
+
+filters.addEventListener('change', (e) => {
+  if (e.target === talent) saveTalent();
+  applyFilters(e.target === talent);
+});
 for (const button of $$('[data-reset]')) {
   button.addEventListener('click', () => {
     for (const input of $$<HTMLInputElement>('input:checked', filters)) input.checked = false;
+    talent.value = '';
+    saveTalent();
     applyFilters();
   });
 }
@@ -419,7 +399,6 @@ function sync(animate = true) {
       fill(li);
       if (!dialog.open) dialog.showModal();
     };
-    setPlaying(false);
     opened = li;
     if (animate) morph(li, true, open);
     else open();
@@ -472,6 +451,7 @@ function center() {
 // popstate also covers an address edited by hand; listening to hashchange too would run twice.
 addEventListener('popstate', () => {
   pushed = false;
+  restoreTalent();
   if (!dialog.open) center();
   sync();
 });
@@ -503,12 +483,7 @@ dialog.addEventListener('close', () => {
   }
 });
 
-playButton.hidden = startButton.hidden = reduced.matches;
-reduced.addEventListener('change', () => {
-  setPlaying(false);
-  playButton.hidden = startButton.hidden = reduced.matches;
-  schedule();
-});
+reduced.addEventListener('change', schedule);
 
 watchImages(stage);
 // After load, so the browser's own jump to the fragment does not override the centering.
@@ -519,3 +494,4 @@ addEventListener('load', () => {
   });
 });
 render();
+restoreTalent();

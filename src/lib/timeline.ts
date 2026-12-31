@@ -191,13 +191,14 @@ export function railSpan(branch: Branch, dates: readonly string[]): { from: numb
 const BEND = 0.8;
 const n = (value: number) => Math.round(value * 1000) / 1000;
 
-/** x is the track coordinate, y the lane (0.5 is the first). */
+/** x is the track coordinate, y the lane (0.5 is the first). Only `visible` branches take a lane. */
 export function railPath(
   branch: Branch,
   branches: readonly Branch[],
   dates: readonly string[],
+  visible?: readonly string[],
 ): string {
-  const order = laneOrder(branches);
+  const order = laneOrder(branches).filter((id) => !visible || visible.includes(id));
   const lane = (id: string) => order.indexOf(id) + 0.5;
   const oldest = [...branches].sort((a, b) => toTime(a.start) - toTime(b.start))[0]!;
   const parent = branch.mergesInto ?? oldest.id;
@@ -208,13 +209,13 @@ export function railPath(
     `C ${n(x - BEND / 2)} ${fromY} ${n(x - BEND / 2)} ${toY} ${n(x)} ${toY}`;
 
   const birth =
-    parent === branch.id
+    parent === branch.id || !order.includes(parent)
       ? `M ${n(from - BEND)} ${y} L ${n(from)} ${y}`
       : `M ${n(from - BEND)} ${lane(parent)} ${curve(from, lane(parent), y)}`;
 
   if (!branch.end) return `${birth} L ${n(dates.length - 1 + 40)} ${y}`;
 
-  if (!branch.mergesInto) return `${birth} L ${n(to)} ${y}`;
+  if (!branch.mergesInto || !order.includes(branch.mergesInto)) return `${birth} L ${n(to)} ${y}`;
   const bendStart = Math.max(to - BEND, from);
   return `${birth} L ${n(bendStart)} ${y} ${curve(Math.max(to, bendStart + BEND), y, lane(branch.mergesInto))}`;
 }

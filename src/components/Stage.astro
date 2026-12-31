@@ -28,12 +28,7 @@ const span = `${dates[0]?.slice(0, 4)}–${dates.at(-1)?.slice(0, 4)}`;
       <div class="intro">
         <p class="intro-years">{span}</p>
         <p>{t('intro')}</p>
-        <p class="intro-hint">{t('introHint')}</p>
-        <button type="button" class="play-start" data-start>
-          <span class="play-icon" aria-hidden="true"></span>
-          {t('playStory')}
-        </button>
-      </div>
+        <p class="intro-hint">{t('introHint')}</p>      </div>
       <svg class="rails" viewBox={`0 0 ${events.length - 1} ${lanes.length}`} preserveAspectRatio="none" aria-hidden="true">
         {list.map((branch) => (
           <path data-branch={branch.id} style={`--branch: ${branch.color}`} d={railPath(branch, list, dates)} />

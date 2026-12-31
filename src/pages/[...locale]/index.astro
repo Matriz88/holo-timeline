@@ -30,6 +30,16 @@ const translations =
   lang === i18n!.defaultLocale ? undefined : (await getEntry('translations', lang))?.data;
 const events = raw.map((event) => translateEvent(event, translations?.[event.id]));
 const list = [...branches.values()];
+const lanes = laneOrder(list).map((id) => branches.get(id)!);
+const featured = new Set(events.flatMap((e) => [...e.talents, ...e.moments.flatMap((m) => m.talents)]));
+const talentGroups = lanes
+  .map(({ id, name }) => ({
+    name,
+    talents: [...talents.values()]
+      .filter((talent) => talent.branch === id && featured.has(talent.id))
+      .sort((a, b) => a.name.localeCompare(b.name, 'en')),
+  }))
+  .filter((group) => group.talents.length > 0);
 
 const base = import.meta.env.BASE_URL.replace(/\/?$/, '/');
 const localeUrl = (l: string) => (l === i18n!.defaultLocale ? base : `${base}${l}/`);
@@ -66,13 +76,10 @@ const localeUrl = (l: string) => (l === i18n!.defaultLocale ? base : `${base}${l
       <div class="controls">
         <Filters
           lang={lang}
-          branches={laneOrder(list).map((id) => branches.get(id)!)}
+          branches={lanes}
           types={['debut', 'live', 'milestone', 'media', 'company', 'departure']}
+          talentGroups={talentGroups}
         />
-        <button type="button" class="control play" data-play={t('play')} data-pause={t('pause')} aria-pressed="false">
-          <span class="play-icon" aria-hidden="true"></span>
-          <span class="play-label">{t('play')}</span>
-        </button>
       </div>
     </header>
 

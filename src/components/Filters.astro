@@ -6,9 +6,10 @@ interface Props {
   lang: string;
   branches: { id: string; name: string; color: string }[];
   types: EventType[];
+  talentGroups: { name: string; talents: { id: string; name: string }[] }[];
 }
 
-const { lang, branches, types } = Astro.props;
+const { lang, branches, types, talentGroups } = Astro.props;
 const t = useUi(lang);
 ---
 
@@ -16,6 +17,19 @@ const t = useUi(lang);
   {t('filters')} <span class="filters-on" hidden></span>
 </button>
 <div id="filters" popover data-count={t('eventCount')}>
+  <fieldset>
+    <legend>{t('talents')}</legend>
+    <select name="talent" aria-label={t('talents')} autocomplete="off">
+      <option value="">{t('allTalents')}</option>
+      {talentGroups.map((group) => (
+        <optgroup label={group.name}>
+          {group.talents.map((talent) => (
+            <option value={talent.id}>{talent.name}</option>
+          ))}
+        </optgroup>
+      ))}
+    </select>
+  </fieldset>
   <fieldset>
     <legend>{t('branches')}</legend>
     {branches.map((b) => (

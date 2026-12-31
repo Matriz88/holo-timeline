@@ -188,6 +188,10 @@ describe('railPath', () => {
   it('runs past the last event while the branch is open', () => {
     expect(railPath(branches[1]!, branches, dates).endsWith('L 46 2.5')).toBe(true);
   });
+
+  it('closes up the lanes and drops the bends towards hidden branches', () => {
+    expect(railPath(branches[3]!, branches, dates, ['id'])).toBe('M 3.2 0.5 L 4 0.5 L 5 0.5');
+  });
 });
 
 describe('railSpan', () => {
