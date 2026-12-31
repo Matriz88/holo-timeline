@@ -47,7 +47,6 @@ const moment = z.object({
   title: z.string().max(80),
   talents: z.array(reference('talents')).default([]),
   youtube: youtube.optional(),
-  // Official video with embedding disabled: linked, never played on the site.
   youtubeExternal: youtube.optional(),
 });
 
