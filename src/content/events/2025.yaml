@@ -11,6 +11,18 @@ events:
     sources:
       - "https://cover-corp.com/en/news/detail/20241201-01"
       - "https://hololive.wiki/wiki/Hololive_Production/History"
+  - id: holox-3rd-anniversary-3d-live
+    date: "2025-01-19"
+    title: "holoX 3rd anniversary 3D live"
+    summary: "holoX streams a 3D live for its third anniversary, a week before Sakamata Chloe concludes regular activities."
+    type: live
+    branch: hololive
+    talents: [la-darknesss, takane-lui, hakui-koyori, sakamata-chloe, kazama-iroha]
+    youtube: "ztW56LCevmI"
+    sources:
+      - "https://hololive.hololivepro.com/special/14256/"
+      - "https://ja.wikipedia.org/wiki/%E9%A2%A8%E7%9C%9F%E3%81%84%E3%82%8D%E3%81%AF"
+      - "https://ja.wikipedia.org/wiki/%E9%B7%B9%E5%B6%BA%E3%83%AB%E3%82%A4"
   - id: suisei-budokan-supernova
     date: "2025-02-01"
     title: "Suisei at Nippon Budokan: \"SuperNova\""
@@ -22,6 +34,15 @@ events:
     image: "https://hololive.hololivepro.com/wp-content/uploads/2024/11/supernova_KV.webp"
     sources:
       - "https://hololive.hololivepro.com/events/supernova/"
+  - id: hololive-minecraft-new-world
+    date: "2025-02-03"
+    title: "A new hololive Minecraft world opens"
+    summary: "A fresh shared server gives newer and veteran members a common start. It stays open until March 2 and dominates VTuber viewing that month."
+    type: live
+    branch: hololive
+    sources:
+      - "https://www.inside-games.jp/article/2025/03/17/165371.html"
+      - "https://www.inside-games.jp/article/2025/01/28/163749.html"
   - id: fubuki-first-solo-live
     date: "2025-02-13"
     title: "Shirakami Fubuki 1st Solo Live \"ANTHEM\""
@@ -33,6 +54,18 @@ events:
     image: "https://hololive.hololivepro.com/wp-content/uploads/2024/11/fubuki_1stLive_KV.png"
     sources:
       - "https://hololive.hololivepro.com/events/fbkingdom_live/"
+  - id: shirogane-noel-2m
+    date: "2025-02-18"
+    title: "Shirogane Noel reaches 2 million subscribers"
+    summary: "Noel's channel passes 2 million YouTube subscribers during an evening singing stream."
+    type: milestone
+    branch: hololive
+    talents: [shirogane-noel]
+    highlight: true
+    youtube: "BZwLFAN7Es4"
+    sources:
+      - "https://kai-you.net/article/91694"
+      - "https://seesaawiki.jp/hololivetv/d/%C5%D0%CF%BF%BC%D4%BF%F4%C3%A3%C0%AE%C6%FC%B0%EC%CD%F7"
   - id: mori-calliope-grimoire
     date: "2025-02-26"
     title: "Mori Calliope 2nd Solo Concert \"Grimoire\""
@@ -51,10 +84,53 @@ events:
     type: live
     branch: hololive-production
     highlight: true
-    image: https://hololive.hololivepro.com/wp-content/uploads/2024/10/241024_main_ecn.png
+    image: https://hololivesuperexpo.hololivepro.com/images/kv/2025main_bana.png
     sources:
       - "https://cover-corp.com/en/news/detail/20241024-01"
       - "https://hololive.wiki/wiki/Hololive_Production/History"
+  - id: armis-3d-showcases
+    date: "2025-03-09"
+    title: "HOLOSTARS English -ARMIS- goes 3D"
+    summary: "Four 3D showcases: Crimzon Ruze on March 9, Goldbullet on March 16, Jurard T Rexford on March 23 and Octavio on March 28. The unit's group stream follows on April 5."
+    type: debut
+    branch: holostars-english
+    talents: [jurard-t-rexford, goldbullet, octavio, crimzon-ruze]
+    highlight: true
+    image: "https://holostars.hololivepro.com/wp-content/uploads/2025/03/armis00.jpg"
+    sources:
+      - "https://holostars.hololivepro.com/en/news/20250301-01-23/"
+      - "https://virtualyoutuber.fandom.com/wiki/Octavio"
+  - id: kaela-redebut
+    date: "2025-03-26"
+    title: "Kaela Kovalskia \"re-debuts\" with a new design"
+    summary: "On her third anniversary Kaela unveils a renewed main visual and Live2D model, announced by COVER a week earlier."
+    type: debut
+    branch: hololive-indonesia
+    talents: [kaela-kovalskia]
+    image: "https://hololive.hololivepro.com/wp-content/uploads/2025/03/00bnr_KaelaKovalskia.jpg"
+    sources:
+      - "https://hololive.hololivepro.com/id/news/20250319-01-5/"
+      - "https://seesaawiki.jp/hololivetv/d/Kaela%20Kovalskia"
+  - id: mori-calliope-expo-2025
+    date: "2025-04-12"
+    title: "Mori Calliope performs at the Expo 2025 opening ceremony"
+    summary: "Calliope appears in the \"Festival\" segment of the Osaka, Kansai world exposition opening, next to kabuki actors and other musicians."
+    type: live
+    branch: hololive-english
+    talents: [mori-calliope]
+    highlight: true
+    sources:
+      - "https://asobisystem.com/en/?p=57247"
+      - "https://virtualyoutuber.fandom.com/wiki/Mori_Calliope"
+  - id: holoearth-version-1
+    date: "2025-04-24"
+    title: "Holoearth leaves beta with version 1.0.0"
+    summary: "The free PC metaverse gets its full release together with a marketplace where users sell fashion items and chat stamps they made."
+    type: company
+    branch: hololive-production
+    image: "https://images.microcms-assets.io/assets/6368857617454c2591b02acff18e76bb/10f5dd4137fd4f4184f0ad92e7efda3a/250425_main.jpg"
+    sources:
+      - "https://cover-corp.com/news/detail/20250425-01"
   - id: murasaki-shion-graduation
     date: "2025-04-26"
     title: "Murasaki Shion graduates"
@@ -74,6 +150,7 @@ events:
     branch: hololive-english
     talents: [nanashi-mumei]
     highlight: true
+    youtube: "tTABc1SlO8U"
     sources:
       - "https://cover-corp.com/en/news/detail/20250328-01"
       - "https://hololive.wiki/wiki/Hololive_Production/History"
@@ -88,6 +165,31 @@ events:
     sources:
       - "https://cover-corp.com/en/news/detail/20250416-01"
       - "https://hololive.wiki/wiki/Hololive_Production/History"
+  - id: houshou-marine-4m
+    date: "2025-05-05"
+    title: "Houshou Marine reaches 4 million subscribers"
+    summary: "During a dedicated endurance stream, Marine becomes the second VTuber to reach 4 million YouTube subscribers after Gawr Gura."
+    type: milestone
+    branch: hololive
+    talents: [houshou-marine]
+    highlight: true
+    youtube: "X4-FNbcsuHY"
+    sources:
+      - "https://www.inside-games.jp/article/2025/05/08/167129.html"
+      - "https://en.wikipedia.org/wiki/Houshou_Marine"
+  - id: nekomata-okayu-2m
+    date: "2025-05-15"
+    title: "Nekomata Okayu reaches 2 million subscribers"
+    summary: "Okayu passes two million subscribers on YouTube, one day after releasing her second album and two weeks before her second live."
+    type: milestone
+    branch: hololive
+    talents: [nekomata-okayu]
+    highlight: true
+    youtube: "MWRk7CSdOo0"
+    sources:
+      - "https://kai-you.net/article/92421"
+      - "https://seesaawiki.jp/hololivetv/d/%C5%D0%CF%BF%BC%D4%BF%F4%C3%A3%C0%AE%C6%FC%B0%EC%CD%F7"
+      - "https://seesaawiki.jp/hololivetv/d/%C7%AD%CB%F4%A4%AA%A4%AB%A4%E6"
   - id: okayu-second-live
     date: "2025-05-28"
     title: "Nekomata Okayu 2nd Live"
@@ -98,6 +200,41 @@ events:
     image: "https://hololive.hololivepro.com/wp-content/uploads/2025/03/okayu2ndLive_KV_1920x1080.webp"
     sources:
       - "https://hololive.hololivepro.com/events/personyarespect/"
+  - id: hololive-gen1-7th-anniversary-live
+    date: "2025-06-01"
+    title: "1st Generation 7th Anniversary 3D Live"
+    summary: "The 1st Generation marks seven years with another group 3D live and presents a new unit song about life as virtual idols."
+    type: live
+    branch: hololive
+    talents: [aki-rosenthal, akai-haato, shirakami-fubuki, natsuiro-matsuri]
+    youtube: "wrsUn4IQmZ0"
+    sources:
+      - "https://x.com/hololivetv/status/1927333977251369086"
+      - "https://seesaawiki.jp/hololivetv/d/%B2%C6%BF%A7%A4%DE%A4%C4%A4%EA"
+  - id: hololive-gamers-fes-2025
+    date: "2025-07-05"
+    title: "hololive GAMERS fes. Cho-Cho-Cho-Cho GAMERS 2"
+    summary: "hololive GAMERS return for two more days, July 5 and 6, this time at Saitama Super Arena, joined by eight hololive guests."
+    type: live
+    branch: hololive
+    talents: [shirakami-fubuki, ookami-mio, nekomata-okayu, inugami-korone]
+    highlight: true
+    sources:
+      - "https://coveredge.cover-corp.com/en/?p=2897"
+      - "https://prtimes.com/main/html/rd/p/000001156.000064643.html"
+      - "https://game.watch.impress.co.jp/docs/news/2026736.html"
+  - id: hololive-night-2025-dodgers
+    date: "2025-07-05"
+    title: "Ina, IRyS and Bijou headline the second Dodgers hololive night"
+    summary: "They lead the seventh-inning sing-along at Dodger Stadium, YAGOO throws the first pitch and a VTuber livestream is held from the venue after the game."
+    type: live
+    branch: hololive-english
+    talents: [ninomae-inanis, irys, koseki-bijou]
+    highlight: true
+    image: "https://hololive.hololivepro.com/wp-content/uploads/2025/07/250731_main.jpg"
+    sources:
+      - "https://hololive.hololivepro.com/en/news/20250731-01-353/"
+      - "https://cover-corp.com/en/news/detail/20250731-01"
   - id: hololive-world-tour-synchronize
     date: "2025-07-12"
     title: "Second world tour: \"-Synchronize!-\""
@@ -108,6 +245,17 @@ events:
     image: https://hololive.hololivepro.com/wp-content/uploads/2025/04/WT2025_1.png
     sources:
       - "https://cover-corp.com/en/news/detail/20250423-01"
+  - id: hololive-records-established
+    date: "2025-07-16"
+    title: "COVER establishes the label hololive RECORDS"
+    summary: "The company brings the music of its talents under a dedicated in-house label, introduced with a teaser on the official channel."
+    type: company
+    branch: hololive-production
+    highlight: true
+    youtube: "dqnTJyK-3HY"
+    sources:
+      - "https://cover-corp.com/en/company"
+      - "https://kai-you.net/article/92932"
   - id: hololive-en-justice-3d-showcases
     date: "2025-08-01"
     title: "hololive English -Justice- goes 3D"
@@ -152,6 +300,18 @@ events:
     image: https://hololive.hololivepro.com/wp-content/uploads/2025/06/250612_holoEN3rd_teaserKV_fix-RGB_01__.jpg
     sources:
       - "https://cover-corp.com/en/news/detail/20250616-01"
+  - id: suisei-forbes-30-under-30
+    date: "2025-08-25"
+    title: "Suisei is named in Forbes JAPAN 30 UNDER 30"
+    summary: "Forbes JAPAN includes Hoshimachi Suisei in its 2025 selection of thirty people under thirty."
+    type: milestone
+    branch: hololive
+    talents: [hoshimachi-suisei]
+    highlight: true
+    sources:
+      - "https://www.siliconera.com/hololive-vtuber-hoshimachi-suisei-makes-forbes-japan-30-under-30/"
+      - "https://en.wikipedia.org/wiki/Hoshimachi_Suisei"
+      - "https://seesaawiki.jp/hololivetv/d/%C0%B1%B3%B9%A4%B9%A4%A4%A4%BB%A4%A4"
   - id: mio-first-live
     date: "2025-09-10"
     title: "Ookami Mio 1st Live \"Our Sparkle\""
@@ -172,6 +332,17 @@ events:
     highlight: true
     sources:
       - "https://cover-corp.com/en/news/detail/20250801-01"
+  - id: tokino-sora-8th-anniversary-party
+    date: "2025-10-01"
+    title: "Tokino Sora 8th Anniversary Party \"Starry Bloomin'\""
+    summary: "Sora turns CLUB CITTA' in Kanagawa into a dance floor for two nights, October 1 and 2, to celebrate eight years of activity."
+    type: live
+    branch: hololive
+    talents: [tokino-sora]
+    image: "https://static.wikitide.net/hololivewiki/thumb/5/5a/Tokino_Sora_8th_Anniversary_Party_Starry_Bloomin_Key_Visual.png/1200px-Tokino_Sora_8th_Anniversary_Party_Starry_Bloomin_Key_Visual.png"
+    sources:
+      - "https://x.com/tokino_sora/status/1945820349339459669"
+      - "https://realsound.jp/2025/10/post-2192336.html"
   - id: hiodoshi-ao-graduation
     date: "2025-10-03"
     title: "Hiodoshi Ao graduates"
@@ -183,6 +354,18 @@ events:
     sources:
       - "https://cover-corp.com/en/news/detail/20251003-01"
       - "https://hololive.wiki/wiki/Hololive_Production/History"
+  - id: promise-2nd-anniversary-concert
+    date: "2025-10-09"
+    title: "-Promise- 2nd anniversary concert \"Promise 2 You\""
+    summary: "IRyS, Kronii and Baelz celebrate two years of the unit with a free online concert, also screened in cinemas in Taipei and Kaohsiung."
+    type: live
+    branch: hololive-english
+    talents: [irys, ouro-kronii, hakos-baelz]
+    highlight: true
+    youtube: "9hMVpcDYS-0"
+    sources:
+      - "https://www.4gamers.com.tw/news/detail/74598/hololive-english-promise-2nd-anniversary-concert-gamania-vieshow-cinemas"
+      - "https://www.4gamers.com.tw/news/detail/74521/hololive-english-promise-2nd-anniversary-merch-taiwan-3d-live-watch-party"
   - id: holoan-news-program
     date: "2025-10-15"
     title: "holoAN presenters start streaming"
@@ -221,6 +404,17 @@ events:
     image: https://hololive.hololivepro.com/wp-content/uploads/2025/08/250817_main.webp
     sources:
       - "https://cover-corp.com/en/news/detail/20250817-01"
+  - id: miko-the-game-awards-nomination
+    date: "2025-11-18"
+    title: "Miko is nominated at The Game Awards 2025"
+    summary: "Sakura Miko is among the nominees for Content Creator of the Year at The Game Awards."
+    type: milestone
+    branch: hololive
+    talents: [sakura-miko]
+    highlight: true
+    sources:
+      - "https://kai-you.net/article/93905"
+      - "https://gameinformer.com/2025/11/17/here-are-the-nominees-for-the-game-awards-2025"
   - id: azki-solo-live-departure
     date: "2025-11-19"
     title: "AZKi Solo Live \"Departure\""
@@ -251,6 +445,7 @@ events:
     branch: hololive-dev-is
     talents: [otonose-kanade, ichijou-ririka, juufuutei-raden, todoroki-hajime]
     highlight: true
+    youtube: "wlPLYUOmtHE"
     image: "https://hololive.hololivepro.com/wp-content/uploads/2025/09/250913Flashpoint_sub_07.webp"
     sources:
       - "https://hololive.hololivepro.com/events/flashpoint/"
@@ -265,3 +460,13 @@ events:
     sources:
       - "https://cover-corp.com/en/news/detail/c2025120201"
       - "https://hololive.wiki/wiki/Hololive_Production/History"
+  - id: countdown-live-2025
+    date: "2025-12-31"
+    title: "COUNTDOWN LIVE 2025-2026"
+    summary: "Sixty talents perform original songs in a free recorded show that leads into the new year on the official channel."
+    type: live
+    branch: hololive
+    youtube: "oKiKqycF-lk"
+    sources:
+      - "https://cover-corp.com/news/year/2025"
+      - "https://www.moguravr.com/hololive-new-year-countdown-live-2025-2026-free/"

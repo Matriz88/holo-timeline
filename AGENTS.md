@@ -27,12 +27,10 @@ On Windows, run them from a path with an uppercase drive letter (`D:\...`): with
 - Events, branches, talents, sources, images: [docs/content.md](docs/content.md)
 - Components, styles, scripts, timeline calculations: [docs/frontend.md](docs/frontend.md)
 - Interface text, translations, date formatting: [docs/i18n.md](docs/i18n.md)
-- Concept and visual direction: [PROGETTO.md](PROGETTO.md)
-- Verified videos and known errors in the source: [DATA-NOTES.md](DATA-NOTES.md)
 
 ## Always
 
-- **Verified facts only**: unverified items go in `DA-VERIFICARE.md`, outside the data.
+- **Verified facts only**: unverified items stay out of the data and are listed in your report.
 - **Official images are linked, never stored** in the repository or the build.
 - No personal data or real identities of talents.
 

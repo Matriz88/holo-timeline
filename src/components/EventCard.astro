@@ -65,8 +65,10 @@ const date = formatDate(event.date, lang);
               <li>
                 <time datetime={m.date}>{formatDate(m.date, lang)}</time>
                 <span>{m.title}</span>
-                {m.youtube && (
+                {m.youtube ? (
                   <a href={videoUrl(m.youtube)} data-video={m.youtube}>{t('watch')}</a>
+                ) : (
+                  <span class="no-video">{t('noVideo')}</span>
                 )}
               </li>
             ))}
@@ -81,9 +83,15 @@ const date = formatDate(event.date, lang);
             {cast.map((id) => {
               const talent = talents.get(id)!;
               const avatar = talent.icon ?? talent.image;
-              const portrait = avatar && (
-                <span class="portrait">
-                  <img src={avatar} data-fallbacks="[]" alt="" width="56" height="56" loading="lazy" />
+              const portrait = (
+                <span class="portrait" aria-hidden="true">
+                  <svg viewBox="0 0 56 56">
+                    <circle cx="28" cy="22" r="11" />
+                    <path d="M8 56c0-13 9-20 20-20s20 7 20 20z" />
+                  </svg>
+                  {avatar && (
+                    <img src={avatar} data-fallbacks="[]" alt="" width="56" height="56" loading="lazy" />
+                  )}
                 </span>
               );
               return (

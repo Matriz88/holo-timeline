@@ -6,7 +6,6 @@ export interface EventTranslation {
   moments?: string[] | undefined;
 }
 
-/** A partial date shows only the month or the year. */
 export function formatDate(date: string, lang: string): string {
   const parts = date.split('-').map(Number);
   const [year = 0, month = 1, day = 1] = parts;
@@ -18,7 +17,6 @@ export function formatDate(date: string, lang: string): string {
   }).format(Date.UTC(year, month - 1, day));
 }
 
-/** Anything without a translation stays in English. */
 export function translateEvent(event: TimelineEvent, translation?: EventTranslation): TimelineEvent {
   if (!translation) return event;
   return {

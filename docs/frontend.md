@@ -1,13 +1,21 @@
 # Frontend
 
-Visual direction and interaction design are in `PROGETTO.md`.
+## Concept and visual direction
+
+The whole history is one video and the visitor holds the playback bar: a horizontal stage of event "frames" with large years behind them, and a fixed scrubber with years as chapters, an event density curve and one track per branch. Any user gesture stops autoplay.
+
+- A bright control room. Colours and fonts are set in `src/styles/global.css`: `--live` red is for the playhead and play state, every other accent comes from the branch.
+- Dela Gothic One for years and titles, Zen Kaku Gothic New for text. Both cover Japanese.
+- One strong motion, the frame expanding into the event card; the rest is discreet.
+- `highlight` events get a large frame, the others a small one.
+- Departures are sober: muted colour, no festive effects.
 
 ## Structure
 
 - **Adding data never requires component changes.** Years, density, chapters and tracks are computed from the data.
 - Calculations live in `src/lib/timeline.ts` as pure functions with tests. `src/scripts/player.ts` handles the DOM only.
 - The stage uses native horizontal scrolling, never simulated. On mobile, swipe works with the same layout.
-- Events are evenly spaced on the track; on the scrubber, position is proportional to time. `timeline.ts` converts between the two.
+- Events are evenly spaced on the track and on the scrubber, so dragging the bar scrolls the stage at a constant rate; a year with very few events is widened to keep its label readable. `timeline.ts` places dates (years, density) on that scale.
 - Every internal link and asset goes through `import.meta.env.BASE_URL`: on GitHub Pages the site lives at `/REPO-NAME/`.
 - The footer is always present: unofficial fan site, not affiliated with COVER Corp., rights belong to their owners, wiki credit and licence.
 

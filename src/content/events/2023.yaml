@@ -11,15 +11,19 @@ events:
       - date: "2023-01-08"
         title: "Gavis Bettel debut"
         talents: [gavis-bettel]
+        youtube: "q2IhTrBQUqw"
       - date: "2023-01-08"
         title: "Machina X Flayon debut"
         talents: [machina-x-flayon]
+        youtube: "EZI7Vmnv7xY"
       - date: "2023-01-08"
         title: "Banzoin Hakka debut"
         talents: [banzoin-hakka]
+        youtube: "k0d8RdOmPKc"
       - date: "2023-01-08"
         title: "Josuiji Shinri debut"
         talents: [josuiji-shinri]
+        youtube: "zpXDBficVL4"
     sources:
       - "https://hololivepro.com/news_en/20230105-01-4/"
       - "https://hololive.wiki/wiki/Hololive_Production/History"
@@ -77,7 +81,7 @@ events:
     type: live
     branch: hololive-production
     highlight: true
-    image: https://hololive.hololivepro.com/wp-content/uploads/2022/12/1202_EXPO2023_4thfes-TeaserKV_FullHD-RGB_fix_olmae.jpg
+    image: https://hololivesuperexpo.hololivepro.com/images/kv/2023main_bana.png
     sources:
       - "https://hololive.hololivepro.com/en/news/20221202-01-15/"
   - id: holo-no-graffiti-200
@@ -187,15 +191,19 @@ events:
       - date: "2023-07-30"
         title: "Shiori Novella debut"
         talents: [shiori-novella]
+        youtube: "EwGAcKnE-y4"
       - date: "2023-07-30"
         title: "Koseki Bijou debut"
         talents: [koseki-bijou]
+        youtube: "rpAQib0T5v0"
       - date: "2023-07-31"
         title: "Nerissa Ravencroft debut"
         talents: [nerissa-ravencroft]
+        youtube: "gg3SrFzHn9M"
       - date: "2023-07-31"
         title: "FUWAMOCO debut"
         talents: [fuwawa-abyssgard, mococo-abyssgard]
+        youtube: "Kttt7pb5o6I"
     sources:
       - "https://hololive.hololivepro.com/en/news/20230726-01-37/"
       - "https://hololive.wiki/wiki/Hololive_Production/History"
@@ -232,18 +240,23 @@ events:
       - date: "2023-09-09"
         title: "Hiodoshi Ao debut"
         talents: [hiodoshi-ao]
+        youtube: "qv2PvjcDxVw"
       - date: "2023-09-09"
         title: "Otonose Kanade debut"
         talents: [otonose-kanade]
+        youtube: "eytPidhJ6cI"
       - date: "2023-09-09"
         title: "Ichijou Ririka debut"
         talents: [ichijou-ririka]
+        youtube: "vFLBCWLwLJk"
       - date: "2023-09-10"
         title: "Juufuutei Raden debut"
         talents: [juufuutei-raden]
+        youtube: "G6ipGzAQ5U0"
       - date: "2023-09-10"
         title: "Todoroki Hajime debut"
         talents: [todoroki-hajime]
+        youtube: "TZmCE47x-FE"
     sources:
       - "https://hololive.hololivepro.com/news/20230904-01-202/"
       - "https://hololive.wiki/wiki/Hololive_Production/History"
@@ -305,6 +318,7 @@ events:
     branch: hololive
     talents: [tokoyami-towa]
     highlight: true
+    youtube: "WlSJEyV6Emw"
     image: "https://hololive.hololivepro.com/wp-content/uploads/2023/07/230723_sub1.png"
     sources:
       - "https://hololive.hololivepro.com/events/break-your-xxx/"
@@ -353,15 +367,19 @@ events:
       - date: "2023-11-18"
         title: "Jurard T Rexford debut"
         talents: [jurard-t-rexford]
+        youtube: "rr5n5dJMmPU"
       - date: "2023-11-18"
         title: "Goldbullet debut"
         talents: [goldbullet]
+        youtube: "V3g7kg5f8y4"
       - date: "2023-11-19"
         title: "Octavio debut"
         talents: [octavio]
+        youtube: "nNJ_2EWxN7U"
       - date: "2023-11-19"
         title: "Crimzon Ruze debut"
         talents: [crimzon-ruze]
+        youtube: "Er4ncj3zQ-E"
     sources:
       - "https://cover-corp.com/en/news/detail/20231116-02"
       - "https://hololive.wiki/wiki/Hololive_Production/History"
@@ -401,5 +419,6 @@ events:
     type: live
     branch: hololive-production
     highlight: true
+    youtube: "DzP0jXgOC4I"
     sources:
       - "https://cover-corp.com/en/news/detail/20231102-02"

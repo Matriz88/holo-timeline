@@ -17,7 +17,6 @@ events:
     branch: hololive
     talents: [tokino-sora]
     highlight: true
-    youtube: "lvrGmIqRZg4"
     sources:
       - "https://hololive-5th-anniversary.hololivepro.com/en/"
       - "https://hololive.wiki/wiki/Hololive_Production/History"

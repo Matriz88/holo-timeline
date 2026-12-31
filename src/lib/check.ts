@@ -1,5 +1,3 @@
-/** Cross-file checks that the schema cannot do. Pure, so it can be tested. */
-
 export interface CheckInput {
   years: {
     file: string;

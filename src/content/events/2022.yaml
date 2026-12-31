@@ -41,13 +41,15 @@ events:
       - "https://cover-corp.com/en/news/detail/20220224b"
       - "https://hololive.wiki/wiki/Hololive_Production/History"
   - id: mori-calliope-2m
-    date: "2022-03-16"
+    date: "2022-03-26"
     title: "Mori Calliope reaches 2 million subscribers"
     summary: "Mori Calliope is the second in hololive English to pass two million subscribers."
     type: milestone
     branch: hololive-english
     talents: [mori-calliope]
     sources:
+      - "https://hololive.wiki/wiki/Mori_Calliope"
+      - "https://dexerto.com/entertainment/vtuber-mori-calliope-smashes-massive-youtube-subscriber-milestone-amid-rapid-growth-1791934"
       - "https://hololive.wiki/wiki/Hololive_Production/History"
   - id: hololive-3rd-fes-link-your-wish
     date: "2022-03-19"
@@ -56,6 +58,7 @@ events:
     type: live
     branch: hololive-production
     highlight: true
+    image: https://hololivesuperexpo.hololivepro.com/images/kv/2022main_bana.png
     sources:
       - "https://hololive-5th-anniversary.hololivepro.com/en/"
   - id: hololive-id-gen3-debut
@@ -70,12 +73,15 @@ events:
       - date: "2022-03-25"
         title: "Vestia Zeta debut"
         talents: [vestia-zeta]
+        youtube: "FbTMYv7B0Ag"
       - date: "2022-03-26"
         title: "Kaela Kovalskia debut"
         talents: [kaela-kovalskia]
+        youtube: "dDM8e_eMKBI"
       - date: "2022-03-27"
         title: "Kobo Kanaeru debut"
         talents: [kobo-kanaeru]
+        youtube: "-BvizyVVhxw"
     sources:
       - "https://hololive.hololivepro.com/en/news/20220324-01-20/"
       - "https://hololive-5th-anniversary.hololivepro.com/en/"
@@ -90,15 +96,18 @@ events:
       - date: "2022-03-29"
         title: "Yatogami Fuma debut"
         talents: [yatogami-fuma]
+        youtube: "pfMyfFGBPoc"
       - date: "2022-03-29"
         title: "Utsugi Uyu debut"
         talents: [utsugi-uyu]
+        youtube: "YNi-2CJ6E6Y"
       - date: "2022-03-30"
         title: "Hizaki Gamma debut"
         talents: [hizaki-gamma]
       - date: "2022-03-30"
         title: "Minase Rio debut"
         talents: [minase-rio]
+        youtube: "kEmz1bLVUNk"
     sources:
       - "https://cover-corp.com/news/detail/20220322"
       - "https://hololive-5th-anniversary.hololivepro.com/en/"
@@ -215,15 +224,19 @@ events:
       - date: "2022-07-23"
         title: "Regis Altare debut"
         talents: [regis-altare]
+        youtube: "9m2Gzca26I8"
       - date: "2022-07-23"
         title: "Magni Dezmond debut"
         talents: [magni-dezmond]
+        youtube: "H-8u6VPH92k"
       - date: "2022-07-24"
         title: "Axel Syrios debut"
         talents: [axel-syrios]
+        youtube: "JRTOfhbdbn0"
       - date: "2022-07-24"
         title: "Noir Vesper debut"
         talents: [noir-vesper]
+        youtube: "SBQtnouQqgY"
     sources:
       - "https://hololivepro.com/news_en/20220718-01-3/"
       - "https://hololive.wiki/wiki/Hololive_Production/History"
@@ -265,6 +278,15 @@ events:
     branch: hololive-production
     sources:
       - "https://hololive-5th-anniversary.hololivepro.com/en/"
+  - id: hololive-summer-2022-climax-live
+    date: "2022-08-31"
+    title: "hololive Summer 2022 closes with a free 3D live"
+    summary: "The Climax Story Live gathers about 35 members in summer outfits on the official channel and presents three original seasonal songs."
+    type: live
+    branch: hololive
+    youtube: "zQuFRSi5ebc"
+    sources:
+      - "https://saiganak.com/ja/news/hololive-summer2022-live-climax-story-live/"
   - id: holoid-gen1-3d-showcase
     date: "2022-09-16"
     title: "hololive Indonesia Gen 1 goes 3D"
@@ -299,6 +321,7 @@ events:
     branch: hololive
     talents: [nekomata-okayu]
     highlight: true
+    youtube: "PQR1ph490UE"
     image: "https://hololive.hololivepro.com/wp-content/uploads/2022/07/0724_main.jpg"
     sources:
       - "https://hololive.hololivepro.com/events/okayu1stlive/"
@@ -349,6 +372,16 @@ events:
       - "https://hololive.wiki/wiki/Hizaki_Gamma"
       - "https://hololive.wiki/wiki/Utsugi_Uyu"
       - "https://hololive.wiki/wiki/Yatogami_Fuma"
+  - id: hololive-sports-festival-2022
+    date: "2022-11-06"
+    title: "Third hololive Sports Festival"
+    summary: "Sakura Miko and Ookami Mio again organise the Minecraft sports day, with Oozora Subaru helping to run it while competing."
+    type: live
+    branch: hololive
+    talents: [sakura-miko, ookami-mio, oozora-subaru]
+    youtube: "-CzNxQIi87c"
+    sources:
+      - "https://www.inside-games.jp/article/2022/11/12/141769.html"
   - id: tokino-sora-5th-anniversary-live
     date: "2022-11-19"
     title: "Tokino Sora 5th Anniversary Live"
@@ -371,3 +404,11 @@ events:
     sources:
       - "https://hololive.hololivepro.com/en/news/20221124-02-6/"
       - "https://hololive.wiki/wiki/Hololive_Production/History"
+  - id: cover-anycolor-joint-response
+    date: "2022-12-05"
+    title: "COVER and ANYCOLOR join forces against defamation"
+    summary: "The companies behind hololive and NIJISANJI announce a common response to slander aimed at their talents."
+    type: company
+    branch: hololive-production
+    sources:
+      - "https://cover-corp.com/en/news/detail/20221205_announcement_en"

@@ -1,4 +1,3 @@
-/** Moves an image to its next candidate when it fails. With none left, the typographic frame shows. */
 import type { ImageCandidate } from '../lib/timeline';
 
 function next(img: HTMLImageElement) {

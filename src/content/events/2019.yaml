@@ -1,5 +1,26 @@
 year: 2019
 events:
+  - id: cover-bilibili-partnership
+    date: "2019-01-08"
+    title: "COVER signs a formal agreement with bilibili"
+    summary: "The deal brings hololive to the Chinese platform with an official channel and individual talent channels, subtitled videos and simultaneous streams."
+    type: company
+    branch: hololive-production
+    sources:
+      - "https://www.moguravr.com/hololive-bilibili/"
+      - "https://en.wikipedia.org/wiki/Hololive_Production"
+  - id: tokino-sora-major-debut
+    date: "2019-03-27"
+    title: "Tokino Sora makes her major debut with \"Dreaming!\""
+    summary: "Sora joins Victor Entertainment and releases Dreaming!, a first album of 15 original songs, about a year and a half after her debut."
+    type: milestone
+    branch: hololive
+    talents: [tokino-sora]
+    highlight: true
+    sources:
+      - "https://www.moguravr.com/vtuber-tokino-sora-6/"
+      - "https://natalie.mu/music/news/315602"
+      - "https://seesaawiki.jp/hololivetv/d/%A4%C8%A4%AD%A4%CE%A4%BD%A4%E9"
   - id: hololive-gamers-okayu-korone
     date: "2019-04-06"
     title: "Okayu and Korone join hololive GAMERS"
@@ -11,9 +32,11 @@ events:
       - date: "2019-04-06"
         title: "Nekomata Okayu debut"
         talents: [nekomata-okayu]
+        youtube: "NvxP_GB-x5c"
       - date: "2019-04-13"
         title: "Inugami Korone debut"
         talents: [inugami-korone]
+        youtube: "Qap7HFEx_oM"
     sources:
       - "https://hololive-5th-anniversary.hololivepro.com/en/"
       - "https://hololive.wiki/wiki/Hololive_Production/History"
@@ -70,7 +93,7 @@ events:
       - "https://hololive-5th-anniversary.hololivepro.com/en/"
   - id: azki-1st-live
     date: "2019-05-19"
-    title: "AZKi 1st live \"The Shitest Start\""
+    title: 'AZKi 1st live "The Shitest Start"'
     summary: "AZKi holds the 1st solo live of the INNK Music era."
     type: live
     branch: inonaka-music
@@ -79,6 +102,17 @@ events:
     image: "https://hololive.hololivepro.com/wp-content/uploads/2022/02/The-Shitest-Start_1.jpg"
     sources:
       - "https://hololive.hololivepro.com/events/the-shitest-start/"
+  - id: holostars-announced
+    date: "2019-05-27"
+    title: "HOLOSTARS is announced"
+    summary: "COVER unveils HOLOSTARS, a male VTuber group running alongside hololive, and opens auditions for its first members."
+    type: company
+    branch: holostars
+    sources:
+      - "https://www.moguravr.com/holostars-preceding-debut/"
+      - "https://en.wikipedia.org/wiki/Hololive_Production"
+      - "https://hololive.wiki/wiki/Holostars"
+      - "https://seesaawiki.jp/holostarstv/d/%A5%DB%A5%ED%A5%B9%A5%BF%A1%BC%A5%BA%C7%AF%C9%BD"
   - id: holostars-gen1-debut
     date: "2019-06-08"
     title: "HOLOSTARS 1st Generation debuts"
@@ -96,12 +130,14 @@ events:
       - date: "2019-06-22"
         title: "Kanade Izuru debut"
         talents: [kanade-izuru]
+        youtube: "nieOifo5OMc"
       - date: "2019-09-07"
         title: "Yakushiji Suzaku debut"
         talents: [yakushiji-suzaku]
       - date: "2019-09-08"
         title: "Arurandeisu debut"
         talents: [arurandeisu]
+        youtube: "lr8J4RnX8B0"
       - date: "2019-10-20"
         title: "Rikka debut"
         talents: [rikka]
@@ -162,12 +198,13 @@ events:
       - date: "2019-08-11"
         title: "Houshou Marine debut"
         talents: [houshou-marine]
+        youtube: "xmcncA-dWFc"
     sources:
       - "https://hololive-5th-anniversary.hololivepro.com/en/"
       - "https://hololive.wiki/wiki/Hololive_Production/History"
   - id: azki-2nd-live
     date: "2019-07-27"
-    title: "AZKi 2nd live \"A GOODDAY TO DiE\""
+    title: 'AZKi 2nd live "A GOODDAY TO DiE"'
     summary: "AZKi holds the 2nd solo live of the INNK Music era."
     type: live
     branch: inonaka-music
@@ -177,7 +214,7 @@ events:
       - "https://hololive.hololivepro.com/events/a-goodday-to-die/"
   - id: azki-3rd-live
     date: "2019-09-21"
-    title: "AZKi 3rd live \"3rd one-man live\""
+    title: 'AZKi 3rd live "3rd one-man live"'
     summary: "AZKi holds the 3rd solo live of the INNK Music era."
     type: live
     branch: inonaka-music
@@ -206,7 +243,7 @@ events:
       - "https://hololive.wiki/wiki/Hololive_Production/History"
   - id: tokino-sora-first-solo-concert
     date: "2019-10-06"
-    title: "Tokino Sora holds the solo concert \"Dream!\""
+    title: 'Tokino Sora holds the solo concert "Dream!"'
     summary: "Tokino Sora stages a first solo concert."
     type: live
     branch: hololive
@@ -264,6 +301,7 @@ events:
     type: company
     branch: hololive-production
     highlight: true
+    image: "https://cover-corp.com/top/kv-bg02.jpg"
     sources:
       - "https://prtimes.jp/main/html/rd/p/000000173.000030268.html"
       - "https://hololive.wiki/wiki/Hololive_Production/History"
@@ -332,7 +370,7 @@ events:
       - "https://hololive-5th-anniversary.hololivepro.com/en/"
   - id: azki-4th-live
     date: "2019-12-29"
-    title: "AZKi 4th live \"REPEAT THiS LiFE WiTH U\""
+    title: 'AZKi 4th live "REPEAT THiS LiFE WiTH U"'
     summary: "AZKi holds the 4th solo live of the INNK Music era."
     type: live
     branch: inonaka-music

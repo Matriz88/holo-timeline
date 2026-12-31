@@ -1,5 +1,5 @@
 # Dates: first debut and last graduation or merge. Colors are a design choice of this site.
-# Merge: https://hololive.hololivepro.com/en/news/20260907-01-234/ (no exact date given)
+# Merge: https://hololive.hololivepro.com/en/news/20260907-01-234/ (merged on the day of the announcement)
 hololive-production:
   name: "hololive production"
   color: "#14213d"
@@ -27,13 +27,13 @@ hololive-indonesia:
   name: "hololive Indonesia"
   color: "#7b4fd6"
   start: "2020-04-10"
-  end: "2026-09"
+  end: "2026-09-07"
   mergesInto: hololive
 hololive-english:
   name: "hololive English"
   color: "#0f9d78"
   start: "2020-09-12"
-  end: "2026-09"
+  end: "2026-09-07"
   mergesInto: hololive
 holostars-english:
   name: "HOLOSTARS English"
@@ -43,5 +43,5 @@ hololive-dev-is:
   name: "hololive DEV_IS"
   color: "#a63a78"
   start: "2023-09-09"
-  end: "2026-09"
+  end: "2026-09-07"
   mergesInto: hololive

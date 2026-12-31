@@ -1,6 +1,6 @@
 ---
 import { useUi } from '../i18n/ui';
-import { laneOrder, railPath, yearMarks, type Branch, type TimelineEvent } from '../lib/timeline';
+import { laneOrder, railPath, railSpan, yearMarks,type Branch, type TimelineEvent } from '../lib/timeline';
 import EventCard from './EventCard.astro';
 
 interface Props {
@@ -16,6 +16,7 @@ const list = [...branches.values()];
 const lanes = laneOrder(list);
 const dates = events.map((e) => e.date);
 const YEAR_GAP = 7.5;
+const span = `${dates[0]?.slice(0, 4)}–${dates.at(-1)?.slice(0, 4)}`;
 ---
 
 <main class="stage" style={`--count: ${events.length}; --lanes: ${lanes.length}`}>
@@ -24,12 +25,33 @@ const YEAR_GAP = 7.5;
   </div>
   <div class="viewport" tabindex="-1">
     <div class="track">
-      <p class="intro"><span>{t('intro')}</span> <span>{t('introHint')}</span></p>
+      <div class="intro">
+        <p class="intro-years">{span}</p>
+        <p>{t('intro')}</p>
+        <p class="intro-hint">{t('introHint')}</p>
+        <button type="button" class="play-start" data-start>
+          <span class="play-icon" aria-hidden="true"></span>
+          {t('playStory')}
+        </button>
+      </div>
       <svg class="rails" viewBox={`0 0 ${events.length - 1} ${lanes.length}`} preserveAspectRatio="none" aria-hidden="true">
         {list.map((branch) => (
           <path data-branch={branch.id} style={`--branch: ${branch.color}`} d={railPath(branch, list, dates)} />
         ))}
       </svg>
+      {list.map((branch) => {
+        const { from, to } = railSpan(branch, dates);
+        return (
+          <div
+            class="rail-name"
+            aria-hidden="true"
+            data-branch={branch.id}
+            style={`--branch: ${branch.color}; --x: ${from}; --to: ${to}; --lane: ${lanes.indexOf(branch.id)}`}
+          >
+            <span>{branch.name}</span>
+          </div>
+        );
+      })}
       <ol class="events" aria-label={t('eventList')}>
         {events.map((event, i) => (
           <EventCard
@@ -44,7 +66,6 @@ const YEAR_GAP = 7.5;
       </ol>
     </div>
   </div>
-  <div class="head" aria-hidden="true"></div>
   <p class="empty" hidden>
     {t('noMatches')} <button type="button" data-reset>{t('showAll')}</button>
   </p>

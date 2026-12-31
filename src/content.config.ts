@@ -2,11 +2,20 @@ import { defineCollection, reference } from 'astro:content';
 import { file, glob } from 'astro/loaders';
 import { z } from 'astro/zod';
 
-const OFFICIAL = ['ytimg.com', 'hololivepro.com', 'hololive.tv', 'cover-corp.com'];
+const OFFICIAL = ['ytimg.com', 'hololivepro.com', 'hololive.tv', 'cover-corp.com', 'hololive-official-cardgame.com'];
+// Shared hosts, limited to the folder of COVER's archive and of the hololive wiki.
+const SHARED = [
+  ['images.microcms-assets.io', '/assets/6368857617454c2591b02acff18e76bb/'],
+  ['static.wikitide.net', '/hololivewiki/'],
+] as const;
 const officialImage = z.url().refine((u) => {
-  const { protocol, hostname } = new URL(u);
-  return protocol === 'https:' && OFFICIAL.some((d) => hostname === d || hostname.endsWith(`.${d}`));
-}, 'image must be served by an official domain');
+  const { protocol, hostname, pathname } = new URL(u);
+  return (
+    protocol === 'https:' &&
+    (OFFICIAL.some((d) => hostname === d || hostname.endsWith(`.${d}`)) ||
+      SHARED.some(([host, folder]) => hostname === host && pathname.startsWith(folder)))
+  );
+}, 'image must be served by an official domain or the hololive wiki');
 
 const date = z.string().regex(/^\d{4}(-\d{2}(-\d{2})?)?$/);
 const youtube = z.string().regex(/^[\w-]{11}$/);
@@ -29,7 +38,6 @@ const talents = defineCollection({
     branch: reference('branches'),
     url: z.url().optional(),
     image: officialImage.optional(),
-    // Small square avatar; `image` is the full artwork used by the frames.
     icon: officialImage.optional(),
   }),
 });
@@ -61,7 +69,6 @@ const years = defineCollection({
   schema: z.object({ year: z.number().int(), events: z.array(event) }),
 });
 
-// One file per language (it.yaml, ja.yaml), keyed by event id.
 const translations = defineCollection({
   loader: glob({ pattern: '*.yaml', base: './src/i18n/events' }),
   schema: z.record(

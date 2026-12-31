@@ -1,10 +1,13 @@
 import { describe, expect, it } from 'vitest';
 import {
+  barPoints,
   barToTrack,
   chapters,
+  densityLayers,
   densityPath,
   laneOrder,
   railPath,
+  railSpan,
   trackIndex,
   yearMarks,
   dateToPosition,
@@ -69,25 +72,42 @@ describe('date and position', () => {
 });
 
 describe('track and bar', () => {
-  const dates = ['2020-01-01', '2020-01-02', '2020-01-11'];
+  const points = [0.2, 0.3, 1];
 
-  it('maps evenly spaced events onto time', () => {
-    expect(trackToBar(0.5, dates)).toBeCloseTo(0.1);
-    expect(barToTrack(0.1, dates)).toBeCloseTo(0.5);
-    expect(trackToBar(0.75, dates)).toBeCloseTo(0.55);
-    expect(barToTrack(0.55, dates)).toBeCloseTo(0.75);
+  it('maps evenly spaced events onto their bar positions', () => {
+    expect(trackToBar(0.5, points)).toBeCloseTo(0.3);
+    expect(barToTrack(0.3, points)).toBeCloseTo(0.5);
+    expect(trackToBar(0.75, points)).toBeCloseTo(0.65);
+    expect(barToTrack(0.65, points)).toBeCloseTo(0.75);
   });
 
-  it('keeps the ends', () => {
-    expect(trackToBar(1, dates)).toBe(1);
-    expect(barToTrack(0, dates)).toBe(0);
-    expect(barToTrack(1, dates)).toBe(1);
+  it('clamps outside the first and last event', () => {
+    expect(trackToBar(0, points)).toBe(0.2);
+    expect(barToTrack(0, points)).toBe(0);
+    expect(barToTrack(1, points)).toBe(1);
   });
 
-  it('handles events sharing a date', () => {
-    const same = ['2020-01-01', '2020-01-01', '2020-01-11'];
-    expect(barToTrack(0, same)).toBe(0.5);
-    expect(trackToBar(0.25, same)).toBe(0);
+  it('handles a single event', () => {
+    expect(trackToBar(0.5, [0.4])).toBe(0.4);
+    expect(barToTrack(0.9, [0.4])).toBe(0);
+  });
+});
+
+describe('barPoints', () => {
+  const many = (year: number, count: number) => Array<string>(count).fill(String(year));
+
+  it('spaces events evenly', () => {
+    expect(barPoints([...many(2020, 2), ...many(2021, 3)])).toEqual([0, 0.25, 0.5, 0.75, 1]);
+  });
+
+  it('widens a year with very few events', () => {
+    const points = barPoints([...many(2016, 1), ...many(2017, 99)]);
+    expect(points[1]).toBeCloseTo(8 / 106);
+    expect(points.at(-1)).toBe(1);
+  });
+
+  it('copes with a single event', () => {
+    expect(barPoints(['2016'])).toEqual([0]);
   });
 });
 
@@ -169,6 +189,15 @@ describe('railPath', () => {
   });
 });
 
+describe('railSpan', () => {
+  const dates = ['2016', '2017', '2018', '2019', '2020', '2021', '2022'];
+
+  it('stops a closed branch at its end and an open one at the last event', () => {
+    expect(railSpan(branches[3]!, dates)).toEqual({ from: 4, to: 5 });
+    expect(railSpan(branches[1]!, dates)).toEqual({ from: 1, to: 6 });
+  });
+});
+
 describe('yearMarks', () => {
   it('marks the first event of each year and keeps a minimum gap', () => {
     expect(yearMarks(['2016', '2017-01', '2017-02', '2018'], 3)).toEqual([
@@ -180,20 +209,45 @@ describe('yearMarks', () => {
 });
 
 describe('chapters', () => {
-  it('splits the range by year', () => {
-    const result = chapters(timeRange(['2020-07-01', '2022-01-01']));
-    expect(result.map((c) => c.year)).toEqual([2020, 2021, 2022]);
-    expect(result[0]!.from).toBe(0);
-    expect(result[1]!.from).toBe(result[0]!.to);
-    expect(result[2]!.to).toBe(1);
+  it('gives each year room for its events', () => {
+    const result = chapters(['2020-07-01', '2021-01-01', '2021-02-01', '2021-03-01', '2022-01-01']);
+    expect(result).toEqual([
+      { year: 2020, from: 0, to: 0.25 },
+      { year: 2021, from: 0.25, to: 1 },
+      { year: 2022, from: 1, to: 1 },
+    ]);
   });
 });
 
 describe('densityPath', () => {
   it('is a closed area inside its box', () => {
     const events = [{ date: '2020-01-01' }, { date: '2020-03-01' }];
-    const path = densityPath(events, timeRange(events.map((e) => e.date)));
+    const path = densityPath(events, events.map((e) => e.date));
     expect(path.startsWith('M 0 100 L')).toBe(true);
     expect(path.endsWith('L 1000 100 Z')).toBe(true);
+  });
+});
+
+describe('densityLayers', () => {
+  const events = [
+    { date: '2020-01-01', branch: 'a' },
+    { date: '2020-03-01', branch: 'b' },
+  ];
+  const dates = events.map((e) => e.date);
+
+  it('returns one closed area per branch, in the given order', () => {
+    const layers = densityLayers(events, ['b', 'a'], dates);
+    expect(layers.map((l) => l.branch)).toEqual(['b', 'a']);
+    for (const { path } of layers) expect(path.startsWith('M 0 100 L') && path.endsWith('Z')).toBe(true);
+  });
+
+  it('leaves a branch without events empty', () => {
+    expect(densityLayers(events, ['a', 'b', 'c'], dates)[2]!.path).toBe('');
+  });
+
+  it('stacks up to the outline of all events together', () => {
+    const top = densityLayers(events, ['a', 'b'], dates)[1]!.path;
+    const outline = densityPath(events, dates).replace(/ Z$/, '');
+    expect(top.startsWith(outline)).toBe(true);
   });
 });

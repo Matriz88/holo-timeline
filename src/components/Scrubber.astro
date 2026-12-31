@@ -1,15 +1,17 @@
 ---
 import { useUi } from '../i18n/ui';
-import { chapters, densityPath, timeRange } from '../lib/timeline';
+import { chapters, densityLayers, densityPath, laneOrder, type Branch } from '../lib/timeline';
 
 interface Props {
   lang: string;
-  events: { date: string }[];
+  events: { date: string; branch: string }[];
+  branches: Map<string, Branch & { color: string }>;
 }
 
-const { lang, events } = Astro.props;
+const { lang, events, branches } = Astro.props;
 const t = useUi(lang);
-const range = timeRange(events.map((e) => e.date));
+const dates = events.map((e) => e.date);
+const layers = densityLayers(events, laneOrder([...branches.values()]), dates);
 ---
 
 <div class="scrubber">
@@ -24,10 +26,17 @@ const range = timeRange(events.map((e) => e.date));
     aria-valuenow="0"
   >
     <svg class="density" viewBox="0 0 1000 100" preserveAspectRatio="none" aria-hidden="true">
-      <path d={densityPath(events, range)} />
+      <path d={densityPath(events, dates)} />
     </svg>
+    <div class="played" aria-hidden="true">
+      <svg class="layers" viewBox="0 0 1000 100" preserveAspectRatio="none">
+        {layers.map(({ branch, path }) => (
+          <path data-branch={branch} style={`--branch: ${branches.get(branch)!.color}`} d={path} />
+        ))}
+      </svg>
+    </div>
     <div class="chapters" aria-hidden="true">
-      {chapters(range).map(({ year, from, to }) => (
+      {chapters(dates).map(({ year, from, to }) => (
         <span style={`left: ${from * 100}%; width: ${(to - from) * 100}%`}>
           <span class="long">{year}</span>
           <span class="short">{`’${String(year).slice(2)}`}</span>
@@ -35,5 +44,10 @@ const range = timeRange(events.map((e) => e.date));
       ))}
     </div>
     <div class="playhead" aria-hidden="true"><span></span></div>
+  </div>
+  <div class="peek" aria-hidden="true" hidden>
+    <span class="peek-media"></span>
+    <span class="peek-date"></span>
+    <span class="peek-title"></span>
   </div>
 </div>

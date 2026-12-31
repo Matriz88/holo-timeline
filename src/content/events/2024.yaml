@@ -1,5 +1,16 @@
 year: 2024
 events:
+  - id: houshou-marine-3m
+    date: "2024-01-10"
+    title: "Houshou Marine reaches 3 million subscribers"
+    summary: "Marine becomes the third VTuber to pass 3 million YouTube subscribers, after Gawr Gura and Kizuna AI."
+    type: milestone
+    branch: hololive
+    talents: [houshou-marine]
+    highlight: true
+    sources:
+      - "https://realsound.jp/tech/2024/01/post-1550693.html"
+      - "https://en.wikipedia.org/wiki/Houshou_Marine"
   - id: yozora-mel-contract-termination
     date: "2024-01-16"
     title: "Yozora Mel's contract is terminated"
@@ -32,6 +43,28 @@ events:
     image: "https://hololive.hololivepro.com/wp-content/uploads/2023/11/watame_2ndlive_1920_1080_RGB-1.png"
     sources:
       - "https://hololive.hololivepro.com/events/watame-2nd-live/"
+  - id: tempus-hq-3d-showcases
+    date: "2024-02-03"
+    title: "Axel Syrios and Regis Altare go 3D"
+    summary: "The first 3D showcases of HOLOSTARS English: Axel Syrios on February 3, Regis Altare on February 10, then a joint 3D stream on February 17."
+    type: debut
+    branch: holostars-english
+    talents: [axel-syrios, regis-altare]
+    highlight: true
+    image: "https://holostars.hololivepro.com/wp-content/uploads/2024/02/TEMPUS1_3D_press_240130-1.webp"
+    sources:
+      - "https://holostars.hololivepro.com/en/news/20240201-01-14/"
+      - "https://virtualyoutuber.fandom.com/wiki/Regis_Altare"
+  - id: cover-usa-announced
+    date: "2024-03-12"
+    title: "COVER announces its first overseas subsidiary, COVER USA"
+    summary: "The California based company is created to localise the business in North America. It starts operating in July of the same year."
+    type: company
+    branch: hololive-production
+    highlight: true
+    sources:
+      - "https://cover-corp.com/en/news/detail/20240312-01"
+      - "https://cover-corp.com/en/company"
   - id: hololive-5th-fes-capture-the-moment
     date: "2024-03-16"
     title: "SUPER EXPO 2024 and 5th fes. \"Capture the Moment\""
@@ -39,9 +72,107 @@ events:
     type: live
     branch: hololive-production
     highlight: true
-    image: https://hololive.hololivepro.com/wp-content/uploads/2023/10/231017_ENmain.png
+    image: https://hololivesuperexpo.hololivepro.com/images/kv/2024main_bana.png
     sources:
       - "https://cover-corp.com/en/news/detail/20231017"
+  - id: uproar-crazy-king-live
+    date: "2024-03-31"
+    title: "UPROAR!! 2nd anniversary live \"Crazy King\""
+    summary: "The unit celebrates its second year with a free full-length music live. The song \"JACK THE WORLD\" follows on April 1."
+    type: live
+    branch: holostars
+    talents: [yatogami-fuma, utsugi-uyu, hizaki-gamma, minase-rio]
+    youtube: "dtM8_GUJ6ts"
+    sources:
+      - "https://holostars.hololivepro.com/news/20240229-01-84/"
+      - "https://seesaawiki.jp/holostarstv/d/%A5%DB%A5%ED%A5%B9%A5%BF%A1%BC%A5%BA%C7%AF%C9%BD"
+  - id: tokino-sora-6th-anniversary-party
+    date: "2024-04-06"
+    title: "Tokino Sora 6th Anniversary Party \"Keep Shinin'\""
+    summary: "Two shows in one day at Yamano Hall in Tokyo mark the sixth year of activity of the first hololive talent."
+    type: live
+    branch: hololive
+    talents: [tokino-sora]
+    youtube: "_ijnDeD7FEI"
+    sources:
+      - "https://www.jvcmusic.co.jp/-/Discography/A026407/VIZL-2432.html"
+      - "https://seesaawiki.jp/hololivetv/d/%A4%C8%A4%AD%A4%CE%A4%BD%A4%E9"
+  - id: sakura-miko-2m
+    date: "2024-04-09"
+    title: "Sakura Miko reaches 2 million subscribers"
+    summary: "Miko passes two million subscribers on YouTube during a relaxed Q&A stream, less than three years after her first million."
+    type: milestone
+    branch: hololive
+    talents: [sakura-miko]
+    highlight: true
+    sources:
+      - "https://www.4gamers.com.tw/news/detail/63863/hololive-vtuber--sakuramiko35-recorded-2millions-youtube-subscribers"
+      - "https://seesaawiki.jp/hololivetv/d/%C5%D0%CF%BF%BC%D4%BF%F4%C3%A3%C0%AE%C6%FC%B0%EC%CD%F7"
+  - id: hololive-dreamhack-melbourne
+    date: "2024-04-27"
+    title: "hololive holds its first Australian concert in Melbourne"
+    summary: "Marine, Towa, Ollie, Reine, Calliope and Baelz perform at Rod Laver Arena during DreamHack Melbourne 2024."
+    type: live
+    branch: hololive-production
+    talents: [houshou-marine, tokoyami-towa, kureiji-ollie, pavolia-reine, mori-calliope, hakos-baelz]
+    highlight: true
+    image: "https://hololive.hololivepro.com/wp-content/uploads/2024/03/20240321_main.webp"
+    sources:
+      - "https://hololive.hololivepro.com/en/news/20240321-02-11"
+      - "https://seesaawiki.jp/hololivetv/d/Pavolia%20Reine"
+      - "https://seesaawiki.jp/hololivetv/d/Kureiji%20Ollie"
+  - id: minato-aqua-2m
+    date: "2024-05-09"
+    title: "Minato Aqua reaches 2 million subscribers"
+    summary: "Aqua passes two million subscribers on YouTube live on stream, a few months before her graduation."
+    type: milestone
+    branch: hololive
+    talents: [minato-aqua]
+    highlight: true
+    sources:
+      - "https://www.inside-games.jp/article/2024/05/10/155299.html"
+      - "https://seesaawiki.jp/hololivetv/d/%C5%D0%CF%BF%BC%D4%BF%F4%C3%A3%C0%AE%C6%FC%B0%EC%CD%F7"
+  - id: hololive-gamers-fes-2024
+    date: "2024-05-25"
+    title: "hololive GAMERS fes. Cho-Cho-Cho-Cho GAMERS"
+    summary: "hololive GAMERS hold their first in-person event on May 25 and 26 at Yoyogi National Stadium First Gymnasium. Fubuki, Okayu and Korone perform with guests, while Ookami Mio is absent for health reasons."
+    type: live
+    branch: hololive
+    talents: [shirakami-fubuki, nekomata-okayu, inugami-korone]
+    highlight: true
+    image: "https://hololive.hololivepro.com/wp-content/uploads/2024/03/240322_main.webp"
+    sources:
+      - "https://hololivepro.com/news/20240322-01-122/"
+      - "https://hololive.hololivepro.com/news/20240322-01-253/"
+      - "https://coveredge.cover-corp.com/en/?p=2897"
+      - "https://gamewith.jp/gamedb/article/show/451971?from=ios"
+      - "https://realsound.jp/tech/2024/05/post-1671869.html"
+      - "https://dengekionline.com/article/202405/5940"
+  - id: hololive-gen1-princess-party
+    date: "2024-06-01"
+    title: "1st Generation 6th Anniversary 3D Live \"Princess Party\""
+    summary: "Aki, Haato, Fubuki and Matsuri celebrate six years together with a 3D live and the new unit song Secret Garden."
+    type: live
+    branch: hololive
+    talents: [aki-rosenthal, akai-haato, shirakami-fubuki, natsuiro-matsuri]
+    youtube: "fWXjydrUZo8"
+    sources:
+      - "https://hololive.hololivepro.com/en/videos/12177/"
+      - "https://x.com/hololivetv/status/1795447431829840118"
+      - "https://seesaawiki.jp/hololivetv/d/%B2%C6%BF%A7%A4%DE%A4%C4%A4%EA"
+  - id: tempus-vanguard-3d-showcases
+    date: "2024-06-01"
+    title: "TEMPUS Vanguard goes 3D"
+    summary: "Four 3D showcases: Gavis Bettel on June 1, Machina X Flayon on June 8, Banzoin Hakka on June 9 and Josuiji Shinri on June 15. A group 3D stream follows on June 16."
+    type: debut
+    branch: holostars-english
+    talents: [gavis-bettel, machina-x-flayon, banzoin-hakka, josuiji-shinri]
+    highlight: true
+    image: "https://holostars.hololivepro.com/wp-content/uploads/2024/05/240527_main.png"
+    sources:
+      - "https://holostars.hololivepro.com/en/news/20240527-01-17/"
+      - "https://virtualyoutuber.fandom.com/wiki/Gavis_Bettel"
+      - "https://virtualyoutuber.fandom.com/wiki/Machina_X_Flayon"
   - id: holostars-movin-on
     date: "2024-06-08"
     title: "HOLOSTARS 5th Anniversary Live \"Movin' On!\""
@@ -64,15 +195,19 @@ events:
       - date: "2024-06-22"
         title: "Elizabeth Rose Bloodflame debut"
         talents: [elizabeth-rose-bloodflame]
+        youtube: "NdlSHUEVCj8"
       - date: "2024-06-22"
         title: "Gigi Murin debut"
         talents: [gigi-murin]
+        youtube: "15aufXwBIKw"
       - date: "2024-06-23"
         title: "Cecilia Immergreen debut"
         talents: [cecilia-immergreen]
+        youtube: "p_ZQs-kgUKI"
       - date: "2024-06-23"
         title: "Raora Panthera debut"
         talents: [raora-panthera]
+        youtube: "JW7j8tKMOfY"
     sources:
       - "https://hololive.hololivepro.com/en/news/20240619-01-84/"
       - "https://hololive.wiki/wiki/Hololive_Production/History"
@@ -83,6 +218,7 @@ events:
     type: milestone
     branch: hololive-production
     highlight: true
+    image: https://hololive.hololivepro.com/wp-content/uploads/2025/07/250731_main.jpg
     sources:
       - "https://hololive.hololivepro.com/en/news/20240601-01-79/"
       - "https://hololive.hololivepro.com/en/news/20240731-01-92/"
@@ -95,6 +231,16 @@ events:
     talents: [hizaki-gamma]
     sources:
       - "https://cover-corp.com/en/news/detail/20240719-01"
+  - id: hololive-ark-2024
+    date: "2024-07-23"
+    title: "hololive ARK opens on a shared server"
+    summary: "Usada Pekora hosts about nine days of dinosaur survival, with more than 40 members signed up before the start."
+    type: live
+    branch: hololive
+    talents: [usada-pekora]
+    sources:
+      - "https://www.moguravr.com/hololive-ark/"
+      - "https://www.inside-games.jp/article/2026/08/14/186194.html"
   - id: hololive-en-advent-3d-showcases
     date: "2024-08-02"
     title: "hololive English -Advent- goes 3D"
@@ -121,6 +267,18 @@ events:
         talents: [mococo-abyssgard]
     sources:
       - "https://hololive.hololivepro.com/en/news/20240712-01-90/"
+  - id: azki-major-debut-live-kowairo-entropy
+    date: "2024-08-03"
+    title: "AZKi Major Debut Live \"Kowairo Entropy\""
+    summary: "AZKi performs an afternoon and an evening show with a live band at KT Zepp Yokohama to mark her major debut. Two more dates are scheduled at Toyosu PIT in Tokyo on 17 and 18 September."
+    type: live
+    branch: hololive
+    talents: [azki]
+    highlight: true
+    image: "https://static.wikitide.net/hololivewiki/thumb/a/a2/AZKi_Major_Debut_Solo_Live_Kowairo_Entropy_banner.jpg/1200px-AZKi_Major_Debut_Solo_Live_Kowairo_Entropy_banner.jpg"
+    sources:
+      - "https://www.jvcmusic.co.jp/AZKi/kowairoentropy-2024/"
+      - "https://realsound.jp/2024/08/post-1758929.html"
   - id: minato-aqua-graduation
     date: "2024-08-06"
     title: "Minato Aqua graduates"
@@ -133,12 +291,26 @@ events:
       - date: "2024-08-06"
         title: "Graduation announcement"
         talents: [minato-aqua]
+        youtube: "wor3Qt90Yls"
       - date: "2024-08-28"
         title: "Graduation live"
         talents: [minato-aqua]
     sources:
       - "https://cover-corp.com/en/news/detail/20240806-01"
       - "https://hololive.wiki/wiki/Hololive_Production/History"
+  - id: gebyar-hololive-indonesia
+    date: "2024-08-17"
+    title: "3D live \"Gebyar hololive Indonesia\""
+    summary: "On Indonesia's Independence Day all nine talents hold a 3D group live on YouTube, with new 3D school uniforms and the song \"Senandung Jiwa\"."
+    type: live
+    branch: hololive-indonesia
+    talents: [ayunda-risu, moona-hoshinova, airani-iofifteen, kureiji-ollie, anya-melfissa, pavolia-reine, vestia-zeta, kaela-kovalskia, kobo-kanaeru]
+    highlight: true
+    youtube: "ClzYg93BFIA"
+    sources:
+      - "https://hololive.hololivepro.com/id/news/20240809-01/"
+      - "https://coveredge.cover-corp.com/en/list/4013"
+      - "https://virtualyoutuber.fandom.com/wiki/Moona_Hoshinova"
   - id: holoplus-app-release
     date: "2024-08-21"
     title: "The holoplus app is released worldwide"
@@ -168,14 +340,49 @@ events:
     sources:
       - "https://cover-corp.com/en/news/detail/20240608-01"
       - "https://hololive.wiki/wiki/Hololive_Production/History"
+  - id: botan-guinness-record
+    date: "2024-08-31"
+    title: "Shishiro Botan sets a Guinness World Record"
+    summary: "Botan's \"Menya Botan\" project spells out her name with 33,138 Cup Noodles, the largest sentence made of packaged food."
+    type: milestone
+    branch: hololive
+    talents: [shishiro-botan]
+    highlight: true
+    sources:
+      - "https://www.inside-games.jp/article/2024/08/31/158988.html"
+      - "https://ja.wikipedia.org/wiki/%E7%8D%85%E7%99%BD%E3%81%BC%E3%81%9F%E3%82%93"
   - id: hololive-en-enigmatic-recollection
     date: "2024-09-01"
     title: "ENigmatic Recollection"
     summary: "hololive English runs a week long, branch-wide roleplaying story on a modded Minecraft server."
     type: media
     branch: hololive-english
+    image: "https://hololive.hololivepro.com/wp-content/uploads/2025/04/ENreco02_01_EN.webp"
     sources:
       - "https://hololive.wiki/wiki/Hololive_Production/History"
+  - id: hololive-gen0-ray-of-jewelry
+    date: "2024-09-07"
+    title: "0th Generation 3D Live \"Ray of Jewelry\""
+    summary: "The five members of the 0th Generation share a 3D live on the day hololive production turns seven."
+    type: live
+    branch: hololive
+    talents: [tokino-sora, roboco-san, azki, sakura-miko, hoshimachi-suisei]
+    youtube: "AUu9pSkkgaY"
+    sources:
+      - "https://dengekionline.com/article/202409/17014"
+      - "https://dengekionline.com/article/202409/16359"
+      - "https://kai-you.net/article/97453"
+  - id: hologta-2024
+    date: "2024-09-17"
+    title: "holoGTA brings the group to one GTA city"
+    summary: "Sakura Miko and Hoshimachi Suisei host a week of role play in a modified GTA5, with talents acting as police, gangs, medics and citizens until September 23."
+    type: live
+    branch: hololive
+    talents: [sakura-miko, hoshimachi-suisei]
+    highlight: true
+    sources:
+      - "https://www.inside-games.jp/article/2026/08/14/186194.html"
+      - "https://dic.pixiv.net/a/holoGTA"
   - id: watson-amelia-conclusion
     date: "2024-09-20"
     title: "Watson Amelia concludes channel activities"
@@ -188,12 +395,22 @@ events:
       - date: "2024-09-20"
         title: "Announcement"
         talents: [watson-amelia]
+        youtube: "MPb3HMp5clg"
       - date: "2024-09-30"
         title: "Final stream"
         talents: [watson-amelia]
     sources:
       - "https://hololivepro.com/news_en/20240920-01-115/"
       - "https://cover-corp.com/en/news/detail/20240920-01"
+  - id: hololive-official-card-game-launch
+    date: "2024-09-20"
+    title: "hololive OFFICIAL CARD GAME launches"
+    summary: "The official trading card game goes on sale in Japan with its first booster, Blooming Radiance."
+    type: media
+    branch: hololive-production
+    image: https://en.hololive-official-cardgame.com/wp-content/uploads/2025/05/news_kv.png
+    sources:
+      - "https://hololive-official-cardgame.com/en/products/post/blooming-radiance/"
   - id: regloss-3d-debut-live
     date: "2024-09-28"
     title: "ReGLOSS holds its 3D live"
@@ -205,6 +422,15 @@ events:
     youtube: wIYvks57cQA
     sources:
       - "https://hololive.wiki/wiki/Otonose_Kanade"
+  - id: jftc-recommendation-cover
+    date: "2024-10-25"
+    title: "Japan's Fair Trade Commission issues a recommendation to COVER"
+    summary: "The authority finds that subcontractors had to redo delivered work without extra pay, and asks the company to compensate them and prevent it from happening again."
+    type: company
+    branch: hololive-production
+    highlight: true
+    sources:
+      - "https://www.jftc.go.jp/houdou/pressrelease/2024/oct/241025_cover.html"
   - id: sakura-miko-first-live
     date: "2024-10-26"
     title: "Sakura Miko 1st Live \"flower fantasista!\""
@@ -228,18 +454,23 @@ events:
       - date: "2024-11-09"
         title: "Isaki Riona debut"
         talents: [isaki-riona]
+        youtube: "ZXktjvFF2xw"
       - date: "2024-11-09"
         title: "Koganei Niko debut"
         talents: [koganei-niko]
+        youtube: "f7vPMO3NxLY"
       - date: "2024-11-09"
         title: "Mizumiya Su debut"
         talents: [mizumiya-su]
+        youtube: "wWFk5Oms1wg"
       - date: "2024-11-09"
         title: "Rindo Chihaya debut"
         talents: [rindo-chihaya]
+        youtube: "esR2XM9FuTw"
       - date: "2024-11-09"
         title: "Kikirara Vivi debut"
         talents: [kikirara-vivi]
+        youtube: "bcN-jWSKxwM"
     sources:
       - "https://hololive.hololivepro.com/en/news/20241107-01-108/"
       - "https://hololive.wiki/wiki/Hololive_Production/History"
@@ -265,6 +496,17 @@ events:
     sources:
       - "https://cover-corp.com/en/news/detail/c2026032201"
       - "https://hololive.wiki/wiki/Hololive_Production/History"
+  - id: pekora-game-awards-nomination
+    date: "2024-11-18"
+    title: "Usada Pekora is nominated at The Game Awards 2024"
+    summary: "Pekora is among five nominees for Content Creator of the Year, the only VTuber in the category."
+    type: milestone
+    branch: hololive
+    talents: [usada-pekora]
+    highlight: true
+    sources:
+      - "https://www.4gamers.com.tw/news/detail/68522/hololive-vtuber-usada-pekora-tga-2024-content-creator-of-the-year-nomination"
+      - "https://en.wikipedia.org/wiki/Usada_Pekora"
   - id: sakamata-chloe-conclusion
     date: "2024-11-29"
     title: "Sakamata Chloe concludes channel activities"
@@ -280,6 +522,7 @@ events:
       - date: "2025-01-26"
         title: "Final activities"
         talents: [sakamata-chloe]
+        youtube: "F9lbxgimNIE"
     sources:
       - "https://hololivepro.com/news_en/20241129-01-137/"
       - "https://hololive.wiki/wiki/Hololive_Production/History"
@@ -294,6 +537,32 @@ events:
     image: "https://hololive.hololivepro.com/wp-content/uploads/2024/09/0915_main.png"
     sources:
       - "https://hololive.hololivepro.com/events/ahoy-youre-all-pirates/"
+  - id: promise-musical-broken-promise
+    date: "2024-12-14"
+    title: "-Promise- premieres the musical \"The Broken Promise\""
+    summary: "All five members star in a 3D musical created for the unit's first anniversary."
+    type: live
+    branch: hololive-english
+    talents: [irys, ceres-fauna, ouro-kronii, nanashi-mumei, hakos-baelz]
+    highlight: true
+    youtube: "Oi0WDyT6xTE"
+    sources:
+      - "https://www.inside-games.jp/article/2024/10/09/160286.html"
+      - "https://virtualyoutuber.fandom.com/wiki/Nanashi_Mumei"
+  - id: vtuber-awards-2024-english
+    date: "2024-12-14"
+    title: "FUWAMOCO named VTuber of the Year at the VTuber Awards"
+    summary: "hololive English collects several prizes, including Miss VTuber for Kiara, best art for Raora, most chaotic for Gigi and two categories for Fauna."
+    type: milestone
+    branch: hololive-english
+    talents: [fuwawa-abyssgard, mococo-abyssgard, takanashi-kiara, ceres-fauna, gigi-murin, raora-panthera]
+    highlight: true
+    sources:
+      - "https://kai-you.net/article/91235"
+      - "https://en.wikipedia.org/wiki/The_Vtuber_Awards"
+      - "https://en.wikipedia.org/wiki/FUWAMOCO"
+      - "https://en.wikipedia.org/wiki/Hololive_Production"
+      - "https://virtualyoutuber.fandom.com/wiki/Raora_Panthera"
   - id: countdown-live-2024
     date: "2024-12-31"
     title: "COUNTDOWN LIVE 2024-2025"
@@ -301,5 +570,6 @@ events:
     type: live
     branch: hololive-production
     highlight: true
+    youtube: "k8Jjwu3YwPo"
     sources:
       - "https://hololive.wiki/wiki/Hololive_Production/History"

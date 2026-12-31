@@ -7,6 +7,7 @@ events:
     type: company
     branch: hololive-production
     highlight: true
+    image: https://cover-corp.com/top/kv-bg01.jpg
     sources:
       - "https://cover-corp.com/en/company"
       - "https://hololive.wiki/wiki/Hololive_Production/History"

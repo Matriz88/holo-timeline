@@ -13,11 +13,18 @@
 
 ## Content rules
 
-1. **Verified facts only.** Dates, names, URLs and video ids come from `raw/history.html`, `DATA-NOTES.md` or a page you opened. Anything you cannot verify goes in `DA-VERIFICARE.md` and stays out of the data.
+1. **Verified facts only.** Dates, names, URLs and video ids come from a page you opened: an official source first, or the [wiki history page](https://hololive.wiki/wiki/Hololive_Production/History). Anything you cannot verify stays out of the data and is listed in your report.
 2. Write in English, in your own words. The wiki is CC BY-SA 4.0: rephrase it. An event with no source of its own cites the wiki page.
-3. `youtube`: only videos from official hololive, holostars or talent channels. Open the video and check the channel; if you cannot, leave the field empty.
+3. `youtube`: only videos from official hololive, holostars or talent channels. Open the video and check the channel; if you cannot, leave the field empty. The video must be public and allow embedding, or the site player cannot start it.
 4. `talents.url`: only official profiles on `hololivepro.com` and subdomains, such as `https://hololive.hololivepro.com/en/talents/tokino-sora/`. Open each page before adding it. A talent with no live page has no `url`.
-5. **Official images are linked, never stored.** No official image file anywhere in the repository, `public/`, the Astro cache or build output: use `<img>`, as `<Image>` downloads and optimizes. The schema accepts official domains only. For wiki images (the `_files` folder of the saved page), find the same content on the official site.
+5. **Official images are linked, never stored.** No official image file anywhere in the repository, `public/`, the Astro cache or build output: use `<img>`, as `<Image>` downloads and optimizes. The schema accepts official domains, COVER's archive on `images.microcms-assets.io` and the wiki's images on `static.wikitide.net`. Prefer the official copy of an image, use event artwork and leave logos out.
    - `talents.image` is the full artwork from the profile page (`pr-img`), used by the frames; `talents.icon` is the small avatar (`megane`), used by the event card.
 6. No personal data or real identities of talents. Keep a respectful tone on graduations and terminations.
-7. `raw/` stays in `.gitignore`. If the wiki shows an anti-bot check, ask the owner for the file.
+7. A saved copy of the wiki page goes in `raw/history.html`; `raw/` stays in `.gitignore`. If the wiki shows an anti-bot check, ask the owner for the file.
+
+## Reading the wiki
+
+- Check dates against the official source: the wiki has wrong years, entries out of order and future tense for past events. Follow the date of the official source across time zones.
+- When the wiki gives one date for a whole generation, give a member their own date only with a source for it.
+- Its member list omits former talents and its history omits some debuts.
+- Recheck ranking claims such as "fifth to reach" before repeating them.

@@ -1,0 +1,124 @@
+# Contributing
+
+Thanks for helping fill the timeline. There are two ways to contribute:
+
+- **Open an issue** to report a mistake or suggest an event, with the date and a source link.
+- **Open a pull request** to add or fix it yourself, as described below.
+
+## Before you start
+
+- **Every fact needs a source.** Official pages come first: hololivepro.com, cover-corp.com, official YouTube channels and X accounts, press releases. A [hololive wiki](https://hololive.wiki) link is fine when it is all there is.
+- **Write in English, in your own words.** Avoid copying text from the wiki or news sites.
+- **Keep to public, official activity.** Leave out personal information and real identities of talents.
+- **Stay respectful** when writing about graduations and terminations.
+
+## Add an event
+
+### 1. Check that it is missing
+
+Search [src/content/events](src/content/events) for the talent or the event name. Some things are listed as `moments` inside a larger event, such as one member's debut inside a generation debut.
+
+### 2. Open the file for that year
+
+Events are grouped by year: `src/content/events/2026.yaml` holds everything from 2026.
+
+If the year has no file yet, create it with these two lines, then add your events below:
+
+```yaml
+year: 2027
+events:
+```
+
+### 3. Add your event
+
+Copy this block, paste it under `events:` in date order, and change the values. Keep the indentation: two spaces, no tabs.
+
+```yaml
+  - id: takane-lui-first-live
+    date: "2026-12-16"
+    title: "Takane Lui 1st Live \"REBELLION\""
+    summary: "Lui holds a first solo concert."
+    type: live
+    branch: hololive
+    talents: [takane-lui]
+    sources:
+      - "https://hololive.hololivepro.com/events/rebellion/"
+```
+
+| Field | What to write |
+|---|---|
+| `id` | Unique name: lowercase letters, numbers and hyphens. It becomes the link to the event, so it stays the same once published. |
+| `date` | In quotes: `"2026-12-16"`, or `"2026-12"` / `"2026"` if the day is unknown. Use the date given by the official source (JST for Japanese sources). |
+| `title` | Up to 80 characters. |
+| `summary` | One or two sentences, up to 280 characters. |
+| `type` | One of the types below. |
+| `branch` | One of the branches below. |
+| `talents` | Talent ids from [src/data/talents.yaml](src/data/talents.yaml). Use `[]` for company or group news. |
+| `sources` | At least one link that confirms the date and the facts. |
+
+**Types**
+
+| Type | Used for |
+|---|---|
+| `debut` | Debuts |
+| `departure` | Graduations, contract ends, terminations |
+| `live` | Concerts and 3D showcases |
+| `milestone` | Subscriber and view records |
+| `media` | Songs, series, games, outfits |
+| `company` | COVER news, branch launches and closures, transfers |
+
+**Branches**: `hololive-production`, `hololive`, `hololive-english`, `hololive-indonesia`, `hololive-dev-is`, `hololive-china`, `holostars`, `holostars-english`, `inonaka-music`.
+
+### 4. Add optional fields
+
+```yaml
+    highlight: true
+    youtube: "dQw4w9WgXcQ"
+    image: "https://hololive.hololivepro.com/wp-content/uploads/..."
+```
+
+- `highlight`: shows a larger card. Use it for major events.
+- `youtube`: the 11 characters after `v=` in the video link. Use videos from official channels only, and check that it is the original stream of that date.
+- `image`: a link to an image on `hololivepro.com`, `hololive.tv`, `cover-corp.com`, `hololive-official-cardgame.com` or `ytimg.com`. Image files are never added to the repository.
+
+For an event that spans several days, list each day under `moments`. The event `date` is the first day.
+
+```yaml
+    moments:
+      - date: "2026-09-24"
+        title: "Achichi Mela debut"
+        talents: [achichi-mela]
+      - date: "2026-09-25"
+        title: "Suzuna Tsuzuri debut"
+        talents: [suzuna-tsuzuri]
+```
+
+### 5. Add a new talent, if needed
+
+If a talent is missing from [src/data/talents.yaml](src/data/talents.yaml), add them there in the same pull request:
+
+```yaml
+talent-name:
+  name: "Talent Name"
+  branch: hololive
+  url: https://hololive.hololivepro.com/en/talents/talent-name/
+```
+
+`url` is optional: add it only if the official profile page exists.
+
+### 6. Open the pull request
+
+- Title it after the change, for example `Add Takane Lui 1st Live`.
+- In the description, say what you added and paste any extra link that helps verify it.
+- Keep it to one topic, such as one talent or one year.
+
+## Check your changes locally (optional)
+
+With the project [set up on your computer](README.md#run-it-locally), run:
+
+```sh
+yarn test
+yarn build
+```
+
+The build stops on invalid data and names the file and event to fix.

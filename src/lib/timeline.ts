@@ -1,4 +1,4 @@
-/** Pure calculations: no DOM, no Astro. Dates are "YYYY", "YYYY-MM" or "YYYY-MM-DD". */
+/** Dates are "YYYY", "YYYY-MM" or "YYYY-MM-DD". */
 
 export type EventType = 'debut' | 'departure' | 'live' | 'milestone' | 'media' | 'company';
 
@@ -31,19 +31,16 @@ export interface TimeRange {
 
 const DAY = 86_400_000;
 
-/** A partial date counts as the first instant of its month or year. */
 export function toTime(date: string): number {
   const [year = 0, month = 1, day = 1] = date.split('-').map(Number);
   return Date.UTC(year, month - 1, day);
 }
 
-/** Chronological order; a partial date comes before the full dates it contains. */
 export function sortEvents<T extends { date: string; id: string }>(events: readonly T[]): T[] {
   const compare = (a: string, b: string) => (a < b ? -1 : a > b ? 1 : 0);
   return [...events].sort((a, b) => compare(a.date, b.date) || compare(a.id, b.id));
 }
 
-/** Events per month from the first to the last event, empty months included. Year-only dates count in January. */
 export function monthlyDensity(events: readonly { date: string }[]): { month: string; count: number }[] {
   const counts = new Map<number, number>();
   for (const { date } of events) {
@@ -69,7 +66,6 @@ export function timeRange(dates: readonly string[]): TimeRange {
 
 const clamp = (n: number) => Math.min(1, Math.max(0, n));
 
-/** Position on the bar (0 to 1), proportional to time. */
 export function dateToPosition(date: string, { start, end }: TimeRange): number {
   return end === start ? 0 : clamp((toTime(date) - start) / (end - start));
 }
@@ -79,30 +75,24 @@ export function positionToDate(position: number, { start, end }: TimeRange): str
   return new Date(Math.round(time / DAY) * DAY).toISOString().slice(0, 10);
 }
 
-/**
- * The track spaces events evenly; the bar spaces them by time.
- * `dates` are the event dates in chronological order.
- */
-export function trackToBar(track: number, dates: readonly string[]): number {
-  if (dates.length < 2) return 0;
-  const range = timeRange(dates);
-  const exact = clamp(track) * (dates.length - 1);
-  const index = Math.min(Math.floor(exact), dates.length - 2);
-  const from = dateToPosition(dates[index]!, range);
-  const to = dateToPosition(dates[index + 1]!, range);
-  return from + (to - from) * (exact - index);
+/** `points` are the ascending bar positions of the events on the track. */
+export function trackToBar(track: number, points: readonly number[]): number {
+  if (points.length < 2) return points[0] ?? 0;
+  const exact = clamp(track) * (points.length - 1);
+  const index = Math.min(Math.floor(exact), points.length - 2);
+  const from = points[index]!;
+  return from + (points[index + 1]! - from) * (exact - index);
 }
 
-export function barToTrack(bar: number, dates: readonly string[]): number {
-  if (dates.length < 2) return 0;
-  const range = timeRange(dates);
-  const points = dates.map((date) => dateToPosition(date, range));
+export function barToTrack(bar: number, points: readonly number[]): number {
+  if (points.length < 2) return 0;
   const position = clamp(bar);
   const next = points.findIndex((point) => point > position);
   if (next === -1) return 1;
+  if (next === 0) return 0;
   const index = next - 1;
   const from = points[index]!;
-  return (index + (position - from) / (points[next]! - from)) / (dates.length - 1);
+  return (index + (position - from) / (points[next]! - from)) / (points.length - 1);
 }
 
 export interface ImageCandidate {
@@ -115,7 +105,6 @@ const thumbnail = (id: string, file: 'hqdefault' | 'maxresdefault'): ImageCandid
   kind: 'thumbnail',
 });
 
-/** Images to try in order for an event frame. An empty list means the typographic frame. */
 export function imageCandidates(
   event: Pick<TimelineEvent, 'image' | 'youtube' | 'moments' | 'talents' | 'highlight'>,
   talentImage: (id: string) => string | undefined,
@@ -137,14 +126,43 @@ export function imageCandidates(
   return candidates;
 }
 
-/**
- * Track coordinate of a date, in events: 0 is the first event, 1 the second, and so on.
- * A date shared with an event lands on it, so "2026-09" meets the first event of that month.
- */
+/** Places a date among evenly spaced events, as a fractional event index. */
+function trackScale(dates: readonly string[]): (date: string) => number {
+  const range = timeRange(dates);
+  const points = dates.map((d) => dateToPosition(d, range));
+  return (date) => {
+    const match = dates.findIndex((d) => d.startsWith(date));
+    if (match !== -1) return match;
+    return barToTrack(dateToPosition(date, range), points) * Math.max(0, dates.length - 1);
+  };
+}
+
 export function trackIndex(date: string, dates: readonly string[]): number {
-  const match = dates.findIndex((d) => d.startsWith(date));
-  if (match !== -1) return match;
-  return barToTrack(dateToPosition(date, timeRange(dates)), dates) * Math.max(0, dates.length - 1);
+  return trackScale(dates)(date);
+}
+
+/** Smallest share of the bar for a year, so that its label stays readable. */
+const MIN_YEAR = 0.08;
+
+/** The bar position of each event: all get the same room, except in years with very few. */
+export function barPoints(dates: readonly string[]): number[] {
+  const year = (date: string) => date.slice(0, 4);
+  const counts = new Map<string, number>();
+  for (const date of dates) counts.set(year(date), (counts.get(year(date)) ?? 0) + 1);
+  let total = 0;
+  const before = dates.map((date) => {
+    const start = total;
+    total += Math.max(1, (dates.length * MIN_YEAR) / counts.get(year(date))!);
+    return start;
+  });
+  const last = before.at(-1) || 1;
+  return before.map((start) => start / last);
+}
+
+function barScale(dates: readonly string[]): (date: string) => number {
+  const index = trackScale(dates);
+  const points = barPoints(dates);
+  return (date) => trackToBar(index(date) / Math.max(1, dates.length - 1), points);
 }
 
 export interface Branch {
@@ -154,24 +172,25 @@ export interface Branch {
   mergesInto?: string | undefined;
 }
 
-/** Lines from top to bottom: each branch that merges sits below the one it merges into. */
 export function laneOrder(branches: readonly Branch[]): string[] {
   const byStart = [...branches].sort((a, b) => toTime(a.start) - toTime(b.start));
   const children = (id: string) => byStart.filter((b) => b.mergesInto === id);
   const tree = (b: Branch): string[] => [b.id, ...children(b.id).flatMap(tree)];
   const roots = byStart.filter((b) => !b.mergesInto);
-  // Lines that receive merges go last, so the merging lines stay next to them.
   const receives = (b: Branch) => Number(children(b.id).length > 0);
   return roots.sort((a, b) => receives(a) - receives(b)).flatMap(tree);
+}
+
+export function railSpan(branch: Branch, dates: readonly string[]): { from: number; to: number } {
+  const from = trackIndex(branch.start, dates);
+  const to = branch.end ? trackIndex(branch.end, dates) : dates.length - 1;
+  return { from, to: Math.max(from, to) };
 }
 
 const BEND = 0.8;
 const n = (value: number) => Math.round(value * 1000) / 1000;
 
-/**
- * SVG path of one branch line. x is the track coordinate, y the lane (0.5 is the first).
- * A branch sprouts from the line it will merge into, or from the oldest branch.
- */
+/** x is the track coordinate, y the lane (0.5 is the first). */
 export function railPath(
   branch: Branch,
   branches: readonly Branch[],
@@ -181,7 +200,7 @@ export function railPath(
   const lane = (id: string) => order.indexOf(id) + 0.5;
   const oldest = [...branches].sort((a, b) => toTime(a.start) - toTime(b.start))[0]!;
   const parent = branch.mergesInto ?? oldest.id;
-  const from = trackIndex(branch.start, dates);
+  const { from, to } = railSpan(branch, dates);
   const y = lane(branch.id);
 
   const curve = (x: number, fromY: number, toY: number) =>
@@ -192,16 +211,13 @@ export function railPath(
       ? `M ${n(from - BEND)} ${y} L ${n(from)} ${y}`
       : `M ${n(from - BEND)} ${lane(parent)} ${curve(from, lane(parent), y)}`;
 
-  // An open line runs well past the last event, to the edge of the screen.
   if (!branch.end) return `${birth} L ${n(dates.length - 1 + 40)} ${y}`;
 
-  const to = Math.max(trackIndex(branch.end, dates), from);
   if (!branch.mergesInto) return `${birth} L ${n(to)} ${y}`;
   const bendStart = Math.max(to - BEND, from);
   return `${birth} L ${n(bendStart)} ${y} ${curve(Math.max(to, bendStart + BEND), y, lane(branch.mergesInto))}`;
 }
 
-/** Where each year starts on the track, pushed apart so the big numbers never overlap. */
 export function yearMarks(dates: readonly string[], minGap: number): { year: string; x: number }[] {
   const marks: { year: string; x: number }[] = [];
   dates.forEach((date, i) => {
@@ -213,28 +229,57 @@ export function yearMarks(dates: readonly string[], minGap: number): { year: str
   return marks;
 }
 
-/** One chapter per year of the range, as positions on the bar. */
-export function chapters(range: TimeRange): { year: number; from: number; to: number }[] {
+export function chapters(dates: readonly string[]): { year: number; from: number; to: number }[] {
+  const range = timeRange(dates);
+  const position = barScale(dates);
   const first = new Date(range.start).getUTCFullYear();
   const last = new Date(range.end).getUTCFullYear();
   return Array.from({ length: last - first + 1 }, (_, i) => ({
     year: first + i,
-    from: dateToPosition(String(first + i), range),
-    to: dateToPosition(String(first + i + 1), range),
+    from: position(String(first + i)),
+    to: position(String(first + i + 1)),
   }));
 }
 
-/** Smoothed monthly density as a filled SVG area in a 1000 x 100 box. */
-export function densityPath(events: readonly { date: string }[], range: TimeRange): string {
+const WEIGHTS = [1, 2, 3, 2, 1];
+const smooth = (counts: readonly number[]) =>
+  counts.map((_, i) => WEIGHTS.reduce((sum, w, k) => sum + w * (counts[i + k - 2] ?? 0), 0));
+
+function densityScale(events: readonly { date: string }[], dates: readonly string[]) {
+  const position = barScale(dates);
   const months = monthlyDensity(events);
-  const weights = [1, 2, 3, 2, 1];
-  const smooth = months.map((_, i) =>
-    weights.reduce((sum, w, k) => sum + w * (months[i + k - 2]?.count ?? 0), 0),
-  );
-  const max = Math.max(1, ...smooth);
-  const points = months.map(({ month }, i) => {
-    const x = dateToPosition(`${month}-15`, range) * 1000;
-    return `L ${n(x)} ${n(100 - (smooth[i]! / max) * 92 - 4)}`;
+  const totals = smooth(months.map((m) => m.count));
+  const max = Math.max(1, ...totals);
+  return {
+    months,
+    totals,
+    point: (value: number, i: number) =>
+      `L ${n(position(`${months[i]!.month}-15`) * 1000)} ${n(100 - (value / max) * 92 - 4)}`,
+  };
+}
+
+/** `dates` are those of every event: the bar keeps its scale when `events` is filtered. */
+export function densityPath(events: readonly { date: string }[], dates: readonly string[]): string {
+  const { totals, point } = densityScale(events, dates);
+  return `M 0 100 ${totals.map(point).join(' ')} L 1000 100 Z`;
+}
+
+export function densityLayers(
+  events: readonly { date: string; branch: string }[],
+  order: readonly string[],
+  dates: readonly string[],
+): { branch: string; path: string }[] {
+  const { months, point } = densityScale(events, dates);
+  let below = months.map(() => 0);
+  return order.map((branch) => {
+    const counts = new Map(
+      monthlyDensity(events.filter((e) => e.branch === branch)).map((m) => [m.month, m.count]),
+    );
+    if (counts.size === 0) return { branch, path: '' };
+    const own = smooth(months.map((m) => counts.get(m.month) ?? 0));
+    const top = below.map((value, i) => value + own[i]!);
+    const floor = below.some(Boolean) ? below.map(point).reverse().join(' ') : '';
+    below = top;
+    return { branch, path: `M 0 100 ${top.map(point).join(' ')} L 1000 100 ${floor} Z` };
   });
-  return `M 0 100 ${points.join(' ')} L 1000 100 Z`;
 }

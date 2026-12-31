@@ -64,12 +64,15 @@ events:
       - date: "2020-04-10"
         title: "Ayunda Risu debut"
         talents: [ayunda-risu]
+        youtube: "ozANadM_Y8U"
       - date: "2020-04-11"
         title: "Moona Hoshinova debut"
         talents: [moona-hoshinova]
+        youtube: "ZsQ003C-fzE"
       - date: "2020-04-12"
         title: "Airani Iofifteen debut"
         talents: [airani-iofifteen]
+        youtube: "EM11RaN_Zn8"
     sources:
       - "https://hololive-5th-anniversary.hololivepro.com/en/"
       - "https://hololive.wiki/wiki/Hololive_Production/History"
@@ -97,12 +100,22 @@ events:
       - date: "2020-04-30"
         title: "Kageyama Shien debut"
         talents: [kageyama-shien]
+        youtube: "IfnEAo8fezQ"
       - date: "2020-05-01"
         title: "Aragami Oga debut"
         talents: [aragami-oga]
+        youtube: "LgdOlZ6N138"
     sources:
       - "https://prtimes.jp/main/html/rd/p/000000254.000030268.html"
       - "https://hololive-5th-anniversary.hololivepro.com/en/"
+  - id: cover-funding-700m
+    date: "2020-05-07"
+    title: "COVER raises about 700 million yen"
+    summary: "New backers include Hakuhodo DY Ventures, i-nest capital and Chiba Dojo, with part of the sum borrowed from Mizuho Bank. Total funding reaches roughly 1 billion yen."
+    type: company
+    branch: hololive-production
+    sources:
+      - "https://thebridge.jp/2020/05/cover-jpy700m-funding"
   - id: r-holostars-subreddit-created
     date: "2020-06-13"
     title: "The official r/Holostars subreddit opens"
@@ -212,18 +225,22 @@ events:
       - date: "2020-08-12"
         title: "Yukihana Lamy debut"
         talents: [yukihana-lamy]
+        youtube: "q0CNvUZe3ys"
       - date: "2020-08-13"
         title: "Momosuzu Nene debut"
         talents: [momosuzu-nene]
+        youtube: "fJ7ueGLuXk8"
       - date: "2020-08-14"
         title: "Shishiro Botan debut"
         talents: [shishiro-botan]
+        youtube: "oDtBQCVGRQM"
       - date: "2020-08-15"
         title: "Mano Aloe debut"
         talents: [mano-aloe]
       - date: "2020-08-16"
         title: "Omaru Polka debut"
         talents: [omaru-polka]
+        youtube: "uNWPUyAxOKo"
     sources:
       - "https://hololive-5th-anniversary.hololivepro.com/en/"
       - "https://hololive.wiki/wiki/Hololive_Production/History"
@@ -264,12 +281,15 @@ events:
       - date: "2020-09-13"
         title: "Ninomae Ina'nis debut"
         talents: [ninomae-inanis]
+        youtube: "ujCxiHpVYmg"
       - date: "2020-09-13"
         title: "Gawr Gura debut"
         talents: [gawr-gura]
+        youtube: "dBK0gKW61NU"
       - date: "2020-09-13"
         title: "Watson Amelia debut"
         talents: [watson-amelia]
+        youtube: "MXrFrkIlE-0"
     sources:
       - "https://prtimes.jp/main/html/rd/p/000000296.000030268.html"
       - "https://hololive-5th-anniversary.hololivepro.com/en/"
@@ -283,6 +303,18 @@ events:
     image: "https://hololive.hololivepro.com/wp-content/uploads/2022/02/SorAZ-Special-Live-刹那的クロニクル_1.png"
     sources:
       - "https://hololive.hololivepro.com/events/soraz-special-live/"
+  - id: coco-haato-suspension-2020
+    date: "2020-09-27"
+    title: "COVER suspends Kiryu Coco and Akai Haato for three weeks"
+    summary: "COVER cites reuse of confidential information and remarks lacking consideration for residents of some regions. Both return on 19 October, after the company admits gaps in its guidelines and internal communication."
+    type: company
+    branch: hololive
+    talents: [kiryu-coco, akai-haato]
+    highlight: true
+    sources:
+      - "https://panora.tokyo/archives/12114"
+      - "https://www.j-cast.com/2020/09/28395308.html?p=all"
+      - "https://ja.wikipedia.org/wiki/%E6%A1%90%E7%94%9F%E3%82%B3%E3%82%B3"
   - id: gawr-gura-1m
     date: "2020-10-23"
     title: "Gawr Gura reaches 1 million subscribers"
@@ -323,6 +355,29 @@ events:
     sources:
       - "https://twitter.com/i/web/status/1326807285566382080"
       - "https://hololive.wiki/wiki/Hololive_Production/History"
+  - id: hololive-sports-festival-2020
+    date: "2020-11-21"
+    title: "First hololive Sports Festival in Minecraft"
+    summary: "Sakura Miko and Ookami Mio run a red against white sports day on the shared server. White wins 125 to 110 after more than five hours."
+    type: live
+    branch: hololive
+    talents: [sakura-miko, ookami-mio]
+    highlight: true
+    sources:
+      - "https://www.4gamers.com.tw/news/detail/45675/hololive-hold-their-olympic"
+      - "https://www.inside-games.jp/article/2021/11/13/135254.html?pickup-text-list=1"
+  - id: tokino-sora-parallel-time
+    date: "2020-11-29"
+    title: "Tokino Sora 2nd Live \"Parallel Time\""
+    summary: "Sora holds her second solo concert as an online 3D show with staging designed for streaming, a month after her album ON STAGE!"
+    type: live
+    branch: hololive
+    talents: [tokino-sora]
+    highlight: true
+    image: "https://static.wikitide.net/hololivewiki/thumb/1/16/Logo_Image_-_ParallelTime%21.png/1200px-Logo_Image_-_ParallelTime%21.png"
+    sources:
+      - "https://panora.tokyo/archives/11650"
+      - "https://seesaawiki.jp/hololivetv/d/%A4%C8%A4%AD%A4%CE%A4%BD%A4%E9"
   - id: kagami-kira-graduation
     date: "2020-11-30"
     title: "Kagami Kira graduates"
@@ -344,12 +399,15 @@ events:
       - date: "2020-12-04"
         title: "Kureiji Ollie debut"
         talents: [kureiji-ollie]
+        youtube: "RfnJ3zFgUuU"
       - date: "2020-12-05"
         title: "Anya Melfissa debut"
         talents: [anya-melfissa]
+        youtube: "BET9wXW37mw"
       - date: "2020-12-06"
         title: "Pavolia Reine debut"
         talents: [pavolia-reine]
+        youtube: "tyoz_LRDCbU"
     sources:
       - "https://cover-corp.com/en/news/detail/1201en"
       - "https://prtimes.jp/main/html/rd/p/000000319.000030268.html"

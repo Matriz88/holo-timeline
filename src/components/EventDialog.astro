@@ -8,12 +8,19 @@ interface Props {
 const t = useUi(Astro.props.lang);
 ---
 
-<dialog class="sheet" aria-labelledby="sheet-title" data-play-label={t('playVideo')}>
-  <button type="button" class="sheet-close" autofocus>{t('close')}</button>
-  <div class="sheet-media"></div>
-  <div class="sheet-text">
-    <p class="sheet-date"></p>
-    <h1 id="sheet-title"></h1>
-    <div class="sheet-body"></div>
+<dialog class="sheet" aria-labelledby="sheet-title" data-play-label={t('playVideo')} data-show-label={t('showVideo')}>
+  <div class="sheet-bar">
+    <button type="button" data-browse="-1">{t('previousEvent')}</button>
+    <button type="button" data-browse="1">{t('nextEvent')}</button>
+    <button type="button" class="sheet-close" autofocus>{t('close')}</button>
+  </div>
+  <div class="sheet-grid">
+    <div class="sheet-media"></div>
+    <div class="sheet-side"></div>
+    <div class="sheet-text">
+      <p class="sheet-date"></p>
+      <h1 id="sheet-title"></h1>
+      <div class="sheet-body"></div>
+    </div>
   </div>
 </dialog>

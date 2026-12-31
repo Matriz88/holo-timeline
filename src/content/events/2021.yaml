@@ -155,18 +155,23 @@ events:
       - date: "2021-08-23"
         title: "Tsukumo Sana debut"
         talents: [tsukumo-sana]
+        youtube: "3Tv5GyebhQo"
       - date: "2021-08-23"
         title: "Ceres Fauna debut"
         talents: [ceres-fauna]
+        youtube: "iICu7NcUK4o"
       - date: "2021-08-23"
         title: "Ouro Kronii debut"
         talents: [ouro-kronii]
+        youtube: "W3oVrq94mGM"
       - date: "2021-08-23"
         title: "Nanashi Mumei debut"
         talents: [nanashi-mumei]
+        youtube: "M2gwJ-7s0Zo"
       - date: "2021-08-23"
         title: "Hakos Baelz debut"
         talents: [hakos-baelz]
+        youtube: "mJwpVT1WvLg"
     sources:
       - "https://hololive-5th-anniversary.hololivepro.com/en/"
       - "https://hololive.wiki/wiki/Hololive_Production/History"
@@ -233,18 +238,23 @@ events:
       - date: "2021-11-26"
         title: "La+ Darknesss debut"
         talents: [la-darknesss]
+        youtube: "2MfvZP7FNtw"
       - date: "2021-11-27"
         title: "Takane Lui debut"
         talents: [takane-lui]
+        youtube: "l0HhUgGR2Cs"
       - date: "2021-11-28"
         title: "Hakui Koyori debut"
         talents: [hakui-koyori]
+        youtube: "r3Ba-2Y5HDY"
       - date: "2021-11-29"
         title: "Sakamata Chloe debut"
         talents: [sakamata-chloe]
+        youtube: "Fb2IwaOWm8E"
       - date: "2021-11-30"
         title: "Kazama Iroha debut"
         talents: [kazama-iroha]
+        youtube: "S2OGhuDQKL8"
     sources:
       - "https://hololive.hololivepro.com/en/news/20211126-1-41/"
       - "https://hololive.wiki/wiki/Hololive_Production/History"

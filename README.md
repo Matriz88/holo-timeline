@@ -1,0 +1,56 @@
+# holo-timeline
+
+An interactive timeline of hololive production's history, from the founding of COVER to today.
+
+**[Open the timeline](https://matriz88.github.io/holo-timeline/)**
+
+## Features
+
+- Scroll through the whole history, or drag the scrubber to jump to any date.
+- Filter by branch and by type of event.
+- Open an event to see its summary, official video, talent profiles and sources.
+- Share any event with its own link.
+
+## Contribute
+
+Missing an event or spotted a mistake? [CONTRIBUTING.md](CONTRIBUTING.md) explains how to add it, step by step.
+
+## Run it locally
+
+You need [Node.js](https://nodejs.org) 22.23.4 or later.
+
+```sh
+git clone https://github.com/Matriz88/holo-timeline.git
+cd holo-timeline
+corepack enable
+yarn install
+yarn dev
+```
+
+On Node.js 26, run `npm install -g corepack` before `corepack enable`.
+
+| Command | What it does |
+|---|---|
+| `yarn dev` | Starts the development server |
+| `yarn test` | Runs the tests |
+| `yarn build` | Checks the data and types, then builds the site |
+| `yarn preview` | Serves the built site |
+
+On Windows, use a path with an uppercase drive letter (`C:\...`), or the tests fail.
+
+## Project layout
+
+```
+src/content/events/   events, one file per year
+src/data/             talents and branches
+src/components/       interface
+src/lib/              timeline calculations and data checks
+```
+
+Built with [Astro](https://astro.build) and published on GitHub Pages.
+
+## Credits and disclaimer
+
+This is an unofficial fan project, with no affiliation with COVER Corporation. hololive, HOLOSTARS, the talents and all official images and videos belong to COVER Corporation. Images are loaded from official sites.
+
+Much of the history was researched with the help of the [hololive wiki](https://hololive.wiki/wiki/Hololive_Production/History).

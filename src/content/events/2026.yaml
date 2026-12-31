@@ -39,7 +39,7 @@ events:
     type: live
     branch: hololive-production
     highlight: true
-    image: https://hololive.hololivepro.com/wp-content/uploads/2025/12/fesEXPO26_main.webp
+    image: https://hololivesuperexpo.hololivepro.com/images/kv/2026main_bana.webp
     sources:
       - "https://cover-corp.com/en/news/detail/20251208-03"
       - "https://hololive.wiki/wiki/Hololive_Production/History"
@@ -65,6 +65,31 @@ events:
     image: https://hololive.hololivepro.com/wp-content/uploads/2025/11/251124_main.webp
     sources:
       - "https://cover-corp.com/en/news/detail/20251124-01"
+  - id: holostars-management-change
+    date: "2026-04-03"
+    title: "COVER changes how HOLOSTARS is managed"
+    summary: "COVER announces the end of company-led group activities for the 12 Japanese members. Support shifts to individual activities, with limits on songs, merchandise and studio use."
+    type: company
+    branch: holostars
+    talents: [hanasaki-miyabi, kanade-izuru, arurandeisu, rikka, astel-leda, kishido-temma, yukoku-roberu, kageyama-shien, aragami-oga, yatogami-fuma, utsugi-uyu, minase-rio]
+    highlight: true
+    sources:
+      - "https://cover-corp.com/en/news/detail/c2026040301"
+      - "https://cover-corp.com/news/detail/c2026040301"
+      - "https://www.siliconera.com/cover-will-pull-back-and-end-some-holostars-male-vtubers-support/"
+  - id: shishiro-cup-offline-2026
+    date: "2026-04-11"
+    title: "The Shishiro Cup goes offline at Yokohama BUNTAI"
+    summary: "The fourth edition of Shishiro Botan's Street Fighter 6 tournament becomes a two-day in-person event with team battles."
+    type: live
+    branch: hololive
+    talents: [shishiro-botan]
+    highlight: true
+    image: "https://hololive.hololivepro.com/wp-content/uploads/2026/02/260202_main-1.webp"
+    sources:
+      - "https://hololive.hololivepro.com/events/shishirohai-offline/"
+      - "https://www.inside-games.jp/article/2026/04/04/179513.html"
+      - "https://seesaawiki.jp/hololivetv/d/%BB%E2%C7%F2%A4%DC%A4%BF%A4%F3%A4%CE%C2%AD%C0%D7"
   - id: hololive-harajuku-shop
     date: "2026-04-24"
     title: "An official shop opens in Harajuku"
@@ -85,6 +110,40 @@ events:
     image: "https://hololive.hololivepro.com/wp-content/uploads/2026/02/260213_main.jpg"
     sources:
       - "https://hololive.hololivepro.com/events/first-mission/"
+  - id: mekpark-launch
+    date: "2026-05-08"
+    title: "COVER starts the talent development project mekPark"
+    summary: "Units of three trainees and a director get up to two years to reach a professional debut, judged on trust, engagement and above all fan support."
+    type: company
+    branch: hololive-production
+    highlight: true
+    sources:
+      - "https://cover-corp.com/news/detail/c2026050801"
+  - id: hololive-special-day-albirex-singapore
+    date: "2026-05-16"
+    title: "hololive Special Day with Albirex Niigata in Singapore"
+    summary: "Miko, Polka, Kobo and Calliope front a themed Singapore Premier League match at Jurong East Stadium, part of 60 years of Japan-Singapore relations."
+    type: live
+    branch: hololive-production
+    talents: [sakura-miko, omaru-polka, kobo-kanaeru, mori-calliope]
+    highlight: true
+    image: "https://hololive.hololivepro.com/wp-content/uploads/2026/02/KV1_-16th-Feb-2026.webp"
+    sources:
+      - "https://hololive.hololivepro.com/id/news/20260216-01-375/"
+      - "https://x.com/moricalliope/status/2055526672376697103"
+      - "https://www.footlive.com/score/albirex-niigata-singapore-vs-young-lions-fc-2026-05-16/"
+  - id: oozora-subaru-2m
+    date: "2026-05-19"
+    title: "Oozora Subaru reaches 2 million subscribers"
+    summary: "Subaru passes two million subscribers on YouTube during a stream dedicated to the goal, about five years after her first million."
+    type: milestone
+    branch: hololive
+    talents: [oozora-subaru]
+    highlight: true
+    youtube: "WA8ydBh2t8U"
+    sources:
+      - "https://x.com/hololivetv/status/2056902732875960510"
+      - "https://kai-you.net/article/95445"
   - id: holostars-six-members-conclude
     date: "2026-06-08"
     title: "Six HOLOSTARS members conclude streaming"
@@ -151,6 +210,28 @@ events:
     image: "https://hololive.hololivepro.com/wp-content/uploads/2026/05/260514_main.webp"
     sources:
       - "https://hololive.hololivepro.com/events/nenenenenenenene/"
+  - id: luckyfes-2026-marine-baelz
+    date: "2026-08-10"
+    title: "Hakos Baelz and Houshou Marine close a stage at LuckyFes"
+    summary: "The duo make their first appearance at the Ibaraki outdoor festival, ending the day on the WING STAGE."
+    type: live
+    branch: hololive-production
+    talents: [hakos-baelz, houshou-marine]
+    highlight: true
+    sources:
+      - "https://barks.jp/news/1082439/"
+      - "https://www.oricon.co.jp/pressrelease/2943049/"
+  - id: raden-forbes-30-under-30
+    date: "2026-08-25"
+    title: "Raden is named to Forbes JAPAN 30 UNDER 30"
+    summary: "Raden joins the magazine's 2026 list, the second year running for a hololive talent after Hoshimachi Suisei."
+    type: milestone
+    branch: hololive-dev-is
+    talents: [juufuutei-raden]
+    highlight: true
+    sources:
+      - "https://kai-you.net/article/96343"
+      - "https://seesaawiki.jp/hololivetv/d/%BC%F4%B1%A8%C9%F7%C4%E2%A4%E9%A4%C7%A4%F3"
   - id: hololive-unified-brand
     date: "2026-09-07"
     title: "One hololive, across regions and groups"
@@ -161,6 +242,18 @@ events:
     image: https://hololive.hololivepro.com/wp-content/uploads/2026/09/260907_main.webp
     sources:
       - "https://hololive.hololivepro.com/en/news/20260907-01-234/"
+  - id: suisei-arena-tour-once-upon-a-stellar
+    date: "2026-09-08"
+    title: "Suisei Arena Tour 2026 \"Once Upon a Stellar\""
+    summary: "Suisei opens her arena tour with two nights at K-Arena Yokohama. It continues in Kobe and Nagoya and ends in Fukuoka on November 12."
+    type: live
+    branch: hololive
+    talents: [hoshimachi-suisei]
+    highlight: true
+    image: "https://static.wikitide.net/hololivewiki/thumb/9/9e/Once_Upon_a_Stellar_banner.png/1200px-Once_Upon_a_Stellar_banner.png"
+    sources:
+      - "https://hoshimachi-suisei-fc.jp/s/hs/page/arena_tour_2026"
+      - "https://www.pashplus.jp/report/502950/"
   - id: asobi-mawari-tai-debut
     date: "2026-09-24"
     title: "ASOBI★MAWARI-TAI! debuts"
@@ -172,18 +265,33 @@ events:
       - date: "2026-09-24"
         title: "Achichi Mela debut"
         talents: [achichi-mela]
+        youtube: "CEo1T9NzynY"
       - date: "2026-09-24"
         title: "Sorashina Sopia debut"
         talents: [sorashina-sopia]
+        youtube: "NBPgxu6pLgk"
       - date: "2026-09-25"
         title: "Suzuna Tsuzuri debut"
         talents: [suzuna-tsuzuri]
+        youtube: "M9sb87e-IVM"
       - date: "2026-09-25"
         title: "Hyakuto Kyoko debut"
         talents: [hyakuto-kyoko]
+        youtube: "BXeDsOkUwPc"
     sources:
       - "https://hololive.hololivepro.com/en/news/20260907-01-234/"
       - "https://hololive.hololivepro.com/en/talents/achichi-mela/"
+  - id: nepox-ariake-arena
+    date: "2026-09-26"
+    title: "5th Generation x holoX event \"Nepox!\" at Ariake Arena"
+    summary: "The two units hold their first joint in-person event over two days, drawing about 20,000 people in total. Their joint song is \"Watcha Gatcha !!!!!!!!\"."
+    type: live
+    branch: hololive
+    talents: [yukihana-lamy, momosuzu-nene, shishiro-botan, omaru-polka, la-darknesss, takane-lui, hakui-koyori, kazama-iroha]
+    highlight: true
+    image: "https://static.wikitide.net/hololivewiki/thumb/2/2f/NepoX_Event_Banner.png/1200px-NepoX_Event_Banner.png"
+    sources:
+      - "https://www.inside-games.jp/release/prtimes/20260928/309492.html"
   - id: irys-first-concert
     date: "2026-10-06"
     title: "IRyS 1st Concert \"HOPE ||: Beyond the Stars\""
@@ -215,6 +323,27 @@ events:
     image: "https://hololive.hololivepro.com/wp-content/uploads/2026/04/everyday-of-light_main.webp"
     sources:
       - "https://hololive.hololivepro.com/events/everyday-of-light/"
+  - id: suisei-major-debut-announcement
+    date: "2026-11-12"
+    title: "Suisei announces her major debut with Sony Music's Echoes"
+    summary: "At the tour finale in Fukuoka, Suisei reveals a major debut on the Sony Music label Echoes and an agreement with the talent agency WME."
+    type: milestone
+    branch: hololive
+    talents: [hoshimachi-suisei]
+    highlight: true
+    sources:
+      - "https://www.thefirsttimes.jp/report/0000917914/"
+      - "https://kai-you.net/article/97140"
+  - id: hololive-school-festival-2026
+    date: "2026-11-14"
+    title: "hololive Wachawacha School Festival"
+    summary: "A new two day variety event at Keio Arena Tokyo swaps the concert format for contests, location footage and a group chorus."
+    type: live
+    branch: hololive
+    image: "https://hololive.hololivepro.com/wp-content/uploads/2026/11/261114_main.webp"
+    sources:
+      - "https://hololive.hololivepro.com/news/20261114-01-421/"
+      - "https://www.gamespark.jp/release/prtimes/20261114/328454.html"
   - id: regloss-ar-live-x-rechord
     date: "2026-11-29"
     title: "ReGLOSS AR Live \"X-ReCHORD\""
@@ -247,6 +376,26 @@ events:
     image: "https://hololive.hololivepro.com/wp-content/uploads/2026/10/261005_main.webp"
     sources:
       - "https://hololive.hololivepro.com/events/rebellion/"
+  - id: suisei-tuki-joint-live
+    date: "2026-12-20"
+    title: "Suisei and tuki. share the stage at K-Arena Yokohama"
+    summary: "Singer-songwriter tuki. and Hoshimachi Suisei hold the one-night joint concert \"Hoshifuru Bansankai\" at K-Arena Yokohama."
+    type: live
+    branch: hololive
+    talents: [hoshimachi-suisei]
+    sources:
+      - "https://kai-you.net/article/96394"
+      - "https://www.thefirsttimes.jp/news/0000872892/"
+  - id: pekora-top3-youtube-gaming-2026
+    date: "2026-12-21"
+    title: "Usada Pekora ranks third worldwide on YouTube Gaming in 2026"
+    summary: "Streams Charts credits Pekora with about 37 million hours watched in 2026, third in the world and first among Japanese streamers."
+    type: milestone
+    branch: hololive
+    talents: [usada-pekora]
+    highlight: true
+    sources:
+      - "https://kai-you.net/article/97510"
   - id: hakui-koyori-first-live
     date: "2026-12-22"
     title: "Hakui Koyori 1st Live \"Dream Spark\""
@@ -258,3 +407,32 @@ events:
     image: "https://hololive.hololivepro.com/wp-content/uploads/2026/10/261011_main.webp"
     sources:
       - "https://hololive.hololivepro.com/events/dream-spark/"
+  - id: hololive-gen0-merry-go-home
+    date: "2026-12-25"
+    title: "0th Generation Christmas 3D Live \"Merry Go Home\""
+    summary: "On Christmas night the 0th Generation reunites for its first group 3D live in two years, free on the official hololive channel."
+    type: live
+    branch: hololive
+    talents: [tokino-sora, roboco-san, azki, sakura-miko, hoshimachi-suisei]
+    youtube: "OhhdgYVVJ-A"
+    sources:
+      - "https://holoindex.com/lives/hololive-gen0-3d-live-merry-go-home"
+      - "https://kai-you.net/article/97453"
+  - id: hololive-official-youtube-3m
+    date: "2026-12-26"
+    title: "The official hololive channel reaches 3 million"
+    summary: "The main YouTube channel gains its third million about three years and nine months after passing the second."
+    type: milestone
+    branch: hololive
+    highlight: true
+    sources:
+      - "https://kai-you.net/article/97568"
+  - id: countdown-live-2026
+    date: "2026-12-31"
+    title: "COUNTDOWN LIVE 2026-2027"
+    summary: "A twelve hour New Year broadcast leads into the countdown concert and the final vote for the best hololive songs of 2026."
+    type: live
+    branch: hololive
+    youtube: "1hEmuJOxNTI"
+    sources:
+      - "https://cover-corp.com/news/detail/20261120-02"

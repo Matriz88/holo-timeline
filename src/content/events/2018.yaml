@@ -29,7 +29,6 @@ events:
     branch: hololive-production
     talents: [hoshimachi-suisei]
     highlight: true
-    youtube: "7KTDR2frhLk"
     sources:
       - "https://cover-corp.com/en/news/detail/c2026032201"
       - "https://hololive.wiki/wiki/Hololive_Production/History"
@@ -47,18 +46,15 @@ events:
       - date: "2018-06-01"
         title: "Shirakami Fubuki debut"
         talents: [shirakami-fubuki]
-        youtube: "X53mU_mxCDQ"
       - date: "2018-06-01"
         title: "Natsuiro Matsuri debut"
         talents: [natsuiro-matsuri]
       - date: "2018-06-01"
         title: "Aki Rosenthal debut"
         talents: [aki-rosenthal]
-        youtube: "rYc2RChPrB4"
       - date: "2018-06-02"
         title: "Akai Haato debut"
         talents: [akai-haato]
-        youtube: "ZDoyb3CWQnE"
       - date: "2018-06-03"
         title: "Hitomi Chris debut"
         talents: [hitomi-chris]
@@ -97,11 +93,9 @@ events:
       - date: "2018-08-08"
         title: "Minato Aqua debut"
         talents: [minato-aqua]
-        youtube: "sNQ9ZSFVOGQ"
       - date: "2018-08-17"
         title: "Murasaki Shion debut"
         talents: [murasaki-shion]
-        youtube: "6iPJBM1xY44"
       - date: "2018-09-03"
         title: "Nakiri Ayame debut"
         talents: [nakiri-ayame]

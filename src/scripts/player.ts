@@ -1,10 +1,11 @@
-/** DOM only: scrolling, playhead, keyboard, play, filters and the event sheet. */
 import {
+  barPoints,
   barToTrack,
-  dateToPosition,
+  densityLayers,
   densityPath,
+  laneOrder,
   railPath,
-  timeRange,
+  railSpan,
   trackToBar,
   yearMarks,
   type Branch,
@@ -23,51 +24,49 @@ const empty = $('.empty');
 const bar = $('.bar');
 const playhead = $('.playhead');
 const playButton = $<HTMLButtonElement>('.play');
+const startButton = $<HTMLButtonElement>('.play-start');
+const played = $('.played');
+const layers = $<SVGSVGElement>('.layers');
+const peek = $('.peek');
+const side = $('.sheet-side');
 const dialog = $<HTMLDialogElement>('.sheet');
 const media = $('.sheet-media');
 const filters = $('#filters');
 
 const branches = JSON.parse(document.body.dataset.branches!) as Branch[];
 const all = $$<HTMLLIElement>('.event');
-const range = timeRange(all.map((li) => li.dataset.date!));
+const allDates = all.map((li) => li.dataset.date!);
+const allPoints = barPoints(allDates);
+const pointsOf = (list: HTMLLIElement[]) => list.map((li) => allPoints[all.indexOf(li)]!);
 const reduced = matchMedia('(prefers-reduced-motion: reduce)');
+const narrow = matchMedia('(max-width: 700px)');
 
 let shown = all;
-let dates = shown.map((li) => li.dataset.date!);
+let dates = allDates;
+let points = allPoints;
 /** null forces the next render to refresh the readout, even with nothing on screen. */
 let current: HTMLLIElement | null | undefined;
-/** Where the last arrow press is heading, while the smooth scroll catches up. */
 let target: number | undefined;
 
-/* ---------- position ---------- */
-
-const maxScroll = () => viewport.scrollWidth - viewport.clientWidth;
-const progress = () => (maxScroll() > 0 ? viewport.scrollLeft / maxScroll() : 0);
+const offset = () => (narrow.matches ? viewport.scrollTop : viewport.scrollLeft);
+const maxScroll = () =>
+  narrow.matches
+    ? viewport.scrollHeight - viewport.clientHeight
+    : viewport.scrollWidth - viewport.clientWidth;
+const progress = () => (maxScroll() > 0 ? offset() / maxScroll() : 0);
+const scrollAlong = (to: number, behavior: ScrollBehavior = 'instant') =>
+  viewport.scrollTo({ [narrow.matches ? 'top' : 'left']: to, behavior });
 const currentIndex = () => Math.round(progress() * Math.max(0, shown.length - 1));
-
-/** The visible dates cover only part of the bar when filters are on. */
-const fullBar = (date: string) => dateToPosition(date, range);
-
-function barPosition(): number {
-  if (shown.length === 0) return 0;
-  if (shown.length === 1) return fullBar(dates[0]!);
-  const from = fullBar(dates[0]!);
-  const to = fullBar(dates.at(-1)!);
-  return from + trackToBar(progress(), dates) * (to - from);
-}
-
-function trackPosition(position: number): number {
-  if (shown.length < 2) return 0;
-  const from = fullBar(dates[0]!);
-  const to = fullBar(dates.at(-1)!);
-  return to === from ? 0 : barToTrack((position - from) / (to - from), dates);
-}
 
 function render() {
   const k = reduced.matches ? 1 : 0.55;
   years.style.setProperty('--k', String(k));
-  years.style.transform = `translateX(${-viewport.scrollLeft * k}px)`;
-  playhead.style.transform = `translateX(${barPosition() * bar.clientWidth}px)`;
+  years.style.transform = `translate${narrow.matches ? 'Y' : 'X'}(${-offset() * k}px)`;
+  const at = trackToBar(progress(), points);
+  const width = bar.clientWidth;
+  playhead.style.transform = `translateX(${at * width}px)`;
+  played.style.transform = `translateX(${(at - 1) * width}px)`;
+  layers.style.transform = `translateX(${(1 - at) * width}px)`;
 
   const event = shown[currentIndex()];
   if (event === current) return;
@@ -96,17 +95,21 @@ function goTo(index: number, smooth = true) {
   const clamped = Math.min(shown.length - 1, Math.max(0, index));
   const left = shown.length > 1 ? (clamped / (shown.length - 1)) * maxScroll() : 0;
   target = smooth ? clamped : undefined;
-  viewport.scrollTo({ left, behavior: smooth && !reduced.matches ? 'smooth' : 'instant' });
+  scrollAlong(left, smooth && !reduced.matches ? 'smooth' : 'instant');
 }
 viewport.addEventListener('scrollend', () => (target = undefined));
+narrow.addEventListener('change', () => {
+  const index = current ? shown.indexOf(current) : -1;
+  if (index !== -1) goTo(index, false);
+  schedule();
+});
 
 const step = (by: number) => goTo((target ?? currentIndex()) + by);
 
-// A mouse wheel only scrolls vertically: send it along the track.
 stage.addEventListener(
   'wheel',
   (e) => {
-    if (e.ctrlKey || Math.abs(e.deltaX) > Math.abs(e.deltaY)) return;
+    if (narrow.matches || e.ctrlKey || Math.abs(e.deltaX) > Math.abs(e.deltaY)) return;
     e.preventDefault();
     target = undefined;
     viewport.scrollLeft += e.deltaMode === WheelEvent.DOM_DELTA_LINE ? e.deltaY * 32 : e.deltaY;
@@ -117,24 +120,46 @@ stage.addEventListener(
 // scrollend is not everywhere: a gesture also cancels the pending arrow target.
 viewport.addEventListener('pointerdown', () => (target = undefined));
 
-/* ---------- bar ---------- */
-
 function seek(clientX: number) {
   const box = bar.getBoundingClientRect();
   const position = Math.min(1, Math.max(0, (clientX - box.left) / box.width));
   target = undefined;
-  viewport.scrollTo({ left: trackPosition(position) * maxScroll(), behavior: 'instant' });
+  scrollAlong(barToTrack(position, points) * maxScroll());
 }
 bar.addEventListener('pointerdown', (e) => {
   if (e.button !== 0) return;
   bar.setPointerCapture(e.pointerId);
   seek(e.clientX);
 });
+
+let peeked: HTMLLIElement | undefined;
+
+function showPeek(e: PointerEvent) {
+  if (e.pointerType !== 'mouse' || shown.length === 0) return;
+  const box = bar.getBoundingClientRect();
+  const x = Math.min(box.width, Math.max(0, e.clientX - box.left));
+  const li = shown[Math.round(barToTrack(x / box.width, points) * (shown.length - 1))]!;
+  peek.hidden = false;
+  if (li !== peeked) {
+    peeked = li;
+    const thumb = $('.frame', li).cloneNode(true) as HTMLElement;
+    $<HTMLImageElement>('img', thumb)?.setAttribute('loading', 'eager');
+    $('.peek-media').replaceChildren(thumb);
+    watchImages(peek);
+    $('.peek-date').textContent = li.dataset.label!;
+    $('.peek-title').textContent = $('.card-title', li).textContent;
+  }
+  const left = Math.min(box.width - peek.offsetWidth, Math.max(0, x - peek.offsetWidth / 2));
+  peek.style.transform = `translateX(${left}px)`;
+}
+
+const hidePeek = () => (peek.hidden = true);
+
 bar.addEventListener('pointermove', (e) => {
   if (bar.hasPointerCapture(e.pointerId)) seek(e.clientX);
+  showPeek(e);
 });
-
-/* ---------- play ---------- */
+bar.addEventListener('pointerleave', hidePeek);
 
 const SECONDS_PER_EVENT = 1.8;
 let playing = 0;
@@ -147,14 +172,14 @@ function setPlaying(on: boolean) {
   $('.play-label').textContent = on ? playButton.dataset.pause! : playButton.dataset.play!;
   if (!on || reduced.matches || shown.length < 2) return;
 
-  if (progress() > 0.999) viewport.scrollLeft = 0;
-  let position = viewport.scrollLeft;
+  if (progress() > 0.999) scrollAlong(0);
+  let position = offset();
   let last = performance.now();
   const tick = (now: number) => {
     const speed = maxScroll() / (shown.length - 1) / SECONDS_PER_EVENT;
     position += (speed * Math.max(0, now - last)) / 1000;
     last = now;
-    viewport.scrollLeft = position;
+    scrollAlong(position);
     if (position >= maxScroll()) return setPlaying(false);
     playing = requestAnimationFrame(tick);
   };
@@ -163,13 +188,13 @@ function setPlaying(on: boolean) {
 
 const isPlaying = () => playButton.getAttribute('aria-pressed') === 'true';
 playButton.addEventListener('click', () => setPlaying(!isPlaying()));
+startButton.addEventListener('click', () => setPlaying(true));
 
-// Any gesture of the visitor stops the story.
 for (const type of ['pointerdown', 'wheel', 'keydown']) {
   addEventListener(
     type,
     (e) => {
-      if (!isPlaying() || (e.target as Element).closest?.('.play')) return;
+      if (!isPlaying() || (e.target as Element).closest?.('.play, .play-start')) return;
       if (e instanceof KeyboardEvent && e.code === 'Space') return;
       setPlaying(false);
     },
@@ -177,11 +202,13 @@ for (const type of ['pointerdown', 'wheel', 'keydown']) {
   );
 }
 
-/* ---------- keyboard ---------- */
-
 addEventListener('keydown', (e) => {
-  if (dialog.open || filters.matches(':popover-open') || e.altKey || e.ctrlKey || e.metaKey) return;
-  // Links ignore Space, so it stays play and pause on a focused frame.
+  if (filters.matches(':popover-open') || e.altKey || e.ctrlKey || e.metaKey) return;
+  if (dialog.open) {
+    if (e.key !== 'ArrowLeft' && e.key !== 'ArrowRight') return;
+    e.preventDefault();
+    return browse(e.key === 'ArrowLeft' ? -1 : 1);
+  }
   const onControl = (e.target as Element).closest('button, input');
 
   if (e.code === 'Space') {
@@ -197,15 +224,12 @@ addEventListener('keydown', (e) => {
     Home: () => goTo(0),
     End: () => goTo(shown.length - 1),
   };
-  // A focused slider also answers to up and down.
   const vertical: Record<string, string> = { ArrowUp: 'ArrowRight', ArrowDown: 'ArrowLeft' };
   const move = moves[(e.target === bar && vertical[e.key]) || e.key];
   if (!move) return;
   e.preventDefault();
   move();
 });
-
-/* ---------- filters ---------- */
 
 function applyFilters() {
   const checked = (name: string) =>
@@ -222,6 +246,7 @@ function applyFilters() {
     return match;
   });
   dates = shown.map((li) => li.dataset.date!);
+  points = pointsOf(shown);
   shown.forEach((li, i) => {
     li.style.setProperty('--i', String(i));
     li.classList.toggle('up', i % 2 === 0);
@@ -246,7 +271,21 @@ function applyFilters() {
       return span;
     }),
   );
-  $('.density path').setAttribute('d', densityPath(shown.map((li) => ({ date: li.dataset.date! })), range));
+  const visible = shown.map((li) => ({ date: li.dataset.date!, branch: li.dataset.branch! }));
+  $('.density path').setAttribute('d', densityPath(visible, allDates));
+  for (const { branch, path } of densityLayers(visible, laneOrder(branches), allDates)) {
+    $(`.layers path[data-branch="${branch}"]`).setAttribute('d', path);
+  }
+  for (const name of $$('.rail-name')) {
+    const branch = branches.find((b) => b.id === name.dataset.branch)!;
+    name.hidden = dates.length === 0;
+    const { from, to } = railSpan(branch, dates);
+    name.style.setProperty('--x', String(from));
+    name.style.setProperty('--to', String(to));
+    name.classList.toggle('off', byBranch.size > 0 && !byBranch.has(branch.id));
+  }
+  peeked = undefined;
+  hidePeek();
 
   const active = byBranch.size + byType.size;
   const badge = $('.filters-on');
@@ -257,7 +296,6 @@ function applyFilters() {
     .replace('{total}', String(all.length));
   empty.hidden = shown.length > 0;
 
-  // Stay as close as possible to the event that was on screen.
   const from = anchor?.dataset.date ?? '';
   const next = shown.findIndex((li) => li.dataset.date! >= from);
   current?.classList.remove('is-current');
@@ -274,10 +312,7 @@ for (const button of $$('[data-reset]')) {
   });
 }
 
-/* ---------- event sheet ---------- */
-
 let opened: HTMLLIElement | undefined;
-/** True when opening added a history entry, so closing can go back. */
 let pushed = false;
 
 function loadVideo(id: string) {
@@ -287,6 +322,32 @@ function loadVideo(id: string) {
   iframe.title = $('#sheet-title').textContent!;
   iframe.src = `https://www.youtube-nocookie.com/embed/${id}?autoplay=1`;
   media.replaceChildren(iframe);
+  markPlaying(id);
+}
+
+function markPlaying(id: string | undefined) {
+  for (const link of $$<HTMLAnchorElement>('a[data-video]', side)) {
+    link.closest('li')!.toggleAttribute('data-playing', link.dataset.video === id);
+  }
+}
+
+function showCover(id: string) {
+  const poster = document.createElement('button');
+  poster.type = 'button';
+  poster.className = 'poster';
+  poster.setAttribute('aria-label', dialog.dataset.playLabel!);
+  const img = document.createElement('img');
+  img.alt = '';
+  img.dataset.kind = 'thumbnail';
+  img.dataset.fallbacks = JSON.stringify([
+    { src: `https://i.ytimg.com/vi/${id}/hqdefault.jpg`, kind: 'thumbnail' },
+  ]);
+  img.src = `https://i.ytimg.com/vi/${id}/maxresdefault.jpg`;
+  poster.append(img);
+  poster.addEventListener('click', () => loadVideo(id));
+  media.replaceChildren(poster);
+  watchImages(media);
+  markPlaying(id);
 }
 
 function fill(li: HTMLLIElement) {
@@ -296,33 +357,33 @@ function fill(li: HTMLLIElement) {
   $('#sheet-title').textContent = $('.card-title', li).textContent;
 
   const details = $('.details', li).cloneNode(true) as HTMLElement;
+  const days = $('.moments', details)?.closest('section');
+  side.replaceChildren(...(days ? [days] : []));
+  dialog.classList.toggle('has-list', Boolean(days));
   $('.sheet-body').replaceChildren(...details.childNodes);
+  for (const link of $$('a[data-video]', side)) link.textContent = dialog.dataset.showLabel!;
+  for (const link of $$('a[data-video]', $('.sheet-body'))) link.textContent = dialog.dataset.playLabel!;
+  markPlaying(li.dataset.video);
+
+  const index = shown.indexOf(li);
+  for (const button of $$('[data-browse]', dialog)) {
+    const there = index !== -1 && shown[index + Number(button.dataset.browse)];
+    button.setAttribute('aria-disabled', String(!there));
+  }
 
   const video = li.dataset.video;
   if (video) {
-    const poster = document.createElement('button');
-    poster.type = 'button';
-    poster.className = 'poster';
-    poster.setAttribute('aria-label', dialog.dataset.playLabel!);
-    const img = document.createElement('img');
-    img.alt = '';
-    img.dataset.kind = 'thumbnail';
-    img.dataset.fallbacks = JSON.stringify([
-      { src: `https://i.ytimg.com/vi/${video}/hqdefault.jpg`, kind: 'thumbnail' },
-    ]);
-    img.src = `https://i.ytimg.com/vi/${video}/maxresdefault.jpg`;
-    poster.append(img);
-    poster.addEventListener('click', () => loadVideo(video));
-    media.replaceChildren(poster);
+    showCover(video);
   } else {
     const frame = $('.frame', li).cloneNode(true) as HTMLElement;
     $<HTMLImageElement>('img', frame)?.setAttribute('loading', 'eager');
     media.replaceChildren(frame);
+    watchImages(media);
   }
-  watchImages(dialog);
+  watchImages(side);
+  watchImages($('.sheet-body'));
 }
 
-/** The frame grows into the sheet where the browser can do it; otherwise CSS fades it in. */
 function morph(li: HTMLLIElement | undefined, opening: boolean, update: () => void) {
   const card = li && !li.hidden ? $('.frame', li) : undefined;
   if (!card || reduced.matches || !document.startViewTransition) return update();
@@ -344,7 +405,6 @@ function morph(li: HTMLLIElement | undefined, opening: boolean, update: () => vo
   void transition.finished.finally(clear);
 }
 
-/** Makes the sheet match the address. */
 function sync(animate = true) {
   const li = all.find((e) => e.id === decodeURIComponent(location.hash.slice(1)));
   if (li) {
@@ -367,6 +427,20 @@ function sync(animate = true) {
   }
 }
 
+function browse(by: number) {
+  const index = shown.indexOf(opened!);
+  const li = index === -1 ? undefined : shown[index + by];
+  if (!li) return;
+  opened = li;
+  history.replaceState(null, '', `#${li.id}`);
+  fill(li);
+  goTo(index + by, false);
+  dialog.scrollTo({ top: 0 });
+}
+for (const button of $$('[data-browse]', dialog)) {
+  button.addEventListener('click', () => browse(Number(button.dataset.browse)));
+}
+
 function close() {
   if (pushed) {
     pushed = false;
@@ -384,7 +458,6 @@ $('.events').addEventListener('click', (e) => {
   pushed = true;
   sync();
 });
-/** Puts the linked event in the middle of the stage. */
 function center() {
   const index = shown.findIndex((li) => li.id === decodeURIComponent(location.hash.slice(1)));
   if (index !== -1) goTo(index, false);
@@ -398,7 +471,6 @@ addEventListener('popstate', () => {
 });
 
 $('.sheet-close').addEventListener('click', close);
-// Esc and a click outside: close through the address, with the same animation.
 dialog.addEventListener('cancel', (e) => {
   e.preventDefault();
   close();
@@ -414,10 +486,10 @@ dialog.addEventListener('click', (e) => {
   const link = (e.target as Element).closest<HTMLAnchorElement>('a[data-video]');
   if (!link || e.ctrlKey || e.metaKey || e.shiftKey) return;
   e.preventDefault();
-  loadVideo(link.dataset.video!);
+  if (side.contains(link)) showCover(link.dataset.video!);
+  else loadVideo(link.dataset.video!);
   dialog.scrollTo({ top: 0 });
 });
-// The browser can close the sheet on its own, for example on a repeated Esc.
 dialog.addEventListener('close', () => {
   media.replaceChildren();
   if (location.hash.slice(1) === opened?.id) {
@@ -425,12 +497,10 @@ dialog.addEventListener('close', () => {
   }
 });
 
-/* ---------- start ---------- */
-
-playButton.hidden = reduced.matches;
+playButton.hidden = startButton.hidden = reduced.matches;
 reduced.addEventListener('change', () => {
   setPlaying(false);
-  playButton.hidden = reduced.matches;
+  playButton.hidden = startButton.hidden = reduced.matches;
   schedule();
 });
 
