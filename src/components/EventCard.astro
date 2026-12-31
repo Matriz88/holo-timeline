@@ -53,7 +53,7 @@ const date = formatDate(event.date, lang);
       <p class="summary">{event.summary}</p>
       {event.youtube && (
         <p>
-          <a href={videoUrl(event.youtube)} data-video={event.youtube}>{t('watch')}</a>
+          <a href={videoUrl(event.youtube)} target="_blank" rel="noopener" data-video={event.youtube}>{t('watch')}</a>
         </p>
       )}
 
@@ -66,9 +66,9 @@ const date = formatDate(event.date, lang);
                 <time datetime={m.date}>{formatDate(m.date, lang)}</time>
                 <span>{m.title}</span>
                 {m.youtube ? (
-                  <a href={videoUrl(m.youtube)} data-video={m.youtube}>{t('watch')}</a>
+                  <a href={videoUrl(m.youtube)} target="_blank" rel="noopener" data-video={m.youtube}>{t('watch')}</a>
                 ) : m.youtubeExternal ? (
-                  <a href={videoUrl(m.youtubeExternal)}>{t('watch')}</a>
+                  <a href={videoUrl(m.youtubeExternal)} target="_blank" rel="noopener">{t('watch')}</a>
                 ) : (
                   <span class="no-video">{t('noVideo')}</span>
                 )}
