@@ -34,7 +34,7 @@ On Windows, run them from a path with an uppercase drive letter (`D:\...`): with
 ## Always
 
 - **Verified facts only**: unverified items stay out of the data and are listed in your report.
-- **Official images are linked, never stored** in the repository or the build. Take them from official sites only, never from the wiki, and put no filters on them. Videos come from official channels only.
+- **Official images are linked, never stored** in the repository or the build. Take them from official sites only, never from the wiki, and put no filters on them. Videos come from official channels only. The one stored picture is `public/og.png`, which holds official portraits ([rules](docs/content.md#images)).
 - **COVER's rights come first**: keep the credit visible, keep the project non-commercial, and remove material as soon as COVER asks. The project has no permission from COVER, and the derivative works guidelines don't cover official images. Read [them](https://hololivepro.com/en/terms/) again every three months ([rules](docs/content.md#rights-and-guidelines)).
 - No personal data or real identities of talents.
 - **Code carries itself.** Write it without comments. Add one only when a reader would otherwise break the code or undo a decision: one line saying why. Explanations for the owner go in the chat reply.

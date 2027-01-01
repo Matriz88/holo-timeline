@@ -209,6 +209,8 @@ flowchart TD
 
 **Link official images, don't store them.** No official image file should end up in the repository, `public/`, the Astro cache or the build output. Take them from official sites only, never from the wiki or another fan site.
 
+The one exception is the link preview, `public/og.png`: a stored picture with official portraits in it.
+
 ```astro
 <img src={event.image} />     <!-- yes: the browser loads it from the host -->
 <Image src={event.image} />   <!-- no: Astro downloads and optimizes it -->
@@ -237,7 +239,7 @@ Official images and videos belong to COVER Corporation. Its [guidelines](https:/
 | Rule | What it means here |
 | --- | --- |
 | Official sources | images from official sites, videos from official hololive, holostars or talent channels |
-| Links only | no official file in the repository or the build |
+| Links only | no official file in the repository or the build, apart from the portraits inside `public/og.png` |
 | Unaltered | no filters on images, thumbnails or the player, and no text over thumbnails. The highlight star on the frame's corner is the one sticker |
 | Visible credit | "© COVER" on every event card with official material, and the notice in the footer |
 | Removal on request | take the material down as soon as COVER asks |
