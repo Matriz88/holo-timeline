@@ -36,14 +36,18 @@ yarn dev
 
 On Node.js 26, run `npm install -g corepack` before `corepack enable`.
 
-| Command        | What it does                                    |
-| -------------- | ----------------------------------------------- |
-| `yarn dev`     | Starts the development server                   |
-| `yarn test`    | Runs the tests                                  |
-| `yarn build`   | Checks the data and types, then builds the site |
-| `yarn preview` | Serves the built site                           |
+| Command           | What it does                                    |
+| ----------------- | ----------------------------------------------- |
+| `yarn dev`        | Starts the development server                   |
+| `yarn test`       | Runs the tests                                  |
+| `yarn lint:check` | Checks the code with ESLint and Prettier        |
+| `yarn lint:fix`   | Fixes lint errors where possible and formats    |
+| `yarn build`      | Checks the data and types, then builds the site |
+| `yarn preview`    | Serves the built site                           |
 
 On Windows, use a path with an uppercase drive letter (`C:\...`), or the tests fail.
+
+Linting needs Node.js 22.22.3+, 24.16+ or 26.3+. In VS Code, install the recommended extensions to lint and format on save.
 
 ## Project layout
 
