@@ -1,6 +1,6 @@
 # Content license
 
-The timeline texts in [src/content/events](src/content/events) and their translations in [src/i18n/events](src/i18n/events) are © Matriz88 and contributors, released under the [Creative Commons Attribution-ShareAlike 4.0 International License](https://creativecommons.org/licenses/by-sa/4.0/legalcode) (CC BY-SA 4.0).
+The timeline texts in [src/content/events](src/content/events) and their translations in [src/i18n/events](src/i18n/events) are © holoTimeline contributors, released under the [Creative Commons Attribution-ShareAlike 4.0 International License](https://creativecommons.org/licenses/by-sa/4.0/legalcode) (CC BY-SA 4.0).
 
 ## Attribution
 
