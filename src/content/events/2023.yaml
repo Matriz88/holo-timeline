@@ -356,6 +356,18 @@ events:
     sources:
       - "https://cover-corp.com/en/news/detail/20231115-02"
       - "https://hololive.wiki/wiki/Hololive_Production/History"
+  - id: suisei-anime-nyc-2023
+    date: "2023-11-17"
+    title: "Suisei plays her first US concert at Anime NYC"
+    summary: "Hoshimachi Suisei performs at the Javits Center in New York, with Mori Calliope as special guest."
+    type: live
+    branch: hololive-production
+    talents: [hoshimachi-suisei, mori-calliope]
+    highlight: true
+    image: "https://hololive.hololivepro.com/wp-content/uploads/2023/09/ANYC-Hoshimachi-Suisei.png"
+    sources:
+      - "https://hololive.hololivepro.com/en/news/20231102-04-2/"
+      - "https://ogiuemaniax.com/2023/12/03/anime-nyc-2023-was-a-hololive-bonanza/"
   - id: holostars-english-armis-debut
     date: "2023-11-18"
     title: "HOLOSTARS English -ARMIS- debuts"
@@ -403,6 +415,17 @@ events:
     sources:
       - "https://www.reddit.com/r/Hololive/comments/18cryrm/one_million_subscriber_milestone_thank_you/"
       - "https://hololive.wiki/wiki/Hololive_Production/History"
+  - id: vtuber-awards-2023
+    date: "2023-12-16"
+    title: "hololive takes Best Organization at the first VTuber Awards"
+    summary: "Calliope wins for music, Ina for art, Kaela for Minecraft, Fauna for roleplay and ASMR and Kobo for chaos. FUWAMOCO, Gura's fanbase and the concert \"Connect the World\" also take prizes."
+    type: milestone
+    branch: hololive-production
+    talents: [mori-calliope, ninomae-inanis, kaela-kovalskia, ceres-fauna, kobo-kanaeru, fuwawa-abyssgard, mococo-abyssgard, gawr-gura]
+    highlight: true
+    sources:
+      - "https://www.animenewsnetwork.com/feature/2023-12-19/vshojo-ironmouse-is-crowned-vtuber-of-the-year/.205666"
+      - "https://en.wikipedia.org/wiki/The_Vtuber_Awards"
   - id: hololive-xmas-ar-live-2023
     date: "2023-12-24"
     title: "Xmas AR Live \"Sweet Happy Holiday\""

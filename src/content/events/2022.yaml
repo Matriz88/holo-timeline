@@ -397,7 +397,7 @@ events:
     date: "2022-11-24"
     title: "IRyS receives a new design"
     summary: "IRyS unveils an updated look for the Live2D model."
-    type: media
+    type: debut
     branch: hololive-english
     talents: [irys]
     image: https://hololive.hololivepro.com/wp-content/uploads/2022/11/IRyS_NewDesign-1.png

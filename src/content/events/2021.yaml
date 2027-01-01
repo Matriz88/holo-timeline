@@ -216,6 +216,17 @@ events:
     image: https://hololive.hololivepro.com/wp-content/uploads/2021/09/news_210910_STELLAR-into-the-GALAXY_1.png
     sources:
       - "https://hololive.hololivepro.com/en/news/20210910-1-5/"
+  - id: hololive-sports-festival-2021
+    date: "2021-11-06"
+    title: "Second hololive Sports Festival"
+    summary: "Sakura Miko and Ookami Mio host a red against white sports day in Minecraft, the first with the Japanese, Indonesian and English members together. The white team wins."
+    type: live
+    branch: hololive-production
+    talents: [sakura-miko, ookami-mio]
+    highlight: true
+    youtube: "wks67WHSGDw"
+    sources:
+      - "https://www.inside-games.jp/article/2021/11/12/135233.html"
   - id: hololive-fantasy-first-live
     date: "2021-11-25"
     title: "hololive Fantasy 1st Live \"FAN FUN ISLAND\""

@@ -366,6 +366,15 @@ events:
     sources:
       - "https://www.4gamers.com.tw/news/detail/74598/hololive-english-promise-2nd-anniversary-concert-gamania-vieshow-cinemas"
       - "https://www.4gamers.com.tw/news/detail/74521/hololive-english-promise-2nd-anniversary-merch-taiwan-3d-live-watch-party"
+  - id: hololive-fanclub-launch
+    date: "2025-10-15"
+    title: "The new hololive FANCLUB opens"
+    summary: "COVER starts an annual fan club with early access to concert tickets among its perks. The earlier fan club service stops taking new members and renewals on March 31, 2026."
+    type: company
+    branch: hololive
+    image: "https://images.microcms-assets.io/assets/6368857617454c2591b02acff18e76bb/6752fd938a314db7bae9db139ca7c0c3/250924_sub_01.jpg"
+    sources:
+      - "https://cover-corp.com/en/news/detail/20250924-01"
   - id: holoan-news-program
     date: "2025-10-15"
     title: "holoAN presenters start streaming"
