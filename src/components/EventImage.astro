@@ -17,18 +17,16 @@ const [first, ...rest] = candidates;
     'motion-safe:js:in-[.card]:transition-opacity motion-safe:js:in-[.card]:duration-250',
   ]}
 >
-  {
-    first && (
-      <img
-        class="absolute inset-0 size-full object-cover [background:inherit] data-[kind=portrait]:object-top in-data-[type=departure]:saturate-20"
-        src={first.src}
-        data-kind={first.kind}
-        data-fallbacks={JSON.stringify(rest)}
-        alt=""
-        width="480"
-        height="270"
-        loading="lazy"
-      />
-    )
-  }
+  {first && (
+    <img
+      class="absolute inset-0 size-full object-cover [background:inherit] data-[kind=portrait]:object-top in-data-[type=departure]:saturate-20"
+      src={first.src}
+      data-kind={first.kind}
+      data-fallbacks={JSON.stringify(rest)}
+      alt=""
+      width="480"
+      height="270"
+      loading="lazy"
+    />
+  )}
 </span>

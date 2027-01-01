@@ -17,9 +17,15 @@ import { t } from '../i18n/ui';
   data-i18n-attr="data-play-label:playVideo;data-show-label:showVideo"
 >
   <div class="sticky top-0 z-2 flex gap-2 bg-paper px-3 py-[0.6rem]">
-    <button type="button" data-browse="-1" data-i18n="previousEvent">{t('previousEvent')}</button>
-    <button type="button" data-browse="1" data-i18n="nextEvent">{t('nextEvent')}</button>
-    <button type="button" class="sheet-close ml-auto" data-i18n="close">{t('close')}</button>
+    <button type="button" data-browse="-1" data-i18n="previousEvent">
+      {t('previousEvent')}
+    </button>
+    <button type="button" data-browse="1" data-i18n="nextEvent">
+      {t('nextEvent')}
+    </button>
+    <button type="button" class="sheet-close ml-auto" data-i18n="close">
+      {t('close')}
+    </button>
   </div>
   <div class="grid grid-cols-[minmax(0,1fr)] [grid-template-areas:'media'_'side'_'text'] wide:in-[.has-list]:grid-cols-[minmax(0,1fr)_20rem] wide:in-[.has-list]:grid-rows-[auto_1fr] wide:in-[.has-list]:[grid-template-areas:'media_side'_'text_side']">
     <div
@@ -34,7 +40,10 @@ import { t } from '../i18n/ui';
     <div class="sheet-side relative hidden [grid-area:side] in-[.has-list]:block wide:*:absolute wide:*:inset-0 wide:*:overflow-auto"></div>
     <div class="px-8 pt-5 pb-8 [grid-area:text] narrow:px-[1.1rem] narrow:pt-4 narrow:pb-6">
       <p class="sheet-date font-bold text-soft"></p>
-      <h1 id="sheet-title" class="font-display text-[clamp(1.4rem,3.2vw,2.1rem)] leading-[1.3] font-normal in-[:lang(de)]:hyphens-auto"></h1>
+      <h1
+        id="sheet-title"
+        class="font-display text-[clamp(1.4rem,3.2vw,2.1rem)] leading-[1.3] font-normal in-[:lang(de)]:hyphens-auto"
+      ></h1>
       <div class="sheet-body"></div>
     </div>
   </div>

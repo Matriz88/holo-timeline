@@ -33,7 +33,10 @@ describe('sortEvents', () => {
   });
 
   it('leaves the input untouched', () => {
-    const events = [{ id: 'b', date: '2021' }, { id: 'a', date: '2020' }];
+    const events = [
+      { id: 'b', date: '2021' },
+      { id: 'a', date: '2020' },
+    ];
     sortEvents(events);
     expect(events[0]!.id).toBe('b');
   });
@@ -266,7 +269,10 @@ describe('chapters', () => {
 describe('densityPath', () => {
   it('is a closed area inside its box', () => {
     const events = [{ date: '2020-01-01' }, { date: '2020-03-01' }];
-    const path = densityPath(events, events.map((e) => e.date));
+    const path = densityPath(
+      events,
+      events.map((e) => e.date),
+    );
     expect(path.startsWith('M 0 100 L')).toBe(true);
     expect(path.endsWith('L 1000 100 Z')).toBe(true);
   });

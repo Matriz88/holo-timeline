@@ -21,7 +21,9 @@ const logos = [
     <img
       class="block h-14 w-auto max-w-full narrow:h-6"
       src={src(`${name}-340.webp`)}
-      srcset={Object.entries(sizes).map(([width, density]) => `${src(`${name}-${width}.webp`)} ${density}`).join(', ')}
+      srcset={Object.entries(sizes)
+        .map(([width, density]) => `${src(`${name}-${width}.webp`)} ${density}`)
+        .join(', ')}
       width="340"
       height="56"
       alt={alt}

@@ -58,20 +58,10 @@
 @utility select-arrows {
   --arrow-end: 0.9rem;
   background:
-    linear-gradient(
-        45deg,
-        transparent calc(50% - 1px),
-        var(--color-ink) 0 calc(50% + 1px),
-        transparent 0
-      )
-      right calc(var(--arrow-end) + 5px) center / 6px 6px no-repeat,
-    linear-gradient(
-        135deg,
-        transparent calc(50% - 1px),
-        var(--color-ink) 0 calc(50% + 1px),
-        transparent 0
-      )
-      right var(--arrow-end) center / 6px 6px no-repeat,
+    linear-gradient(45deg, transparent calc(50% - 1px), var(--color-ink) 0 calc(50% + 1px), transparent 0) right
+      calc(var(--arrow-end) + 5px) center / 6px 6px no-repeat,
+    linear-gradient(135deg, transparent calc(50% - 1px), var(--color-ink) 0 calc(50% + 1px), transparent 0) right
+      var(--arrow-end) center / 6px 6px no-repeat,
     var(--color-paper);
   @variant narrow {
     --arrow-end: 0.65rem;
@@ -85,10 +75,7 @@
   --drop: 10px;
   --row: calc(var(--half) + var(--drop));
   --step: clamp(130px, 26cqh, 190px);
-  --big: max(
-    96px,
-    min(calc(var(--step) * 2 - 20px), calc((var(--half) / 1.06 - 5.5rem) * 16 / 9))
-  );
+  --big: max(96px, min(calc(var(--step) * 2 - 20px), calc((var(--half) / 1.06 - 5.5rem) * 16 / 9)));
   @variant narrow {
     --lane-gap: 17px;
     --pill: 13px;
@@ -111,10 +98,7 @@
     );
   @variant narrow {
     mask:
-      linear-gradient(
-        #000 calc(var(--anchor) - 2rem),
-        rgb(0 0 0 / 0.3) calc(var(--anchor) + 2rem)
-      ),
+      linear-gradient(#000 calc(var(--anchor) - 2rem), rgb(0 0 0 / 0.3) calc(var(--anchor) + 2rem)),
       linear-gradient(90deg, transparent var(--faded), #000 calc(var(--cards) - 6px));
   }
 }

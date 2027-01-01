@@ -9,8 +9,7 @@ function next(img: HTMLImageElement) {
 }
 
 // YouTube answers a missing maxresdefault with a 120x90 grey placeholder.
-const isPlaceholder = (img: HTMLImageElement) =>
-  img.dataset.kind === 'thumbnail' && img.naturalWidth <= 120;
+const isPlaceholder = (img: HTMLImageElement) => img.dataset.kind === 'thumbnail' && img.naturalWidth <= 120;
 
 const check = (img: HTMLImageElement) => {
   if (img.naturalWidth === 0 || isPlaceholder(img)) next(img);

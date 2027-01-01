@@ -19,14 +19,12 @@ export async function loadTimeline() {
   const years = yearEntries.map((entry) => ({
     file: entry.filePath ?? `src/content/events/${entry.id}.yaml`,
     year: entry.data.year,
-    events: entry.data.events.map(
-      (event): TimelineEvent => ({
-        ...event,
-        branch: event.branch.id,
-        talents: event.talents.map((t) => t.id),
-        moments: event.moments.map((m) => ({ ...m, talents: m.talents.map((t) => t.id) })),
-      }),
-    ),
+    events: entry.data.events.map((event): TimelineEvent => ({
+      ...event,
+      branch: event.branch.id,
+      talents: event.talents.map((t) => t.id),
+      moments: event.moments.map((m) => ({ ...m, talents: m.talents.map((t) => t.id) })),
+    })),
   }));
 
   const errors = findDataErrors({ years, talents, branches });

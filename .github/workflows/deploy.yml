@@ -24,7 +24,7 @@ jobs:
         with:
           node-version: 26
           package-manager: yarn
-          build-cmd: yarn test && yarn build
+          build-cmd: yarn lint:check && yarn test && yarn build
   deploy:
     needs: build
     runs-on: ubuntu-latest

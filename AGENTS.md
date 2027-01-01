@@ -12,6 +12,8 @@ Reply to the owner in Italian.
 ## Commands
 
 ```
+yarn lint:check  # eslint + prettier --check
+yarn lint:fix    # eslint --fix + prettier --write
 yarn test        # vitest run
 yarn build       # astro check && astro build
 ```
@@ -20,7 +22,7 @@ On Windows, run them from a path with an uppercase drive letter (`D:\...`): with
 
 ## Definition of done
 
-`yarn test` and `yarn build` pass, and your report lists what to check by hand, on which page, at 1440px and 390px, stating that you have not verified it in a browser.
+`yarn lint:check`, `yarn test` and `yarn build` pass, and your report lists what to check by hand, on which page, at 1440px and 390px, stating that you have not verified it in a browser.
 
 ## Read before working
 

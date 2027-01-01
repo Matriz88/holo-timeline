@@ -300,9 +300,7 @@ export function densityLayers(
   const { months, point } = densityScale(events, dates);
   let below = months.map(() => 0);
   return order.map((branch) => {
-    const counts = new Map(
-      monthlyDensity(events.filter((e) => e.branch === branch)).map((m) => [m.month, m.count]),
-    );
+    const counts = new Map(monthlyDensity(events.filter((e) => e.branch === branch)).map((m) => [m.month, m.count]));
     if (counts.size === 0) return { branch, path: '' };
     const own = smooth(months.map((m) => counts.get(m.month) ?? 0));
     const top = below.map((value, i) => value + own[i]!);

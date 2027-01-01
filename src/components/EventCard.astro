@@ -29,8 +29,7 @@ const big = event.highlight;
 
 const sectionTitle =
   'mt-6 mb-2 text-[1rem] font-bold in-[.sheet-side]:m-0 in-[.sheet-side]:px-4 in-[.sheet-side]:pt-3 in-[.sheet-side]:pb-2';
-const momentLink =
-  'in-[.sheet-side]:text-[0.8125rem] in-[.sheet-side]:after:absolute in-[.sheet-side]:after:inset-0';
+const momentLink = 'in-[.sheet-side]:text-[0.8125rem] in-[.sheet-side]:after:absolute in-[.sheet-side]:after:inset-0';
 const castItem = 'flex items-center gap-2';
 ---
 
@@ -78,7 +77,12 @@ const castItem = 'flex items-center gap-2';
       href={`#${event.id}`}
     >
       <EventImage candidates={imageCandidates(event, (id) => talents.get(id)?.image)} />
-      <time class="card-date js:mt-[0.3rem] js:block js:text-[0.8125rem] js:font-bold js:text-soft" datetime={event.date}>{date}</time>
+      <time
+        class="card-date js:mt-[0.3rem] js:block js:text-[0.8125rem] js:font-bold js:text-soft"
+        datetime={event.date}
+      >
+        {date}
+      </time>
       <h2
         class:list={[
           'card-title my-[0.2rem] font-display text-[1.2rem] leading-[1.3] font-normal in-[:lang(de)]:hyphens-auto',
@@ -98,24 +102,49 @@ const castItem = 'flex items-center gap-2';
       <p class="summary my-[1em] max-w-[62ch] text-[1.125rem]">{event.summary}</p>
       {event.youtube && (
         <p class="my-[1em]">
-          <a href={videoUrl(event.youtube)} target="_blank" rel="noopener" data-video={event.youtube} data-i18n="watch">{t('watch')}</a>
+          <a href={videoUrl(event.youtube)} target="_blank" rel="noopener" data-video={event.youtube} data-i18n="watch">
+            {t('watch')}
+          </a>
         </p>
       )}
 
       {event.moments.length > 0 && (
         <section>
-          <h3 class={sectionTitle} data-i18n="moments">{t('moments')}</h3>
+          <h3 class={sectionTitle} data-i18n="moments">
+            {t('moments')}
+          </h3>
           <ol class="moments">
             {event.moments.map((m) => (
               <li class="flex flex-wrap gap-x-4 gap-y-1 border-l-4 border-l-(--branch) py-2 pl-4 in-[.sheet-side]:relative in-[.sheet-side]:flex-col in-[.sheet-side]:gap-0 in-[.sheet-side]:px-4 in-[.sheet-side]:has-[a]:hover:bg-page in-[.sheet-side]:data-playing:bg-[color-mix(in_srgb,var(--branch)_16%,var(--color-paper))]">
-                <time class="min-w-[9.5rem] font-bold in-[.sheet-side]:text-[0.8125rem]" datetime={m.date}>{formatDate(m.date, DEFAULT_LOCALE)}</time>
+                <time class="min-w-[9.5rem] font-bold in-[.sheet-side]:text-[0.8125rem]" datetime={m.date}>
+                  {formatDate(m.date, DEFAULT_LOCALE)}
+                </time>
                 <span class="moment-title">{m.title}</span>
                 {m.youtube ? (
-                  <a class={momentLink} href={videoUrl(m.youtube)} target="_blank" rel="noopener" data-video={m.youtube} data-i18n="watch">{t('watch')}</a>
+                  <a
+                    class={momentLink}
+                    href={videoUrl(m.youtube)}
+                    target="_blank"
+                    rel="noopener"
+                    data-video={m.youtube}
+                    data-i18n="watch"
+                  >
+                    {t('watch')}
+                  </a>
                 ) : m.youtubeExternal ? (
-                  <a class={momentLink} href={videoUrl(m.youtubeExternal)} target="_blank" rel="noopener" data-i18n="watch">{t('watch')}</a>
+                  <a
+                    class={momentLink}
+                    href={videoUrl(m.youtubeExternal)}
+                    target="_blank"
+                    rel="noopener"
+                    data-i18n="watch"
+                  >
+                    {t('watch')}
+                  </a>
                 ) : (
-                  <span class="text-[0.8125rem] text-soft italic" data-i18n="noVideo">{t('noVideo')}</span>
+                  <span class="text-[0.8125rem] text-soft italic" data-i18n="noVideo">
+                    {t('noVideo')}
+                  </span>
                 )}
               </li>
             ))}
@@ -125,28 +154,47 @@ const castItem = 'flex items-center gap-2';
 
       {cast.length > 0 && (
         <section>
-          <h3 class={sectionTitle} data-i18n="talents">{t('talents')}</h3>
+          <h3 class={sectionTitle} data-i18n="talents">
+            {t('talents')}
+          </h3>
           <ul class="flex flex-wrap gap-x-5 gap-y-3">
             {cast.map((id) => {
               const talent = talents.get(id)!;
               const avatar = talent.icon ?? talent.image;
               const portrait = (
                 <span class="bg-branch-tint relative size-14 flex-none overflow-hidden rounded-full" aria-hidden="true">
-                  <svg class="size-full fill-[color-mix(in_srgb,var(--branch)_60%,var(--color-paper))]" viewBox="0 0 56 56">
+                  <svg
+                    class="size-full fill-[color-mix(in_srgb,var(--branch)_60%,var(--color-paper))]"
+                    viewBox="0 0 56 56"
+                  >
                     <circle cx="28" cy="22" r="11" />
                     <path d="M8 56c0-13 9-20 20-20s20 7 20 20z" />
                   </svg>
                   {avatar && (
-                    <img class="bg-branch-tint absolute inset-0 size-full object-cover object-top" src={avatar} data-fallbacks="[]" alt="" width="56" height="56" loading="lazy" />
+                    <img
+                      class="bg-branch-tint absolute inset-0 size-full object-cover object-top"
+                      src={avatar}
+                      data-fallbacks="[]"
+                      alt=""
+                      width="56"
+                      height="56"
+                      loading="lazy"
+                    />
                   )}
                 </span>
               );
               return (
                 <li>
                   {talent.url ? (
-                    <a class={castItem} href={talent.url} target="_blank" rel="noopener">{portrait}<span data-talent={id}>{talent.name}</span></a>
+                    <a class={castItem} href={talent.url} target="_blank" rel="noopener">
+                      {portrait}
+                      <span data-talent={id}>{talent.name}</span>
+                    </a>
                   ) : (
-                    <span class={castItem}>{portrait}<span data-talent={id}>{talent.name}</span></span>
+                    <span class={castItem}>
+                      {portrait}
+                      <span data-talent={id}>{talent.name}</span>
+                    </span>
                   )}
                 </li>
               );
@@ -156,11 +204,15 @@ const castItem = 'flex items-center gap-2';
       )}
 
       <section>
-        <h3 class={sectionTitle} data-i18n="sources">{t('sources')}</h3>
+        <h3 class={sectionTitle} data-i18n="sources">
+          {t('sources')}
+        </h3>
         <ul>
           {event.sources.map((url, i) => (
             <li>
-              <a href={url} target="_blank" rel="noopener" data-i18n="source" data-n={i + 1}>{t('source').replace('{n}', String(i + 1))}</a>
+              <a href={url} target="_blank" rel="noopener" data-i18n="source" data-n={i + 1}>
+                {t('source').replace('{n}', String(i + 1))}
+              </a>
               <span class="ml-2 text-[0.875rem] text-soft">{new URL(url).hostname.replace(/^www\./, '')}</span>
             </li>
           ))}
@@ -170,8 +222,10 @@ const castItem = 'flex items-center gap-2';
   </article>
   <span
     class="hidden js:absolute js:-left-px js:block js:w-0.5 js:bg-(--branch) js:in-[.up]:top-[calc(var(--row)-14px)] js:in-[.up]:h-[calc(var(--dot)-var(--row)+14px)] js:in-[.down]:top-(--dot) js:in-[.down]:h-[calc(var(--row)+var(--band)+14px-var(--dot))] narrow:js:top-[-1px] narrow:js:left-(--dot) narrow:js:h-0.5 narrow:js:w-[calc(var(--cards)-var(--dot))]"
-    aria-hidden="true"></span>
+    aria-hidden="true"
+  ></span>
   <span
     class="hidden js:absolute js:top-(--dot) js:left-0 js:block js:size-[13px] js:-translate-1/2 js:rounded-full js:border-3 js:border-(--branch) js:bg-paper js:in-[.is-current]:size-[19px] js:in-[.is-current]:border-live narrow:js:top-0 narrow:js:left-(--dot) narrow:js:size-[11px] narrow:js:in-[.is-current]:size-[15px]"
-    aria-hidden="true"></span>
+    aria-hidden="true"
+  ></span>
 </li>

@@ -10,6 +10,8 @@ import { t, uiStrings } from '../i18n/ui';
   autocomplete="off"
 >
   {LOCALES.map((lang) => (
-    <option value={lang} lang={lang}>{uiStrings(lang).languageName}</option>
+    <option value={lang} lang={lang}>
+      {uiStrings(lang).languageName}
+    </option>
   ))}
 </select>

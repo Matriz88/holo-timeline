@@ -11,8 +11,7 @@ const input = (over: Partial<CheckInput> = {}): CheckInput => ({
   ...over,
 });
 
-const withEvent = (change: object) =>
-  input({ years: [{ file, year: 2022, events: [{ ...event, ...change }] }] });
+const withEvent = (change: object) => input({ years: [{ file, year: 2022, events: [{ ...event, ...change }] }] });
 
 describe('findDataErrors', () => {
   it('accepts consistent data', () => {
@@ -20,9 +19,7 @@ describe('findDataErrors', () => {
   });
 
   it('names the file and event of an unknown talent', () => {
-    expect(findDataErrors(withEvent({ talents: ['nobody'] }))).toEqual([
-      `${file}: event "e": unknown talent "nobody"`,
-    ]);
+    expect(findDataErrors(withEvent({ talents: ['nobody'] }))).toEqual([`${file}: event "e": unknown talent "nobody"`]);
   });
 
   it('checks talents inside moments', () => {

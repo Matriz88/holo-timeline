@@ -15,8 +15,9 @@ import { watchImages } from './images';
 
 const $ = <T extends Element = HTMLElement>(selector: string, root: ParentNode = document) =>
   root.querySelector<T>(selector)!;
-const $$ = <T extends Element = HTMLElement>(selector: string, root: ParentNode = document) =>
-  [...root.querySelectorAll<T>(selector)];
+const $$ = <T extends Element = HTMLElement>(selector: string, root: ParentNode = document) => [
+  ...root.querySelectorAll<T>(selector),
+];
 
 const stage = $('.stage');
 const viewport = $('.viewport');
@@ -52,9 +53,7 @@ let target: number | undefined;
 
 const offset = () => (narrow.matches ? viewport.scrollTop : viewport.scrollLeft);
 const maxScroll = () =>
-  narrow.matches
-    ? viewport.scrollHeight - viewport.clientHeight
-    : viewport.scrollWidth - viewport.clientWidth;
+  narrow.matches ? viewport.scrollHeight - viewport.clientHeight : viewport.scrollWidth - viewport.clientWidth;
 const progress = () => (maxScroll() > 0 ? offset() / maxScroll() : 0);
 const scrollAlong = (to: number, behavior: ScrollBehavior = 'instant') =>
   viewport.scrollTo({ [narrow.matches ? 'top' : 'left']: to, behavior });
@@ -230,9 +229,7 @@ function applyFilters(fromStart = false) {
   });
 
   const active = byBranch.size + byType.size + (talent.value ? 1 : 0) + (highlightsOnly ? 1 : 0);
-  const lanes = laneOrder(branches).filter(
-    (id) => active === 0 || shown.some((li) => li.dataset.branch === id),
-  );
+  const lanes = laneOrder(branches).filter((id) => active === 0 || shown.some((li) => li.dataset.branch === id));
   for (const li of shown) li.style.setProperty('--lane', String(lanes.indexOf(li.dataset.branch!)));
 
   stage.style.setProperty('--count', String(Math.max(1, shown.length)));
@@ -343,9 +340,7 @@ function showCover(id: string) {
   img.alt = '';
   img.className = 'size-full object-cover';
   img.dataset.kind = 'thumbnail';
-  img.dataset.fallbacks = JSON.stringify([
-    { src: `https://i.ytimg.com/vi/${id}/hqdefault.jpg`, kind: 'thumbnail' },
-  ]);
+  img.dataset.fallbacks = JSON.stringify([{ src: `https://i.ytimg.com/vi/${id}/hqdefault.jpg`, kind: 'thumbnail' }]);
   img.src = `https://i.ytimg.com/vi/${id}/maxresdefault.jpg`;
   poster.append(img);
   poster.addEventListener('click', () => loadVideo(id));
@@ -483,8 +478,7 @@ dialog.addEventListener('cancel', (e) => {
 dialog.addEventListener('click', (e) => {
   if (e.target === dialog) {
     const box = dialog.getBoundingClientRect();
-    const inside =
-      e.clientX >= box.left && e.clientX <= box.right && e.clientY >= box.top && e.clientY <= box.bottom;
+    const inside = e.clientX >= box.left && e.clientX <= box.right && e.clientY >= box.top && e.clientY <= box.bottom;
     if (!inside) close();
     return;
   }

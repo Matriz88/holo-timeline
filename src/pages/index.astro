@@ -105,9 +105,24 @@ const shareImage = new URL(`${base}og.png`, Astro.site).href;
           {splitSlots(t('footer.credits')).map((part, i) => {
             if (i % 2 === 0) return part;
             return part === 'wiki' ? (
-              <a href="https://hololive.wiki/wiki/Hololive_Production/History" target="_blank" rel="noopener" data-slot="wiki" data-i18n="footer.wiki">{t('footer.wiki')}</a>
+              <a
+                href="https://hololive.wiki/wiki/Hololive_Production/History"
+                target="_blank"
+                rel="noopener"
+                data-slot="wiki"
+                data-i18n="footer.wiki"
+              >
+                {t('footer.wiki')}
+              </a>
             ) : (
-              <a href="https://creativecommons.org/licenses/by-sa/4.0/" target="_blank" rel="license noopener" data-slot="license">CC BY-SA 4.0</a>
+              <a
+                href="https://creativecommons.org/licenses/by-sa/4.0/"
+                target="_blank"
+                rel="license noopener"
+                data-slot="license"
+              >
+                CC BY-SA 4.0
+              </a>
             );
           })}
         </span>

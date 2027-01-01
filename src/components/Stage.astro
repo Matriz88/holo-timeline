@@ -1,6 +1,6 @@
 ---
 import { t } from '../i18n/ui';
-import { laneOrder, railPath, railSpan, yearMarks,type Branch, type TimelineEvent } from '../lib/timeline';
+import { laneOrder, railPath, railSpan, yearMarks, type Branch, type TimelineEvent } from '../lib/timeline';
 import EventCard from './EventCard.astro';
 
 interface Props {
@@ -27,7 +27,9 @@ const introText = 'mb-2 text-[1.125rem] leading-normal';
     aria-hidden="true"
     data-gap={YEAR_GAP}
   >
-    {yearMarks(dates, YEAR_GAP).map(({ year, x }) => <span style={`--x: ${x}`}>{year}</span>)}
+    {yearMarks(dates, YEAR_GAP).map(({ year, x }) => (
+      <span style={`--x: ${x}`}>{year}</span>
+    ))}
   </div>
   <div
     class="viewport js:stage-mask js:scrollbar-none js:absolute js:inset-0 js:overflow-x-auto js:overflow-y-hidden js:overscroll-x-contain narrow:js:overflow-x-hidden narrow:js:overflow-y-auto narrow:js:overscroll-y-contain"
@@ -36,8 +38,12 @@ const introText = 'mb-2 text-[1.125rem] leading-normal';
     <div class="js:relative js:h-full js:w-[calc(100cqw+(var(--count)-1)*var(--step))] js:overflow-x-clip narrow:js:h-[calc(100cqh+(var(--count)-1)*var(--step))] narrow:js:w-full narrow:js:overflow-clip">
       <div class="hidden js:@container js:absolute js:top-1/2 js:left-8 js:block js:w-[min(30rem,calc(50cqw-var(--big)*0.56-3rem))] js:-translate-y-1/2 js:rounded-[3rem] js:bg-page js:shadow-[0_0_48px_48px_var(--color-page)] compact:js:hidden">
         <p class="mb-2 font-display text-[min(4.5rem,14cqw)] leading-[1.15] whitespace-nowrap">{span}</p>
-        <p class:list={[introText, 'font-display']} data-i18n="intro">{t('intro')}</p>
-        <p class:list={[introText, 'text-soft']} data-i18n="introHint">{t('introHint')}</p>
+        <p class:list={[introText, 'font-display']} data-i18n="intro">
+          {t('intro')}
+        </p>
+        <p class:list={[introText, 'text-soft']} data-i18n="introHint">
+          {t('introHint')}
+        </p>
       </div>
       <svg
         class="rails hidden js:absolute js:top-(--row) js:left-[50cqw] js:block js:h-(--band) js:w-[calc((var(--count)-1)*var(--step))] js:overflow-visible narrow:js:top-(--anchor) narrow:js:left-(--pad) narrow:js:origin-top-left narrow:js:[transform:matrix(0,1,1,0,0,0)]"
@@ -69,7 +75,11 @@ const introText = 'mb-2 text-[1.125rem] leading-normal';
           </div>
         );
       })}
-      <ol class="events mx-auto max-w-[40rem] js:m-0 js:max-w-none" aria-label={t('eventList')} data-i18n-attr="aria-label:eventList">
+      <ol
+        class="events mx-auto max-w-[40rem] js:m-0 js:max-w-none"
+        aria-label={t('eventList')}
+        data-i18n-attr="aria-label:eventList"
+      >
         {events.map((event, i) => (
           <EventCard
             event={event}
@@ -83,6 +93,9 @@ const introText = 'mb-2 text-[1.125rem] leading-normal';
     </div>
   </div>
   <p class="empty hidden js:absolute js:inset-x-4 js:top-[40%] js:my-4 js:block js:text-center js:font-bold" hidden>
-    <span data-i18n="noMatches">{t('noMatches')}</span> <button type="button" data-reset data-i18n="showAll">{t('showAll')}</button>
+    <span data-i18n="noMatches">{t('noMatches')}</span>{' '}
+    <button type="button" data-reset data-i18n="showAll">
+      {t('showAll')}
+    </button>
   </p>
 </main>

@@ -17,5 +17,6 @@ jobs:
           node-version: 26
       - run: npm install -g corepack && corepack enable
       - run: yarn install --immutable
+      - run: yarn lint:check
       - run: yarn test
       - run: yarn build

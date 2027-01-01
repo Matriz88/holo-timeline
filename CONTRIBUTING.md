@@ -123,8 +123,9 @@ A new event shows in English in every language until it is translated, so Englis
 With the project [set up on your computer](README.md#run-it-locally), run:
 
 ```sh
+yarn lint:check
 yarn test
 yarn build
 ```
 
-The build stops on invalid data and names the file and event to fix.
+The build stops on invalid data and names the file and event to fix. If `yarn lint:check` fails, run `yarn lint:fix`.

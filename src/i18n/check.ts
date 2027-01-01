@@ -39,7 +39,10 @@ export function findTranslationErrors(lang: string, translation: Translation, en
   return errors;
 }
 
-export function findUntranslated(events: readonly TimelineEvent[], translations: Record<string, EventTranslation>): string[] {
+export function findUntranslated(
+  events: readonly TimelineEvent[],
+  translations: Record<string, EventTranslation>,
+): string[] {
   return events
     .filter(({ id, moments }) => {
       const event = translations[id];
