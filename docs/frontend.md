@@ -28,7 +28,7 @@ DESKTOP                                        UP TO 700px
 
 On screens wider than 900px, an intro panel with the year span sits at the start of the stage, left of the first frame.
 
-The footer is always present: unofficial fan site, not affiliated with COVER Corp., rights belong to their owners, wiki credit and licence.
+The footer is always present: unofficial fan site, not affiliated with COVER Corp., official images and videos belong to COVER Corporation and are removed on request (with a link to the repository's issues), wiki credit and licence. The [rights rules](content.md#rights-and-guidelines) apply to every change.
 
 ## Visual direction
 
@@ -43,7 +43,7 @@ A timeline in hololive style, with both a light and a dark theme.
 | Motion | one strong motion, the frame expanding into the event card; the rest is discreet |
 | Scrubber | a video player bar: density with one layer per branch, one chapter per year, the playhead knob, the "now playing" line with previous and next, and a preview of the event under the mouse |
 | Current event | larger frame with a branch-coloured ring, red dot, other frames dimmed; on the scrubber just the knob. Don't draw red lines across the stage or bar |
-| Departures | sober: muted colour, without festive effects |
+| Departures | sober: grey frame and ring, muted background, outlined label, without festive effects. Images keep their own colours |
 | Logo | `src/assets/logo.svg` (lettering as paths) and `logo-dark.svg`, used up to 700px. Wider screens get their WebP copies |
 | Link preview | `public/og.png`, 1200x630, dark logo centred on the dark `page` colour. Render it again when the logo changes |
 
@@ -180,6 +180,8 @@ Opening a shared `#id` address skips `pushState`, so closing it uses `replaceSta
 
 Below 900px the moments move between the video and the text. Picking a moment's video replaces the cover.
 
+An event with an official image, video or talent picture shows "© COVER" next to its branch and type.
+
 ## Styling
 
 Tailwind CSS 4 through `@tailwindcss/vite`; the theme and all CSS live in `src/styles/global.css`.
@@ -225,7 +227,7 @@ The player also rewrites parts of the DOM, which the classes must survive:
 <div class="years js:*:absolute js:*:font-display">
 
 <!-- the player sets transform inline: translate-* would add to it -->
-<div class="played [transform:translateX(-100%)]">
+<div class="played transform-[translateX(-100%)]">
 ```
 
 ## Light and dark
@@ -283,6 +285,8 @@ The last step is the `before:frame-mark` layer in `EventImage.astro`, large and 
 
 An external image can vanish at any time, so move on to the next one and don't leave a gap. Use `loading="lazy"` and fixed dimensions.
 
+An image taller than it is wide, such as a poster, is cut from the top. Don't put CSS filters on any of them.
+
 ### YouTube thumbnails
 
 ```
@@ -304,3 +308,12 @@ Only create the iframe when the visitor clicks:
 iframe.referrerPolicy = 'strict-origin-when-cross-origin'; // without a referrer: error 153
 iframe.src = `https://www.youtube-nocookie.com/embed/${id}?autoplay=1`;
 ```
+
+YouTube's rules shape the markup around it:
+
+| Rule | How `EventDialog.astro` keeps it |
+| --- | --- |
+| player at least 200x200px, from 320px up and in landscape | `min-h-[200px]` on `.sheet-media` |
+| nothing on top of the player | the header stops being sticky while there is an iframe |
+| thumbnails lose only their black bars | the cover stays 16:9 inside the media box, whatever its shape |
+| the card opens the event, the cover plays the video | frames in the timeline have no play button |

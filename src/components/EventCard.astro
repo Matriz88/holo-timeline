@@ -24,6 +24,8 @@ const { event, index, lane, branch, talents } = Astro.props;
 const videoUrl = (id: string) => `https://www.youtube.com/watch?v=${id}`;
 const cast = [...new Set([...event.talents, ...event.moments.flatMap((m) => m.talents)])];
 const video = event.youtube ?? event.moments.find((m) => m.youtube)?.youtube;
+const images = imageCandidates(event, (id) => talents.get(id)?.image);
+const official = images.length > 0 || cast.some((id) => talents.get(id)?.icon ?? talents.get(id)?.image);
 const date = formatDate(event.date, DEFAULT_LOCALE);
 const big = event.highlight;
 
@@ -71,12 +73,13 @@ const castItem = 'flex items-center gap-2';
         'js:before:absolute js:before:inset-x-0 js:before:top-0 js:before:aspect-video js:before:rounded-[10px] js:before:opacity-0 js:before:shadow-[0_0_0_4px_var(--branch)]',
         'motion-safe:js:before:transition-opacity motion-safe:js:before:duration-250',
         'js:in-[.is-current]:before:opacity-100 hover:js:before:opacity-100',
+        'js:in-data-[type=departure]:before:shadow-[0_0_0_4px_var(--color-thumb)]',
         big &&
           'js:after:seal js:after:absolute js:after:top-0 js:after:left-0 js:after:aspect-square js:after:w-[clamp(28px,calc(var(--width)*0.16),44px)] js:after:-translate-x-[40%] js:after:-translate-y-[40%] js:after:rotate-30 js:after:[filter:drop-shadow(0_3px_4px_var(--color-shadow))] narrow:js:after:-translate-x-[15%]',
       ]}
       href={`#${event.id}`}
     >
-      <EventImage candidates={imageCandidates(event, (id) => talents.get(id)?.image)} />
+      <EventImage candidates={images} />
       <time
         class="card-date js:mt-[0.3rem] js:block js:text-[0.8125rem] js:font-bold js:text-soft"
         datetime={event.date}
@@ -96,8 +99,16 @@ const castItem = 'flex items-center gap-2';
 
     <div class="details js:hidden">
       <p class="meta my-2 flex flex-wrap items-center gap-3">
-        <span class="bg-branch-deep rounded-full px-3 py-[0.05rem] font-bold text-white">{branch.name}</span>
-        <span data-i18n={`type.${event.type}`}>{t(`type.${event.type}`)}</span>
+        <span class="bg-branch-deep in-data-[type=departure]:bg-branch-muted rounded-full px-3 py-[0.05rem] font-bold text-white">
+          {branch.name}
+        </span>
+        <span
+          class="in-data-[type=departure]:rounded-full in-data-[type=departure]:border-2 in-data-[type=departure]:border-thumb in-data-[type=departure]:px-3 in-data-[type=departure]:text-soft"
+          data-i18n={`type.${event.type}`}
+        >
+          {t(`type.${event.type}`)}
+        </span>
+        {official && <span class="ml-auto text-[0.875rem] text-soft">© COVER</span>}
       </p>
       <p class="summary my-[1em] max-w-[62ch] text-[1.125rem]">{event.summary}</p>
       {event.youtube && (

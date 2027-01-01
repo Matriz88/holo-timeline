@@ -232,7 +232,6 @@ events:
     type: live
     branch: hololive
     talents: [hoshimachi-suisei]
-    image: "https://static.wikitide.net/hololivewiki/thumb/9/9e/Once_Upon_a_Stellar_banner.png/1200px-Once_Upon_a_Stellar_banner.png"
     sources:
       - "https://hoshimachi-suisei-fc.jp/s/hs/page/arena_tour_2026"
       - "https://www.pashplus.jp/report/502950/"
@@ -269,7 +268,6 @@ events:
     type: live
     branch: hololive
     talents: [yukihana-lamy, momosuzu-nene, shishiro-botan, omaru-polka, la-darknesss, takane-lui, hakui-koyori, kazama-iroha]
-    image: "https://static.wikitide.net/hololivewiki/thumb/2/2f/NepoX_Event_Banner.png/1200px-NepoX_Event_Banner.png"
     sources:
       - "https://www.inside-games.jp/release/prtimes/20260928/309492.html"
   - id: irys-first-concert

@@ -259,7 +259,6 @@ events:
     type: live
     branch: hololive
     talents: [azki]
-    image: "https://static.wikitide.net/hololivewiki/thumb/a/a2/AZKi_Major_Debut_Solo_Live_Kowairo_Entropy_banner.jpg/1200px-AZKi_Major_Debut_Solo_Live_Kowairo_Entropy_banner.jpg"
     sources:
       - "https://www.jvcmusic.co.jp/AZKi/kowairoentropy-2024/"
       - "https://realsound.jp/2024/08/post-1758929.html"

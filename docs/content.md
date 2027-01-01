@@ -159,7 +159,7 @@ flowchart TD
 
 ### Images
 
-**Link official images, don't store them.** No official image file should end up in the repository, `public/`, the Astro cache or the build output.
+**Link official images, don't store them.** No official image file should end up in the repository, `public/`, the Astro cache or the build output. Take them from official sites only, never from the wiki or another fan site.
 
 ```astro
 <img src={event.image} />     <!-- yes: the browser loads it from the host -->
@@ -172,10 +172,34 @@ Hosts the schema accepts:
 ytimg.com  hololivepro.com  hololive.tv  cover-corp.com
 hololive-official-cardgame.com                          (and their subdomains)
 images.microcms-assets.io/assets/6368857617454c2591b02acff18e76bb/   COVER's archive
-static.wikitide.net/hololivewiki/                                    wiki images
 ```
 
-Prefer the official copy of an image. Use event artwork, and don't use logos.
+Use event artwork, and don't use logos. If no official site has the image, leave `image` out, and the frame falls back to the video, the talent or the site's own mark.
+
+COVER's archive resizes on request, so don't link a multi-megabyte original:
+
+```
+.../main.png?w=960&fm=webp
+```
+
+## Rights and guidelines
+
+Official images and videos belong to COVER Corporation. Its [guidelines](https://hololivepro.com/en/terms/) are about derivative works, and using official content as it is doesn't count as one. **So they don't cover the images on this site, and the project has no permission from COVER.**
+
+| Rule | What it means here |
+| --- | --- |
+| Official sources | images from official sites, videos from official hololive, holostars or talent channels |
+| Links only | no official file in the repository or the build |
+| Unaltered | no filters on images, thumbnails or the player, and no text over thumbnails |
+| Visible credit | "© COVER" on every event card with official material, and the notice in the footer |
+| Removal on request | take the material down as soon as COVER asks |
+| Non-commercial | no ads, donations, sponsors or sales |
+| Periodic check | read the guidelines again every three months |
+
+```
+guidelines last checked    2027-01-01
+revision read              2026-08-31
+```
 
 ## Reading the wiki
 

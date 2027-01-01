@@ -4,10 +4,7 @@ import { z } from 'astro/zod';
 
 const OFFICIAL = ['ytimg.com', 'hololivepro.com', 'hololive.tv', 'cover-corp.com', 'hololive-official-cardgame.com'];
 // These hosts also serve other sites, so only one folder of each is allowed.
-const SHARED = [
-  ['images.microcms-assets.io', '/assets/6368857617454c2591b02acff18e76bb/'],
-  ['static.wikitide.net', '/hololivewiki/'],
-] as const;
+const SHARED = [['images.microcms-assets.io', '/assets/6368857617454c2591b02acff18e76bb/']] as const;
 const officialImage = z.url().refine((u) => {
   const { protocol, hostname, pathname } = new URL(u);
   return (
@@ -15,7 +12,7 @@ const officialImage = z.url().refine((u) => {
     (OFFICIAL.some((d) => hostname === d || hostname.endsWith(`.${d}`)) ||
       SHARED.some(([host, folder]) => hostname === host && pathname.startsWith(folder)))
   );
-}, 'image must be served by an official domain or the hololive wiki');
+}, 'image must be served by an official domain');
 
 const date = z.string().regex(/^\d{4}(-\d{2}(-\d{2})?)?$/);
 const youtube = z.string().regex(/^[\w-]{11}$/);

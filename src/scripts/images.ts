@@ -12,7 +12,9 @@ function next(img: HTMLImageElement) {
 const isPlaceholder = (img: HTMLImageElement) => img.dataset.kind === 'thumbnail' && img.naturalWidth <= 120;
 
 const check = (img: HTMLImageElement) => {
-  if (img.naturalWidth === 0 || isPlaceholder(img)) next(img);
+  if (img.naturalWidth === 0 || isPlaceholder(img)) return next(img);
+  // A tall poster is cut from the top, where the face is.
+  if (img.naturalHeight > img.naturalWidth) img.dataset.kind = 'portrait';
 };
 
 export function watchImages(root: ParentNode) {

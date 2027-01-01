@@ -62,7 +62,9 @@ Built with [Astro](https://astro.build) and published on GitHub Pages.
 
 ## Credits and disclaimer
 
-This is an unofficial fan project and isn't affiliated with COVER Corporation. hololive, HOLOSTARS, the talents and all official images and videos belong to COVER Corporation. Images are loaded from official sites.
+This is an unofficial, non-commercial fan project and isn't affiliated with COVER Corporation. hololive, HOLOSTARS, the talents and all official images and videos belong to COVER Corporation.
+
+Images are linked from official sites and videos are played from official channels, without filters and with credit. COVER's [derivative works guidelines](https://hololivepro.com/en/terms/) don't cover using official images as they are, and this project has no permission from COVER. If you represent COVER and want something removed, [open an issue](https://github.com/Matriz88/holo-timeline/issues) and it will come down right away. The guidelines are checked again every three months.
 
 Much of the history was researched with the help of the [hololive wiki](https://hololive.wiki), the official hololive site and other community sources.
 

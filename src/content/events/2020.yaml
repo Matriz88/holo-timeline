@@ -364,7 +364,7 @@ events:
     type: live
     branch: hololive
     talents: [tokino-sora]
-    image: "https://static.wikitide.net/hololivewiki/thumb/1/16/Logo_Image_-_ParallelTime%21.png/1200px-Logo_Image_-_ParallelTime%21.png"
+    image: "https://images.microcms-assets.io/assets/6368857617454c2591b02acff18e76bb/6359d76df2894e86a569c25311c427d4/main.png?w=960&fm=webp"
     sources:
       - "https://panora.tokyo/archives/11650"
       - "https://seesaawiki.jp/hololivetv/d/%A4%C8%A4%AD%A4%CE%A4%BD%A4%E9"

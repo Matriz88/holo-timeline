@@ -316,7 +316,6 @@ events:
     type: live
     branch: hololive
     talents: [tokino-sora]
-    image: "https://static.wikitide.net/hololivewiki/thumb/5/5a/Tokino_Sora_8th_Anniversary_Party_Starry_Bloomin_Key_Visual.png/1200px-Tokino_Sora_8th_Anniversary_Party_Starry_Bloomin_Key_Visual.png"
     sources:
       - "https://x.com/tokino_sora/status/1945820349339459669"
       - "https://realsound.jp/2025/10/post-2192336.html"

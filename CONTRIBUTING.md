@@ -12,6 +12,18 @@ Thanks for helping fill the timeline. There are two ways to contribute:
 - **Keep to public, official activity.** Don't include personal information or talents' real identities.
 - **Stay respectful** when writing about graduations and terminations.
 
+## Images and videos
+
+Official images and videos belong to COVER Corporation. Its [derivative works guidelines](https://hololivepro.com/en/terms/) don't cover using them as they are, and this project has no permission from COVER, so please follow these rules:
+
+- Link images from official sites. Don't take them from the wiki or other fan sites, and don't add image files to the repository.
+- Use videos from official channels only.
+- Don't add filters, and don't put text over thumbnails.
+- Keep the "© COVER" credit and the footer notice visible.
+- Keep the project non-commercial.
+
+If COVER asks for something to be removed, it comes down right away. The maintainer reads the guidelines again every three months; if you notice that they have changed, please open an issue.
+
 ## Add an event
 
 ### 1. Check that it is missing
@@ -79,7 +91,7 @@ Copy this block, paste it under `events:` in date order, and change the values. 
 
 - `highlight`: shows a larger card. Use it for major events.
 - `youtube`: the 11 characters after `v=` in the video link. Use videos from official channels only, and check that it is the original stream of that date.
-- `image`: a link to an image on `hololivepro.com`, `hololive.tv`, `cover-corp.com`, `hololive-official-cardgame.com` or `ytimg.com`. Don't add image files to the repository.
+- `image`: a link to an image on `hololivepro.com`, `hololive.tv`, `cover-corp.com`, `hololive-official-cardgame.com`, `ytimg.com` or COVER's folder on `images.microcms-assets.io`. If none of them has it, leave `image` out.
 
 For an event that spans several days, list each day under `moments[]`. The event `date` is the first day.
 

@@ -100,7 +100,23 @@ const shareImage = new URL(`${base}og.png`, Astro.site).href;
 
     <footer class="p-4 text-center text-[0.75rem] leading-[1.4] text-soft js:px-6 js:pt-[0.4rem] js:pb-[0.6rem] narrow:js:px-3 narrow:js:pt-[0.3rem] narrow:js:pb-2 narrow:js:text-[0.6875rem]">
       <p>
-        <span data-i18n="footer.disclaimer">{t('footer.disclaimer')}</span>{' '}
+        <span data-i18n-rich="footer.disclaimer">
+          {splitSlots(t('footer.disclaimer')).map((part, i) =>
+            i % 2 === 0 ? (
+              part
+            ) : (
+              <a
+                href="https://github.com/Matriz88/holo-timeline/issues"
+                target="_blank"
+                rel="noopener"
+                data-slot="issues"
+                data-i18n="footer.issues"
+              >
+                {t('footer.issues')}
+              </a>
+            ),
+          )}
+        </span>{' '}
         <span data-i18n-rich="footer.credits">
           {splitSlots(t('footer.credits')).map((part, i) => {
             if (i % 2 === 0) return part;
