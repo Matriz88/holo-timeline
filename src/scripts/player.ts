@@ -353,7 +353,7 @@ function fill(li: HTMLLIElement) {
   dialog.classList.toggle('has-list', Boolean(days));
   $('.sheet-body').replaceChildren(...details.childNodes);
   for (const link of $$('a[data-video]', side)) link.textContent = dialog.dataset.showLabel!;
-  for (const link of $$('a[data-video]', $('.sheet-body'))) link.textContent = dialog.dataset.playLabel!;
+  for (const link of $$('a[data-video]', $('.sheet-body'))) link.closest('p')!.remove();
   markPlaying(li.dataset.video);
 
   const index = shown.indexOf(li);
@@ -478,8 +478,7 @@ dialog.addEventListener('click', (e) => {
   const link = (e.target as Element).closest<HTMLAnchorElement>('a[data-video]');
   if (!link || e.ctrlKey || e.metaKey || e.shiftKey) return;
   e.preventDefault();
-  if (side.contains(link)) showCover(link.dataset.video!);
-  else loadVideo(link.dataset.video!);
+  showCover(link.dataset.video!);
   dialog.scrollTo({ top: 0 });
 });
 dialog.addEventListener('close', () => {

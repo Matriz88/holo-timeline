@@ -99,7 +99,7 @@ const date = formatDate(event.date, DEFAULT_LOCALE);
               return (
                 <li>
                   {talent.url ? (
-                    <a href={talent.url}>{portrait}<span data-talent={id}>{talent.name}</span></a>
+                    <a href={talent.url} target="_blank" rel="noopener">{portrait}<span data-talent={id}>{talent.name}</span></a>
                   ) : (
                     <span>{portrait}<span data-talent={id}>{talent.name}</span></span>
                   )}
@@ -115,7 +115,7 @@ const date = formatDate(event.date, DEFAULT_LOCALE);
         <ul class="sources">
           {event.sources.map((url, i) => (
             <li>
-              <a href={url} data-i18n="source" data-n={i + 1}>{t('source').replace('{n}', String(i + 1))}</a>
+              <a href={url} target="_blank" rel="noopener" data-i18n="source" data-n={i + 1}>{t('source').replace('{n}', String(i + 1))}</a>
               <span>{new URL(url).hostname.replace(/^www\./, '')}</span>
             </li>
           ))}
