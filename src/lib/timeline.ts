@@ -18,6 +18,7 @@ export interface TimelineEvent {
   talents: string[];
   moments: Moment[];
   highlight: boolean;
+  sensitive: boolean;
   youtube?: string;
   image?: string;
   sources: string[];
@@ -104,9 +105,10 @@ const thumbnail = (id: string, file: 'hqdefault' | 'maxresdefault'): ImageCandid
 });
 
 export function imageCandidates(
-  event: Pick<TimelineEvent, 'image' | 'youtube' | 'moments' | 'talents' | 'highlight'>,
+  event: Pick<TimelineEvent, 'image' | 'youtube' | 'moments' | 'talents' | 'highlight' | 'sensitive'>,
   talentImage: (id: string) => string | undefined,
 ): ImageCandidate[] {
+  if (event.sensitive) return [];
   const candidates: ImageCandidate[] = [];
   if (event.image) candidates.push({ src: event.image, kind: 'official' });
 
@@ -117,8 +119,9 @@ export function imageCandidates(
     candidates.push(thumbnail(id, 'hqdefault'));
   }
 
-  const firstTalent = event.talents[0] ?? event.moments.flatMap((m) => m.talents)[0];
-  const portrait = firstTalent ? talentImage(firstTalent) : undefined;
+  // One face would misrepresent an event of several talents.
+  const [talent, ...others] = new Set([...event.talents, ...event.moments.flatMap((m) => m.talents)]);
+  const portrait = talent && others.length === 0 ? talentImage(talent) : undefined;
   if (portrait) candidates.push({ src: portrait, kind: 'portrait' });
 
   return candidates;

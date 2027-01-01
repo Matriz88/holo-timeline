@@ -13,13 +13,13 @@ events:
   - id: yozora-mel-contract-termination
     date: "2024-01-16"
     title: "Yozora Mel's contract is terminated"
-    summary: "COVER ends its contract with Yozora Mel over a breach involving information shared with third parties."
+    summary: "COVER announces the termination of its contract with Yozora Mel."
     type: departure
     branch: hololive
     talents: [yozora-mel]
+    sensitive: true
     sources:
       - "https://cover-corp.com/en/news/detail/20240116"
-      - "https://hololive.wiki/wiki/Hololive_Production/History"
   - id: soraz-major-debut-live
     date: "2024-01-27"
     title: "SorAZ Major Debut Live \"First Gravity\""
@@ -211,10 +211,11 @@ events:
   - id: hizaki-gamma-contract-termination
     date: "2024-07-19"
     title: "Hizaki Gamma's contract is terminated"
-    summary: "COVER ends its contract with Hizaki Gamma of UPROAR!!."
+    summary: "COVER announces the termination of its contract with Hizaki Gamma."
     type: departure
     branch: holostars
     talents: [hizaki-gamma]
+    sensitive: true
     sources:
       - "https://cover-corp.com/en/news/detail/20240719-01"
   - id: hololive-ark-2024
@@ -400,10 +401,12 @@ events:
   - id: jftc-recommendation-cover
     date: "2024-10-25"
     title: "Japan's Fair Trade Commission issues a recommendation to COVER"
-    summary: "The authority finds that subcontractors had to redo delivered work without extra pay, and asks the company to compensate them and prevent it from happening again."
+    summary: "Japan's Fair Trade Commission issues a recommendation to COVER under the Subcontract Act."
     type: company
     branch: hololive-production
+    sensitive: true
     sources:
+      - "https://cover-corp.com/news/detail/20241025-01"
       - "https://www.jftc.go.jp/houdou/pressrelease/2024/oct/241025_cover.html"
   - id: sakura-miko-first-live
     date: "2024-10-26"

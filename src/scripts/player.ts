@@ -1,3 +1,4 @@
+import { available, filterEvents, isSensitive } from '../lib/filters';
 import {
   barPoints,
   barToTrack,
@@ -34,19 +35,31 @@ const dialog = $<HTMLDialogElement>('.sheet');
 const media = $('.sheet-media');
 const filters = $('#filters');
 const talent = $<HTMLSelectElement>('select[name="talent"]', filters);
+const sensitive = $<HTMLInputElement>('input[name="sensitive"]', filters);
 
 const branches = JSON.parse(document.body.dataset.branches!) as Branch[];
-const all = $$<HTMLLIElement>('.event');
-const allDates = all.map((li) => li.dataset.date!);
-const allPoints = barPoints(allDates);
-const pointsOf = (list: HTMLLIElement[]) => list.map((li) => allPoints[all.indexOf(li)]!);
+const records = $$<HTMLLIElement>('.event').map((li) => ({
+  li,
+  id: li.id,
+  branch: li.dataset.branch!,
+  type: li.dataset.type!,
+  talents: li.dataset.talents!.split(' '),
+  highlight: li.dataset.highlight !== undefined,
+  sensitive: li.dataset.sensitive !== undefined,
+}));
+const all = records.map((record) => record.li);
+const dateOf = (li: HTMLLIElement) => li.dataset.date!;
 const reduced = matchMedia('(prefers-reduced-motion: reduce)');
 const narrow = matchMedia('(max-width: 700px)');
 
-let shown = all;
-let dates = allDates;
-let points = allPoints;
-let marks = yearMarks(allDates, Number(years.dataset.gap));
+/** The events that make up the scale of the bar and the totals: sensitive ones only when asked for. */
+let pool = available(records, false).map((record) => record.li);
+let poolDates = pool.map(dateOf);
+let poolPoints = barPoints(poolDates);
+let shown = pool;
+let dates = poolDates;
+let points = poolPoints;
+let marks = yearMarks(dates, Number(years.dataset.gap));
 /** null forces the next render to refresh the readout, even with nothing on screen. */
 let current: HTMLLIElement | null | undefined;
 let target: number | undefined;
@@ -200,7 +213,7 @@ addEventListener('keydown', (e) => {
 function showCount() {
   $('.filters-count').textContent = filters.dataset
     .count!.replace('{shown}', String(shown.length))
-    .replace('{total}', String(all.length));
+    .replace('{total}', String(pool.length));
 }
 
 function applyFilters(fromStart = false) {
@@ -211,17 +224,22 @@ function applyFilters(fromStart = false) {
   const highlightsOnly = checked('highlight').size > 0;
   const anchor = current;
 
-  shown = all.filter((li) => {
-    const match =
-      (!highlightsOnly || li.dataset.highlight !== undefined) &&
-      (byBranch.size === 0 || byBranch.has(li.dataset.branch!)) &&
-      (byType.size === 0 || byType.has(li.dataset.type!)) &&
-      (!talent.value || li.dataset.talents!.split(' ').includes(talent.value));
-    li.hidden = !match;
-    return match;
+  const result = filterEvents(records, {
+    branches: byBranch,
+    types: byType,
+    talent: talent.value,
+    highlightsOnly,
+    sensitive: sensitive.checked,
   });
-  dates = shown.map((li) => li.dataset.date!);
-  points = pointsOf(shown);
+  pool = result.pool.map((record) => record.li);
+  poolDates = pool.map(dateOf);
+  poolPoints = barPoints(poolDates);
+  shown = result.shown.map((record) => record.li);
+  const visibleItems = new Set(shown);
+  for (const li of all) li.hidden = !visibleItems.has(li);
+  for (const row of $$('[data-scale]')) row.hidden = (row.dataset.scale === 'sensitive') !== sensitive.checked;
+  dates = shown.map(dateOf);
+  points = shown.map((li) => poolPoints[pool.indexOf(li)]!);
   shown.forEach((li, i) => {
     li.style.setProperty('--i', String(i));
     li.classList.toggle('up', i % 2 === 0);
@@ -253,8 +271,8 @@ function applyFilters(fromStart = false) {
     }),
   );
   const visible = shown.map((li) => ({ date: li.dataset.date!, branch: li.dataset.branch! }));
-  $('.density path').setAttribute('d', densityPath(visible, allDates));
-  for (const { branch, path } of densityLayers(visible, laneOrder(branches), allDates)) {
+  $('.density path').setAttribute('d', densityPath(visible, poolDates));
+  for (const { branch, path } of densityLayers(visible, laneOrder(branches), poolDates)) {
     $(`.layers path[data-branch="${branch}"]`).setAttribute('d', path);
   }
   for (const name of $$('.rail-name')) {
@@ -273,6 +291,8 @@ function applyFilters(fromStart = false) {
   badge.textContent = String(active);
   showCount();
   empty.hidden = shown.length > 0;
+  $('.no-matches', empty).hidden = result.withheld > 0;
+  $('.only-sensitive', empty).hidden = result.withheld === 0;
 
   const from = fromStart ? '' : (anchor?.dataset.date ?? '');
   const next = shown.findIndex((li) => li.dataset.date! >= from);
@@ -298,18 +318,34 @@ function restoreTalent() {
   if (talent.value !== before) applyFilters(true);
 }
 
+function showSensitive() {
+  sensitive.checked = true;
+  applyFilters();
+}
+
+const linked = () => decodeURIComponent(location.hash.slice(1));
+
+/** A link to a hidden event turns the sensitive events on for this visit. */
+function reveal() {
+  if (!sensitive.checked && isSensitive(records, linked())) showSensitive();
+}
+
 filters.addEventListener('change', (e) => {
   if (e.target === talent) saveTalent();
   applyFilters(e.target === talent);
 });
 for (const button of $$('[data-reset]')) {
   button.addEventListener('click', () => {
-    for (const input of $$<HTMLInputElement>('input:checked', filters)) input.checked = false;
+    // "Show all" leaves the sensitive events as the visitor set them.
+    for (const input of $$<HTMLInputElement>('input:checked', filters)) {
+      if (input !== sensitive) input.checked = false;
+    }
     talent.value = '';
     saveTalent();
     applyFilters();
   });
 }
+$('[data-reveal]').addEventListener('click', showSensitive);
 
 let opened: HTMLLIElement | undefined;
 let pushed = false;
@@ -405,7 +441,7 @@ function morph(li: HTMLLIElement | undefined, opening: boolean, update: () => vo
 }
 
 function sync(animate = true) {
-  const li = all.find((e) => e.id === decodeURIComponent(location.hash.slice(1)));
+  const li = all.find((e) => e.id === linked());
   if (li) {
     if (dialog.open && opened === li) return;
     const open = () => {
@@ -458,7 +494,7 @@ $('.events').addEventListener('click', (e) => {
   sync();
 });
 function center() {
-  const index = shown.findIndex((li) => li.id === decodeURIComponent(location.hash.slice(1)));
+  const index = shown.findIndex((li) => li.id === linked());
   if (index !== -1) goTo(index, false);
 }
 
@@ -466,6 +502,7 @@ function center() {
 addEventListener('popstate', () => {
   pushed = false;
   restoreTalent();
+  reveal();
   if (!dialog.open) center();
   sync();
 });
@@ -518,3 +555,4 @@ addEventListener('load', () => {
 render();
 showCount();
 restoreTalent();
+reveal();

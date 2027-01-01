@@ -42,5 +42,7 @@
   "highlightsOnly": "Major events only",
   "showAll": "Show all",
   "noMatches": "No events match these filters.",
-  "eventCount": "{shown} of {total} events"
+  "eventCount": "{shown} of {total} events",
+  "showSensitive": "Show sensitive events",
+  "onlySensitive": "Every matching event is sensitive, so it's hidden."
 }

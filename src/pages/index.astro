@@ -90,6 +90,7 @@ const shareImage = new URL(`${base}og.png`, Astro.site).href;
           branches={lanes}
           types={['debut', 'live', 'milestone', 'media', 'company', 'departure']}
           talentGroups={talentGroups}
+          sensitiveCount={events.filter((e) => e.sensitive).length}
         />
         <GitHubLink class="grid w-[2.35rem] place-items-center rounded-full border-2 border-ink bg-paper narrow:js:hidden" />
       </div>

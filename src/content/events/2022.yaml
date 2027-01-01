@@ -31,13 +31,13 @@ events:
   - id: uruha-rushia-contract-termination
     date: "2022-02-24"
     title: "Uruha Rushia's contract is terminated"
-    summary: "COVER ends its contract with Uruha Rushia after finding a breach involving leaked information."
+    summary: "COVER announces the termination of its contract with Uruha Rushia."
     type: departure
     branch: hololive
     talents: [uruha-rushia]
+    sensitive: true
     sources:
       - "https://cover-corp.com/en/news/detail/20220224b"
-      - "https://hololive.wiki/wiki/Hololive_Production/History"
   - id: mori-calliope-2m
     date: "2022-03-26"
     title: "Mori Calliope reaches 2 million subscribers"

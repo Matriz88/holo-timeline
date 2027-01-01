@@ -205,6 +205,7 @@ events:
     type: live
     branch: hololive
     talents: [shirakami-fubuki, ookami-mio, nekomata-okayu, inugami-korone]
+    image: "https://coveredge.cover-corp.com/wp-content/uploads/2025/09/choge2_KV_16_9-1-1024x576.png"
     sources:
       - "https://coveredge.cover-corp.com/en/?p=2897"
       - "https://prtimes.com/main/html/rd/p/000001156.000064643.html"

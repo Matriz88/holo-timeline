@@ -42,5 +42,7 @@
   "highlightsOnly": "Nur wichtige Ereignisse",
   "showAll": "Alle anzeigen",
   "noMatches": "Keine Ereignisse passen zu diesen Filtern.",
-  "eventCount": "{shown} von {total} Ereignissen"
+  "eventCount": "{shown} von {total} Ereignissen",
+  "showSensitive": "Sensible Ereignisse anzeigen",
+  "onlySensitive": "Alle passenden Ereignisse sind sensibel und deshalb ausgeblendet."
 }

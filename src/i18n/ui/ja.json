@@ -42,5 +42,7 @@
   "highlightsOnly": "主な出来事のみ",
   "showAll": "すべて表示",
   "noMatches": "条件に一致する出来事はありません。",
-  "eventCount": "{total}件中{shown}件を表示"
+  "eventCount": "{total}件中{shown}件を表示",
+  "showSensitive": "センシティブな出来事を表示",
+  "onlySensitive": "該当する出来事はすべてセンシティブな内容のため、非表示になっています。"
 }

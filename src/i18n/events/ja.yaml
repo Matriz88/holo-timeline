@@ -34,7 +34,7 @@ hololive-gen1-debut:
     - "Hitomi Chris デビュー"
 hitomi-chris-contract-end:
   title: "Hitomi Chris、契約解除"
-  summary: "デビューから数週間で、カバーはHitomi Chrisとの契約を解除しました。"
+  summary: "カバーはHitomi Chrisとの契約解除を発表しました。"
 sakura-miko-debut:
   title: "さくらみこ、デビュー"
   summary: "さくらみこが、カバーがマネジメントする個人VTuberとして活動を始めました。"
@@ -247,8 +247,8 @@ azki-5th-live:
   title: "AZKi 5th LIVE「R.I.P AZHOOD」"
   summary: "AZKiがイノナカミュージック時代の5thソロライブを開催しました。"
 tsukishita-kaoru-contract-end:
-  title: "月下カオル、契約解除"
-  summary: "月下カオルとカバーの契約が解除されました。"
+  title: "月下カオル、契約終了"
+  summary: "月下カオルとカバーの契約が終了しました。"
 hololive-gen5-debut:
   title: "ホロライブ5期生デビュー"
   summary: "ラミィ、ねね、ぼたん、アロエ、ポルカが5日連続でデビューしました。"
@@ -263,7 +263,7 @@ minato-aqua-first-solo-live:
   summary: "あくあがソロでのアニバーサリーライブを開催しました。"
 mano-aloe-graduation:
   title: "魔乃アロエ、卒業"
-  summary: "2週間の謹慎を経て、魔乃アロエは活動を続けないことを決め、ホロライブを卒業しました。"
+  summary: "魔乃アロエがホロライブを卒業しました。"
 hololive-english-myth-debut:
   title: "ホロライブEnglish -Myth- デビュー"
   summary: "カリオペ、キアラ、イナ、ぐら、アメリアの5人で英語圏向けブランチが始動しました。"
@@ -277,8 +277,8 @@ soraz-special-live:
   title: "SorAZ Special Live「刹那的クロニクル」"
   summary: "ときのそらとAZKiがSorAZとして共演しました。"
 coco-haato-suspension-2020:
-  title: "桐生ココと赤井はあと、3週間の謹慎処分"
-  summary: "カバーは理由として、機密情報の開示と、一部地域の在住者への配慮に欠けた発言を挙げました。同社がガイドラインと社内コミュニケーションの不備を認めたのち、2人は10月19日に活動を再開しました。"
+  title: "桐生ココと赤井はあと、3週間の活動自粛"
+  summary: "カバーは桐生ココと赤井はあとの3週間の活動自粛を発表しました。2人は10月19日に活動を再開しました。"
 gawr-gura-1m:
   title: "がうる・ぐら、登録者100万人突破"
   summary: "がうる・ぐらがデビューから数週間で、ホロライブプロダクション初のチャンネル登録者数100万人を突破しました。"
@@ -408,7 +408,7 @@ stars-collection-anime:
   summary: "ホロスターズ独自の3Dショートアニメシリーズが始まりました。"
 uruha-rushia-contract-termination:
   title: "潤羽るしあ、契約解除"
-  summary: "カバーは、情報漏洩を含む契約違反を確認し、潤羽るしあとの契約を解除しました。"
+  summary: "カバーは潤羽るしあとの契約解除を発表しました。"
 mori-calliope-2m:
   title: "森カリオペ、登録者200万人突破"
   summary: "森カリオペがホロライブEnglishで2人目となるチャンネル登録者数200万人を突破しました。"
@@ -661,7 +661,7 @@ houshou-marine-3m:
   summary: "マリンが、がうる・ぐら、キズナアイに次いで、VTuberとして3人目となるYouTubeチャンネル登録者数300万人突破を果たしました。"
 yozora-mel-contract-termination:
   title: "夜空メル、契約解除"
-  summary: "カバーは、第三者への情報共有を含む契約違反を理由に、夜空メルとの契約を解除しました。"
+  summary: "カバーは夜空メルとの契約解除を発表しました。"
 soraz-major-debut-live:
   title: "SorAZ Major Debut Live「First Gravity」"
   summary: "ときのそらとAZKiが、ユニット「SorAZ」のメジャーデビューを記念するライブを開催しました。"
@@ -717,7 +717,7 @@ hololive-night-dodgers:
   summary: "ホロライブがロサンゼルス・ドジャースと組み、球場でのコラボナイトを開催しました。"
 hizaki-gamma-contract-termination:
   title: "緋崎ガンマ、契約解除"
-  summary: "カバーはUPROAR!!の緋崎ガンマとの契約を解除しました。"
+  summary: "カバーは緋崎ガンマとの契約解除を発表しました。"
 hololive-ark-2024:
   title: "共有サーバーで「hololive ARK」開幕"
   summary: "兎田ぺこらが主催する、約9日間の恐竜サバイバル企画です。開始前に40人を超えるメンバーが参加を表明しました。"
@@ -777,7 +777,7 @@ regloss-3d-debut-live:
   summary: "ReGLOSSが3Dでパフォーマンスを披露し、新衣装をお披露目しました。"
 jftc-recommendation-cover:
   title: "公正取引委員会、カバーに勧告"
-  summary: "公正取引委員会は、下請事業者が追加の代金なしで納品物のやり直しをさせられていたと認定し、同社に補償と再発防止を求めました。"
+  summary: "公正取引委員会は、下請法に基づきカバーに勧告しました。"
 sakura-miko-first-live:
   title: "さくらみこ 1st Live「flower fantasista!」"
   summary: "みこが有明アリーナで自身初のソロライブを開催しました。"

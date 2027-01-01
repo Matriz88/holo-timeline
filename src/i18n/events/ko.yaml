@@ -34,7 +34,7 @@ hololive-gen1-debut:
     - "Hitomi Chris 데뷔"
 hitomi-chris-contract-end:
   title: "Hitomi Chris, hololive 떠나"
-  summary: "COVER가 데뷔 몇 주 만에 Hitomi Chris와의 계약을 종료했다."
+  summary: "COVER가 Hitomi Chris와의 계약 종료를 발표했다."
 sakura-miko-debut:
   title: "Sakura Miko 데뷔"
   summary: "Sakura Miko가 COVER 매니지먼트 소속의 개인 버튜버로 활동을 시작했다."
@@ -248,7 +248,7 @@ azki-5th-live:
   summary: "AZKi가 INNK Music 시절의 다섯 번째 솔로 라이브를 열었다."
 tsukishita-kaoru-contract-end:
   title: "Tsukishita Kaoru, HOLOSTARS 떠나"
-  summary: "Tsukishita Kaoru가 COVER와의 계약을 종료했다."
+  summary: "Tsukishita Kaoru와 COVER의 계약이 종료되었다."
 hololive-gen5-debut:
   title: "hololive 5기생 데뷔"
   summary: "Lamy, Nene, Botan, Aloe, Polka가 닷새 연속으로 데뷔했다."
@@ -263,7 +263,7 @@ minato-aqua-first-solo-live:
   summary: "Aqua가 솔로 기념 콘서트를 열었다."
 mano-aloe-graduation:
   title: "Mano Aloe 졸업"
-  summary: "2주간의 활동 정지 후, Mano Aloe가 활동을 이어 가지 않기로 결정하고 hololive를 졸업했다."
+  summary: "Mano Aloe가 hololive를 졸업했다."
 hololive-english-myth-debut:
   title: "hololive English -Myth- 데뷔"
   summary: "Calliope, Kiara, Ina, Gura, Amelia가 영어권 지부의 문을 열었다."
@@ -278,7 +278,7 @@ soraz-special-live:
   summary: "Tokino Sora와 AZKi가 SorAZ로 함께 무대에 섰다."
 coco-haato-suspension-2020:
   title: "Kiryu Coco·Akai Haato 3주 활동 정지"
-  summary: "COVER는 기밀 정보의 재사용과 일부 지역 주민에 대한 배려가 부족한 발언을 사유로 들었다. 회사가 자체 가이드라인과 사내 소통의 미비점을 인정한 뒤, 두 사람은 10월 19일 복귀했다."
+  summary: "COVER가 Kiryu Coco와 Akai Haato의 3주 활동 정지를 발표했다. 두 사람은 10월 19일 복귀했다."
 gawr-gura-1m:
   title: "Gawr Gura, 구독자 100만 명 달성"
   summary: "Gawr Gura가 데뷔 몇 주 만에 hololive production 최초로 구독자 100만 명을 넘어섰다."
@@ -408,7 +408,7 @@ stars-collection-anime:
   summary: "HOLOSTARS의 3D 단편 애니메이션 시리즈가 시작됐다."
 uruha-rushia-contract-termination:
   title: "Uruha Rushia 계약 해지"
-  summary: "COVER가 정보 유출과 관련된 계약 위반을 확인한 뒤 Uruha Rushia와의 계약을 해지했다."
+  summary: "COVER가 Uruha Rushia와의 계약 해지를 발표했다."
 mori-calliope-2m:
   title: "Mori Calliope, 구독자 200만 명 달성"
   summary: "Mori Calliope가 hololive English에서 두 번째로 구독자 200만 명을 넘어섰다."
@@ -661,7 +661,7 @@ houshou-marine-3m:
   summary: "Marine이 Gawr Gura, Kizuna AI에 이어 YouTube 구독자 300만 명을 넘어선 세 번째 버튜버가 됐다."
 yozora-mel-contract-termination:
   title: "Yozora Mel 계약 해지"
-  summary: "COVER가 제3자와의 정보 공유와 관련된 계약 위반을 이유로 Yozora Mel과의 계약을 해지했다."
+  summary: "COVER가 Yozora Mel과의 계약 해지를 발표했다."
 soraz-major-debut-live:
   title: "SorAZ 메이저 데뷔 라이브 ‘First Gravity’"
   summary: "Tokino Sora와 AZKi가 유닛 SorAZ의 메이저 데뷔를 기념했다."
@@ -717,7 +717,7 @@ hololive-night-dodgers:
   summary: "hololive가 로스앤젤레스 다저스와 손잡고 야구장에서 하룻밤 행사를 열었다."
 hizaki-gamma-contract-termination:
   title: "Hizaki Gamma 계약 해지"
-  summary: "COVER가 UPROAR!!의 Hizaki Gamma와의 계약을 해지했다."
+  summary: "COVER가 Hizaki Gamma와의 계약 해지를 발표했다."
 hololive-ark-2024:
   title: "공유 서버에서 hololive ARK 개막"
   summary: "Usada Pekora의 주최로 약 9일간 공룡 서바이벌이 펼쳐졌으며, 시작 전부터 40명이 넘는 멤버가 참가를 신청했다."
@@ -777,7 +777,7 @@ regloss-3d-debut-live:
   summary: "ReGLOSS가 3D 공연을 펼치며 새 의상을 공개했다."
 jftc-recommendation-cover:
   title: "일본 공정거래위원회, COVER에 권고"
-  summary: "당국은 하청업체가 추가 대금 없이 납품물을 다시 작업해야 했다는 사실을 확인하고, COVER에 해당 업체에 대한 보상과 재발 방지를 요청했다."
+  summary: "일본 공정거래위원회가 하도급법에 따라 COVER에 권고했다."
 sakura-miko-first-live:
   title: "Sakura Miko 1st 라이브 ‘flower fantasista!’"
   summary: "Miko가 아리아케 아레나에서 첫 솔로 콘서트를 열었다."

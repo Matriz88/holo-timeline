@@ -90,6 +90,7 @@ Copy this block, paste it under `events:` in date order, and change the values. 
 ```
 
 - `highlight`: shows a larger card. Use it for major events.
+- `sensitive: true`: only for a contract closed by COVER, a suspension, or a measure from an authority against the company. Graduations are never sensitive. The site hides these events until the visitor asks for them and shows no pictures, so only write what happened and when.
 - `youtube`: the 11 characters after `v=` in the video link. Use videos from official channels only, and check that it is the original stream of that date.
 - `image`: a link to an image on `hololivepro.com`, `hololive.tv`, `cover-corp.com`, `hololive-official-cardgame.com`, `ytimg.com` or COVER's folder on `images.microcms-assets.io`. If none of them has it, leave `image` out.
 

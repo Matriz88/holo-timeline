@@ -34,7 +34,7 @@ hololive-gen1-debut:
     - "Debutto di Hitomi Chris"
 hitomi-chris-contract-end:
   title: "Hitomi Chris lascia hololive"
-  summary: "COVER risolve il contratto con Hitomi Chris poche settimane dopo il debutto."
+  summary: "COVER annuncia la risoluzione del contratto con Hitomi Chris."
 sakura-miko-debut:
   title: "Debutta Sakura Miko"
   summary: "Sakura Miko inizia come VTuber indipendente gestita da COVER."
@@ -248,7 +248,7 @@ azki-5th-live:
   summary: "AZKi tiene il 5º concerto solista del periodo INNK Music."
 tsukishita-kaoru-contract-end:
   title: "Tsukishita Kaoru lascia HOLOSTARS"
-  summary: "Tsukishita Kaoru conclude il contratto con COVER."
+  summary: "Si conclude il contratto tra Tsukishita Kaoru e COVER."
 hololive-gen5-debut:
   title: "Debutta la 5ª generazione di hololive"
   summary: "Lamy, Nene, Botan, Aloe e Polka debuttano in cinque giorni consecutivi."
@@ -263,7 +263,7 @@ minato-aqua-first-solo-live:
   summary: "Aqua tiene un concerto solista per il suo anniversario."
 mano-aloe-graduation:
   title: "Graduation di Mano Aloe"
-  summary: "Dopo una sospensione di due settimane, Mano Aloe decide di non continuare e fa la graduation da hololive."
+  summary: "Mano Aloe fa la graduation da hololive."
 hololive-english-myth-debut:
   title: "Debutta hololive English -Myth-"
   summary: "Calliope, Kiara, Ina, Gura e Amelia inaugurano il branch inglese."
@@ -278,7 +278,7 @@ soraz-special-live:
   summary: "Tokino Sora e AZKi si esibiscono insieme come SorAZ."
 coco-haato-suspension-2020:
   title: "COVER sospende Coco e Haato per tre settimane"
-  summary: "COVER motiva la sospensione di Kiryu Coco e Akai Haato con il riutilizzo di informazioni riservate e con affermazioni poco rispettose verso gli abitanti di alcune regioni. Entrambe tornano il 19 ottobre, dopo che l'azienda ha ammesso lacune nelle linee guida e nella comunicazione interna."
+  summary: "COVER annuncia una sospensione di tre settimane per Kiryu Coco e Akai Haato. Entrambe tornano il 19 ottobre."
 gawr-gura-1m:
   title: "Gawr Gura raggiunge 1 milione di iscritti"
   summary: "Poche settimane dopo il debutto, Gawr Gura è la prima in hololive production a superare il milione di iscritti."
@@ -408,7 +408,7 @@ stars-collection-anime:
   summary: "HOLOSTARS ottiene una propria breve serie anime in 3D."
 uruha-rushia-contract-termination:
   title: "Risolto il contratto di Uruha Rushia"
-  summary: "COVER risolve il contratto con Uruha Rushia dopo aver accertato una violazione legata alla fuga di informazioni."
+  summary: "COVER annuncia la risoluzione del contratto con Uruha Rushia."
 mori-calliope-2m:
   title: "Mori Calliope raggiunge 2 milioni di iscritti"
   summary: "Mori Calliope è la seconda in hololive English a superare i due milioni di iscritti."
@@ -661,7 +661,7 @@ houshou-marine-3m:
   summary: "Marine diventa la terza VTuber a superare i 3 milioni di iscritti su YouTube, dopo Gawr Gura e Kizuna AI."
 yozora-mel-contract-termination:
   title: "Risolto il contratto di Yozora Mel"
-  summary: "COVER risolve il contratto con Yozora Mel per una violazione che riguarda informazioni condivise con terzi."
+  summary: "COVER annuncia la risoluzione del contratto con Yozora Mel."
 soraz-major-debut-live:
   title: "SorAZ Major Debut Live «First Gravity»"
   summary: "Tokino Sora e AZKi celebrano il debutto major della loro unit SorAZ."
@@ -717,7 +717,7 @@ hololive-night-dodgers:
   summary: "hololive collabora con i Los Angeles Dodgers per una serata allo stadio di baseball."
 hizaki-gamma-contract-termination:
   title: "Risolto il contratto di Hizaki Gamma"
-  summary: "COVER risolve il contratto con Hizaki Gamma di UPROAR!!."
+  summary: "COVER annuncia la risoluzione del contratto con Hizaki Gamma."
 hololive-ark-2024:
   title: "hololive ARK apre su un server condiviso"
   summary: "Usada Pekora ospita circa nove giorni di sopravvivenza tra i dinosauri, con oltre 40 talent iscritte prima dell'inizio."
@@ -777,7 +777,7 @@ regloss-3d-debut-live:
   summary: "ReGLOSS si esibisce in 3D e svela nuovi outfit."
 jftc-recommendation-cover:
   title: "Raccomandazione dell'antitrust giapponese a COVER"
-  summary: "La Commissione per il commercio equo del Giappone rileva che alcuni subappaltatori hanno dovuto rifare lavori già consegnati senza compenso aggiuntivo e, con una raccomandazione ufficiale, chiede all'azienda di risarcirli e di evitare che accada di nuovo."
+  summary: "La Commissione per il commercio equo del Giappone rivolge a COVER una raccomandazione in base alla legge sui subappalti."
 sakura-miko-first-live:
   title: "Sakura Miko 1st Live «flower fantasista!»"
   summary: "Miko tiene il suo primo concerto solista all'Ariake Arena."

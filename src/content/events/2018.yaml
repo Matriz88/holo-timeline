@@ -64,10 +64,11 @@ events:
   - id: hitomi-chris-contract-end
     date: "2018-06-26"
     title: "Hitomi Chris leaves hololive"
-    summary: "COVER ends the contract with Hitomi Chris a few weeks after the debut."
+    summary: "COVER announces the end of its contract with Hitomi Chris."
     type: departure
     branch: hololive
     talents: [hitomi-chris]
+    sensitive: true
     sources:
       - "https://twitter.com/i/web/status/1011442661713051648"
       - "https://hololive.wiki/wiki/Hololive_Production/History"

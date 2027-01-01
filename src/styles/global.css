@@ -37,6 +37,7 @@
 @custom-variant wide (@media (min-width: 900px));
 @custom-variant compact (@media (max-width: 900px));
 @custom-variant narrow (@media (max-width: 700px));
+@custom-variant thumbnail (&:where(.card:has([data-kind='thumbnail']) *));
 
 @utility bg-branch-deep {
   background-color: color-mix(in srgb, var(--branch) 68%, var(--color-shade));

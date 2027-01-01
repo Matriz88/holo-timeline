@@ -117,7 +117,7 @@ describe('barPoints', () => {
 });
 
 describe('imageCandidates', () => {
-  const base = { moments: [], talents: [], highlight: false };
+  const base = { moments: [], talents: [], highlight: false, sensitive: false };
   const portraits = (id: string) => (id === 'x' ? 'https://hololivepro.com/x.png' : undefined);
 
   it('follows image, video, moment video, talent', () => {
@@ -148,6 +148,28 @@ describe('imageCandidates', () => {
 
   it('is empty when nothing is available', () => {
     expect(imageCandidates(base, portraits)).toEqual([]);
+  });
+
+  it('falls back to the portrait of an only talent, wherever it is listed', () => {
+    const moments = [{ date: '2020', title: 'm', talents: ['x'] }];
+    for (const event of [
+      { ...base, talents: ['x'] },
+      { ...base, moments },
+      { ...base, talents: ['x'], moments },
+    ]) {
+      expect(imageCandidates(event, portraits)).toEqual([{ src: 'https://hololivepro.com/x.png', kind: 'portrait' }]);
+    }
+  });
+
+  it('shows no portrait when several talents are involved', () => {
+    const moments = [{ date: '2020', title: 'm', talents: ['y'] }];
+    expect(imageCandidates({ ...base, talents: ['x', 'y'] }, portraits)).toEqual([]);
+    expect(imageCandidates({ ...base, talents: ['x'], moments }, portraits)).toEqual([]);
+  });
+
+  it('shows no picture for a sensitive event', () => {
+    const event = { ...base, sensitive: true, talents: ['x'], youtube: 'aaaaaaaaaaa' };
+    expect(imageCandidates({ ...event, image: 'https://hololivepro.com/a.png' }, portraits)).toEqual([]);
   });
 });
 

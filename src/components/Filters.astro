@@ -6,9 +6,10 @@ interface Props {
   branches: { id: string; name: string; color: string }[];
   types: EventType[];
   talentGroups: { name: string; talents: { id: string; name: string }[] }[];
+  sensitiveCount: number;
 }
 
-const { branches, types, talentGroups } = Astro.props;
+const { branches, types, talentGroups, sensitiveCount } = Astro.props;
 
 const fieldset = 'mb-4 flex flex-wrap gap-2';
 const legend = 'mb-2 p-0 font-bold';
@@ -28,13 +29,18 @@ const checkbox = 'm-0 accent-ink';
   data-count={t('eventCount')}
   data-i18n-attr="data-count:eventCount"
 >
-  <div class="mb-4">
+  <div class={fieldset}>
     <label class={option}>
       <input class={checkbox} type="checkbox" name="highlight" />
       <span class="text-[#ffc629]" aria-hidden="true">
         ★
       </span>
       <span data-i18n="highlightsOnly">{t('highlightsOnly')}</span>
+    </label>
+    <label class={option}>
+      <input class={checkbox} type="checkbox" name="sensitive" autocomplete="off" />
+      <span data-i18n="showSensitive">{t('showSensitive')}</span>
+      <span class="text-soft">({sensitiveCount})</span>
     </label>
   </div>
   <fieldset class={fieldset}>

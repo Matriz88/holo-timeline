@@ -42,5 +42,7 @@
   "highlightsOnly": "Événements majeurs uniquement",
   "showAll": "Tout afficher",
   "noMatches": "Aucun événement ne correspond à ces filtres.",
-  "eventCount": "Événements : {shown} sur {total}"
+  "eventCount": "Événements : {shown} sur {total}",
+  "showSensitive": "Afficher les événements sensibles",
+  "onlySensitive": "Les événements correspondants sont tous sensibles, ils sont donc masqués."
 }

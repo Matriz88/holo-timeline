@@ -60,6 +60,7 @@ const event = z.object({
   talents: z.array(reference('talents')).default([]),
   moments: z.array(moment).default([]),
   highlight: z.boolean().default(false),
+  sensitive: z.boolean().default(false),
   youtube: youtube.optional(),
   image: officialImage.optional(),
   sources: z.array(z.url()).min(1),

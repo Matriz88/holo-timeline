@@ -60,6 +60,7 @@ events:
 | `talents[]` | no | ids in `talents.yaml` |
 | `moments[]` | no | each with `date`, `title`, `talents[]`, `youtube`, `youtubeExternal` |
 | `highlight` | no | large frame, see [what goes in](#what-goes-in) |
+| `sensitive` | no | `false` unless it is one of the [sensitive events](#sensitive-events) |
 | `youtube` | no | 11-character video id |
 | `image` | no | URL on an [allowed host](#images) |
 
@@ -129,6 +130,24 @@ airani-iofifteen:
       title: "Inugami Korone debut"
 ```
 
+## Sensitive events
+
+```yaml
+- id: yozora-mel-contract-termination
+  type: departure
+  sensitive: true
+```
+
+| `sensitive: true` for | Its text says only |
+| --- | --- |
+| a contract closed by COVER | that COVER announced it |
+| a suspension | the suspension, its dates and the return |
+| a measure from an authority against the company | the authority and the subject |
+
+Don't add reasons, blame or other details. Graduations are never sensitive.
+
+The site hides these events until the visitor asks for them, and draws them without portraits, thumbnails or images.
+
 ## Verification
 
 ```mermaid
@@ -190,7 +209,7 @@ Official images and videos belong to COVER Corporation. Its [guidelines](https:/
 | --- | --- |
 | Official sources | images from official sites, videos from official hololive, holostars or talent channels |
 | Links only | no official file in the repository or the build |
-| Unaltered | no filters on images, thumbnails or the player, and no text over thumbnails |
+| Unaltered | no filters on images, thumbnails or the player, and no text or stickers over thumbnails |
 | Visible credit | "© COVER" on every event card with official material, and the notice in the footer |
 | Removal on request | take the material down as soon as COVER asks |
 | Non-commercial | no ads, donations, sponsors or sales |

@@ -43,6 +43,7 @@ A timeline in hololive style, with both a light and a dark theme.
 | Motion | one strong motion, the frame expanding into the event card; the rest is discreet |
 | Scrubber | a video player bar: density with one layer per branch, one chapter per year, the playhead knob, the "now playing" line with previous and next, and a preview of the event under the mouse |
 | Current event | larger frame with a branch-coloured ring, red dot, other frames dimmed; on the scrubber just the knob. Don't draw red lines across the stage or bar |
+| Dimming | other frames at 72% opacity, plus a fade on one side of the stage. Both are deliberate, so keep them when checking the [rights rules](content.md#rights-and-guidelines) |
 | Departures | sober: grey frame and ring, muted background, outlined label, without festive effects. Images keep their own colours |
 | Logo | `src/assets/logo.svg` (lettering as paths) and `logo-dark.svg`, used up to 700px. Wider screens get their WebP copies |
 | Link preview | `public/og.png`, 1200x630, dark logo centred on the dark `page` colour. Render it again when the logo changes |
@@ -58,7 +59,13 @@ A timeline in hololive style, with both a light and a dark theme.
     Dela Gothic One title         for rhythm, unrelated to importance
 ```
 
-Only highlights get the gold star sticker (navy outline, without a disc behind it), which straddles the top left corner. On desktop the rails sit `--drop` below the middle to leave room for the star, even below a two-line title.
+Only highlights get the gold star sticker (navy outline, without a disc behind it). On desktop the rails sit `--drop` below the middle to leave room for the star, even below a two-line title.
+
+```
+frame shows              star
+official image, talent   straddles the top left corner
+YouTube thumbnail        next to the date, clear of the thumbnail
+```
 
 ## Structure
 
@@ -128,7 +135,8 @@ The large years are evenly spaced; `yearPosition` moves their layer so the curre
 
 ```mermaid
 flowchart LR
-    E[all events] --> H{"major only?<br/>keeps highlight"}
+    E[all events] --> X{"sensitive?<br/>only if asked for"}
+    X --> H{"major only?<br/>keeps highlight"}
     H --> B{"branch<br/>any checked"}
     B --> Y{"type<br/>any checked"}
     Y --> T{"talent<br/>event or its moments[]"}
@@ -137,6 +145,18 @@ flowchart LR
 ```
 
 The density curve and the large years follow the filters too. The timeline stays around the current date, unless you pick a talent, in which case it starts from their first event.
+
+[Sensitive events](content.md#sensitive-events) don't just narrow the list like the other filters: they change what the timeline is made of. All the filtering is in `lib/filters.ts`.
+
+| | Box off (default) | Box on |
+| --- | --- | --- |
+| Positions, rails, density, years, totals, previous and next | as if they didn't exist | they count |
+| Page as built | `hidden` on their `li`, so nothing flashes on load | |
+| Link to one of them (`#id`) | ticks the box for that visit | opens it |
+| "Show all" | leaves the box off | leaves the box on |
+| Nothing to show, but hidden events match | a message with a button that ticks the box | |
+
+The scrubber has its year chapters built twice, one set for each state.
 
 The talent filter is kept in the address:
 
@@ -199,6 +219,7 @@ global.css          tokens, variants, @utility blocks too long for a class name,
 | `compact:` | up to 900px |
 | `wide:` | from 900px |
 | `dark:` | dark scheme on screen |
+| `thumbnail:` | inside a card whose frame shows a YouTube thumbnail |
 
 A later declaration in `global.css` wins over an earlier one.
 
@@ -277,11 +298,25 @@ A frame takes the first image that loads:
 flowchart TD
     A["event.image"] -- "missing or fails" --> B["event.youtube thumbnail"]
     B -- "missing or fails" --> C["first youtube in moments[]"]
-    C -- "missing or fails" --> D["first talent's image"]
-    D -- "missing or fails" --> E["branch colour with the logo's mark"]
+    C -- "missing or fails" --> S{"only one talent,<br/>moments[] included?"}
+    S -- yes --> D["that talent's image"]
+    S -- no --> E["branch colour with the logo's mark"]
+    D -- "missing or fails" --> E
 ```
 
+A portrait stands for an event only when the event is about that one talent:
+
+```
+talents: [azki]                          AZKi's portrait
+talents: [], moments[].talents: [azki]   AZKi's portrait
+talents: [omaru-polka, takane-lui]       the site's mark, with both in the card's talent list
+```
+
+For an event with several talents, look for an official group picture of that very event. Don't go looking for one when the event is a farewell, a suspension or a change of management.
+
 The last step is the `before:frame-mark` layer in `EventImage.astro`, large and faint in a corner, always there under the image. When that's all there is, the media area in the dialog becomes a low band.
+
+A sensitive event has no candidates and no portraits in its cast, so it always shows that last step.
 
 An external image can vanish at any time, so move on to the next one and don't leave a gap. Use `loading="lazy"` and fixed dimensions.
 

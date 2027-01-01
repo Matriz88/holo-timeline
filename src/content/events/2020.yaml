@@ -204,12 +204,12 @@ events:
   - id: tsukishita-kaoru-contract-end
     date: "2020-07-28"
     title: "Tsukishita Kaoru leaves HOLOSTARS"
-    summary: "Tsukishita Kaoru ends the contract with COVER."
+    summary: "Tsukishita Kaoru's contract with COVER comes to an end."
     type: departure
     branch: holostars
     talents: [tsukishita-kaoru]
     sources:
-      - "https://web.archive.org/web/20200728154506/https://cover-corp.com/2020/07/28/20200727/"
+      - "https://cover-corp.com/news/detail/20200728"
       - "https://hololive.wiki/wiki/Hololive_Production/History"
   - id: hololive-gen5-debut
     date: "2020-08-12"
@@ -252,7 +252,7 @@ events:
   - id: mano-aloe-graduation
     date: "2020-08-31"
     title: "Mano Aloe graduates"
-    summary: "After a two week suspension, Mano Aloe decides not to continue and graduates from hololive."
+    summary: "Mano Aloe graduates from hololive."
     type: departure
     branch: hololive
     talents: [mano-aloe]
@@ -301,14 +301,14 @@ events:
   - id: coco-haato-suspension-2020
     date: "2020-09-27"
     title: "COVER suspends Kiryu Coco and Akai Haato for three weeks"
-    summary: "COVER cites reuse of confidential information and remarks lacking consideration for residents of some regions. Both return on 19 October, after the company admits gaps in its guidelines and internal communication."
+    summary: "COVER announces a three-week suspension of Kiryu Coco and Akai Haato. Both return on 19 October."
     type: company
     branch: hololive
     talents: [kiryu-coco, akai-haato]
+    sensitive: true
     sources:
+      - "https://cover-corp.com/news/detail/20200927"
       - "https://panora.tokyo/archives/12114"
-      - "https://www.j-cast.com/2020/09/28395308.html?p=all"
-      - "https://ja.wikipedia.org/wiki/%E6%A1%90%E7%94%9F%E3%82%B3%E3%82%B3"
   - id: gawr-gura-1m
     date: "2020-10-23"
     title: "Gawr Gura reaches 1 million subscribers"

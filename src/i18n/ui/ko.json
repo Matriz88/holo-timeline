@@ -42,5 +42,7 @@
   "highlightsOnly": "주요 이벤트만",
   "showAll": "모두 보기",
   "noMatches": "조건에 맞는 이벤트가 없습니다.",
-  "eventCount": "이벤트 {total}개 중 {shown}개"
+  "eventCount": "이벤트 {total}개 중 {shown}개",
+  "showSensitive": "민감한 이벤트 보기",
+  "onlySensitive": "조건에 맞는 이벤트가 모두 민감한 내용이라 숨겨져 있습니다."
 }
