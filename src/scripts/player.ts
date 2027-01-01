@@ -403,6 +403,7 @@ function sync(animate = true) {
     const open = () => {
       fill(li);
       if (!dialog.open) dialog.showModal();
+      dialog.scrollTo({ top: 0 });
     };
     opened = li;
     if (animate) morph(li, true, open);
