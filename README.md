@@ -1,8 +1,6 @@
 <h1 align="center">
-  <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="src/assets/logo-dark-340.webp 1x, src/assets/logo-dark-680.webp 2x">
-    <img src="src/assets/logo-340.webp" srcset="src/assets/logo-340.webp 1x, src/assets/logo-680.webp 2x" alt="holoTimeline" width="340">
-  </picture>
+  <img src="src/assets/logo-340.webp#gh-light-mode-only" srcset="src/assets/logo-340.webp 1x, src/assets/logo-680.webp 2x" alt="holoTimeline" width="340">
+  <img src="src/assets/logo-dark-340.webp#gh-dark-mode-only" srcset="src/assets/logo-dark-340.webp 1x, src/assets/logo-dark-680.webp 2x" alt="holoTimeline" width="340">
 </h1>
 
 An interactive timeline of hololive production's history, from the founding of COVER to today.
