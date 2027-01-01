@@ -11,7 +11,7 @@ export interface CheckInput {
     }[];
   }[];
   talents: { id: string; branch: string; image?: string | undefined }[];
-  branches: { id: string; mergesInto?: string | undefined }[];
+  branches: { id: string; end?: string | undefined; mergesInto?: string | undefined }[];
   faces: string[];
 }
 
@@ -22,6 +22,7 @@ const FACES_FILE = 'src/data/faces.yaml';
 export function findDataErrors({ years, talents, branches, faces }: CheckInput): string[] {
   const errors: string[] = [];
   const branchIds = new Set(branches.map((b) => b.id));
+  const branchEnds = new Map(branches.map((b) => [b.id, b.end]));
   const talentIds = new Set(talents.map((t) => t.id));
   const eventFiles = new Map<string, string>();
 
@@ -56,6 +57,10 @@ export function findDataErrors({ years, talents, branches, faces }: CheckInput):
         errors.push(`${where}: date ${event.date} is outside year ${year}`);
       }
       if (!branchIds.has(event.branch)) errors.push(`${where}: unknown branch "${event.branch}"`);
+      const end = branchEnds.get(event.branch);
+      if (end && event.date > end) {
+        errors.push(`${where}: date ${event.date} is after branch "${event.branch}" ended on ${end}`);
+      }
       for (const id of event.talents) {
         if (!talentIds.has(id)) errors.push(`${where}: unknown talent "${id}"`);
       }

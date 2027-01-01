@@ -33,6 +33,12 @@ describe('findDataErrors', () => {
     expect(findDataErrors(input({ talents: [{ id: 'sora', branch: 'xx' }] }))[0]).toContain('talent "sora"');
   });
 
+  it('rejects an event dated after its branch ended', () => {
+    const branches = [{ id: 'jp', end: '2022-01-01' }];
+    expect(findDataErrors(input({ branches }))).toEqual([]);
+    expect(findDataErrors(input({ branches: [{ id: 'jp', end: '2021-12-31' }] }))[0]).toContain('ended on 2021-12-31');
+  });
+
   it('asks for the face of every artwork, and of known talents only', () => {
     const talents = [{ id: 'sora', branch: 'jp', image: 'https://hololivepro.com/sora.png' }];
     expect(findDataErrors(input({ talents }))[0]).toContain('no face');

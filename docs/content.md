@@ -100,7 +100,7 @@ inonaka-music:
   mergesInto: hololive
 ```
 
-`start`, `end` and `mergesInto` draw the tracks that begin, end or merge. `colorDark` replaces `color` in the dark scheme, for a colour too dim to see there.
+`start`, `end` and `mergesInto` draw the tracks that begin, end or merge. An event dated after a branch's `end` goes under the branch it merged into: its own track has stopped, and the build fails. `colorDark` replaces `color` in the dark scheme, for a colour too dim to see there.
 
 ## Talent
 
@@ -260,7 +260,7 @@ revision read              2026-08-31
 
 ## Automatic checks
 
-`reference()` reports a missing id unclearly, so `src/lib/load.ts` also checks references (including `moments[]` and `mergesInto`), duplicate ids and the year of each date:
+`reference()` reports a missing id unclearly, so `src/lib/load.ts` also checks references (including `moments[]` and `mergesInto`), duplicate ids, the year of each date and events dated after their branch ended:
 
 ```
 Invalid timeline data:
