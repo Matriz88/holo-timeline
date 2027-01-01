@@ -196,6 +196,14 @@ export function frameSize(id: string): number {
   return FRAME_SIZES[hash % FRAME_SIZES.length]!;
 }
 
+// Steps are 130px at least, so this many events on each side fill any screen.
+const REACH = 20;
+
+/** Whether an event is close enough to the current one to be drawn. */
+export function isNear(index: number, current: number): boolean {
+  return Math.abs(index - current) <= REACH;
+}
+
 function trackScale(dates: readonly string[]): (date: string) => number {
   const range = timeRange(dates);
   const points = dates.map((d) => dateToPosition(d, range));

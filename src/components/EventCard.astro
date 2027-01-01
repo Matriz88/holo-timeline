@@ -46,7 +46,7 @@ const castItem = 'flex items-center gap-2';
   id={event.id}
   class:list={[
     'event mb-12',
-    'js:absolute js:top-0 js:bottom-0 js:left-[calc(50cqw+var(--i)*var(--step))] js:m-0 js:w-0 js:[&.is-current]:z-1',
+    'js:absolute js:top-0 js:bottom-0 js:left-[calc(50cqw+var(--i)*var(--step))] js:m-0 js:w-0 js:data-far:hidden js:[&.is-current]:z-1',
     'js:[--dot:calc(var(--row)+(var(--lane)+0.5)*var(--lane-gap))]',
     'narrow:js:top-[calc(var(--anchor)+var(--i)*var(--step))] narrow:js:bottom-auto narrow:js:left-0 narrow:js:h-0 narrow:js:w-full',
     'narrow:js:[--dot:calc(var(--pad)+(var(--lane)+0.5)*var(--lane-gap))]',

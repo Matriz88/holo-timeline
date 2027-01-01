@@ -120,6 +120,8 @@ flowchart LR
 
 On desktop a vertical mouse wheel scrolls the stage sideways.
 
+With JavaScript on, only the events within 20 of the current one are drawn (`isNear`). This keeps opening the event card fast, since a modal dialog restyles everything drawn. Browser find and screen readers reach only those events.
+
 Events are evenly spaced, whatever their dates, so dragging the bar scrolls the stage at a constant rate:
 
 ```

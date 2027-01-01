@@ -27,7 +27,14 @@ import {
   sortEvents,
   timeRange,
   trackToBar,
+  isNear,
 } from './timeline';
+
+describe('isNear', () => {
+  it('keeps 20 events on each side of the current one', () => {
+    expect([79, 80, 100, 120, 121].map((index) => isNear(index, 100))).toEqual([false, true, true, true, false]);
+  });
+});
 
 describe('sortEvents', () => {
   it('orders by date, partial dates first, then by id', () => {

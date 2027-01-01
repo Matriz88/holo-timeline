@@ -24,12 +24,13 @@
 
 /* The order matters: a later variant wins over an earlier one. */
 @custom-variant js (&:where(.js *));
+/* Keep `&` outside :where(): `:where(X:has(Y) *)` restyles the whole page on every DOM change. */
 @custom-variant dark {
-  &:where(:root:has(> head > meta[name='color-scheme'][content='dark']) *) {
+  :where(:root:has(> head > meta[name='color-scheme'][content='dark'])) & {
     @slot;
   }
   @media (prefers-color-scheme: dark) {
-    &:where(:root:has(> head > meta[name='color-scheme'][content='light dark']) *) {
+    :where(:root:has(> head > meta[name='color-scheme'][content='light dark'])) & {
       @slot;
     }
   }
@@ -37,7 +38,7 @@
 @custom-variant wide (@media (min-width: 900px));
 @custom-variant compact (@media (max-width: 900px));
 @custom-variant narrow (@media (max-width: 700px));
-@custom-variant thumbnail (&:where(.card:has([data-kind='thumbnail']) *));
+@custom-variant thumbnail (:where(.card:has([data-kind='thumbnail'])) &);
 
 @utility bg-branch-deep {
   background-color: color-mix(in srgb, var(--branch) 68%, var(--color-shade));

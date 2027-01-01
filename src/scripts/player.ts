@@ -4,6 +4,7 @@ import {
   barToTrack,
   densityLayers,
   densityPath,
+  isNear,
   laneOrder,
   railPath,
   railSpan,
@@ -95,6 +96,7 @@ function render() {
   $('.readout-date').textContent = label;
   $('.readout-title').textContent = title;
   const index = event ? shown.indexOf(event) : 0;
+  shown.forEach((li, i) => li.toggleAttribute('data-far', !isNear(i, index)));
   bar.setAttribute('aria-valuemax', String(last));
   bar.setAttribute('aria-valuenow', String(index));
   bar.setAttribute('aria-valuetext', `${label}, ${title}`);
@@ -161,6 +163,8 @@ bar.addEventListener('pointerdown', (e) => {
 });
 
 let peeked: HTMLLIElement | undefined;
+// Read once: asking on every move restyles the page twice a frame.
+let peekWidth = 0;
 
 function showPeek(e: PointerEvent) {
   if (e.pointerType !== 'mouse' || shown.length === 0) return;
@@ -177,7 +181,8 @@ function showPeek(e: PointerEvent) {
     $('.peek-date').textContent = li.dataset.label!;
     $('.peek-title').textContent = $('.card-title', li).textContent;
   }
-  const left = Math.min(box.width - peek.offsetWidth, Math.max(0, x - peek.offsetWidth / 2));
+  peekWidth ||= peek.offsetWidth;
+  const left = Math.min(box.width - peekWidth, Math.max(0, x - peekWidth / 2));
   peek.style.transform = `translateX(${left}px)`;
 }
 
@@ -495,7 +500,10 @@ $('.events').addEventListener('click', (e) => {
 });
 function center() {
   const index = shown.findIndex((li) => li.id === linked());
-  if (index !== -1) goTo(index, false);
+  if (index === -1) return;
+  goTo(index, false);
+  // Now, so that the card is drawn before the dialog expands from it.
+  render();
 }
 
 // popstate also covers an address edited by hand; listening to hashchange too would run twice.
