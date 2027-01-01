@@ -6,7 +6,7 @@
 - **Complete timeline.** Include every event from the source, plus major ones it misses when an official source confirms them. `highlight` goes on every major event, with no cap per year: it sets the frame size, and every event appears either way.
 - **One fact, one event.** A generation debuting over several days is a single event with several `moments`. `date` is the first day.
 - `type`: `departure` covers graduation, end of contract and termination; `live` covers concerts and 3D showcases; `media` covers series, games, music and outfits; `company` covers branch launches, closures and mergers, transfers, and COVER news.
-- `branches`: `start`, `end` and `mergesInto` draw the tracks that begin, end or merge.
+- `branches`: `start`, `end` and `mergesInto` draw the tracks that begin, end or merge. `colorDark` replaces `color` in the dark scheme, for a colour too dim to see there.
 - **Quote dates**, or YAML converts them and the build fails. When the day is unknown, write `"2019-12"` or `"2019"`.
 - `id` is also the shareable address: keep it unchanged once published.
 - `reference()` reports a missing id unclearly, so `src/lib/load.ts` checks references (including those in `moments` and `mergesInto`), duplicate ids and the year of each date, and stops the build naming the file and event.

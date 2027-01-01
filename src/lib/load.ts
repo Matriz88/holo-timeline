@@ -9,7 +9,12 @@ export async function loadTimeline() {
     getCollection('branches'),
   ]);
 
-  const branches = branchEntries.map(({ id, data }) => ({ ...data, id, mergesInto: data.mergesInto?.id }));
+  const branches = branchEntries.map(({ id, data: { colorDark, ...data } }) => ({
+    ...data,
+    id,
+    color: colorDark ? `light-dark(${data.color}, ${colorDark})` : data.color,
+    mergesInto: data.mergesInto?.id,
+  }));
   const talents = talentEntries.map(({ id, data }) => ({ ...data, id, branch: data.branch.id }));
   const years = yearEntries.map((entry) => ({
     file: entry.filePath ?? `src/content/events/${entry.id}.yaml`,

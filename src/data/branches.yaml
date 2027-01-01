@@ -3,6 +3,7 @@
 hololive-production:
   name: "hololive production"
   color: "#14213d"
+  colorDark: "#8499c4"
   start: "2016-06-13"
 hololive:
   name: "hololive"
@@ -17,6 +18,7 @@ inonaka-music:
 holostars:
   name: "HOLOSTARS"
   color: "#2b4fc7"
+  colorDark: "#6484ea"
   start: "2019-06-08"
 hololive-china:
   name: "hololive China"
@@ -26,6 +28,7 @@ hololive-china:
 hololive-indonesia:
   name: "hololive Indonesia"
   color: "#7b4fd6"
+  colorDark: "#9a78ea"
   start: "2020-04-10"
   end: "2026-09-07"
   mergesInto: hololive
@@ -38,10 +41,12 @@ hololive-english:
 holostars-english:
   name: "HOLOSTARS English"
   color: "#5b6b8f"
+  colorDark: "#6b7ca3"
   start: "2022-07-23"
 hololive-dev-is:
   name: "hololive DEV_IS"
   color: "#a63a78"
+  colorDark: "#cc5c9c"
   start: "2023-09-09"
   end: "2026-09-07"
   mergesInto: hololive

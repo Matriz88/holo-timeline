@@ -20,11 +20,14 @@ const officialImage = z.url().refine((u) => {
 const date = z.string().regex(/^\d{4}(-\d{2}(-\d{2})?)?$/);
 const youtube = z.string().regex(/^[\w-]{11}$/);
 
+const color = z.string().regex(/^#[0-9a-f]{6}$/i);
+
 const branches = defineCollection({
   loader: file('src/data/branches.yaml'),
   schema: z.object({
     name: z.string(),
-    color: z.string().regex(/^#[0-9a-f]{6}$/i),
+    color,
+    colorDark: color.optional(),
     start: date,
     end: date.optional(),
     mergesInto: reference('branches').optional(),

@@ -1,0 +1,30 @@
+---
+import type { ImageMetadata } from 'astro';
+
+interface Props {
+  alt: string;
+}
+
+const { alt } = Astro.props;
+const files = import.meta.glob<ImageMetadata>('../assets/logo*.{svg,webp}', { eager: true, import: 'default' });
+const src = (file: string) => files[`../assets/${file}`]!.src;
+const sizes = { 340: '1x', 425: '1.25x', 510: '1.5x', 680: '2x', 1020: '3x' };
+const logos = [
+  { name: 'logo', visible: 'on-light' },
+  { name: 'logo-dark', visible: 'on-dark' },
+];
+---
+
+{logos.map(({ name, visible }) => (
+  <picture class={visible}>
+    <source media="(max-width: 700px)" srcset={src(`${name}.svg`)} />
+    <img
+      class="logo"
+      src={src(`${name}-340.webp`)}
+      srcset={Object.entries(sizes).map(([width, density]) => `${src(`${name}-${width}.webp`)} ${density}`).join(', ')}
+      width="340"
+      height="56"
+      alt={alt}
+    />
+  </picture>
+))}

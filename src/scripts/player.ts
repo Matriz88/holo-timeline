@@ -185,6 +185,12 @@ addEventListener('keydown', (e) => {
   move();
 });
 
+function showCount() {
+  $('.filters-count').textContent = filters.dataset
+    .count!.replace('{shown}', String(shown.length))
+    .replace('{total}', String(all.length));
+}
+
 /** `fromStart` shows the first match, so that a talent's story is read from the beginning. */
 function applyFilters(fromStart = false) {
   const checked = (name: string) =>
@@ -255,9 +261,7 @@ function applyFilters(fromStart = false) {
   const badge = $('.filters-on');
   badge.hidden = active === 0;
   badge.textContent = String(active);
-  $('.filters-count').textContent = filters.dataset
-    .count!.replace('{shown}', String(shown.length))
-    .replace('{total}', String(all.length));
+  showCount();
   empty.hidden = shown.length > 0;
 
   const from = fromStart ? '' : (anchor?.dataset.date ?? '');
@@ -494,4 +498,5 @@ addEventListener('load', () => {
   });
 });
 render();
+showCount();
 restoreTalent();

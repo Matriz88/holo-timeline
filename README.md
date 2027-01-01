@@ -7,6 +7,9 @@
 
 An interactive timeline of hololive production's history, from the founding of COVER to today.
 
+> [!NOTE]
+> This is a fan project, so some information may be inaccurate. If you would like to help, see [CONTRIBUTING.md](CONTRIBUTING.md).
+
 **[Open the timeline](https://matriz88.github.io/holo-timeline/)**
 
 ## Features
@@ -34,12 +37,12 @@ yarn dev
 
 On Node.js 26, run `npm install -g corepack` before `corepack enable`.
 
-| Command | What it does |
-|---|---|
-| `yarn dev` | Starts the development server |
-| `yarn test` | Runs the tests |
-| `yarn build` | Checks the data and types, then builds the site |
-| `yarn preview` | Serves the built site |
+| Command        | What it does                                    |
+| -------------- | ----------------------------------------------- |
+| `yarn dev`     | Starts the development server                   |
+| `yarn test`    | Runs the tests                                  |
+| `yarn build`   | Checks the data and types, then builds the site |
+| `yarn preview` | Serves the built site                           |
 
 On Windows, use a path with an uppercase drive letter (`C:\...`), or the tests fail.
 

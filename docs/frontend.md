@@ -4,8 +4,8 @@
 
 The whole history is one video and the visitor holds the playback bar: a horizontal stage of event "frames" with large years behind them, and a fixed scrubber with years as chapters, an event density curve and one track per branch. Only the visitor moves the timeline.
 
-- A bright control room. Colours and fonts are set in `src/styles/global.css`: `--live` red is for the playhead, the current event and the video play button, every other accent comes from the branch.
-- The logo is `src/assets/logo.svg`, lettering drawn as paths. Dela Gothic One for years and event titles, Zen Kaku Gothic New for text; these two cover Japanese.
+- A control room, bright by day and dark by night. Colours and fonts are set in `src/styles/global.css`: `--live` red is for the playhead, the current event and the video play button, every other accent comes from the branch.
+- The logo is `src/assets/logo.svg`, lettering drawn as paths, with `logo-dark.svg` for the dark scheme and WebP copies of both. `public/og.png` (1200x630, the dark logo centred on the dark `--bg`) is the image of link previews: render it again when the logo changes. Dela Gothic One for years and event titles, Zen Kaku Gothic New for text; these two cover Japanese.
 - One strong motion, the frame expanding into the event card; the rest is discreet.
 - `highlight` events get a large frame, the others a small one.
 - Departures are sober: muted colour, no festive effects.
@@ -21,6 +21,14 @@ The whole history is one video and the visitor holds the playback bar: a horizon
 - The talent filter matches the event's `talents` and those of its `moments`, and is kept in the address as `?talent=ID`.
 - Under any filter, the stage draws only the branches of the events shown and closes up their lanes.
 - The footer is always present: unofficial fan site, not affiliated with COVER Corp., rights belong to their owners, wiki credit and licence.
+
+## Light and dark
+
+- The site follows the system. The header button saves the opposite scheme in `localStorage`; going back to the system's scheme clears the saved value.
+- `<meta name="color-scheme">` holds the current choice (`light dark`, `light` or `dark`) and `global.css` maps it to the `color-scheme` property. An inline script in the `<head>` restores it before the first paint.
+- A colour that changes is a token written with `light-dark()`. Use `--ink` for text and borders, and `--shade` for surfaces that stay dark under white text or video.
+- For anything that is not a colour, render both versions with the classes `on-light` and `on-dark`.
+- `src/lib/theme.test.ts` checks the contrast of text and branch colours. The `theme-color` tags in the page repeat the two `--bg` values.
 
 ## Motion and accessibility
 
