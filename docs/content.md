@@ -1,30 +1,198 @@
 # Data and content
 
-## Data model
+## Where data lives
 
-- The schema is `src/content.config.ts`. Events live in `src/content/events/YEAR.yaml` (`2022.yaml` is a good model), branches in `src/data/branches.yaml`, talents in `src/data/talents.yaml`.
-- **Complete timeline.** Include every event from the source, plus major ones it misses when an official source confirms them. `highlight` sets the large frame, kept for turning points on the scale of COVER's founding: the company itself, the opening of a branch, the first all-group fes. The other frames vary in size on their own. Every event appears either way.
-- **One fact, one event.** A generation debuting over several days is a single event with several `moments`. `date` is the first day.
-- `type`: `departure` covers graduation, end of contract and termination; `live` covers concerts and 3D showcases; `media` covers series, games, music and outfits; `company` covers branch launches, closures and mergers, transfers, and COVER news.
-- `branches`: `start`, `end` and `mergesInto` draw the tracks that begin, end or merge. `colorDark` replaces `color` in the dark scheme, for a colour too dim to see there.
-- **Quote dates**, or YAML converts them and the build fails. When the day is unknown, write `"2019-12"` or `"2019"`.
-- `id` is also the shareable address: keep it unchanged once published.
-- `reference()` reports a missing id unclearly, so `src/lib/load.ts` checks references (including those in `moments` and `mergesInto`), duplicate ids and the year of each date, and stops the build naming the file and event.
+```
+src/
+├── content.config.ts          schema
+├── content/events/YEAR.yaml   events, one file per year (2022.yaml is a good model)
+├── data/branches.yaml         branches
+├── data/talents.yaml          talents
+└── lib/load.ts                cross-file checks
+```
 
-## Content rules
+```mermaid
+flowchart LR
+    Y["YEAR.yaml"] -- "events[]" --> E[Event]
+    E -- "moments[]" --> M[Moment]
+    E -- "branch" --> B[Branch]
+    E -- "talents[]" --> T[Talent]
+    M -- "talents[]" --> T
+    T -- "branch" --> B
+```
 
-1. **Verified facts only.** Dates, names, URLs and video ids come from a page you opened: an official source first, or the [wiki history page](https://hololive.wiki/wiki/Hololive_Production/History). Anything you cannot verify stays out of the data and is listed in your report.
-2. Write in English, in your own words. The wiki is CC BY-SA 4.0: rephrase it. An event with no source of its own cites the wiki page.
-3. `youtube`: only videos from official hololive, holostars or talent channels. Open the video and check the channel; if you cannot, leave the field empty. The video must be public. `youtube` also needs embedding allowed, or the site player cannot start it; when embedding is disabled, put the id in the moment's `youtubeExternal`, which shows a plain link.
-4. `talents.url`: only official profiles on `hololivepro.com` and subdomains, such as `https://hololive.hololivepro.com/en/talents/tokino-sora/`. Open each page before adding it. A talent with no live page has no `url`.
-5. **Official images are linked, never stored.** No official image file anywhere in the repository, `public/`, the Astro cache or build output: use `<img>`, as `<Image>` downloads and optimizes. The schema accepts official domains, COVER's archive on `images.microcms-assets.io` and the wiki's images on `static.wikitide.net`. Prefer the official copy of an image, use event artwork and leave logos out.
-   - `talents.image` is the full artwork from the profile page (`pr-img`), used by the frames: take the official 768px-wide copy (`-768xHEIGHT` before the extension) when the original is wider, as the browser shrinks a large one into a grainy frame; `talents.icon` is the small avatar (`megane`), used by the event card.
-6. No personal data or real identities of talents. Keep a respectful tone on graduations and terminations.
-7. A saved copy of the wiki page goes in `raw/history.html`; `raw/` stays in `.gitignore`. If the wiki shows an anti-bot check, ask the owner for the file.
+A branch can also point at another branch, with the optional `mergesInto`: the one it ended up inside.
+
+```mermaid
+flowchart LR
+    A["inonaka-music<br/>ends 2022-04-01"] -- mergesInto --> H[hololive]
+```
+
+## Event
+
+```yaml
+year: 2020
+events:
+  - id: suisei-3d-debut
+    date: "2020-03-01"
+    title: "Hoshimachi Suisei goes 3D"
+    summary: "Suisei reveals a first official 3D model on stream."
+    type: live
+    branch: hololive
+    moments:
+      - date: "2020-03-01"
+        title: "Hoshimachi Suisei 3D debut"
+        talents: [hoshimachi-suisei]
+        youtube: FZnG1t34wCs
+    sources:
+      - "https://hololive.wiki/wiki/Hoshimachi_Suisei"
+```
+
+| Field | Required | Rule |
+| --- | --- | --- |
+| `id` | yes | `a-z 0-9 -`. It is the shareable address, so don't change it once published |
+| `date` | yes | first day, quoted |
+| `title` | yes | up to 80 characters |
+| `summary` | yes | up to 280 characters |
+| `type` | yes | see [types](#types) |
+| `branch` | yes | id in `branches.yaml` |
+| `sources[]` | yes | at least one URL |
+| `talents[]` | no | ids in `talents.yaml` |
+| `moments[]` | no | each with `date`, `title`, `talents[]`, `youtube`, `youtubeExternal` |
+| `highlight` | no | large frame, see [what goes in](#what-goes-in) |
+| `youtube` | no | 11-character video id |
+| `image` | no | URL on an [allowed host](#images) |
+
+### Dates
+
+```yaml
+date: "2019-12-03"   # day
+date: "2019-12"      # day unknown
+date: "2019"         # month unknown
+date: 2019-12-03     # build fails: YAML turns it into a date object
+```
+
+### Types
+
+| `type` | Covers |
+| --- | --- |
+| `debut` | debuts |
+| `departure` | graduation, end of contract, termination |
+| `live` | concerts, 3D showcases |
+| `media` | series, games, music, outfits |
+| `milestone` | subscriber and view records |
+| `company` | branch launches, closures, mergers, transfers, COVER news |
+
+## Branch
+
+```yaml
+inonaka-music:
+  name: "INNK Music"
+  color: "#d6569b"
+  start: "2019-05-19"
+  end: "2022-04-01"
+  mergesInto: hololive
+```
+
+`start`, `end` and `mergesInto` draw the tracks that begin, end or merge. `colorDark` replaces `color` in the dark scheme, for a colour too dim to see there.
+
+## Talent
+
+```yaml
+airani-iofifteen:
+  name: "Airani Iofifteen"
+  branch: hololive-indonesia
+  url: https://hololive.hololivepro.com/en/talents/airani-iofifteen/
+  image: https://hololive.hololivepro.com/wp-content/uploads/2020/07/Airani-Iofifteen_pr-img_01-768x768.webp
+  icon: https://hololive.hololivepro.com/wp-content/uploads/2020/07/Airani-Iofifteen_megane_01.png
+```
+
+| Field | What it is | Used by |
+| --- | --- | --- |
+| `url` | official profile on `hololivepro.com` or a subdomain. Open it before adding it. If there is no live page, leave `url` out | cast list |
+| `image` | `pr-img` full artwork. When the original is wider than 768px, take the `-768xHEIGHT` copy, because a larger one looks grainy when the browser shrinks it | frames |
+| `icon` | `megane` small avatar | event card |
+
+## What goes in
+
+- **Keep the timeline complete**: include every event the wiki lists, and add the major ones it's missing when an official or trusted community source confirms them.
+- **Use one event per fact**: a generation that debuts over several days is a single event with several `moments[]`.
+- **Save `highlight` for turning points** on the scale of COVER's founding (the company itself, the opening of a branch, the first all-group fes). The other frames get their size automatically, and every event is shown either way.
+
+```yaml
+- id: hololive-gamers-okayu-korone
+  date: "2019-04-06"
+  moments:
+    - date: "2019-04-06"
+      title: "Nekomata Okayu debut"
+    - date: "2019-04-13"
+      title: "Inugami Korone debut"
+```
+
+## Verification
+
+```mermaid
+flowchart TD
+    F[New fact] --> O{Confirmed by an official source?}
+    O -- yes --> A[Add it, cite the official source]
+    O -- no --> W{Confirmed by the wiki or a trusted community source?}
+    W -- yes --> B[Add it, cite that source]
+    W -- no --> R["Leave it out, mention it as unverified<br/>in your contribution (PR, issues)"]
+```
+
+This applies to dates, names, URLs and video ids. Community sources include the [hololive wiki](https://hololive.wiki).
+
+Write each `title`, `summary` and `moments[].title` in English, in your own words: don't copy any sentence from the wiki or any other source, especially since wiki text is licensed CC BY-SA 4.0.
+
+Don't include personal data or talents' real identities. Keep a respectful tone when writing about graduations and terminations.
+
+### Videos
+
+```mermaid
+flowchart TD
+    V[Video] --> C{"Public, on an official hololive,<br/>holostars or talent channel?"}
+    C -- "no or cannot check" --> E[Leave the field empty]
+    C -- yes --> M{Embedding allowed?}
+    M -- yes --> Y["youtube: ID<br/>(site player)"]
+    M -- no --> X["youtubeExternal: ID<br/>(plain link, moments only)"]
+```
+
+### Images
+
+**Link official images, don't store them.** No official image file should end up in the repository, `public/`, the Astro cache or the build output.
+
+```astro
+<img src={event.image} />     <!-- yes: the browser loads it from the host -->
+<Image src={event.image} />   <!-- no: Astro downloads and optimizes it -->
+```
+
+Hosts the schema accepts:
+
+```
+ytimg.com  hololivepro.com  hololive.tv  cover-corp.com
+hololive-official-cardgame.com                          (and their subdomains)
+images.microcms-assets.io/assets/6368857617454c2591b02acff18e76bb/   COVER's archive
+static.wikitide.net/hololivewiki/                                    wiki images
+```
+
+Prefer the official copy of an image. Use event artwork, and don't use logos.
 
 ## Reading the wiki
 
-- Check dates against the official source: the wiki has wrong years, entries out of order and future tense for past events. Follow the date of the official source across time zones.
-- When the wiki gives one date for a whole generation, give a member their own date only with a source for it.
-- Its member list omits former talents and its history omits some debuts.
-- Recheck ranking claims such as "fifth to reach" before repeating them.
+| Common problem | What to do |
+| --- | --- |
+| Wrong years, entries out of order, future tense for past events | check the official source and follow its date across time zones |
+| One date for a whole generation | only give a member their own date if a source supports it |
+| Former talents and some debuts are missing from its lists | don't treat those lists as complete |
+| Ranking claims such as "fifth to reach" | check them again before repeating them |
+
+## Automatic checks
+
+`reference()` reports a missing id unclearly, so `src/lib/load.ts` also checks references (including `moments[]` and `mergesInto`), duplicate ids and the year of each date:
+
+```
+Invalid timeline data:
+- src/content/events/2020.yaml: event "suisei-3d-debut", moment 1: unknown talent "suisei"
+- src/content/events/2020.yaml: event "suisei-3d-debut": date 2021-03-01 is outside year 2020
+- src/content/events/2021.yaml: event "suisei-3d-debut": duplicate id, already used in src/content/events/2020.yaml
+```

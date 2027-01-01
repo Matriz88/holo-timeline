@@ -1,61 +1,305 @@
 # Frontend
 
-## Concept and visual direction
+## Concept
 
-The whole history is one video and the visitor holds the playback bar: a horizontal stage of event "frames" with large years behind them, and a fixed scrubber with years as chapters, an event density curve and one track per branch. Only the visitor moves the timeline.
+The whole history works like a video, and the visitor holds the playback bar. **Only the visitor moves the timeline.**
 
-- A control room, bright by day and dark by night. Colours and fonts are set in the `@theme` block of `src/styles/global.css`: `live` red is for the playhead, the current event and the video play button, every other accent comes from the branch.
-- The logo is `src/assets/logo.svg`, lettering drawn as paths, with `logo-dark.svg` for the dark scheme and WebP copies of both. `public/og.png` (1200x630, the dark logo centred on the dark `page` colour) is the image of link previews: render it again when the logo changes. Dela Gothic One for years and event titles, Zen Kaku Gothic New for text; these two cover Japanese.
-- One strong motion, the frame expanding into the event card; the rest is discreet.
-- The scrubber reads as a video player bar: density, then the track cut into one chapter per year, the playhead knob on it, and the "now playing" line with previous and next. No play button: only the visitor moves the timeline.
-- `highlight` events are one type: always the largest frame, with a gold star sticker (navy outline, no disc behind) straddling its top left corner; on desktop the rails sit `--drop` below the middle to leave room above for it, under a two-line title too (no play symbol there: it reads as a video). The other frames take one of two smaller sizes, scattered by `frameSize` for rhythm, with no link to importance. Titles of highlights use Dela Gothic One, the others Zen Kaku Gothic New bold.
-- The current event is marked by its larger frame and red dot, the scrubber's position by the knob alone. No red lines across the stage or the bar.
-- Departures are sober: muted colour, no festive effects.
+```
+DESKTOP                                          UP TO 700px
+┌────────────────────────────────────────┐       ┌───────────────────┐
+│ Logo        lang  theme  filters  repo │       │ Logo  lang ☾ filt │
+├────────────────────────────────────────┤       ├───────────────────┤
+│       2019         2020        (years) │       │ ┊┊   ┌──────────┐ │
+│      ┌────┐      ★┌──────┐             │       │ ┊●───┤  frame   │ │
+│      └──┬─┘       └──┬───┘   (frames)  │       │ ┊┊   └──────────┘ │
+│ ════════●════════════●═══════ (rails)  │       │ ┊┊   ┌──────────┐ │
+│ ───────────●──────┴──┴──────           │       │ ┊┊●──┤  frame   │ │
+│          ┌──┴─┐                        │       │ ┊┊   └──────────┘ │
+│          └────┘            ↔ scroll    │       │ rails    ↕ scroll │
+├────────────────────────────────────────┤       ├───────────────────┤
+│ ⏮ ⏭  ● date  title of current event    │       │ ⏮ ⏭  ● title      │
+│ ▁▂▅▇▅▃▂▃▆▇▆▄▂          (density)      │       │ ▁▂▅▇▅▃▂           │
+│ ━━━━ ━━━━ ●━━━ ━━━━     (year chapters)│       │ ━━ ━━ ●━ ━━       │
+├────────────────────────────────────────┤       ├───────────────────┤
+│ footer: disclaimer, credits            │       │ footer            │
+└────────────────────────────────────────┘       └───────────────────┘
+```
+
+On screens wider than 900px, an intro panel with the year span sits at the start of the stage, left of the first frame.
+
+The footer is always present: unofficial fan site, not affiliated with COVER Corp., rights belong to their owners, wiki credit and licence.
+
+## Visual direction
+
+A timeline in hololive style, with both a light and a dark theme.
+
+| Element | Rule |
+| --- | --- |
+| Colours, fonts | `@theme` in `src/styles/global.css` |
+| `live` red | only for the playhead, the played part of the chapters, the current event's dot (rail and readout) and the play button on the video cover |
+| Accents | they come from the branch. The one exception is the gold of the highlight star |
+| Fonts | Dela Gothic One for years, highlight titles and the card title, Zen Kaku Gothic New for everything else |
+| Motion | one strong motion, the frame expanding into the event card; the rest is discreet |
+| Scrubber | a video player bar: density with one layer per branch, one chapter per year, the playhead knob, the "now playing" line with previous and next, and a preview of the event under the mouse |
+| Current event | larger frame with a branch-coloured ring, red dot, other frames dimmed; on the scrubber just the knob. Don't draw red lines across the stage or bar |
+| Departures | sober: muted colour, without festive effects |
+| Logo | `src/assets/logo.svg` (lettering as paths) and `logo-dark.svg`, used up to 700px. Wider screens get their WebP copies |
+| Link preview | `public/og.png`, 1200x630, dark logo centred on the dark `page` colour. Render it again when the logo changes |
+
+### Frames
+
+```
+     highlight                      every other event
+   ★┌──────────────┐              ┌──────────┐      ┌───────┐
+    │              │              │   0.88   │      │ 0.66  │
+    │              │              └──────────┘      └───────┘
+    └──────────────┘              Zen Kaku bold, size picked by frameSize(id)
+    Dela Gothic One title         for rhythm, unrelated to importance
+```
+
+Only highlights get the gold star sticker (navy outline, without a disc behind it), which straddles the top left corner. On desktop the rails sit `--drop` below the middle to leave room for the star, even below a two-line title.
 
 ## Structure
 
-- **Adding data never requires component changes.** Years, density, chapters and tracks are computed from the data.
-- Calculations live in `src/lib/timeline.ts` as pure functions with tests. `src/scripts/player.ts` handles the DOM only.
-- The stage uses native horizontal scrolling, never simulated. On mobile, swipe works with the same layout.
-- Events are evenly spaced on the track and on the scrubber, so dragging the bar scrolls the stage at a constant rate; a year with very few events is widened to keep its label readable. `timeline.ts` places dates (years, density) on that scale.
-- Up to 700px the large years are hidden, since the cards cover them.
-- The large years are evenly spaced. `yearPosition` moves their layer so that the year of the current event stays in view, with any filter.
-- Every internal link and asset goes through `import.meta.env.BASE_URL`: on GitHub Pages the site lives at `/REPO-NAME/`.
-- The talent filter matches the event's `talents` and those of its `moments`, and is kept in the address as `?talent=ID`.
-- The "major events only" filter keeps the `highlight` events.
-- Under any filter, the stage draws only the branches of the events shown and closes up their lanes.
-- On a narrow screen a first visit opens a notice that suggests a desktop; closing it is remembered in `localStorage`.
-- The footer is always present: unofficial fan site, not affiliated with COVER Corp., rights belong to their owners, wiki credit and licence.
+**Adding data never requires component changes**: years, density, chapters and tracks are computed from the data.
+
+```mermaid
+flowchart LR
+    D[("YAML data")] --> L["lib/load.ts<br/>checks, sorts"]
+    L --> P["pages/index.astro"]
+    L --> J["pages/i18n/[lang].json.ts"]
+    T["lib/timeline.ts<br/>pure functions, tested"] --> P
+    T --> S["scripts/player.ts<br/>DOM only"]
+    P --> H[Static HTML] --> S
+```
+
+```
+index.astro
+├── Logo, LanguageSelect, ThemeToggle, Filters, GitHubLink   header
+├── Stage
+│   └── EventCard ── EventImage
+├── Scrubber
+├── EventDialog
+└── MobileNotice
+```
+
+Every internal link and asset goes through `BASE_URL`, because on GitHub Pages the site lives at `/REPO-NAME/`:
+
+```ts
+const base = import.meta.env.BASE_URL.replace(/\/?$/, '/');
+fetch(`${base}i18n/${lang}.json`);
+```
+
+## Timeline behaviour
+
+The stage uses the browser's own horizontal scrolling, so don't simulate it. On mobile, swipe works with the same layout.
+
+```mermaid
+flowchart LR
+    W["wheel, swipe, arrow keys,<br/>previous / next"] --> V[viewport scroll]
+    B[drag the bar] -- "barToTrack" --> V
+    V -- "requestAnimationFrame" --> R["render()"]
+    R -- "yearPosition" --> Y[large years]
+    R -- "trackToBar" --> K[playhead]
+    R --> C[current event and readout]
+```
+
+| Key | Timeline | Event card open |
+| --- | --- | --- |
+| ← → | previous, next event | previous, next event |
+| ↓ ↑ | previous, next event, with the scrubber focused | |
+| Home, End | first, last event | |
+
+On desktop a vertical mouse wheel scrolls the stage sideways.
+
+Events are evenly spaced, whatever their dates, so dragging the bar scrolls the stage at a constant rate:
+
+```
+dates    2016 ···················· 2017 ·· 2018  2018 2018
+stage      ●──────────●──────────●──────────●──────────●
+```
+
+A year with very few events is widened on the scrubber to keep its label readable. `timeline.ts` places dates (years, density) on that scale.
+
+The large years are evenly spaced; `yearPosition` moves their layer so the current event's year stays in view, with any filter. Up to 700px they are hidden, since the cards cover them.
+
+### Filters
+
+```mermaid
+flowchart LR
+    E[all events] --> H{"major only?<br/>keeps highlight"}
+    H --> B{"branch<br/>any checked"}
+    B --> Y{"type<br/>any checked"}
+    Y --> T{"talent<br/>event or its moments[]"}
+    T --> S[shown]
+    S --> L[draw only the branches shown, close up their lanes]
+```
+
+The density curve and the large years follow the filters too. The timeline stays around the current date, unless you pick a talent, in which case it starts from their first event.
+
+The talent filter is kept in the address:
+
+```
+/holo-timeline/?talent=tokino-sora#tokino-sora-debut
+               └── talent filter ─┘└── open event ┘
+```
+
+On a narrow screen a first visit opens a notice that suggests a desktop; closing it is remembered in `localStorage`.
+
+## Event card
+
+```mermaid
+sequenceDiagram
+    actor U as Visitor
+    participant P as player.ts
+    participant H as History
+    participant D as dialog
+    U->>P: click a frame
+    P->>H: pushState #35;id
+    P->>D: fill, showModal (frame expands)
+    U->>D: previous / next, ← →
+    P->>H: replaceState #35;id
+    U->>D: Esc, close button, backdrop
+    P->>H: history.back()
+    P->>D: close, focus back on the card
+```
+
+Opening a shared `#id` address skips `pushState`, so closing it uses `replaceState`.
+
+```
+┌──────────────────────────────┬──────────────┐
+│ previous   next        close │              │
+├──────────────────────────────┤  moments[]   │
+│  video cover or frame image  │  (if any)    │
+├──────────────────────────────┤              │
+│  date, title, branch, type   │              │
+│  summary, talents, sources   │              │
+└──────────────────────────────┴──────────────┘
+```
+
+Below 900px the moments move between the video and the text. Picking a moment's video replaces the cover.
 
 ## Styling
 
 Tailwind CSS 4 through `@tailwindcss/vite`; the theme and all CSS live in `src/styles/global.css`.
 
-- Style elements with utilities in the markup. `global.css` holds the tokens, the variants, the `@utility` blocks too long for a class name, the element defaults and what classes cannot reach (scrollbars, view transitions).
-- Variants: `js:` with JavaScript on, `narrow:` up to 700px, `compact:` up to 900px, `wide:` from 900px, `dark:` for the scheme on screen. A later declaration in `global.css` wins over an earlier one.
-- `narrow:` matches the `matchMedia` queries in `player.ts` and `notice.ts` and the `<source>` in `Logo.astro`: change them together.
-- Write class names in full: Tailwind reads the source as text, so `` `text-${colour}` `` produces no CSS.
-- Names such as `frame`, `bar` or `card-title` are hooks for the scripts; their styles are the utilities next to them.
-- The player creates the year spans again under a filter, so `.years` styles them with `*:`.
-- The player sets `transform` inline on the scrubber's layers and the years: give their starting position with `[transform:…]`, because `translate-*` would add to it.
+```
+markup (.astro)     utilities, the default place to style
+global.css          tokens, variants, @utility blocks too long for a class name,
+                    element defaults, what classes cannot reach (scrollbars, view transitions)
+```
+
+| Variant | Applies |
+| --- | --- |
+| `js:` | with JavaScript on |
+| `narrow:` | up to 700px |
+| `compact:` | up to 900px |
+| `wide:` | from 900px |
+| `dark:` | dark scheme on screen |
+
+A later declaration in `global.css` wins over an earlier one.
+
+`narrow:` is one breakpoint written in four places, so change them together:
+
+```
+global.css    @custom-variant narrow (@media (max-width: 700px));
+player.ts     matchMedia('(max-width: 700px)')
+notice.ts     matchMedia('(max-width: 700px)')
+Logo.astro    <source media="(max-width: 700px)">
+```
+
+Write class names in full, since Tailwind reads the source as text:
+
+```ts
+`text-${colour}`                          // produces no CSS
+big ? 'text-[1.0625rem]' : 'text-sm'      // works
+```
+
+Names such as `frame`, `bar` or `card-title` are hooks for the scripts; their styles are the utilities next to them.
+
+The player also rewrites parts of the DOM, which the classes must survive:
+
+```html
+<!-- year spans are recreated under a filter: style them from the parent -->
+<div class="years js:*:absolute js:*:font-display">
+
+<!-- the player sets transform inline: translate-* would add to it -->
+<div class="played [transform:translateX(-100%)]">
+```
 
 ## Light and dark
 
-- The site follows the system. The header button saves the opposite scheme in `localStorage`; going back to the system's scheme clears the saved value.
-- `<meta name="color-scheme">` holds the current choice (`light dark`, `light` or `dark`) and `global.css` maps it to the `color-scheme` property. An inline script in the `<head>` restores it before the first paint.
-- A colour that changes is a token written with `light-dark()`. Use `ink` for text and borders, and `shade` for surfaces that stay dark under white text or video.
-- For anything that is not a colour, render both versions: `dark:hidden` on the light one, `hidden dark:block` (or `dark:inline`) on the dark one.
-- `src/lib/theme.test.ts` checks the contrast of text and branch colours. The `theme-color` tags in the page repeat the two `page` values.
+```mermaid
+flowchart TD
+    A["inline script in head,<br/>before first paint"] --> B{saved in localStorage?}
+    B -- no --> S["meta color-scheme = light dark<br/>follows the system"]
+    B -- yes --> C["meta color-scheme = light or dark"]
+    T[header button] --> O{chosen = system's scheme?}
+    O -- yes --> X[clear the saved value] --> S
+    O -- no --> V[save it] --> C
+```
+
+`global.css` maps the meta tag to the `color-scheme` property. A change of theme or language also reaches the other open tabs, through the `storage` event.
+
+```css
+--color-page: light-dark(#eaf6fb, #0e1729);   /* a colour that changes is a light-dark() token */
+```
+
+| Need | Use |
+| --- | --- |
+| text and borders | `ink` |
+| surfaces that stay dark under white text or video | `shade` |
+| anything that is not a colour | render both: `dark:hidden` and `hidden dark:block` (or `dark:inline`) |
+
+`src/lib/theme.test.ts` checks the contrast of text and branch colours. The `theme-color` tags in the page repeat the two `page` values.
 
 ## Motion and accessibility
 
-- Animate only `transform` and `opacity`. With `prefers-reduced-motion`: no parallax or expansions.
+- Animate only `transform` and `opacity`. When `prefers-reduced-motion` is on, turn off parallax and expansions.
 - Without JavaScript the page remains a readable list of events.
-- Event card: a `<dialog>` element with correct focus handling, closed by Esc. It carries `autofocus` itself, so no button shows a focus ring on opening and Tab reaches the first one; it takes no `tabindex`. Scrubber: `role="slider"` with a readable value; previous and next take `aria-disabled` at the first and last event shown.
 
-## Images and video
+```html
+<dialog class="sheet" autofocus>             <!-- don't add tabindex, so no focus ring shows on opening;
+                                                  Tab reaches the first button; Esc closes -->
+<div class="bar" role="slider" tabindex="0"
+     aria-valuenow="4" aria-valuetext="September 7, 2017, ...">
+<button class="skip" aria-disabled="true">   <!-- at the first or last event shown -->
+```
 
-- **Frame image**, in order: `image`, `youtube`, first `youtube` in `moments`, first talent's `image`, then the branch colour with the logo's mark, large and faint in a corner (the `before:frame-mark` layer in `EventImage.astro`, always there under the image). The title is written under the frame, as on every card; in the dialog the media area becomes a low band. An external image can vanish at any time: on failure, move to the next one without leaving a gap. Use `loading="lazy"` and fixed dimensions.
-- **YouTube thumbnails** load straight from `https://i.ytimg.com/vi/ID/`. Small frames: `hqdefault.jpg` (480x360 with black bars, crop to 16:9 with `object-fit: cover`). Large frames and card: `maxresdefault.jpg` (1280x720).
-- A missing `maxresdefault.jpg` returns a grey 120x90 placeholder, so `onerror` alone misses it: on `load`, check `naturalWidth <= 120` and switch to `hqdefault.jpg`. Real example: `WTU3TIZRUCM`.
-- **Player**: create the iframe on click only, from `www.youtube-nocookie.com/embed/ID` with `referrerpolicy="strict-origin-when-cross-origin"`. Without a referrer the player fails with error 153.
+## Images
+
+A frame takes the first image that loads:
+
+```mermaid
+flowchart TD
+    A["event.image"] -- "missing or fails" --> B["event.youtube thumbnail"]
+    B -- "missing or fails" --> C["first youtube in moments[]"]
+    C -- "missing or fails" --> D["first talent's image"]
+    D -- "missing or fails" --> E["branch colour with the logo's mark"]
+```
+
+The last step is the `before:frame-mark` layer in `EventImage.astro`, large and faint in a corner, always there under the image. When that's all there is, the media area in the dialog becomes a low band.
+
+An external image can vanish at any time, so move on to the next one and don't leave a gap. Use `loading="lazy"` and fixed dimensions.
+
+### YouTube thumbnails
+
+```
+https://i.ytimg.com/vi/ID/hqdefault.jpg       480x360, black bars: object-fit: cover at 16:9    all frames
+https://i.ytimg.com/vi/ID/maxresdefault.jpg   1280x720                                          highlight frames and video cover, tried first
+```
+
+A missing `maxresdefault.jpg` returns a grey 120x90 placeholder, which `onerror` alone won't catch. Check on `load` (example id: `WTU3TIZRUCM`):
+
+```ts
+const isPlaceholder = (img: HTMLImageElement) => img.dataset.kind === 'thumbnail' && img.naturalWidth <= 120;
+```
+
+## Video player
+
+Only create the iframe when the visitor clicks:
+
+```ts
+iframe.referrerPolicy = 'strict-origin-when-cross-origin'; // without a referrer: error 153
+iframe.src = `https://www.youtube-nocookie.com/embed/${id}?autoplay=1`;
+```

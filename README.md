@@ -20,7 +20,7 @@ An interactive timeline of hololive production's history, from the founding of C
 
 ## Contribute
 
-Missing an event or spotted a mistake? [CONTRIBUTING.md](CONTRIBUTING.md) explains how to add it, step by step.
+Is an event missing, or did you spot a mistake? [CONTRIBUTING.md](CONTRIBUTING.md) explains how to add it, step by step.
 
 ## Run it locally
 
@@ -62,10 +62,10 @@ Built with [Astro](https://astro.build) and published on GitHub Pages.
 
 ## Credits and disclaimer
 
-This is an unofficial fan project, with no affiliation with COVER Corporation. hololive, HOLOSTARS, the talents and all official images and videos belong to COVER Corporation. Images are loaded from official sites.
+This is an unofficial fan project and isn't affiliated with COVER Corporation. hololive, HOLOSTARS, the talents and all official images and videos belong to COVER Corporation. Images are loaded from official sites.
 
-Much of the history was researched with the help of the [hololive wiki](https://hololive.wiki/wiki/Hololive_Production/History), the official hololive site and many other online sources.
+Much of the history was researched with the help of the [hololive wiki](https://hololive.wiki), the official hololive site and other community sources.
 
 ## License
 
-The code and the timeline text are released under the [MIT License](LICENSE). The license covers only this project's own work: COVER Corporation's names, logos, images and videos remain theirs.
+The code and the timeline text are released under the [MIT License](LICENSE). The license only covers this project's own work. COVER Corporation's names, logos, images and videos still belong to them.

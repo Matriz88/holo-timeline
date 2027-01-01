@@ -7,16 +7,16 @@ Thanks for helping fill the timeline. There are two ways to contribute:
 
 ## Before you start
 
-- **Every fact needs a source.** Official pages come first: hololivepro.com, cover-corp.com, official YouTube channels and X accounts, press releases. A [hololive wiki](https://hololive.wiki) link is fine when it is all there is.
-- **Write in English, in your own words.** Avoid copying text from the wiki or news sites.
-- **Keep to public, official activity.** Leave out personal information and real identities of talents.
+- **Every fact needs a source.** Official pages come first: hololivepro.com, cover-corp.com, official YouTube channels and X accounts, press releases. If there isn't one, a link to the [hololive wiki](https://hololive.wiki) or another trusted community source is fine.
+- **Write in English, in your own words.** Don't copy any sentence from the wiki, news sites or other sources.
+- **Keep to public, official activity.** Don't include personal information or talents' real identities.
 - **Stay respectful** when writing about graduations and terminations.
 
 ## Add an event
 
 ### 1. Check that it is missing
 
-Search [src/content/events](src/content/events) for the talent or the event name. Some things are listed as `moments` inside a larger event, such as one member's debut inside a generation debut.
+Search [src/content/events](src/content/events) for the talent or the event name. Some things are listed in the `moments[]` of a larger event, such as one member's debut inside a generation debut.
 
 ### 2. Open the file for that year
 
@@ -53,8 +53,8 @@ Copy this block, paste it under `events:` in date order, and change the values. 
 | `summary` | One or two sentences, up to 280 characters. |
 | `type` | One of the types below. |
 | `branch` | One of the branches below. |
-| `talents` | Talent ids from [src/data/talents.yaml](src/data/talents.yaml). Use `[]` for company or group news. |
-| `sources` | At least one link that confirms the date and the facts. |
+| `talents[]` | Talent ids from [src/data/talents.yaml](src/data/talents.yaml). Use `[]` for company or group news. |
+| `sources[]` | At least one link that confirms the date and the facts. |
 
 **Types**
 
@@ -79,9 +79,9 @@ Copy this block, paste it under `events:` in date order, and change the values. 
 
 - `highlight`: shows a larger card. Use it for major events.
 - `youtube`: the 11 characters after `v=` in the video link. Use videos from official channels only, and check that it is the original stream of that date.
-- `image`: a link to an image on `hololivepro.com`, `hololive.tv`, `cover-corp.com`, `hololive-official-cardgame.com` or `ytimg.com`. Image files are never added to the repository.
+- `image`: a link to an image on `hololivepro.com`, `hololive.tv`, `cover-corp.com`, `hololive-official-cardgame.com` or `ytimg.com`. Don't add image files to the repository.
 
-For an event that spans several days, list each day under `moments`. The event `date` is the first day.
+For an event that spans several days, list each day under `moments[]`. The event `date` is the first day.
 
 ```yaml
     moments:
@@ -116,7 +116,7 @@ Contributions are released under the project's [MIT License](LICENSE).
 
 ## Translations
 
-A new event shows in English in every language until it is translated, so English alone is enough. To translate it, add its `id` to the files in [src/i18n/events](src/i18n/events), with `title`, `summary` and the `moments` titles in order.
+A new event shows in English in every language until it is translated, so English alone is enough. To translate it, add its `id` to the files in [src/i18n/events](src/i18n/events), with `title`, `summary` and the `moments[]` titles in order.
 
 ## Check your changes locally (optional)
 
