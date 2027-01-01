@@ -46,5 +46,8 @@
   "eventCount": "{shown} di {total} eventi",
   "showSensitive": "Mostra eventi delicati",
   "sensitiveEvent": "Evento delicato",
-  "onlySensitive": "Gli eventi che corrispondono sono tutti delicati, quindi sono nascosti."
+  "onlySensitive": "Gli eventi che corrispondono sono tutti delicati, quindi sono nascosti.",
+  "search": "Cerca",
+  "backToTimeline": "Torna alla timeline",
+  "resultCount": "Eventi trovati: {count}"
 }

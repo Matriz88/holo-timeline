@@ -1,12 +1,20 @@
 ---
 import { t } from '../i18n/ui';
 import { available } from '../lib/filters';
-import { laneOrder, railPath, railSpan, yearMarks, type Branch, type TimelineEvent } from '../lib/timeline';
+import {
+  laneOrder,
+  railPath,
+  railSpan,
+  yearMarks,
+  type Branch,
+  type TalentProfile,
+  type TimelineEvent,
+} from '../lib/timeline';
 import EventCard from './EventCard.astro';
 
 interface Props {
   events: TimelineEvent[];
-  talents: Map<string, { name: string; url?: string | undefined; image?: string | undefined }>;
+  talents: Map<string, TalentProfile>;
   branches: Map<string, Branch & { name: string; color: string }>;
 }
 

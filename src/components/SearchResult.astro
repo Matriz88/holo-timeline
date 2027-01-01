@@ -1,0 +1,46 @@
+---
+import { formatDate } from '../i18n/format';
+import { DEFAULT_LOCALE } from '../i18n/locales';
+import { eventMedia, isFarewell, type TalentProfile, type TimelineEvent } from '../lib/timeline';
+import EventDetails from './EventDetails.astro';
+import EventImage from './EventImage.astro';
+
+interface Props {
+  event: TimelineEvent;
+  branch: { name: string; color: string };
+  talents: Map<string, TalentProfile>;
+}
+
+const { event, branch, talents } = Astro.props;
+const { images, group, video } = eventMedia(event, talents);
+const date = formatDate(event.date, DEFAULT_LOCALE);
+---
+
+<li
+  id={event.id}
+  class="event"
+  style={`--branch: ${branch.color}`}
+  data-date={event.date}
+  data-label={date}
+  data-farewell={isFarewell(event.type) ? '' : undefined}
+  data-video={video}
+  data-sensitive={event.sensitive ? '' : undefined}
+  hidden
+>
+  <a
+    class="card flex items-center gap-4 rounded-2xl border-2 border-line bg-paper p-3 no-underline hover:border-ink narrow:gap-3 narrow:p-2"
+    href={`#${event.id}`}
+  >
+    <span class="block w-36 flex-none narrow:w-24">
+      <EventImage candidates={images} group={group} />
+    </span>
+    <span class="block min-w-0 flex-1">
+      <time class="card-date block text-[0.8125rem] font-bold text-soft" datetime={event.date}>
+        {date}
+      </time>
+      <h3 class="card-title m-0 font-bold in-[:lang(de)]:hyphens-auto">{event.title}</h3>
+    </span>
+    {event.sensitive && <span class="eye-off size-7 flex-none" aria-hidden="true" />}
+  </a>
+  <EventDetails event={event} branch={branch} talents={talents} />
+</li>

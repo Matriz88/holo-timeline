@@ -46,5 +46,8 @@
   "eventCount": "{shown} von {total} Ereignissen",
   "showSensitive": "Sensible Ereignisse anzeigen",
   "sensitiveEvent": "Sensibles Ereignis",
-  "onlySensitive": "Alle passenden Ereignisse sind sensibel und deshalb ausgeblendet."
+  "onlySensitive": "Alle passenden Ereignisse sind sensibel und deshalb ausgeblendet.",
+  "search": "Suchen",
+  "backToTimeline": "Zurück zur Zeitleiste",
+  "resultCount": "Gefundene Ereignisse: {count}"
 }
