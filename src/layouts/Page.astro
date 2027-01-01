@@ -21,7 +21,7 @@ interface Props {
 const { path = '', class: bodyClass, ...bodyAttributes } = Astro.props;
 const base = import.meta.env.BASE_URL.replace(/\/?$/, '/');
 const pageUrl = new URL(`${base}${path}`, Astro.site).href;
-const shareImage = new URL(`${base}og.png`, Astro.site).href;
+const shareImage = new URL(`${base}og.png?v=2`, Astro.site).href;
 ---
 
 <!doctype html>

@@ -46,7 +46,7 @@ A timeline in hololive style, with both a light and a dark theme.
 | Dimming | other frames at 72% opacity, plus a fade on one side of the stage. Both are deliberate, so keep them when checking the [rights rules](content.md#rights-and-guidelines) |
 | Farewells (`graduation`, `contract-end`) | sober: grey frame and ring, muted background, outlined label, without festive effects. Images keep their own colours |
 | Logo | `src/assets/logo.svg` (lettering as paths) and `logo-dark.svg`, used up to 700px. Wider screens get their WebP copies |
-| Link preview | `public/og.png`, 1280x640, a map of the branches with official portraits. Render it again when the logo or the branches change |
+| Link preview | `public/og.png`, 1280x640, a map of the branches with official portraits. Render it again when the logo or the branches change, and raise `?v=` in `Page.astro` so that caches fetch the new picture |
 
 ### Frames
 
