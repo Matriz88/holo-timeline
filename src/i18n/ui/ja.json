@@ -46,5 +46,8 @@
   "eventCount": "{total}件中{shown}件を表示",
   "showSensitive": "センシティブな出来事を表示",
   "sensitiveEvent": "センシティブな出来事",
-  "onlySensitive": "該当する出来事はすべてセンシティブな内容のため、非表示になっています。"
+  "onlySensitive": "該当する出来事はすべてセンシティブな内容のため、非表示になっています。",
+  "search": "検索",
+  "backToTimeline": "年表に戻る",
+  "resultCount": "見つかった出来事：{count}件"
 }

@@ -46,5 +46,8 @@
   "eventCount": "Événements : {shown} sur {total}",
   "showSensitive": "Afficher les événements sensibles",
   "sensitiveEvent": "Événement sensible",
-  "onlySensitive": "Les événements correspondants sont tous sensibles, ils sont donc masqués."
+  "onlySensitive": "Les événements correspondants sont tous sensibles, ils sont donc masqués.",
+  "search": "Rechercher",
+  "backToTimeline": "Retour à la chronologie",
+  "resultCount": "Événements trouvés : {count}"
 }

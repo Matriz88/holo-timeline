@@ -46,5 +46,8 @@
   "eventCount": "이벤트 {total}개 중 {shown}개",
   "showSensitive": "민감한 이벤트 보기",
   "sensitiveEvent": "민감한 이벤트",
-  "onlySensitive": "조건에 맞는 이벤트가 모두 민감한 내용이라 숨겨져 있습니다."
+  "onlySensitive": "조건에 맞는 이벤트가 모두 민감한 내용이라 숨겨져 있습니다.",
+  "search": "검색",
+  "backToTimeline": "타임라인으로 돌아가기",
+  "resultCount": "검색된 이벤트: {count}개"
 }

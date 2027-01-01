@@ -1,0 +1,28 @@
+---
+import { t } from '../i18n/ui';
+import SearchForm from './SearchForm.astro';
+---
+
+<button
+  type="button"
+  class="grid w-[2.35rem] place-items-center p-0 narrow:w-[2.1rem]"
+  popovertarget="search"
+  aria-label={t('search')}
+  data-i18n-attr="aria-label:search"
+>
+  <svg
+    class="size-5 fill-none stroke-current [stroke-width:2.25] [stroke-linecap:round]"
+    viewBox="0 0 24 24"
+    aria-hidden="true"
+  >
+    <circle cx="10.5" cy="10.5" r="6.5" />
+    <path d="m15.5 15.5 5 5" />
+  </svg>
+</button>
+<div
+  id="search"
+  class="fixed inset-[4rem_1rem_auto_auto] m-0 w-[min(24rem,calc(100vw-2rem))] rounded-2xl border-2 border-ink bg-paper p-3 text-ink shadow-[0_16px_40px_var(--color-shadow)]"
+  popover
+>
+  <SearchForm autofocus />
+</div>

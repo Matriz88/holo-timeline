@@ -176,6 +176,34 @@ export function hiddenCount(total: number, portraits: number, size: number): num
   return total - Math.min(portraits, size);
 }
 
+export interface TalentProfile {
+  name: string;
+  url?: string | undefined;
+  image?: string | undefined;
+  icon?: string | undefined;
+  face?: Face | undefined;
+}
+
+export function eventMedia(event: TimelineEvent, talents: ReadonlyMap<string, TalentProfile>) {
+  const cast = castOf(event);
+  const embed = (id: string | undefined) => (event.sensitive ? undefined : id);
+  const avatarOf = (id: string) => (event.sensitive ? undefined : (talents.get(id)?.icon ?? talents.get(id)?.image));
+  const images = imageCandidates(event, (id) => talents.get(id)?.image);
+  const group = groupPortraits(event, (id) => {
+    const { image, face } = talents.get(id)!;
+    return image && face ? { src: image, face } : undefined;
+  });
+  return {
+    cast,
+    embed,
+    avatarOf,
+    images,
+    group,
+    video: embed(event.youtube ?? event.moments.find((m) => m.youtube)?.youtube),
+    official: images.length > 0 || cast.some((id) => avatarOf(id)),
+  };
+}
+
 export const EYE_LINE = 36;
 export const EYE_TO_CHIN = 12;
 

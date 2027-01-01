@@ -7,7 +7,7 @@ The whole history works like a video, and the visitor holds the playback bar. **
 ```
 DESKTOP                                        UP TO 700px
 +------------------------------------------+   +----------------------+
-| header: logo, language, theme, filters   |   | header               |
+| header: logo, selectors, search, filters |   | header               |
 +------------------------------------------+   +----------------------+
 | stage              scrolls left to right |   | stage   scrolls down |
 |                                          |   |                      |
@@ -79,21 +79,29 @@ On desktop the rails sit `--drop` below the middle to leave room for the sticker
 ```mermaid
 flowchart LR
     D[("YAML data")] --> L["lib/load.ts<br/>checks, sorts"]
-    L --> P["pages/index.astro"]
+    L --> P["pages/index.astro<br/>pages/search.astro"]
     L --> J["pages/i18n/[lang].json.ts"]
-    T["lib/timeline.ts<br/>pure functions, tested"] --> P
-    T --> S["scripts/player.ts<br/>DOM only"]
+    T["lib/timeline.ts, lib/search.ts<br/>pure functions, tested"] --> P
+    T --> S["scripts/player.ts, search.ts, sheet.ts<br/>DOM only"]
     P --> H[Static HTML] --> S
 ```
 
 ```
+layouts/Page.astro          head, header (logo, language, theme, GitHub) and footer of both pages
+
 index.astro
-├── Logo, LanguageSelect, ThemeToggle, Filters, GitHubLink   header
+├── SearchButton ── SearchForm, Filters                      header
 ├── Stage
 │   └── EventCard ── EventImage ── PortraitGroup
+│                └── EventDetails
 ├── Scrubber
 ├── EventDialog
 └── MobileNotice
+
+search.astro
+├── SearchForm
+├── SearchResult ── EventImage, EventDetails
+└── EventDialog
 ```
 
 Every internal link and asset goes through `BASE_URL`, because on GitHub Pages the site lives at `/REPO-NAME/`:
@@ -174,12 +182,38 @@ The talent filter is kept in the address:
 
 On a narrow screen a first visit opens a notice that suggests a desktop; closing it is remembered in `localStorage`.
 
+## Search
+
+The magnifier in the header opens a field. Sending it loads `search/`, a plain list of the matching events in date order.
+
+```
+/holo-timeline/search/?q=suisei+3d#suisei-3d-debut
+                       └─ query ─┘└── open event ┘
+```
+
+```mermaid
+flowchart LR
+    Q["?q="] --> C["cleanQuery"] --> M{"every word in title, summary,<br/>talents or day titles?"}
+    M -- yes --> X{"sensitive and<br/>box off?"}
+    X -- no --> S[shown]
+```
+
+| Rule | Detail |
+| --- | --- |
+| Language | it searches the text on screen, so it follows the language selector |
+| Matching | ignores case, Latin accents and character width |
+| The query | anyone can write the address, so only put it on the page with `textContent` or `value` |
+| Sensitive events | opt-in as on the timeline: a checkbox on the page, ticked by a link to one of them |
+| Without JavaScript | the magnifier is hidden and the page lists nothing |
+
 ## Event card
+
+Both pages open it through `scripts/sheet.ts`. Each one hands over its list of events, and previous and next move through the events shown there.
 
 ```mermaid
 sequenceDiagram
     actor U as Visitor
-    participant P as player.ts
+    participant P as sheet.ts
     participant H as History
     participant D as dialog
     U->>P: click a frame

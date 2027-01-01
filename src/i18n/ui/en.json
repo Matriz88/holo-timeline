@@ -46,5 +46,8 @@
   "eventCount": "{shown} of {total} events",
   "showSensitive": "Show sensitive events",
   "sensitiveEvent": "Sensitive event",
-  "onlySensitive": "Every matching event is sensitive, so it's hidden."
+  "onlySensitive": "Every matching event is sensitive, so it's hidden.",
+  "search": "Search",
+  "backToTimeline": "Back to the timeline",
+  "resultCount": "Events found: {count}"
 }

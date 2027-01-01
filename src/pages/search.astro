@@ -1,0 +1,53 @@
+---
+import EventDialog from '../components/EventDialog.astro';
+import SearchForm from '../components/SearchForm.astro';
+import SearchResult from '../components/SearchResult.astro';
+import { t } from '../i18n/ui';
+import Page from '../layouts/Page.astro';
+import { loadTimeline } from '../lib/load';
+
+const { events, talents, branches } = await loadTimeline();
+const base = import.meta.env.BASE_URL.replace(/\/?$/, '/');
+---
+
+<Page path="search/" class="js:flex js:min-h-dvh js:flex-col">
+  <main class="mx-auto w-full max-w-[64rem] px-4 pt-2 pb-8 js:flex-1">
+    <a
+      class="inline-block rounded-full border-2 border-ink bg-paper px-4 py-[0.3rem] font-bold no-underline"
+      href={base}
+    >
+      <span aria-hidden="true">←</span> <span data-i18n="backToTimeline">{t('backToTimeline')}</span>
+    </a>
+    <h2 class="my-4 font-display text-[1.6rem] font-normal" data-i18n="search">
+      {t('search')}
+    </h2>
+    <SearchForm />
+    <label class="mt-3 inline-flex cursor-pointer items-center gap-[0.4rem]">
+      <input class="m-0 accent-ink" type="checkbox" name="sensitive" autocomplete="off" />
+      <span class="eye-off size-5" aria-hidden="true" />
+      <span data-i18n="showSensitive">{t('showSensitive')}</span>
+    </label>
+    <p
+      class="result-count my-3 font-bold text-soft"
+      aria-live="polite"
+      data-count={t('resultCount')}
+      data-i18n-attr="data-count:resultCount"
+    ></p>
+    <p class="only-sensitive my-3" data-i18n="onlySensitive" hidden>
+      {t('onlySensitive')}
+    </p>
+    <ol class="results flex flex-col gap-3" aria-label={t('eventList')} data-i18n-attr="aria-label:eventList">
+      {events.map((event) => (
+        <SearchResult event={event} branch={branches.get(event.branch)!} talents={talents} />
+      ))}
+    </ol>
+  </main>
+
+  <EventDialog />
+
+  <script>
+    import '../scripts/theme';
+    import '../scripts/search';
+    import '../scripts/language';
+  </script>
+</Page>
