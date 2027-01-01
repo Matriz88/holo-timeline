@@ -116,6 +116,16 @@ events:
     sources:
       - "https://twitter.com/AZKi_VDiVA/status/1509666854444359682"
       - "https://hololive-5th-anniversary.hololivepro.com/en/"
+  - id: mori-calliope-major-debut
+    date: "2022-04-04"
+    title: "Mori Calliope announces a major debut with EMI Records"
+    summary: "Calliope signs with EMI Records of Universal Music Japan and releases CapSule with Hoshimachi Suisei ahead of the EP SHINIGAMI NOTE."
+    type: milestone
+    branch: hololive-english
+    talents: [mori-calliope]
+    youtube: "M85xU-tbQ6c"
+    sources:
+      - "https://www.universal-music.co.jp/mori-calliope/news/2022-04-04/"
   - id: hololive-meet-project
     date: "2022-04-26"
     title: "hololive Meet is launched"
