@@ -1,37 +1,35 @@
 ---
-import { useUi } from '../i18n/ui';
+import { t } from '../i18n/ui';
 import type { EventType } from '../lib/timeline';
 
 interface Props {
-  lang: string;
   branches: { id: string; name: string; color: string }[];
   types: EventType[];
   talentGroups: { name: string; talents: { id: string; name: string }[] }[];
 }
 
-const { lang, branches, types, talentGroups } = Astro.props;
-const t = useUi(lang);
+const { branches, types, talentGroups } = Astro.props;
 ---
 
 <button type="button" class="control filters-toggle" popovertarget="filters">
-  {t('filters')} <span class="filters-on" hidden></span>
+  <span data-i18n="filters">{t('filters')}</span> <span class="filters-on" hidden></span>
 </button>
-<div id="filters" popover data-count={t('eventCount')}>
+<div id="filters" popover data-count={t('eventCount')} data-i18n-attr="data-count:eventCount">
   <fieldset>
-    <legend>{t('talents')}</legend>
-    <select name="talent" aria-label={t('talents')} autocomplete="off">
-      <option value="">{t('allTalents')}</option>
+    <legend data-i18n="talents">{t('talents')}</legend>
+    <select name="talent" aria-label={t('talents')} data-i18n-attr="aria-label:talents" autocomplete="off">
+      <option value="" data-i18n="allTalents">{t('allTalents')}</option>
       {talentGroups.map((group) => (
         <optgroup label={group.name}>
           {group.talents.map((talent) => (
-            <option value={talent.id}>{talent.name}</option>
+            <option value={talent.id} data-talent={talent.id}>{talent.name}</option>
           ))}
         </optgroup>
       ))}
     </select>
   </fieldset>
   <fieldset>
-    <legend>{t('branches')}</legend>
+    <legend data-i18n="branches">{t('branches')}</legend>
     {branches.map((b) => (
       <label style={`--branch: ${b.color}`}>
         <input type="checkbox" name="branch" value={b.id} />
@@ -41,16 +39,16 @@ const t = useUi(lang);
     ))}
   </fieldset>
   <fieldset>
-    <legend>{t('types')}</legend>
+    <legend data-i18n="types">{t('types')}</legend>
     {types.map((type) => (
       <label>
         <input type="checkbox" name="type" value={type} />
-        {t(`type.${type}`)}
+        <span data-i18n={`type.${type}`}>{t(`type.${type}`)}</span>
       </label>
     ))}
   </fieldset>
   <p class="filters-foot">
     <span class="filters-count" aria-live="polite"></span>
-    <button type="button" data-reset>{t('showAll')}</button>
+    <button type="button" data-reset data-i18n="showAll">{t('showAll')}</button>
   </p>
 </div>

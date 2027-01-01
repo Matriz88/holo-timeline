@@ -1,17 +1,15 @@
 ---
-import { useUi } from '../i18n/ui';
+import { t } from '../i18n/ui';
 import { laneOrder, railPath, railSpan, yearMarks,type Branch, type TimelineEvent } from '../lib/timeline';
 import EventCard from './EventCard.astro';
 
 interface Props {
-  lang: string;
   events: TimelineEvent[];
   talents: Map<string, { name: string; url?: string | undefined; image?: string | undefined }>;
   branches: Map<string, Branch & { name: string; color: string }>;
 }
 
-const { lang, events, talents, branches } = Astro.props;
-const t = useUi(lang);
+const { events, talents, branches } = Astro.props;
 const list = [...branches.values()];
 const lanes = laneOrder(list);
 const dates = events.map((e) => e.date);
@@ -27,8 +25,9 @@ const span = `${dates[0]?.slice(0, 4)}–${dates.at(-1)?.slice(0, 4)}`;
     <div class="track">
       <div class="intro">
         <p class="intro-years">{span}</p>
-        <p>{t('intro')}</p>
-        <p class="intro-hint">{t('introHint')}</p>      </div>
+        <p data-i18n="intro">{t('intro')}</p>
+        <p class="intro-hint" data-i18n="introHint">{t('introHint')}</p>
+      </div>
       <svg class="rails" viewBox={`0 0 ${events.length - 1} ${lanes.length}`} preserveAspectRatio="none" aria-hidden="true">
         {list.map((branch) => (
           <path data-branch={branch.id} style={`--branch: ${branch.color}`} d={railPath(branch, list, dates)} />
@@ -47,11 +46,10 @@ const span = `${dates[0]?.slice(0, 4)}–${dates.at(-1)?.slice(0, 4)}`;
           </div>
         );
       })}
-      <ol class="events" aria-label={t('eventList')}>
+      <ol class="events" aria-label={t('eventList')} data-i18n-attr="aria-label:eventList">
         {events.map((event, i) => (
           <EventCard
             event={event}
-            lang={lang}
             index={i}
             lane={lanes.indexOf(event.branch)}
             branch={branches.get(event.branch)!}
@@ -62,6 +60,6 @@ const span = `${dates[0]?.slice(0, 4)}–${dates.at(-1)?.slice(0, 4)}`;
     </div>
   </div>
   <p class="empty" hidden>
-    {t('noMatches')} <button type="button" data-reset>{t('showAll')}</button>
+    <span data-i18n="noMatches">{t('noMatches')}</span> <button type="button" data-reset data-i18n="showAll">{t('showAll')}</button>
   </p>
 </main>

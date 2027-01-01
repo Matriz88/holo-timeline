@@ -1,6 +1,7 @@
 ---
 import { formatDate } from '../i18n/format';
-import { useUi } from '../i18n/ui';
+import { DEFAULT_LOCALE } from '../i18n/locales';
+import { t } from '../i18n/ui';
 import { imageCandidates, type TimelineEvent } from '../lib/timeline';
 import EventImage from './EventImage.astro';
 
@@ -13,19 +14,17 @@ interface Talent {
 
 interface Props {
   event: TimelineEvent;
-  lang: string;
   index: number;
   lane: number;
   branch: { name: string; color: string };
   talents: Map<string, Talent>;
 }
 
-const { event, lang, index, lane, branch, talents } = Astro.props;
-const t = useUi(lang);
+const { event, index, lane, branch, talents } = Astro.props;
 const videoUrl = (id: string) => `https://www.youtube.com/watch?v=${id}`;
 const cast = [...new Set([...event.talents, ...event.moments.flatMap((m) => m.talents)])];
 const video = event.youtube ?? event.moments.find((m) => m.youtube)?.youtube;
-const date = formatDate(event.date, lang);
+const date = formatDate(event.date, DEFAULT_LOCALE);
 ---
 
 <li
@@ -49,29 +48,29 @@ const date = formatDate(event.date, lang);
     <div class="details">
       <p class="meta">
         <span class="chip">{branch.name}</span>
-        <span>{t(`type.${event.type}`)}</span>
+        <span data-i18n={`type.${event.type}`}>{t(`type.${event.type}`)}</span>
       </p>
       <p class="summary">{event.summary}</p>
       {event.youtube && (
         <p>
-          <a href={videoUrl(event.youtube)} target="_blank" rel="noopener" data-video={event.youtube}>{t('watch')}</a>
+          <a href={videoUrl(event.youtube)} target="_blank" rel="noopener" data-video={event.youtube} data-i18n="watch">{t('watch')}</a>
         </p>
       )}
 
       {event.moments.length > 0 && (
         <section>
-          <h3>{t('moments')}</h3>
+          <h3 data-i18n="moments">{t('moments')}</h3>
           <ol class="moments">
             {event.moments.map((m) => (
               <li>
-                <time datetime={m.date}>{formatDate(m.date, lang)}</time>
-                <span>{m.title}</span>
+                <time datetime={m.date}>{formatDate(m.date, DEFAULT_LOCALE)}</time>
+                <span class="moment-title">{m.title}</span>
                 {m.youtube ? (
-                  <a href={videoUrl(m.youtube)} target="_blank" rel="noopener" data-video={m.youtube}>{t('watch')}</a>
+                  <a href={videoUrl(m.youtube)} target="_blank" rel="noopener" data-video={m.youtube} data-i18n="watch">{t('watch')}</a>
                 ) : m.youtubeExternal ? (
-                  <a href={videoUrl(m.youtubeExternal)} target="_blank" rel="noopener">{t('watch')}</a>
+                  <a href={videoUrl(m.youtubeExternal)} target="_blank" rel="noopener" data-i18n="watch">{t('watch')}</a>
                 ) : (
-                  <span class="no-video">{t('noVideo')}</span>
+                  <span class="no-video" data-i18n="noVideo">{t('noVideo')}</span>
                 )}
               </li>
             ))}
@@ -81,7 +80,7 @@ const date = formatDate(event.date, lang);
 
       {cast.length > 0 && (
         <section>
-          <h3>{t('talents')}</h3>
+          <h3 data-i18n="talents">{t('talents')}</h3>
           <ul class="cast">
             {cast.map((id) => {
               const talent = talents.get(id)!;
@@ -100,9 +99,9 @@ const date = formatDate(event.date, lang);
               return (
                 <li>
                   {talent.url ? (
-                    <a href={talent.url}>{portrait}{talent.name}</a>
+                    <a href={talent.url}>{portrait}<span data-talent={id}>{talent.name}</span></a>
                   ) : (
-                    <span>{portrait}{talent.name}</span>
+                    <span>{portrait}<span data-talent={id}>{talent.name}</span></span>
                   )}
                 </li>
               );
@@ -112,11 +111,11 @@ const date = formatDate(event.date, lang);
       )}
 
       <section>
-        <h3>{t('sources')}</h3>
+        <h3 data-i18n="sources">{t('sources')}</h3>
         <ul class="sources">
           {event.sources.map((url, i) => (
             <li>
-              <a href={url}>{t('source').replace('{n}', String(i + 1))}</a>
+              <a href={url} data-i18n="source" data-n={i + 1}>{t('source').replace('{n}', String(i + 1))}</a>
               <span>{new URL(url).hostname.replace(/^www\./, '')}</span>
             </li>
           ))}

@@ -167,6 +167,7 @@ bar.addEventListener('pointerleave', hidePeek);
 
 addEventListener('keydown', (e) => {
   if (filters.matches(':popover-open') || e.altKey || e.ctrlKey || e.metaKey) return;
+  if (e.target instanceof HTMLSelectElement) return;
   if (dialog.open) {
     if (e.key !== 'ArrowLeft' && e.key !== 'ArrowRight') return;
     e.preventDefault();
@@ -488,6 +489,17 @@ dialog.addEventListener('close', () => {
 });
 
 reduced.addEventListener('change', schedule);
+
+/** The texts of the page have changed language: drop every copy taken from them. */
+addEventListener('site:language', () => {
+  current?.classList.remove('is-current');
+  current = null;
+  peeked = undefined;
+  hidePeek();
+  showCount();
+  render();
+  if (dialog.open && opened) fill(opened);
+});
 
 watchImages(stage);
 // After load, so the browser's own jump to the fragment does not override the centering.

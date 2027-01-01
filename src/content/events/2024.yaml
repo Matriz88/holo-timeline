@@ -47,7 +47,7 @@ events:
     date: "2024-02-03"
     title: "Axel Syrios and Regis Altare go 3D"
     summary: "The first 3D showcases of HOLOSTARS English: Axel Syrios on February 3, Regis Altare on February 10, then a joint 3D stream on February 17."
-    type: debut
+    type: live
     branch: holostars-english
     talents: [axel-syrios, regis-altare]
     highlight: true
@@ -164,7 +164,7 @@ events:
     date: "2024-06-01"
     title: "TEMPUS Vanguard goes 3D"
     summary: "Four 3D showcases: Gavis Bettel on June 1, Machina X Flayon on June 8, Banzoin Hakka on June 9 and Josuiji Shinri on June 15. A group 3D stream follows on June 16."
-    type: debut
+    type: live
     branch: holostars-english
     talents: [gavis-bettel, machina-x-flayon, banzoin-hakka, josuiji-shinri]
     highlight: true

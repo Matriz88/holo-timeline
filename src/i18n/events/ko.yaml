@@ -1,0 +1,1080 @@
+cover-corporation-founded:
+  title: "COVER Corporation 설립"
+  summary: "훗날 hololive를 만들게 될 회사가 일본에 설립됐다."
+ping-pong-league-release:
+  title: "COVER, ‘Ping Pong League’ 출시"
+  summary: "COVER가 버튜버 사업의 틀을 갖추기 전, Steam에 가상현실 탁구 게임을 출시했다."
+tokino-sora-debut:
+  title: "Tokino Sora 데뷔"
+  summary: "Tokino Sora가 hololive의 첫 번째 멤버로 방송을 시작했다."
+hololive-app-release:
+  title: "hololive 앱 출시"
+  summary: "COVER가 첫 hololive 스마트폰 앱을 선보였다."
+tokino-sora-10k:
+  title: "Tokino Sora, 구독자 1만 명 달성"
+  summary: "hololive의 첫 번째 멤버가 YouTube 구독자 1만 명을 넘어섰다."
+roboco-debut:
+  title: "Robocosan 데뷔"
+  summary: "Robocosan이 hololive의 두 번째 멤버로 합류했다."
+tokino-sora-100k:
+  title: "Tokino Sora, 구독자 10만 명 달성"
+  summary: "Tokino Sora가 데뷔 6개월 만에 YouTube 구독자 10만 명을 넘어섰다."
+suisei-independent-debut:
+  title: "Hoshimachi Suisei, 개인 버튜버로 데뷔"
+  summary: "Hoshimachi Suisei가 개인 버튜버로 활동을 시작했다. 회사에 합류하기 1년 이상 전의 일이다."
+hololive-gen1-debut:
+  title: "hololive 1기생 데뷔"
+  summary: "5월 Yozora Mel을 시작으로 1기생이 문을 열었고, 6월 초 Fubuki, Matsuri, Aki, Haato, Hitomi Chris가 뒤를 이었다."
+  moments:
+    - "Yozora Mel 데뷔"
+    - "Shirakami Fubuki 데뷔"
+    - "Natsuiro Matsuri 데뷔"
+    - "Aki Rosenthal 데뷔"
+    - "Akai Haato 데뷔"
+    - "Hitomi Chris 데뷔"
+hitomi-chris-contract-end:
+  title: "Hitomi Chris, hololive 떠나"
+  summary: "COVER가 데뷔 몇 주 만에 Hitomi Chris와의 계약을 종료했다."
+sakura-miko-debut:
+  title: "Sakura Miko 데뷔"
+  summary: "Sakura Miko가 COVER 매니지먼트 소속의 개인 버튜버로 활동을 시작했다."
+hololive-gen2-debut:
+  title: "hololive 2기생 데뷔"
+  summary: "8월부터 9월 사이에 Aqua, Shion, Ayame, Choco, Subaru 5명이 합류했다."
+  moments:
+    - "Minato Aqua 데뷔"
+    - "Murasaki Shion 데뷔"
+    - "Nakiri Ayame 데뷔"
+    - "Yuzuki Choco 데뷔"
+    - "Oozora Subaru 데뷔"
+hololive-gen1-3d-debuts:
+  title: "hololive 1기생 3D 데뷔"
+  summary: "2018년 Fubuki를 시작으로, 2019년 중에 Haato, Mel, Matsuri, Aki가 3D 모델을 받았다."
+  moments:
+    - "Shirakami Fubuki 3D 데뷔"
+    - "Akai Haato 3D 데뷔"
+    - "Yozora Mel 3D 데뷔"
+    - "Natsuiro Matsuri 3D 데뷔"
+    - "Aki Rosenthal 3D 데뷔"
+azki-debut:
+  title: "AZKi 데뷔"
+  summary: "AZKi가 COVER 매니지먼트 소속의 음악 중심 개인 버튜버로 활동을 시작했다."
+hololive-gamers-debut:
+  title: "hololive GAMERS 결성"
+  summary: "Shirakami Fubuki를 리더로 하는 게임 유닛이 결성됐고, Ookami Mio가 두 번째 멤버로 데뷔했다."
+sakura-miko-joins-hololive:
+  title: "Sakura Miko, hololive 합류"
+  summary: "Sakura Miko가 개인 활동에서 hololive 소속으로 옮겼다."
+cover-bilibili-partnership:
+  title: "COVER, bilibili와 정식 계약"
+  summary: "이 계약으로 hololive는 공식 채널과 멤버별 채널, 자막 영상, 동시 송출과 함께 중국 플랫폼에 진출했다."
+tokino-sora-major-debut:
+  title: "Tokino Sora, ‘Dreaming!’으로 메이저 데뷔"
+  summary: "데뷔 약 1년 반 만에 Sora가 Victor Entertainment에 합류해 오리지널 곡 15곡이 담긴 첫 앨범 ‘Dreaming!’을 발매했다."
+hololive-gamers-okayu-korone:
+  title: "Okayu·Korone, hololive GAMERS 합류"
+  summary: "Nekomata Okayu와 Inugami Korone가 일주일 간격으로 데뷔하며 GAMERS의 라인업을 완성했다."
+  moments:
+    - "Nekomata Okayu 데뷔"
+    - "Inugami Korone 데뷔"
+hololive-gen2-3d-debuts:
+  title: "hololive 2기생 3D 데뷔"
+  summary: "Aqua, Subaru, Shion, Ayame, Choco가 2019년 봄에 3D 모델을 공개했다."
+  moments:
+    - "Minato Aqua 3D 데뷔"
+    - "Oozora Subaru 3D 데뷔"
+    - "Murasaki Shion 3D 데뷔"
+    - "Nakiri Ayame 3D 데뷔"
+    - "Yuzuki Choco 3D 데뷔"
+holo-no-graffiti-first-episode:
+  title: "‘holo no graffiti’ 첫 공개"
+  summary: "hololive 멤버들이 출연하는 3D 단편 애니메이션 시리즈의 첫 화가 공개됐다."
+inonaka-music-established:
+  title: "INNK Music 설립"
+  summary: "Hoshimachi Suisei와 AZKi를 첫 아티스트로 하는 음악 레이블이 설립됐다."
+azki-1st-live:
+  title: "AZKi 1st 라이브 ‘The Shitest Start’"
+  summary: "AZKi가 INNK Music 시절의 첫 번째 솔로 라이브를 열었다."
+holostars-announced:
+  title: "HOLOSTARS 발표"
+  summary: "COVER가 hololive와 함께 활동할 남성 버튜버 그룹 HOLOSTARS를 공개하고 첫 멤버 오디션을 시작했다."
+holostars-gen1-debut:
+  title: "HOLOSTARS 1기생 데뷔"
+  summary: "6월 Miyabi, Kira, Izuru를 시작으로 남성 그룹이 출범했고, 10월까지 Suzaku, Arurandeisu, Rikka가 뒤를 이었다."
+  moments:
+    - "Hanasaki Miyabi 데뷔"
+    - "Kagami Kira 데뷔"
+    - "Kanade Izuru 데뷔"
+    - "Yakushiji Suzaku 데뷔"
+    - "Arurandeisu 데뷔"
+    - "Rikka 데뷔"
+hololive-gamers-3d-debuts:
+  title: "hololive GAMERS 3D 데뷔"
+  summary: "Mio, Korone, Okayu가 3D 모델을 받았다."
+  moments:
+    - "Ookami Mio 3D 데뷔"
+    - "Inugami Korone 3D 데뷔"
+    - "Nekomata Okayu 3D 데뷔"
+hololive-official-fan-club:
+  title: "hololive 공식 팬클럽 오픈"
+  summary: "팬클럽 회원을 위한 hololive 채널이 니코니코에 개설됐다."
+hololive-gen3-debut:
+  title: "hololive 3기생 데뷔"
+  summary: "Pekora, Rushia, Flare, Noel, Marine이 7월부터 8월 사이에 합류했다."
+  moments:
+    - "Usada Pekora 데뷔"
+    - "Uruha Rushia 데뷔"
+    - "Shiranui Flare 데뷔"
+    - "Shirogane Noel 데뷔"
+    - "Houshou Marine 데뷔"
+azki-2nd-live:
+  title: "AZKi 2nd 라이브 ‘A GOODDAY TO DiE’"
+  summary: "AZKi가 INNK Music 시절의 두 번째 솔로 라이브를 열었다."
+azki-3rd-live:
+  title: "AZKi 3rd 라이브 ‘3rd one-man live’"
+  summary: "AZKi가 INNK Music 시절의 세 번째 솔로 라이브를 열었다."
+hololive-china-debut:
+  title: "hololive China 1기생 데뷔"
+  summary: "Yogiri를 시작으로 중국 지부가 출범했고, 11월 Civia, 2020년 1월 Spade Echo가 합류했다."
+  moments:
+    - "Yogiri 데뷔"
+    - "Civia 데뷔"
+    - "Spade Echo 데뷔"
+tokino-sora-first-solo-concert:
+  title: "Tokino Sora 솔로 콘서트 ‘Dream!’"
+  summary: "Tokino Sora가 첫 솔로 콘서트를 열었다."
+hololive-gen3-3d-debuts:
+  title: "hololive 3기생 3D 데뷔"
+  summary: "2019년 말의 Noel부터 2020년 중반의 Flare까지, 3기생이 3D로 무대를 넓혔다."
+  moments:
+    - "Shirogane Noel 3D 데뷔"
+    - "Uruha Rushia 3D 데뷔"
+    - "Usada Pekora 3D 데뷔"
+    - "Houshou Marine 3D 데뷔"
+    - "Shiranui Flare 3D 데뷔"
+suisei-joins-hololive:
+  title: "Hoshimachi Suisei, hololive 합류"
+  summary: "Suisei가 INNK Music에서 hololive로 이적했다."
+hololive-production-integration:
+  title: "hololive production 출범"
+  summary: "hololive, INNK Music, HOLOSTARS가 hololive production이라는 하나의 이름 아래 통합됐다."
+hololy-app-release:
+  title: "hololy 앱 출시"
+  summary: "멤버들의 소식을 챙겨 볼 수 있는 스마트폰 앱이 출시됐다."
+r-hololive-subreddit-created:
+  title: "공식 서브레딧 r/Hololive 개설"
+  summary: "hololive의 공식 커뮤니티 공간이 Reddit에 만들어졌다."
+holostars-gen2-debut:
+  title: "HOLOSTARS 2기생 데뷔"
+  summary: "Astel Leda, Kishido Temma, Yukoku Roberu가 12월에 걸쳐 데뷔했다."
+  moments:
+    - "Astel Leda 데뷔"
+    - "Kishido Temma 데뷔"
+    - "Yukoku Roberu 데뷔"
+hololive-gen4-debut:
+  title: "hololive 4기생 데뷔"
+  summary: "Kanata, Coco, Watame가 12월 말에 활동을 시작했고, Towa와 Luna가 1월 초에 뒤를 이었다."
+  moments:
+    - "Amane Kanata 데뷔"
+    - "Kiryu Coco 데뷔"
+    - "Tsunomaki Watame 데뷔"
+    - "Tokoyami Towa 데뷔"
+    - "Himemori Luna 데뷔"
+azki-4th-live:
+  title: "AZKi 4th 라이브 ‘REPEAT THiS LiFE WiTH U’"
+  summary: "AZKi가 INNK Music 시절의 네 번째 솔로 라이브를 열었다."
+hololive-1st-fes-nonstop-story:
+  title: "hololive 1st fes. ‘Nonstop Story’"
+  summary: "hololive가 첫 전체 라이브를 개최했다."
+suisei-3d-debut:
+  title: "Hoshimachi Suisei 3D 데뷔"
+  summary: "Suisei가 방송에서 첫 공식 3D 모델을 공개했다."
+  moments:
+    - "Hoshimachi Suisei 3D 데뷔"
+yakushiji-suzaku-graduation:
+  title: "Yakushiji Suzaku 졸업"
+  summary: "HOLOSTARS 1기생 Yakushiji Suzaku가 활동을 마쳤다."
+hololive-china-gen2-debut:
+  title: "hololive China 2기생 데뷔"
+  summary: "Doris, Rosalyn, Artia가 중국 지부에 합류했다."
+  moments:
+    - "Doris 데뷔"
+    - "Rosalyn 데뷔"
+    - "Artia 데뷔"
+hololive-id-gen1-debut:
+  title: "hololive Indonesia 1기생 데뷔"
+  summary: "Risu, Moona, Iofi와 함께 인도네시아 지부가 출범했다."
+  moments:
+    - "Ayunda Risu 데뷔"
+    - "Moona Hoshinova 데뷔"
+    - "Airani Iofifteen 데뷔"
+fubuki-500k:
+  title: "Shirakami Fubuki, 구독자 50만 명 달성"
+  summary: "Shirakami Fubuki가 YouTube 구독자 50만 명을 넘어섰다."
+holostars-gen3-debut:
+  title: "HOLOSTARS 3기생 데뷔"
+  summary: "Tsukishita Kaoru, Kageyama Shien, Aragami Oga가 HOLOSTARS에 합류했다."
+  moments:
+    - "Tsukishita Kaoru 데뷔"
+    - "Kageyama Shien 데뷔"
+    - "Aragami Oga 데뷔"
+cover-funding-700m:
+  title: "COVER, 약 7억 엔 자금 조달"
+  summary: "Hakuhodo DY Ventures, i-nest capital, 지바 도조(千葉道場) 등이 새 투자자로 참여했고, 일부는 미즈호 은행에서 차입했다. 누적 조달액은 약 10억 엔에 이른다."
+r-holostars-subreddit-created:
+  title: "공식 서브레딧 r/Holostars 개설"
+  summary: "HOLOSTARS의 공식 커뮤니티 공간이 Reddit에 만들어졌다."
+holostars-3d-debuts:
+  title: "HOLOSTARS 멤버 3D 데뷔"
+  summary: "2020년 Rikka를 시작으로, 2021년에 Roberu, Shien, Oga, Temma, Astel이 뒤를 이었다."
+  moments:
+    - "Rikka 3D 데뷔"
+    - "Yukoku Roberu 3D 데뷔"
+    - "Kageyama Shien 3D 데뷔"
+    - "Aragami Oga 3D 데뷔"
+    - "Kishido Temma 3D 데뷔"
+    - "Astel Leda 3D 데뷔"
+hololive-gen4-3d-debuts:
+  title: "hololive 4기생 3D 데뷔"
+  summary: "Coco, Kanata, Watame, Luna, Towa가 2020년 여름에 잇따라 3D 데뷔를 했다."
+  moments:
+    - "Kiryu Coco 3D 데뷔"
+    - "Amane Kanata 3D 데뷔"
+    - "Tsunomaki Watame 3D 데뷔"
+    - "Himemori Luna 3D 데뷔"
+    - "Tokoyami Towa 3D 데뷔"
+azki-5th-live:
+  title: "AZKi 5th 라이브 ‘R.I.P AZHOOD’"
+  summary: "AZKi가 INNK Music 시절의 다섯 번째 솔로 라이브를 열었다."
+tsukishita-kaoru-contract-end:
+  title: "Tsukishita Kaoru, HOLOSTARS 떠나"
+  summary: "Tsukishita Kaoru가 COVER와의 계약을 종료했다."
+hololive-gen5-debut:
+  title: "hololive 5기생 데뷔"
+  summary: "Lamy, Nene, Botan, Aloe, Polka가 닷새 연속으로 데뷔했다."
+  moments:
+    - "Yukihana Lamy 데뷔"
+    - "Momosuzu Nene 데뷔"
+    - "Shishiro Botan 데뷔"
+    - "Mano Aloe 데뷔"
+    - "Omaru Polka 데뷔"
+minato-aqua-first-solo-live:
+  title: "Minato Aqua 기념 라이브 ‘AQUA IRO SUPER DREAM’"
+  summary: "Aqua가 솔로 기념 콘서트를 열었다."
+mano-aloe-graduation:
+  title: "Mano Aloe 졸업"
+  summary: "2주간의 활동 정지 후, Mano Aloe가 활동을 이어 가지 않기로 결정하고 hololive를 졸업했다."
+hololive-english-myth-debut:
+  title: "hololive English -Myth- 데뷔"
+  summary: "Calliope, Kiara, Ina, Gura, Amelia가 영어권 지부의 문을 열었다."
+  moments:
+    - "Mori Calliope 데뷔"
+    - "Takanashi Kiara 데뷔"
+    - "Ninomae Ina'nis 데뷔"
+    - "Gawr Gura 데뷔"
+    - "Watson Amelia 데뷔"
+soraz-special-live:
+  title: "SorAZ 스페셜 라이브"
+  summary: "Tokino Sora와 AZKi가 SorAZ로 함께 무대에 섰다."
+coco-haato-suspension-2020:
+  title: "Kiryu Coco·Akai Haato 3주 활동 정지"
+  summary: "COVER는 기밀 정보의 재사용과 일부 지역 주민에 대한 배려가 부족한 발언을 사유로 들었다. 회사가 자체 가이드라인과 사내 소통의 미비점을 인정한 뒤, 두 사람은 10월 19일 복귀했다."
+gawr-gura-1m:
+  title: "Gawr Gura, 구독자 100만 명 달성"
+  summary: "Gawr Gura가 데뷔 몇 주 만에 hololive production 최초로 구독자 100만 명을 넘어섰다."
+hololive-china-closure:
+  title: "hololive China 활동 종료"
+  summary: "COVER가 hololive China 전 멤버의 졸업을 발표했고, 지부는 12월 말까지 운영을 마쳤다."
+  moments:
+    - "Civia 졸업"
+    - "Artia 졸업"
+    - "Spade Echo 졸업"
+    - "Yogiri 졸업"
+    - "Doris 졸업"
+    - "Rosalyn 졸업"
+hololive-sports-festival-2020:
+  title: "마인크래프트에서 열린 첫 hololive Sports Festival"
+  summary: "Sakura Miko와 Ookami Mio가 공유 서버에서 홍백전 운동회를 진행했다. 5시간이 넘는 접전 끝에 백팀이 125 대 110으로 승리했다."
+tokino-sora-parallel-time:
+  title: "Tokino Sora 2nd 라이브 ‘Parallel Time’"
+  summary: "앨범 ‘ON STAGE!’ 발매 한 달 뒤, Sora가 방송에 맞춰 연출한 온라인 3D 공연으로 두 번째 솔로 콘서트를 열었다."
+kagami-kira-graduation:
+  title: "Kagami Kira 졸업"
+  summary: "Kagami Kira가 건강 문제로 활동을 마쳤다."
+hololive-id-gen2-debut:
+  title: "hololive Indonesia 2기생 데뷔"
+  summary: "Ollie, Anya, Reine가 사흘 연속으로 합류했다."
+  moments:
+    - "Kureiji Ollie 데뷔"
+    - "Anya Melfissa 데뷔"
+    - "Pavolia Reine 데뷔"
+azki-6th-live:
+  title: "AZKi 6th 라이브 ‘Re:Creating world’"
+  summary: "AZKi가 INNK Music 시절의 여섯 번째 솔로 라이브를 열었다."
+hololive-2nd-fes-beyond-the-stage:
+  title: "hololive 2nd fes. ‘Beyond the Stage’"
+  summary: "두 번째 전체 라이브가 이틀에 걸쳐 열렸다."
+hololive-gen5-3d-debuts:
+  title: "hololive 5기생 3D 데뷔"
+  summary: "Polka, Botan, Lamy, Nene가 2021년 초에 3D 모델을 공개했다."
+  moments:
+    - "Omaru Polka 3D 데뷔"
+    - "Shishiro Botan 3D 데뷔"
+    - "Yukihana Lamy 3D 데뷔"
+    - "Momosuzu Nene 3D 데뷔"
+gawr-gura-2m:
+  title: "Gawr Gura, 구독자 200만 명 달성"
+  summary: "Gawr Gura가 Skyrim 방송 중에 구독자 200만 명을 넘어섰다."
+hololive-official-youtube-1m:
+  title: "hololive 공식 채널, 구독자 100만 명"
+  summary: "그룹 공식 YouTube 채널의 구독자가 100만 명을 넘어섰다."
+hololive-idol-project-bloom:
+  title: "hololive IDOL PROJECT 1st 라이브 ‘Bloom,’"
+  summary: "hololive의 아이돌 프로젝트가 첫 콘서트를 열었다."
+hololive-alternative-launch:
+  title: "hololive Alternative 발표"
+  summary: "멤버들을 또 다른 가상 세계에 등장시키는 프로젝트가 시작됐다."
+holo-no-graffiti-100:
+  title: "‘holo no graffiti’ 100화 공개"
+  summary: "단편 애니메이션 시리즈가 100화를 맞았다."
+holoid-entity-voices:
+  title: "hololive Indonesia, ‘id:entity voices’ 공개"
+  summary: "인도네시아 지부가 전 멤버가 함께 부른 곡을 발매했다."
+azki-7th-live:
+  title: "AZKi 7th 라이브 ‘Stand at the crossroads’"
+  summary: "AZKi가 INNK Music 시절의 일곱 번째 솔로 라이브를 열었다."
+hololive-gen1-from-1st:
+  title: "1기생 3주년 라이브 ‘from 1st’"
+  summary: "1기생이 자체 기념 콘서트로 데뷔 3주년을 기념했다."
+kiryu-coco-graduation:
+  title: "Kiryu Coco 졸업"
+  summary: "Kiryu Coco가 6월 방송에서 졸업을 발표하고, 7월 1일 마지막 라이브로 작별 인사를 했다."
+  moments:
+    - "졸업 발표"
+    - "졸업 라이브"
+gawr-gura-3m:
+  title: "Gawr Gura, 구독자 300만 명 달성"
+  summary: "Gawr Gura가 버튜버 최초로 구독자 300만 명을 넘어섰다."
+irys-debut:
+  title: "IRyS 데뷔"
+  summary: "IRyS가 Project: HOPE의 VSinger로 hololive English에 합류했다."
+hololive-english-council-debut:
+  title: "hololive English -Council- 데뷔"
+  summary: "Sana, Fauna, Kronii, Mumei, Baelz가 hololive English의 두 번째 그룹을 이뤘다."
+  moments:
+    - "Tsukumo Sana 데뷔"
+    - "Ceres Fauna 데뷔"
+    - "Ouro Kronii 데뷔"
+    - "Nanashi Mumei 데뷔"
+    - "Hakos Baelz 데뷔"
+hololive-official-shop:
+  title: "hololive production 공식 숍 오픈"
+  summary: "COVER가 자체 공식 온라인 숍을 열었다."
+azki-8th-live:
+  title: "AZKi 8th 라이브 ‘Rewind & Reunion’"
+  summary: "AZKi가 INNK Music 시절의 여덟 번째 솔로 라이브를 열었다."
+watame-first-live:
+  title: "Tsunomaki Watame 1st 라이브 ‘Watame Night Fever!!’"
+  summary: "Watame가 Zepp Tokyo에서 첫 솔로 콘서트를 열었다."
+suisei-first-solo-live:
+  title: "Suisei 솔로 라이브 ‘STELLAR into the GALAXY’"
+  summary: "Hoshimachi Suisei가 도요스 PIT에서 첫 솔로 콘서트를 열었으며, AZKi도 게스트로 출연했다."
+hololive-sports-festival-2021:
+  title: "제2회 hololive Sports Festival"
+  summary: "Sakura Miko와 Ookami Mio가 마인크래프트에서 홍백전 운동회를 열었다. 일본, 인도네시아, 영어권 멤버가 처음으로 함께한 대회였으며, 백팀이 승리했다."
+hololive-fantasy-first-live:
+  title: "hololive Fantasy 1st 라이브 ‘FAN FUN ISLAND’"
+  summary: "3기생이 그룹으로서 첫 라이브를 열었다."
+hololive-holox-debut:
+  title: "hololive 6기생 holoX 데뷔"
+  summary: "Secret Society holoX가 La+, Lui, Koyori, Chloe, Iroha 순으로 닷새 밤에 걸쳐 데뷔했다."
+  moments:
+    - "La+ Darknesss 데뷔"
+    - "Takane Lui 데뷔"
+    - "Hakui Koyori 데뷔"
+    - "Sakamata Chloe 데뷔"
+    - "Kazama Iroha 데뷔"
+holostars-1st-act:
+  title: "HOLOSTARS 1st ACT ‘JOURNEY to FIND STARS!!’"
+  summary: "HOLOSTARS가 첫 전체 콘서트를 개최했다."
+tokino-sora-role-play:
+  title: "Tokino Sora 연극형 커버 라이브 ‘Role:Play’"
+  summary: "Tokino Sora가 커버곡으로 꾸민 연극 형식의 콘서트를 열었다."
+minato-aqua-second-live:
+  title: "Minato Aqua 라이브 ‘Aqua Iro in Wonder Land’"
+  summary: "Minato Aqua가 두 번째 솔로 콘서트를 열었다."
+stars-collection-anime:
+  title: "HOLOSTARS 3D 애니 ‘stars*collection’ 첫 공개"
+  summary: "HOLOSTARS의 3D 단편 애니메이션 시리즈가 시작됐다."
+uruha-rushia-contract-termination:
+  title: "Uruha Rushia 계약 해지"
+  summary: "COVER가 정보 유출과 관련된 계약 위반을 확인한 뒤 Uruha Rushia와의 계약을 해지했다."
+mori-calliope-2m:
+  title: "Mori Calliope, 구독자 200만 명 달성"
+  summary: "Mori Calliope가 hololive English에서 두 번째로 구독자 200만 명을 넘어섰다."
+hololive-3rd-fes-link-your-wish:
+  title: "SUPER EXPO 2022·3rd fes. ‘Link Your Wish’"
+  summary: "첫 전사 엑스포가 이틀간의 세 번째 hololive 콘서트와 함께 열렸다."
+hololive-id-gen3-debut:
+  title: "hololive Indonesia 3기생 데뷔"
+  summary: "Zeta, Kaela, Kobo가 사흘 연속으로 합류했다."
+  moments:
+    - "Vestia Zeta 데뷔"
+    - "Kaela Kovalskia 데뷔"
+    - "Kobo Kanaeru 데뷔"
+holostars-uproar-debut:
+  title: "HOLOSTARS UPROAR!! 데뷔"
+  summary: "Fuma, Uyu, Gamma, Rio로 이루어진 HOLOSTARS의 새 유닛이 등장했다."
+  moments:
+    - "Yatogami Fuma 데뷔"
+    - "Utsugi Uyu 데뷔"
+    - "Hizaki Gamma 데뷔"
+    - "Minase Rio 데뷔"
+inonaka-music-disbanded:
+  title: "INNK Music 해산, AZKi는 hololive로"
+  summary: "INNK Music 레이블이 해산되고 AZKi가 hololive로 이적했다."
+hololive-meet-project:
+  title: "hololive Meet 출범"
+  summary: "COVER가 hololive를 전 세계 행사에 선보이는 프로젝트를 시작했다."
+holox-3d-debuts:
+  title: "holoX 3D 데뷔"
+  summary: "Secret Society holoX의 멤버 5명이 3주 사이에 모두 3D 데뷔를 했다."
+  moments:
+    - "Kazama Iroha 3D 데뷔"
+    - "Sakamata Chloe 3D 데뷔"
+    - "Hakui Koyori 3D 데뷔"
+    - "Takane Lui 3D 데뷔"
+    - "La+ Darknesss 3D 데뷔"
+gawr-gura-4m:
+  title: "Gawr Gura, 구독자 400만 명 달성"
+  summary: "Gawr Gura가 버튜버 최초로 구독자 400만 명을 넘어섰다."
+tsukumo-sana-graduation:
+  title: "Tsukumo Sana 졸업"
+  summary: "Tsukumo Sana가 7월에 졸업을 발표하고, 7월 31일 마지막 방송을 진행했다."
+  moments:
+    - "졸업 발표"
+    - "마지막 방송"
+hololive-error-release:
+  title: "호러 게임 프로젝트 hololive ERROR 출시"
+  summary: "학교를 배경으로 한 호러 테마의 미디어 프로젝트가 일반에 공개됐다."
+mori-calliope-first-concert:
+  title: "Mori Calliope 메이저 데뷔 콘서트 ‘New Underworld Order’"
+  summary: "Calliope가 메이저 레이블 데뷔를 기념하는 첫 솔로 콘서트를 열었다."
+holostars-english-tempus-debut:
+  title: "HOLOSTARS English -TEMPUS- 데뷔"
+  summary: "Altare, Dezmond, Syrios, Vesper와 함께 남성 영어권 지부가 출범했다."
+  moments:
+    - "Regis Altare 데뷔"
+    - "Magni Dezmond 데뷔"
+    - "Axel Syrios 데뷔"
+    - "Noir Vesper 데뷔"
+houshou-marine-2m:
+  title: "Houshou Marine, 구독자 200만 명 달성"
+  summary: "Houshou Marine이 일본 hololive 멤버 중 처음으로 구독자 200만 명을 넘어섰다."
+usada-pekora-2m:
+  title: "Usada Pekora, 구독자 200만 명 달성"
+  summary: "Usada Pekora가 YouTube 구독자 200만 명을 넘어섰다."
+hololive-id-7m-total:
+  title: "hololive Indonesia 총 구독자 700만 명 돌파"
+  summary: "인도네시아 멤버들의 구독자 합계가 700만 명을 넘어섰다."
+hololive-ondo-release:
+  title: "‘hololive ondo’ 공개"
+  summary: "hololive production이 첫 번째 ‘온도(音頭)’, 즉 일본 축제 춤곡을 발표했다."
+hololive-summer-2022-climax-live:
+  title: "hololive Summer 2022, 무료 3D 라이브로 마무리"
+  summary: "‘Climax Story Live’에 여름 의상을 입은 멤버 약 35명이 공식 채널에 모여 계절 오리지널 곡 3곡을 선보였다."
+holoid-gen1-3d-showcase:
+  title: "hololive Indonesia 1기생 3D 데뷔"
+  summary: "솔로 3D 쇼케이스 세 번에 이어 그룹 미니 라이브가 열렸다."
+  moments:
+    - "Moona Hoshinova 3D 쇼케이스"
+    - "Airani Iofifteen 3D 쇼케이스"
+    - "Ayunda Risu 3D 쇼케이스"
+    - "1기생 3D 미니 라이브"
+okayu-first-live:
+  title: "Nekomata Okayu 1st 라이브 ‘Poisonyan Syndrome’"
+  summary: "Okayu가 첫 솔로 콘서트를 열었다."
+holostars-2nd-act:
+  title: "HOLOSTARS 2nd ACT ‘GREAT VOYAGE to UNIVERSE!!’"
+  summary: "HOLOSTARS가 두 번째 전체 콘서트를 개최했다."
+shirakami-fubuki-2m:
+  title: "Shirakami Fubuki, 구독자 200만 명 달성"
+  summary: "Shirakami Fubuki가 YouTube 구독자 200만 명을 넘어섰다."
+holostars-uproar-3d-debuts:
+  title: "UPROAR!! 3D 데뷔"
+  summary: "Rio, Gamma, Uyu, Fuma가 2022년 11월에 3D 모델을 선보였다."
+  moments:
+    - "Minase Rio 3D 데뷔"
+    - "Hizaki Gamma 3D 데뷔"
+    - "Utsugi Uyu 3D 데뷔"
+    - "Yatogami Fuma 3D 데뷔"
+hololive-sports-festival-2022:
+  title: "제3회 hololive Sports Festival"
+  summary: "Sakura Miko와 Ookami Mio가 다시 마인크래프트 운동회를 개최했고, Oozora Subaru는 선수로 뛰면서 운영도 도왔다."
+tokino-sora-5th-anniversary-live:
+  title: "Tokino Sora 5주년 라이브"
+  summary: "Tokino Sora가 콘서트 ‘Milky Way of Space and Time’으로 5주년을 기념했다."
+irys-new-design:
+  title: "IRyS, 새 디자인 공개"
+  summary: "IRyS가 새롭게 단장한 Live2D 모델을 공개했다."
+cover-anycolor-joint-response:
+  title: "COVER·ANYCOLOR, 비방 행위에 공동 대응"
+  summary: "hololive와 NIJISANJI의 운영사가 소속 탤런트를 겨냥한 비방에 함께 대응하겠다고 발표했다."
+holostars-english-vanguard-debut:
+  title: "TEMPUS Vanguard 데뷔"
+  summary: "Bettel, Flayon, Hakka, Shinri가 HOLOSTARS English -TEMPUS-에 합류했다."
+  moments:
+    - "Gavis Bettel 데뷔"
+    - "Machina X Flayon 데뷔"
+    - "Banzoin Hakka 데뷔"
+    - "Josuiji Shinri 데뷔"
+suisei-second-solo-live:
+  title: "Hoshimachi Suisei 2nd 솔로 라이브 ‘Shout in Crisis’"
+  summary: "Suisei가 두 번째 솔로 콘서트로 돌아왔다."
+hololive-id-kimono-outfits:
+  title: "hololive Indonesia 기모노 새 의상 공개"
+  summary: "인도네시아 전 멤버가 사흘에 걸쳐 새 기모노 의상을 공개했다."
+hololive-en-myth-3d-showcases:
+  title: "hololive English -Myth- 3D 데뷔"
+  summary: "코로나19로 연기됐던 릴레이 쇼케이스를 통해 Myth 멤버 5명 전원이 3D 무대에 섰다."
+  moments:
+    - "Ninomae Ina'nis 3D 데뷔"
+    - "Takanashi Kiara 3D 데뷔"
+    - "Mori Calliope 3D 데뷔"
+    - "Gawr Gura 3D 데뷔"
+    - "Watson Amelia 3D 데뷔"
+hololive-4th-fes-our-bright-parade:
+  title: "SUPER EXPO 2023·4th fes. ‘Our Bright Parade’"
+  summary: "두 번째 전사 엑스포와 네 번째 hololive 콘서트가 마쿠하리 멧세에서 주말 동안 열렸다."
+holo-no-graffiti-200:
+  title: "‘holo no graffiti’ 200화 공개"
+  summary: "단편 애니메이션 시리즈가 200화를 맞았다."
+cover-stock-exchange-listing:
+  title: "COVER, 도쿄증권거래소 상장"
+  summary: "COVER Corporation이 상장 기업이 됐다."
+kobo-kanaeru-2m:
+  title: "Kobo Kanaeru, 구독자 200만 명 달성"
+  summary: "Kobo Kanaeru가 hololive Indonesia 최초로 구독자 200만 명을 넘어섰다."
+cover-second-mocap-studio:
+  title: "COVER, 제2 모션 캡처 스튜디오 완공"
+  summary: "200대가 넘는 카메라, 크로마키 스테이지, 녹음실을 갖춘 새 스튜디오가 발표됐다."
+inugami-korone-2m:
+  title: "Inugami Korone, 구독자 200만 명 달성"
+  summary: "Inugami Korone가 YouTube 구독자 200만 명을 넘어섰다."
+hololive-en-connect-the-world:
+  title: "hololive English 1st 콘서트 ‘Connect the World’"
+  summary: "Myth, Council, IRyS가 일본과 인도네시아의 게스트와 함께 로스앤젤레스에서 공연했다."
+hololive-gen5-twinkle-4-you:
+  title: "5기생 라이브 ‘Twinkle 4 You’"
+  summary: "5기생이 첫 단독 콘서트를 열었다."
+holoid-gen2-3d-showcase:
+  title: "hololive Indonesia 2기생 3D 데뷔"
+  summary: "Reine, Ollie, Anya가 솔로 3D 쇼케이스를 연 뒤 그룹 방송을 진행했다."
+  moments:
+    - "Pavolia Reine 3D 쇼케이스"
+    - "Kureiji Ollie 3D 쇼케이스"
+    - "Anya Melfissa 3D 쇼케이스"
+    - "2기생 3D 미니 라이브"
+hololive-english-advent-debut:
+  title: "hololive English -Advent- 데뷔"
+  summary: "Shiori, Bijou, Nerissa, FUWAMOCO가 hololive English의 세 번째 그룹을 이뤘다."
+  moments:
+    - "Shiori Novella 데뷔"
+    - "Koseki Bijou 데뷔"
+    - "Nerissa Ravencroft 데뷔"
+    - "FUWAMOCO 데뷔"
+irys-3d-showcase:
+  title: "IRyS 3D 쇼케이스"
+  summary: "IRyS가 처음으로 3D 공연을 펼쳤다."
+holoplus-japan-release:
+  title: "holoplus 앱 일본 출시"
+  summary: "hololive production의 공식 팬 앱이 일본에서 출시됐다."
+noir-vesper-magni-dezmond-graduation:
+  title: "Noir Vesper·Magni Dezmond 졸업"
+  summary: "활동 휴식 끝에 TEMPUS 멤버 2명이 졸업 방송 없이 졸업했다."
+hololive-dev-is-regloss-debut:
+  title: "hololive DEV_IS, ReGLOSS로 출범"
+  summary: "Ao, Kanade, Ririka, Raden, Hajime와 함께 새 지부가 첫선을 보였다."
+  moments:
+    - "Hiodoshi Ao 데뷔"
+    - "Otonose Kanade 데뷔"
+    - "Ichijou Ririka 데뷔"
+    - "Juufuutei Raden 데뷔"
+    - "Todoroki Hajime 데뷔"
+blue-journey-first-live:
+  title: "Blue Journey 1st 라이브"
+  summary: "음악 프로젝트 Blue Journey가 첫 콘서트를 열었다."
+hololive-en-council-3d-promise:
+  title: "Council 3D 데뷔, -Promise-로 새 출발"
+  summary: "솔로 3D 쇼케이스에 이어 열린 그룹 방송에서 Council과 IRyS가 hololive English -Promise-로 다시 뭉쳤다."
+  moments:
+    - "Ceres Fauna 3D 쇼케이스"
+    - "Ouro Kronii 3D 쇼케이스"
+    - "Nanashi Mumei 3D 쇼케이스"
+    - "Hakos Baelz 3D 쇼케이스"
+    - "Council·IRyS 3D 콜라보, -Promise- 공개"
+hoshimachi-suisei-2m:
+  title: "Hoshimachi Suisei, 구독자 200만 명 달성"
+  summary: "Hoshimachi Suisei가 YouTube 구독자 200만 명을 넘어섰다."
+towa-first-solo-live:
+  title: "Tokoyami Towa 1st 솔로 라이브 ‘Break your ×××’"
+  summary: "Towa가 첫 솔로 콘서트를 열었다."
+holoid-gen3-3d-showcase:
+  title: "hololive Indonesia 3기생 3D 데뷔"
+  summary: "Zeta, Kaela, Kobo가 솔로 3D 쇼케이스를 연 뒤 그룹 방송을 진행했다."
+  moments:
+    - "Vestia Zeta 3D 쇼케이스"
+    - "Kaela Kovalskia 3D 쇼케이스"
+    - "Kobo Kanaeru 3D 쇼케이스"
+    - "3기생 3D 콜라보"
+holo-indie-established:
+  title: "COVER, holo Indie 출범"
+  summary: "hololive를 소재로 한 팬 제작 게임을 배급하는 레이블이 만들어졌다."
+suisei-anime-nyc-2023:
+  title: "Suisei, Anime NYC에서 첫 미국 콘서트"
+  summary: "Hoshimachi Suisei가 뉴욕 재비츠 센터에서 스페셜 게스트 Mori Calliope와 함께 공연했다."
+holostars-english-armis-debut:
+  title: "HOLOSTARS English -ARMIS- 데뷔"
+  summary: "Jurard, Goldbullet, Octavio, Crimzon이 HOLOSTARS English의 두 번째 유닛을 이뤘다."
+  moments:
+    - "Jurard T Rexford 데뷔"
+    - "Goldbullet 데뷔"
+    - "Octavio 데뷔"
+    - "Crimzon Ruze 데뷔"
+pekora-first-solo-live:
+  title: "Usada Pekora 1st 라이브 ‘Usagi the MEGAMI!!’"
+  summary: "Pekora가 아리아케 아레나에서 첫 솔로 콘서트를 열었다."
+r-hololive-1m-members:
+  title: "r/Hololive 회원 100만 명 달성"
+  summary: "공식 서브레딧의 회원이 100만 명을 넘어섰다."
+vtuber-awards-2023:
+  title: "hololive, 첫 VTuber Awards 최우수 단체상"
+  summary: "Calliope는 음악, Ina는 아트, Kaela는 마인크래프트, Fauna는 롤플레이·ASMR, Kobo는 카오스 부문에서 수상했다. FUWAMOCO, Gura의 팬덤, 콘서트 ‘Connect the World’도 상을 받았다."
+hololive-xmas-ar-live-2023:
+  title: "Xmas AR 라이브 ‘Sweet Happy Holiday’"
+  summary: "크리스마스 콘서트가 증강현실 연출로 펼쳐졌다."
+countdown-live-2023:
+  title: "COUNTDOWN LIVE 2023-2024"
+  summary: "멤버 65명이 온라인 콘서트로 새해를 맞았다."
+houshou-marine-3m:
+  title: "Houshou Marine, 구독자 300만 명 달성"
+  summary: "Marine이 Gawr Gura, Kizuna AI에 이어 YouTube 구독자 300만 명을 넘어선 세 번째 버튜버가 됐다."
+yozora-mel-contract-termination:
+  title: "Yozora Mel 계약 해지"
+  summary: "COVER가 제3자와의 정보 공유와 관련된 계약 위반을 이유로 Yozora Mel과의 계약을 해지했다."
+soraz-major-debut-live:
+  title: "SorAZ 메이저 데뷔 라이브 ‘First Gravity’"
+  summary: "Tokino Sora와 AZKi가 유닛 SorAZ의 메이저 데뷔를 기념했다."
+watame-second-live:
+  title: "Tsunomaki Watame 2nd 라이브"
+  summary: "Watame가 도쿄 가든 시어터에서 두 번째 솔로 콘서트를 열었다."
+tempus-hq-3d-showcases:
+  title: "Axel Syrios·Regis Altare 3D 데뷔"
+  summary: "HOLOSTARS English 최초의 3D 쇼케이스가 2월 3일 Axel Syrios, 2월 10일 Regis Altare 순으로 열렸고, 2월 17일에는 합동 3D 방송이 진행됐다."
+cover-usa-announced:
+  title: "COVER, 첫 해외 자회사 COVER USA 발표"
+  summary: "북미 사업의 현지화를 위해 캘리포니아에 회사를 설립했다. 같은 해 7월에 업무를 시작했다."
+hololive-5th-fes-capture-the-moment:
+  title: "SUPER EXPO 2024·5th fes. ‘Capture the Moment’"
+  summary: "연례 엑스포와 다섯 번째 hololive 콘서트가 마쿠하리 멧세에서 이틀간 열렸다."
+uproar-crazy-king-live:
+  title: "UPROAR!! 2주년 라이브 ‘Crazy King’"
+  summary: "유닛이 무료 풀 버전 음악 라이브로 2주년을 기념했다. 이어 4월 1일에는 곡 ‘JACK THE WORLD’가 공개됐다."
+tokino-sora-6th-anniversary-party:
+  title: "Tokino Sora 6주년 파티 ‘Keep Shinin'’"
+  summary: "도쿄 야마노 홀에서 하루 두 차례 공연을 열어 hololive 첫 번째 멤버의 활동 6주년을 기념했다."
+sakura-miko-2m:
+  title: "Sakura Miko, 구독자 200만 명 달성"
+  summary: "Miko가 편안한 분위기의 질의응답 방송 중에 YouTube 구독자 200만 명을 넘어섰다. 구독자 100만 명을 달성한 지 3년이 채 되지 않아 이룬 기록이다."
+hololive-dreamhack-melbourne:
+  title: "hololive, 멜버른에서 첫 호주 콘서트"
+  summary: "DreamHack Melbourne 2024 기간 중 Marine, Towa, Ollie, Reine, Calliope, Baelz가 로드 레이버 아레나에서 공연했다."
+minato-aqua-2m:
+  title: "Minato Aqua, 구독자 200만 명 달성"
+  summary: "졸업을 몇 달 앞두고, Aqua가 방송 중에 YouTube 구독자 200만 명을 넘어섰다."
+hololive-gamers-fes-2024:
+  title: "hololive GAMERS fes. Cho-Cho-Cho-Cho GAMERS"
+  summary: "hololive GAMERS가 5월 25일과 26일 국립 요요기 경기장 제1체육관에서 첫 오프라인 행사를 열었다. Fubuki, Okayu, Korone가 게스트와 함께 공연했고, Ookami Mio는 건강상의 이유로 불참했다."
+hololive-gen1-princess-party:
+  title: "1기생 6주년 3D 라이브 ‘Princess Party’"
+  summary: "Aki, Haato, Fubuki, Matsuri가 3D 라이브와 새 유닛곡 ‘Secret Garden’으로 함께한 6년을 기념했다."
+tempus-vanguard-3d-showcases:
+  title: "TEMPUS Vanguard 3D 데뷔"
+  summary: "6월 1일 Gavis Bettel, 6월 8일 Machina X Flayon, 6월 9일 Banzoin Hakka, 6월 15일 Josuiji Shinri의 3D 쇼케이스가 차례로 열렸다. 6월 16일에는 그룹 3D 방송이 이어졌다."
+holostars-movin-on:
+  title: "HOLOSTARS 5주년 라이브 ‘Movin' On!’"
+  summary: "HOLOSTARS가 그룹 콘서트로 5주년을 기념했다."
+hololive-english-justice-debut:
+  title: "hololive English -Justice- 데뷔"
+  summary: "Elizabeth, Gigi, Cecilia, Raora가 hololive English의 네 번째 그룹을 이뤘다."
+  moments:
+    - "Elizabeth Rose Bloodflame 데뷔"
+    - "Gigi Murin 데뷔"
+    - "Cecilia Immergreen 데뷔"
+    - "Raora Panthera 데뷔"
+hololive-night-dodgers:
+  title: "다저 스타디움 첫 hololive night"
+  summary: "hololive가 로스앤젤레스 다저스와 손잡고 야구장에서 하룻밤 행사를 열었다."
+hizaki-gamma-contract-termination:
+  title: "Hizaki Gamma 계약 해지"
+  summary: "COVER가 UPROAR!!의 Hizaki Gamma와의 계약을 해지했다."
+hololive-ark-2024:
+  title: "공유 서버에서 hololive ARK 개막"
+  summary: "Usada Pekora의 주최로 약 9일간 공룡 서바이벌이 펼쳐졌으며, 시작 전부터 40명이 넘는 멤버가 참가를 신청했다."
+hololive-en-advent-3d-showcases:
+  title: "hololive English -Advent- 3D 데뷔"
+  summary: "Advent 멤버 전원의 개인 3D 쇼케이스에 이어 그룹 콜라보가 열렸다."
+  moments:
+    - "Shiori Novella 3D 데뷔"
+    - "Koseki Bijou 3D 데뷔"
+    - "Nerissa Ravencroft 3D 데뷔"
+    - "Fuwawa Abyssgard 3D 데뷔"
+    - "Mococo Abyssgard 3D 데뷔"
+azki-major-debut-live-kowairo-entropy:
+  title: "AZKi 메이저 데뷔 라이브 ‘Kowairo Entropy’"
+  summary: "AZKi가 메이저 데뷔를 기념해 KT Zepp Yokohama에서 라이브 밴드와 함께 낮 공연과 저녁 공연을 펼쳤다. 이어 9월 17일과 18일에는 도쿄 도요스 PIT에서 두 차례의 추가 공연이 예정됐다."
+minato-aqua-graduation:
+  title: "Minato Aqua 졸업"
+  summary: "Minato Aqua가 8월에 졸업을 발표하고, 8월 28일 마지막 라이브를 열었다."
+  moments:
+    - "졸업 발표"
+    - "졸업 라이브"
+gebyar-hololive-indonesia:
+  title: "3D 라이브 ‘Gebyar hololive Indonesia’"
+  summary: "인도네시아 독립기념일에 멤버 9명 전원이 새 3D 교복 의상과 곡 ‘Senandung Jiwa’를 선보이며 YouTube에서 3D 단체 라이브를 열었다."
+holoplus-app-release:
+  title: "holoplus 앱 전 세계 출시"
+  summary: "공식 팬 앱이 글로벌 출시됐다."
+hololive-world-tour-soar:
+  title: "첫 월드 투어 ‘hololive STAGE World Tour '24 -Soar!-’"
+  summary: "hololive가 뉴욕을 시작으로 첫 3D 콘서트 월드 투어에 나섰다."
+hololive-en-breaking-dimensions:
+  title: "hololive English 2nd 콘서트 ‘Breaking Dimensions’"
+  summary: "Myth, Promise, Advent가 일본과 인도네시아의 게스트와 함께 브루클린에서 이틀간 공연했다."
+botan-guinness-record:
+  title: "Shishiro Botan, 기네스 세계 기록 달성"
+  summary: "Botan의 ‘Menya Botan’ 프로젝트가 컵누들 33,138개로 Botan의 이름을 만들어, 포장 식품으로 만든 가장 큰 문장 기록을 세웠다."
+hololive-en-enigmatic-recollection:
+  title: "ENigmatic Recollection"
+  summary: "hololive English가 모드를 적용한 마인크래프트 서버에서 일주일간 지부 전체가 참여하는 롤플레이 스토리를 진행했다."
+hololive-gen0-ray-of-jewelry:
+  title: "0기생 3D 라이브 ‘Ray of Jewelry’"
+  summary: "hololive production이 7주년을 맞은 날, 0기생 멤버 5명이 함께 3D 라이브를 펼쳤다."
+hologta-2024:
+  title: "holoGTA, 하나의 GTA 도시에 집결"
+  summary: "Sakura Miko와 Hoshimachi Suisei의 주최로 개조한 GTA5에서 일주일간 롤플레이가 펼쳐졌고, 멤버들은 9월 23일까지 경찰, 갱, 의료진, 시민을 연기했다."
+watson-amelia-conclusion:
+  title: "Watson Amelia 채널 활동 종료"
+  summary: "Amelia가 정기 방송 종료를 발표하고, 9월 30일 마지막 방송 후 어필리에이트 멤버가 됐다."
+  moments:
+    - "활동 종료 발표"
+    - "마지막 방송"
+hololive-official-card-game-launch:
+  title: "hololive OFFICIAL CARD GAME 출시"
+  summary: "공식 트레이딩 카드 게임이 첫 부스터 팩 ‘Blooming Radiance’와 함께 일본에서 발매됐다."
+regloss-3d-debut-live:
+  title: "ReGLOSS 3D 라이브 개최"
+  summary: "ReGLOSS가 3D 공연을 펼치며 새 의상을 공개했다."
+jftc-recommendation-cover:
+  title: "일본 공정거래위원회, COVER에 권고"
+  summary: "당국은 하청업체가 추가 대금 없이 납품물을 다시 작업해야 했다는 사실을 확인하고, COVER에 해당 업체에 대한 보상과 재발 방지를 요청했다."
+sakura-miko-first-live:
+  title: "Sakura Miko 1st 라이브 ‘flower fantasista!’"
+  summary: "Miko가 아리아케 아레나에서 첫 솔로 콘서트를 열었다."
+flow-glow-debut:
+  title: "FLOW GLOW 데뷔"
+  summary: "Riona, Niko, Su, Chihaya, Vivi로 이루어진 hololive DEV_IS의 두 번째 유닛이 등장했다."
+  moments:
+    - "Isaki Riona 데뷔"
+    - "Koganei Niko 데뷔"
+    - "Mizumiya Su 데뷔"
+    - "Rindo Chihaya 데뷔"
+    - "Kikirara Vivi 데뷔"
+suisei-spectra-of-nova-tour:
+  title: "Suisei 라이브 투어 ‘Spectra of Nova’"
+  summary: "Suisei가 3개 공연장을 도는 첫 라이브 투어에 나섰다."
+bibbidiba-100m-views:
+  title: "‘BIBBIDIBA’ 조회수 1억 회 돌파"
+  summary: "Suisei의 오리지널 곡이 hololive 영상 최초로 조회수 1억 회를 달성했다."
+pekora-game-awards-nomination:
+  title: "Usada Pekora, The Game Awards 2024 후보"
+  summary: "Pekora가 올해의 콘텐츠 크리에이터 부문 후보 5인에 올랐으며, 이 부문의 유일한 버튜버였다."
+sakamata-chloe-conclusion:
+  title: "Sakamata Chloe 채널 활동 종료"
+  summary: "COVER는 Chloe가 정기 활동에서 물러나 2025년 1월부터 어필리에이트 멤버로 남는다고 발표했다."
+  moments:
+    - "활동 종료 발표"
+    - "마지막 활동"
+marine-first-live:
+  title: "Houshou Marine 1st 라이브 ‘Ahoy!!’"
+  summary: "Marine이 이틀에 걸쳐 첫 솔로 콘서트를 열었다."
+promise-musical-broken-promise:
+  title: "-Promise- 뮤지컬 ‘The Broken Promise’ 초연"
+  summary: "유닛 1주년을 기념해 제작된 3D 뮤지컬에 멤버 5명 전원이 출연했다."
+vtuber-awards-2024-english:
+  title: "FUWAMOCO, VTuber Awards 올해의 버튜버"
+  summary: "hololive English가 Kiara의 Miss VTuber, Raora의 아트 부문, Gigi의 카오스 부문, Fauna의 2개 부문 등 여러 상을 받았다."
+countdown-live-2024:
+  title: "COUNTDOWN LIVE 2024-2025"
+  summary: "멤버들이 온라인 콘서트로 새해를 맞이했다."
+ceres-fauna-graduation:
+  title: "Ceres Fauna 졸업"
+  summary: "-Promise-의 Ceres Fauna가 활동을 마쳤다."
+holox-3rd-anniversary-3d-live:
+  title: "holoX 3주년 3D 라이브"
+  summary: "Sakamata Chloe의 정기 활동 종료를 일주일 앞두고, holoX가 3주년 기념 3D 라이브를 방송했다."
+suisei-budokan-supernova:
+  title: "Suisei 닛폰 부도칸 공연 ‘SuperNova’"
+  summary: "Suisei가 닛폰 부도칸에서 솔로 콘서트를 열며 오랜 목표를 이뤘다."
+hololive-minecraft-new-world:
+  title: "hololive 새 마인크래프트 월드 오픈"
+  summary: "새로 만든 공유 서버에서 신입과 선배 멤버들이 같은 출발선에 섰다. 서버는 3월 2일까지 운영됐고, 그달 버튜버 시청 지표를 휩쓸었다."
+fubuki-first-solo-live:
+  title: "Shirakami Fubuki 1st 솔로 라이브 ‘ANTHEM’"
+  summary: "Fubuki가 첫 솔로 콘서트를 열었다."
+shirogane-noel-2m:
+  title: "Shirogane Noel, 구독자 200만 명 달성"
+  summary: "저녁 노래 방송 중에 Noel의 채널이 YouTube 구독자 200만 명을 넘어섰다."
+mori-calliope-grimoire:
+  title: "Mori Calliope 2nd 솔로 콘서트 ‘Grimoire’"
+  summary: "Calliope가 로스앤젤레스의 할리우드 팔라디움에서 공연했다."
+hololive-6th-fes-color-rise-harmony:
+  title: "SUPER EXPO 2025·6th fes. ‘Color Rise Harmony’"
+  summary: "여섯 번째 hololive 콘서트가 연례 엑스포와 함께 마쿠하리 멧세에서 열렸다."
+armis-3d-showcases:
+  title: "HOLOSTARS English -ARMIS- 3D 데뷔"
+  summary: "3월 9일 Crimzon Ruze, 3월 16일 Goldbullet, 3월 23일 Jurard T Rexford, 3월 28일 Octavio의 3D 쇼케이스가 차례로 열렸다. 4월 5일에는 유닛 그룹 방송이 이어졌다."
+kaela-redebut:
+  title: "Kaela Kovalskia, 새 디자인으로 ‘재데뷔’"
+  summary: "3주년을 맞아 Kaela가 새로 단장한 메인 비주얼과 Live2D 모델을 공개했다. COVER는 일주일 앞서 이를 예고했다."
+mori-calliope-expo-2025:
+  title: "Mori Calliope, 2025 엑스포 개회식 출연"
+  summary: "Calliope가 2025 오사카·간사이 만국박람회 개회식의 ‘Festival’ 순서에 가부키 배우, 다른 음악가들과 함께 출연했다."
+holoearth-version-1:
+  title: "Holoearth 1.0.0 정식 출시"
+  summary: "무료 PC 메타버스가 베타를 마치고 정식 출시됐으며, 이용자가 직접 만든 패션 아이템과 채팅 스탬프를 판매하는 마켓플레이스도 함께 열렸다."
+murasaki-shion-graduation:
+  title: "Murasaki Shion 졸업"
+  summary: "2기생 Murasaki Shion이 활동을 마쳤다."
+nanashi-mumei-graduation:
+  title: "Nanashi Mumei 졸업"
+  summary: "-Promise-의 Nanashi Mumei가 활동을 마쳤다."
+gawr-gura-graduation:
+  title: "Gawr Gura 졸업"
+  summary: "-Myth-의 Gawr Gura가 활동을 마쳤다."
+houshou-marine-4m:
+  title: "Houshou Marine, 구독자 400만 명 달성"
+  summary: "Marine이 목표 달성을 위한 내구 방송 중에 Gawr Gura에 이어 YouTube 구독자 400만 명을 달성한 두 번째 버튜버가 됐다."
+nekomata-okayu-2m:
+  title: "Nekomata Okayu, 구독자 200만 명 달성"
+  summary: "두 번째 앨범 발매 다음 날이자 두 번째 라이브를 2주 앞둔 시점에, Okayu가 YouTube 구독자 200만 명을 넘어섰다."
+okayu-second-live:
+  title: "Nekomata Okayu 2nd 라이브"
+  summary: "Okayu가 피아 아레나 MM 무대에 다시 올랐다."
+hololive-gen1-7th-anniversary-live:
+  title: "1기생 7주년 3D 라이브"
+  summary: "1기생이 또 한 번의 단체 3D 라이브로 7주년을 기념하고, 버추얼 아이돌의 삶을 노래한 새 유닛곡을 선보였다."
+hololive-gamers-fes-2025:
+  title: "hololive GAMERS fes. Cho-Cho-Cho-Cho GAMERS 2"
+  summary: "hololive GAMERS가 7월 5일과 6일 이틀간 이번에는 사이타마 슈퍼 아레나로 돌아왔고, hololive 게스트 8명이 함께했다."
+hololive-night-2025-dodgers:
+  title: "Ina·IRyS·Bijou, 두 번째 다저스 hololive night"
+  summary: "세 사람이 다저 스타디움에서 7회 스트레치 합창을 이끌었고, YAGOO가 시구를 했으며, 경기 후에는 현장에서 버튜버 생방송이 진행됐다."
+hololive-world-tour-synchronize:
+  title: "두 번째 월드 투어 ‘-Synchronize!-’"
+  summary: "‘hololive STAGE World Tour '25’가 시드니에서 막을 올려 여러 도시를 순회했다."
+hololive-records-established:
+  title: "COVER, 레이블 hololive RECORDS 설립"
+  summary: "회사가 소속 탤런트의 음악을 전담 자체 레이블로 모았으며, 공식 채널의 티저 영상으로 이를 알렸다."
+hololive-en-justice-3d-showcases:
+  title: "hololive English -Justice- 3D 데뷔"
+  summary: "네 번의 솔로 3D 쇼케이스에 이어 Justice 콜라보 방송이 열렸다."
+  moments:
+    - "Elizabeth Rose Bloodflame 3D 데뷔"
+    - "Gigi Murin 3D 데뷔"
+    - "Cecilia Immergreen 3D 데뷔"
+    - "Raora Panthera 3D 데뷔"
+kanata-first-solo-live:
+  title: "Amane Kanata 1st 솔로 라이브 ‘LOCK ON’"
+  summary: "Kanata가 아리아케 아레나에서 첫 솔로 콘서트를 열었다."
+hololive-en-all-for-one:
+  title: "hololive English 3rd 콘서트 ‘All for One’"
+  summary: "hololive English가 뉴욕 라디오 시티 뮤직홀에서 이틀간 공연했다."
+suisei-forbes-30-under-30:
+  title: "Suisei, Forbes JAPAN 30 UNDER 30 선정"
+  summary: "Forbes JAPAN이 2025년판 ‘30세 미만 30인’에 Hoshimachi Suisei를 선정했다."
+mio-first-live:
+  title: "Ookami Mio 1st 라이브 ‘Our Sparkle’"
+  summary: "Mio가 피아 아레나 MM에서 첫 솔로 콘서트를 열었다."
+holostars-english-everglow:
+  title: "HOLOSTARS English 3D 콘서트 ‘EVERGLOW’"
+  summary: "HOLOSTARS English 전원이 온라인 3D 콘서트 ‘Light of Elysium’을 함께 펼쳤다."
+tokino-sora-8th-anniversary-party:
+  title: "Tokino Sora 8주년 파티 ‘Starry Bloomin'’"
+  summary: "Sora가 활동 8주년을 기념해 10월 1일과 2일 이틀 밤 동안 가나가와의 CLUB CITTA'를 댄스 플로어로 만들었다."
+hiodoshi-ao-graduation:
+  title: "Hiodoshi Ao 졸업"
+  summary: "ReGLOSS의 Hiodoshi Ao가 졸업 방송 없이 졸업했다."
+promise-2nd-anniversary-concert:
+  title: "-Promise- 2주년 콘서트 ‘Promise 2 You’"
+  summary: "IRyS, Kronii, Baelz가 무료 온라인 콘서트로 유닛 2주년을 기념했으며, 타이베이와 가오슝의 영화관에서도 상영됐다."
+hololive-fanclub-launch:
+  title: "새 hololive FANCLUB 오픈"
+  summary: "COVER가 콘서트 티켓 선행 신청 등의 혜택을 제공하는 연간 팬클럽을 시작했다. 기존 팬클럽 서비스는 2026년 3월 31일부로 신규 가입과 갱신을 중단하기로 했다."
+holoan-news-program:
+  title: "holoAN 진행자 방송 시작"
+  summary: "뉴스·버라이어티 프로그램 holoAN에 Izuki Michiru를 시작으로 전담 진행자가 생겼다."
+  moments:
+    - "Izuki Michiru 데뷔"
+    - "Hanazono Sayaka 데뷔"
+    - "Kazeshiro Yuki 데뷔"
+towa-second-live:
+  title: "Tokoyami Towa 2nd 라이브 ‘SHINier’"
+  summary: "Towa가 두 번째 솔로 콘서트를 열었다."
+hololive-id-chromatic-future:
+  title: "hololive Indonesia 5주년 ‘Chromatic Future’"
+  summary: "hololive Indonesia가 첫 오프라인 콘서트를 개최했다."
+miko-the-game-awards-nomination:
+  title: "Miko, The Game Awards 2025 후보"
+  summary: "Sakura Miko가 The Game Awards의 올해의 콘텐츠 크리에이터 부문 후보에 올랐다."
+azki-solo-live-departure:
+  title: "AZKi 솔로 라이브 ‘Departure’"
+  summary: "AZKi가 솔로 콘서트를 열었다."
+flow-glow-3d-debut-live:
+  title: "FLOW GLOW 3D 데뷔 라이브"
+  summary: "FLOW GLOW가 처음으로 3D 공연을 펼쳤다."
+regloss-first-live-flashpoint:
+  title: "ReGLOSS 1st 라이브 ‘Flashpoint’"
+  summary: "ReGLOSS가 첫 콘서트를 열었다."
+amane-kanata-graduation:
+  title: "Amane Kanata 졸업"
+  summary: "4기생 Amane Kanata가 활동을 마쳤다."
+countdown-live-2025:
+  title: "COUNTDOWN LIVE 2025-2026"
+  summary: "멤버 60명이 새해로 이어지는 무료 녹화 공연을 공식 채널에서 펼치며 오리지널 곡을 선보였다."
+tokino-sora-new-year-party-2026:
+  title: "Tokino Sora 신년 파티 ‘Dreams in Motion’"
+  summary: "Tokino Sora가 라이브 파티로 새해를 열었다."
+hololive-gen3-live-2026:
+  title: "3기생 라이브 ‘Kyururun Daisakusen’"
+  summary: "3기생이 이틀간 단체 콘서트를 열었다."
+suisei-supernova-reboot:
+  title: "Hoshimachi Suisei 라이브 ‘SuperNova: REBOOT’"
+  summary: "Suisei가 새 솔로 콘서트로 ‘SuperNova’를 다시 선보였다."
+hololive-7th-fes-ridin-on-dreams:
+  title: "SUPER EXPO 2026·7th fes. ‘Ridin' on Dreams’"
+  summary: "마쿠하리 멧세에서 사흘간 엑스포와 콘서트가 열렸다."
+suisei-studio-stellar:
+  title: "Suisei 개인 사무소 Studio STELLAR 설립"
+  summary: "Hoshimachi Suisei가 아티스트로 성장하기 위해 개인 사무소를 두는 새로운 지원 체제로 옮겼다."
+takanashi-kiara-ninomae-inanis-concert:
+  title: "Kiara·Ina, 로스앤젤레스 합동 콘서트"
+  summary: "Takanashi Kiara와 Ninomae Ina'nis가 더 윌턴에서 이틀 밤 동안 공연했다."
+holostars-management-change:
+  title: "COVER, HOLOSTARS 운영 체제 변경"
+  summary: "COVER가 일본 멤버 12명의 회사 주도 그룹 활동 종료를 발표했다. 지원은 개인 활동 중심으로 바뀌고, 악곡, 굿즈, 스튜디오 이용에는 제한이 생겼다."
+shishiro-cup-offline-2026:
+  title: "Shishiro Cup, 요코하마 BUNTAI서 오프라인 개최"
+  summary: "Shishiro Botan의 Street Fighter 6 대회 제4회가 팀 대항전으로 펼쳐지는 이틀간의 오프라인 행사가 됐다."
+hololive-harajuku-shop:
+  title: "하라주쿠에 공식 숍 오픈"
+  summary: "hololive production이 도쿄 하라주쿠에 상설 매장을 열었다."
+holox-first-mission:
+  title: "holoX 라이브 ‘First MISSION’"
+  summary: "Secret Society holoX가 단독 콘서트를 열었다."
+mekpark-launch:
+  title: "COVER, 탤런트 육성 프로젝트 mekPark 시작"
+  summary: "연습생 3명과 디렉터 1명으로 이루어진 유닛이 최대 2년 안에 프로 데뷔에 도전하며, 신뢰, 참여도, 무엇보다 팬의 지지를 기준으로 평가받는다."
+hololive-special-day-albirex-singapore:
+  title: "싱가포르서 알비렉스 니가타 ‘hololive Special Day’"
+  summary: "일본·싱가포르 수교 60주년 사업의 일환으로, Miko, Polka, Kobo, Calliope가 주롱 이스트 스타디움에서 열린 싱가포르 프리미어리그 테마 경기의 얼굴이 됐다."
+oozora-subaru-2m:
+  title: "Oozora Subaru, 구독자 200만 명 달성"
+  summary: "구독자 100만 명 달성 후 약 5년 만에, Subaru가 목표 달성을 위한 방송 중 YouTube 구독자 200만 명을 넘어섰다."
+holostars-six-members-conclude:
+  title: "HOLOSTARS 멤버 6명 방송 활동 종료"
+  summary: "HOLOSTARS 운영 체제 변경 후, 멤버 6명이 6월부터 7월 사이에 방송 활동을 종료했다."
+  moments:
+    - "Hanasaki Miyabi"
+    - "Kishido Temma"
+    - "Rikka"
+    - "Arurandeisu"
+    - "Minase Rio"
+    - "Kageyama Shien"
+holoearth-service-ends:
+  title: "Holoearth 서비스 종료"
+  summary: "COVER가 가상 세계 프로젝트 Holoearth의 운영을 종료했다."
+hololive-en-serendipity:
+  title: "hololive English 4th 콘서트 ‘Serendipity’"
+  summary: "7개의 스페셜 유닛이 로스앤젤레스 슈라인 오디토리움에서 이틀 밤 동안 공연했다."
+hololive-dreams-release:
+  title: "모바일 게임 ‘hololive Dreams’ 출시"
+  summary: "QualiArts와 COVER가 제작한 첫 공식 스마트폰 게임이 출시됐다."
+nene-first-live:
+  title: "Momosuzu Nene 1st 라이브"
+  summary: "Nene가 첫 솔로 콘서트를 열었다."
+luckyfes-2026-marine-baelz:
+  title: "Hakos Baelz·Houshou Marine, LuckyFes 무대 마무리"
+  summary: "두 사람이 이바라키의 야외 페스티벌에 처음 출연해 WING STAGE의 마지막 순서를 장식했다."
+raden-forbes-30-under-30:
+  title: "Raden, Forbes JAPAN 30 UNDER 30 선정"
+  summary: "Raden이 2026년 명단에 이름을 올렸다. Hoshimachi Suisei에 이어 hololive 탤런트가 2년 연속 선정된 것이다."
+hololive-unified-brand:
+  title: "지역과 그룹을 넘어 하나의 hololive로"
+  summary: "hololive Indonesia, English, DEV_IS가 하나의 hololive 브랜드로 통합됐다. ‘hololive Next’ 방송에서는 새 로고, 첫 TV 애니메이션, 탤런트용 방송 앱 hololive raku도 공개됐다."
+suisei-arena-tour-once-upon-a-stellar:
+  title: "Suisei 아레나 투어 2026 ‘Once Upon a Stellar’"
+  summary: "Suisei가 K-Arena Yokohama에서 이틀 밤의 공연으로 아레나 투어를 시작했다. 투어는 고베와 나고야를 거쳐 11월 12일 후쿠오카에서 막을 내렸다."
+asobi-mawari-tai-debut:
+  title: "ASOBI★MAWARI-TAI! 데뷔"
+  summary: "Mela, Sopia, Tsuzuri, Kyoko와 함께 거의 2년 만의 hololive 새 유닛이 등장했다."
+  moments:
+    - "Achichi Mela 데뷔"
+    - "Sorashina Sopia 데뷔"
+    - "Suzuna Tsuzuri 데뷔"
+    - "Hyakuto Kyoko 데뷔"
+nepox-ariake-arena:
+  title: "5기생×holoX ‘Nepox!’ 아리아케 아레나 행사"
+  summary: "두 유닛이 이틀에 걸쳐 첫 합동 오프라인 행사를 열어 총 약 2만 명을 모았다. 합동곡은 ‘Watcha Gatcha !!!!!!!!’다."
+irys-first-concert:
+  title: "IRyS 1st 콘서트 ‘HOPE ||: Beyond the Stars’"
+  summary: "IRyS가 도쿄에서 첫 솔로 콘서트 무대에 올랐다."
+sakura-miko-second-live:
+  title: "Sakura Miko 2nd 라이브 ‘Blooming Parade!!’"
+  summary: "Miko가 두 번째 솔로 콘서트를 열었다."
+tokino-sora-9th-anniversary-party:
+  title: "Tokino Sora 9주년 파티 ‘Everyday of Light’"
+  summary: "Tokino Sora가 라이브 파티로 9주년을 기념했다."
+suisei-major-debut-announcement:
+  title: "Suisei, Sony Music Echoes 메이저 데뷔 발표"
+  summary: "투어 마지막 공연인 후쿠오카에서 Suisei가 Sony Music 레이블 Echoes를 통한 메이저 데뷔와 탤런트 에이전시 WME와의 계약을 발표했다."
+hololive-school-festival-2026:
+  title: "hololive Wachawacha School Festival"
+  summary: "게이오 아레나 도쿄에서 이틀간 열린 새 버라이어티 행사로, 콘서트 형식 대신 경연, 로케 영상, 단체 합창으로 꾸며졌다."
+regloss-ar-live-x-rechord:
+  title: "ReGLOSS AR 라이브 ‘X-ReCHORD’"
+  summary: "ReGLOSS가 증강현실 콘서트를 펼쳤다."
+hakos-baelz-first-concert:
+  title: "Hakos Baelz 1st 콘서트 ‘REGALIA’"
+  summary: "Hakos Baelz가 Kanadevia Hall에서 첫 솔로 콘서트를 열었다."
+takane-lui-first-live:
+  title: "Takane Lui 1st 라이브 ‘REBELLION’"
+  summary: "Lui가 첫 솔로 콘서트를 열었다."
+suisei-tuki-joint-live:
+  title: "Suisei·tuki., K-Arena Yokohama 합동 공연"
+  summary: "싱어송라이터 tuki.와 Hoshimachi Suisei가 K-Arena Yokohama에서 하룻밤의 합동 콘서트 ‘Hoshifuru Bansankai’를 열었다."
+pekora-top3-youtube-gaming-2026:
+  title: "Pekora, 2026년 YouTube Gaming 세계 3위"
+  summary: "Streams Charts에 따르면 Pekora의 2026년 시청 시간은 약 3,700만 시간으로, 세계 3위이자 일본 스트리머 중 1위였다."
+hakui-koyori-first-live:
+  title: "Hakui Koyori 1st 라이브 ‘Dream Spark’"
+  summary: "Koyori가 첫 솔로 콘서트를 열었다."
+hololive-gen0-merry-go-home:
+  title: "0기생 크리스마스 3D 라이브 ‘Merry Go Home’"
+  summary: "크리스마스 밤, 0기생이 2년 만의 단체 3D 라이브로 다시 모였다. 이 라이브는 hololive 공식 채널에서 무료로 공개됐다."
+hololive-official-youtube-3m:
+  title: "hololive 공식 채널, 구독자 300만 명"
+  summary: "메인 YouTube 채널이 200만 명을 넘어선 지 약 3년 9개월 만에 구독자 300만 명을 달성했다."
+countdown-live-2026:
+  title: "COUNTDOWN LIVE 2026-2027"
+  summary: "12시간의 새해맞이 방송이 카운트다운 콘서트와 2026년 hololive 베스트 송 최종 투표로 이어졌다."

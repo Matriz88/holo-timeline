@@ -21,8 +21,13 @@ describe('translateEvent', () => {
   } as unknown as TimelineEvent;
 
   it('falls back to English field by field', () => {
-    const result = translateEvent(event, { title: 'Translated title', moments: ['Translated one'] });
+    const result = translateEvent(event, { title: 'Translated title', moments: ['Uno', 'Due'] });
     expect([result.title, result.summary]).toEqual(['Translated title', 'Summary']);
-    expect(result.moments.map((m) => m.title)).toEqual(['Translated one', 'Two']);
+    expect(result.moments.map((m) => m.title)).toEqual(['Uno', 'Due']);
+  });
+
+  it('keeps the moments in English when their number differs', () => {
+    const result = translateEvent(event, { moments: ['Uno'] });
+    expect(result.moments.map((m) => m.title)).toEqual(['One', 'Two']);
   });
 });

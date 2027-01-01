@@ -16,6 +16,7 @@ An interactive timeline of hololive production's history, from the founding of C
 
 - Scroll through the whole history, or drag the scrubber to jump to any date.
 - Filter by branch and by type of event.
+- Read it in English, Italian, French, German, Japanese or Korean.
 - Open an event to see its summary, official video, talent profiles and sources.
 - Share any event with its own link.
 

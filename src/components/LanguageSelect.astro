@@ -1,0 +1,10 @@
+---
+import { LOCALES } from '../i18n/locales';
+import { t, uiStrings } from '../i18n/ui';
+---
+
+<select class="language" aria-label={t('languageSelector')} data-i18n-attr="aria-label:languageSelector" autocomplete="off">
+  {LOCALES.map((lang) => (
+    <option value={lang} lang={lang}>{uiStrings(lang).languageName}</option>
+  ))}
+</select>

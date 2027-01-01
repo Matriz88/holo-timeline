@@ -1,0 +1,1080 @@
+cover-corporation-founded:
+  title: "Nasce COVER Corporation"
+  summary: "In Giappone viene fondata la società che creerà hololive."
+ping-pong-league-release:
+  title: "COVER pubblica Ping Pong League"
+  summary: "COVER pubblica su Steam un gioco di ping pong in realtà virtuale, prima che la sua attività nel mondo VTuber prenda forma."
+tokino-sora-debut:
+  title: "Debutta Tokino Sora"
+  summary: "Tokino Sora va in diretta come primissima talent di hololive."
+hololive-app-release:
+  title: "Esce l'app di hololive"
+  summary: "COVER pubblica la prima app per smartphone di hololive."
+tokino-sora-10k:
+  title: "Tokino Sora raggiunge 10.000 iscritti"
+  summary: "La prima talent di hololive supera i 10.000 iscritti su YouTube."
+roboco-debut:
+  title: "Debutta Robocosan"
+  summary: "Robocosan arriva come seconda talent di hololive."
+tokino-sora-100k:
+  title: "Tokino Sora raggiunge 100.000 iscritti"
+  summary: "Sei mesi dopo il debutto, Tokino Sora supera i 100.000 iscritti su YouTube."
+suisei-independent-debut:
+  title: "Hoshimachi Suisei debutta da indipendente"
+  summary: "Hoshimachi Suisei inizia come VTuber indipendente, più di un anno prima di entrare in azienda."
+hololive-gen1-debut:
+  title: "Debutta la 1ª generazione di hololive"
+  summary: "Yozora Mel apre la prima generazione a maggio; Fubuki, Matsuri, Aki, Haato e Hitomi Chris seguono a inizio giugno."
+  moments:
+    - "Debutto di Yozora Mel"
+    - "Debutto di Shirakami Fubuki"
+    - "Debutto di Natsuiro Matsuri"
+    - "Debutto di Aki Rosenthal"
+    - "Debutto di Akai Haato"
+    - "Debutto di Hitomi Chris"
+hitomi-chris-contract-end:
+  title: "Hitomi Chris lascia hololive"
+  summary: "COVER risolve il contratto con Hitomi Chris poche settimane dopo il debutto."
+sakura-miko-debut:
+  title: "Debutta Sakura Miko"
+  summary: "Sakura Miko inizia come VTuber indipendente gestita da COVER."
+hololive-gen2-debut:
+  title: "Debutta la 2ª generazione di hololive"
+  summary: "Tra agosto e settembre arrivano cinque talent: Aqua, Shion, Ayame, Choco e Subaru."
+  moments:
+    - "Debutto di Minato Aqua"
+    - "Debutto di Murasaki Shion"
+    - "Debutto di Nakiri Ayame"
+    - "Debutto di Yuzuki Choco"
+    - "Debutto di Oozora Subaru"
+hololive-gen1-3d-debuts:
+  title: "hololive: la 1ª generazione in 3D"
+  summary: "Fubuki è la prima, nel 2018; Haato, Mel, Matsuri e Aki ricevono i loro modelli 3D nel corso del 2019."
+  moments:
+    - "Debutto 3D di Shirakami Fubuki"
+    - "Debutto 3D di Akai Haato"
+    - "Debutto 3D di Yozora Mel"
+    - "Debutto 3D di Natsuiro Matsuri"
+    - "Debutto 3D di Aki Rosenthal"
+azki-debut:
+  title: "Debutta AZKi"
+  summary: "AZKi inizia come VTuber indipendente gestita da COVER, con un'attività incentrata sulla musica."
+hololive-gamers-debut:
+  title: "Nasce hololive GAMERS"
+  summary: "Viene creata una unit dedicata ai videogiochi, guidata da Shirakami Fubuki; Ookami Mio debutta come seconda componente."
+sakura-miko-joins-hololive:
+  title: "Sakura Miko entra in hololive"
+  summary: "Sakura Miko passa dalle attività indipendenti a hololive."
+cover-bilibili-partnership:
+  title: "COVER firma un accordo ufficiale con bilibili"
+  summary: "L'accordo porta hololive sulla piattaforma cinese con un canale ufficiale e canali individuali per le talent, video sottotitolati e dirette in simultanea."
+tokino-sora-major-debut:
+  title: "Tokino Sora: debutto major con «Dreaming!»"
+  summary: "Sora entra in Victor Entertainment e pubblica «Dreaming!», il suo primo album, con 15 brani originali, circa un anno e mezzo dopo il debutto."
+hololive-gamers-okayu-korone:
+  title: "Okayu e Korone entrano in hololive GAMERS"
+  summary: "Nekomata Okayu e Inugami Korone completano la formazione di hololive GAMERS, a una settimana di distanza l'una dall'altra."
+  moments:
+    - "Debutto di Nekomata Okayu"
+    - "Debutto di Inugami Korone"
+hololive-gen2-3d-debuts:
+  title: "hololive: la 2ª generazione in 3D"
+  summary: "Aqua, Subaru, Shion, Ayame e Choco mostrano i loro modelli 3D nella primavera del 2019."
+  moments:
+    - "Debutto 3D di Minato Aqua"
+    - "Debutto 3D di Oozora Subaru"
+    - "Debutto 3D di Murasaki Shion"
+    - "Debutto 3D di Nakiri Ayame"
+    - "Debutto 3D di Yuzuki Choco"
+holo-no-graffiti-first-episode:
+  title: "Inizia holo no graffiti"
+  summary: "Va in onda il primo episodio della breve serie anime in 3D con le talent di hololive."
+inonaka-music-established:
+  title: "Nasce INNK Music"
+  summary: "Viene creata un'etichetta musicale, con Hoshimachi Suisei e AZKi come prime artiste."
+azki-1st-live:
+  title: "AZKi 1st live «The Shitest Start»"
+  summary: "AZKi tiene il 1º concerto solista del periodo INNK Music."
+holostars-announced:
+  title: "Annunciato il gruppo HOLOSTARS"
+  summary: "COVER presenta HOLOSTARS, un gruppo di VTuber maschili che affiancherà hololive, e apre le audizioni per i primi membri."
+holostars-gen1-debut:
+  title: "Debutta la 1ª generazione di HOLOSTARS"
+  summary: "Il gruppo maschile parte a giugno con Miyabi, Kira e Izuru; Suzaku, Arurandeisu e Rikka seguono entro ottobre."
+  moments:
+    - "Debutto di Hanasaki Miyabi"
+    - "Debutto di Kagami Kira"
+    - "Debutto di Kanade Izuru"
+    - "Debutto di Yakushiji Suzaku"
+    - "Debutto di Arurandeisu"
+    - "Debutto di Rikka"
+hololive-gamers-3d-debuts:
+  title: "hololive GAMERS debutta in 3D"
+  summary: "Mio, Korone e Okayu ricevono i loro modelli 3D."
+  moments:
+    - "Debutto 3D di Ookami Mio"
+    - "Debutto 3D di Inugami Korone"
+    - "Debutto 3D di Nekomata Okayu"
+hololive-official-fan-club:
+  title: "Apre il fan club ufficiale di hololive"
+  summary: "Su Niconico parte un canale hololive riservato agli iscritti al fan club."
+hololive-gen3-debut:
+  title: "Debutta la 3ª generazione di hololive"
+  summary: "Pekora, Rushia, Flare, Noel e Marine arrivano tra luglio e agosto."
+  moments:
+    - "Debutto di Usada Pekora"
+    - "Debutto di Uruha Rushia"
+    - "Debutto di Shiranui Flare"
+    - "Debutto di Shirogane Noel"
+    - "Debutto di Houshou Marine"
+azki-2nd-live:
+  title: "AZKi 2nd live «A GOODDAY TO DiE»"
+  summary: "AZKi tiene il 2º concerto solista del periodo INNK Music."
+azki-3rd-live:
+  title: "AZKi 3rd live «3rd one-man live»"
+  summary: "AZKi tiene il 3º concerto solista del periodo INNK Music."
+hololive-china-debut:
+  title: "Debutta la 1ª generazione di hololive China"
+  summary: "Yogiri inaugura il branch cinese, seguita da Civia a novembre e da Spade Echo a gennaio 2020."
+  moments:
+    - "Debutto di Yogiri"
+    - "Debutto di Civia"
+    - "Debutto di Spade Echo"
+tokino-sora-first-solo-concert:
+  title: "Tokino Sora tiene il concerto solista «Dream!»"
+  summary: "Tokino Sora porta in scena il suo primo concerto solista."
+hololive-gen3-3d-debuts:
+  title: "hololive: la 3ª generazione in 3D"
+  summary: "Da Noel a fine 2019 fino a Flare a metà 2020, la 3ª generazione approda al 3D."
+  moments:
+    - "Debutto 3D di Shirogane Noel"
+    - "Debutto 3D di Uruha Rushia"
+    - "Debutto 3D di Usada Pekora"
+    - "Debutto 3D di Houshou Marine"
+    - "Debutto 3D di Shiranui Flare"
+suisei-joins-hololive:
+  title: "Hoshimachi Suisei entra in hololive"
+  summary: "Suisei passa da INNK Music a hololive."
+hololive-production-integration:
+  title: "Nasce hololive production"
+  summary: "hololive, INNK Music e HOLOSTARS vengono riuniti sotto un unico nome: hololive production."
+hololy-app-release:
+  title: "Esce l'app hololy"
+  summary: "Viene lanciata un'app per smartphone per seguire i talent."
+r-hololive-subreddit-created:
+  title: "Apre il subreddit ufficiale r/Hololive"
+  summary: "Su Reddit nasce uno spazio ufficiale per la community di hololive."
+holostars-gen2-debut:
+  title: "Debutta la 2ª generazione di HOLOSTARS"
+  summary: "Astel Leda, Kishido Temma e Yukoku Roberu debuttano nel corso di dicembre."
+  moments:
+    - "Debutto di Astel Leda"
+    - "Debutto di Kishido Temma"
+    - "Debutto di Yukoku Roberu"
+hololive-gen4-debut:
+  title: "Debutta la 4ª generazione di hololive"
+  summary: "Kanata, Coco e Watame iniziano a fine dicembre; Towa e Luna seguono a inizio gennaio."
+  moments:
+    - "Debutto di Amane Kanata"
+    - "Debutto di Kiryu Coco"
+    - "Debutto di Tsunomaki Watame"
+    - "Debutto di Tokoyami Towa"
+    - "Debutto di Himemori Luna"
+azki-4th-live:
+  title: "AZKi 4th live «REPEAT THiS LiFE WiTH U»"
+  summary: "AZKi tiene il 4º concerto solista del periodo INNK Music."
+hololive-1st-fes-nonstop-story:
+  title: "hololive 1st fes. «Nonstop Story»"
+  summary: "hololive tiene il suo primo concerto con tutto il gruppo."
+suisei-3d-debut:
+  title: "Hoshimachi Suisei debutta in 3D"
+  summary: "Suisei svela in diretta il suo primo modello 3D ufficiale."
+  moments:
+    - "Debutto 3D di Hoshimachi Suisei"
+yakushiji-suzaku-graduation:
+  title: "Graduation di Yakushiji Suzaku"
+  summary: "Yakushiji Suzaku, della 1ª generazione di HOLOSTARS, conclude le attività."
+hololive-china-gen2-debut:
+  title: "Debutta la 2ª generazione di hololive China"
+  summary: "Doris, Rosalyn e Artia entrano nel branch cinese."
+  moments:
+    - "Debutto di Doris"
+    - "Debutto di Rosalyn"
+    - "Debutto di Artia"
+hololive-id-gen1-debut:
+  title: "Debutta la 1ª gen di hololive Indonesia"
+  summary: "Il branch indonesiano apre con Risu, Moona e Iofi."
+  moments:
+    - "Debutto di Ayunda Risu"
+    - "Debutto di Moona Hoshinova"
+    - "Debutto di Airani Iofifteen"
+fubuki-500k:
+  title: "Shirakami Fubuki raggiunge 500.000 iscritti"
+  summary: "Shirakami Fubuki supera il mezzo milione di iscritti su YouTube."
+holostars-gen3-debut:
+  title: "Debutta la 3ª generazione di HOLOSTARS"
+  summary: "Tsukishita Kaoru, Kageyama Shien e Aragami Oga entrano in HOLOSTARS."
+  moments:
+    - "Debutto di Tsukishita Kaoru"
+    - "Debutto di Kageyama Shien"
+    - "Debutto di Aragami Oga"
+cover-funding-700m:
+  title: "COVER raccoglie circa 700 milioni di yen"
+  summary: "Tra i nuovi finanziatori ci sono Hakuhodo DY Ventures, i-nest capital e Chiba Dojo, mentre parte della somma è un prestito di Mizuho Bank. I fondi raccolti in totale arrivano a circa 1 miliardo di yen."
+r-holostars-subreddit-created:
+  title: "Apre il subreddit ufficiale r/Holostars"
+  summary: "HOLOSTARS ottiene uno spazio ufficiale per la community su Reddit."
+holostars-3d-debuts:
+  title: "I membri di HOLOSTARS debuttano in 3D"
+  summary: "Rikka è il primo, nel 2020; Roberu, Shien, Oga, Temma e Astel seguono nel 2021."
+  moments:
+    - "Debutto 3D di Rikka"
+    - "Debutto 3D di Yukoku Roberu"
+    - "Debutto 3D di Kageyama Shien"
+    - "Debutto 3D di Aragami Oga"
+    - "Debutto 3D di Kishido Temma"
+    - "Debutto 3D di Astel Leda"
+hololive-gen4-3d-debuts:
+  title: "hololive: la 4ª generazione in 3D"
+  summary: "Coco, Kanata, Watame, Luna e Towa debuttano in 3D una dopo l'altra nell'estate del 2020."
+  moments:
+    - "Debutto 3D di Kiryu Coco"
+    - "Debutto 3D di Amane Kanata"
+    - "Debutto 3D di Tsunomaki Watame"
+    - "Debutto 3D di Himemori Luna"
+    - "Debutto 3D di Tokoyami Towa"
+azki-5th-live:
+  title: "AZKi 5th live «R.I.P AZHOOD»"
+  summary: "AZKi tiene il 5º concerto solista del periodo INNK Music."
+tsukishita-kaoru-contract-end:
+  title: "Tsukishita Kaoru lascia HOLOSTARS"
+  summary: "Tsukishita Kaoru conclude il contratto con COVER."
+hololive-gen5-debut:
+  title: "Debutta la 5ª generazione di hololive"
+  summary: "Lamy, Nene, Botan, Aloe e Polka debuttano in cinque giorni consecutivi."
+  moments:
+    - "Debutto di Yukihana Lamy"
+    - "Debutto di Momosuzu Nene"
+    - "Debutto di Shishiro Botan"
+    - "Debutto di Mano Aloe"
+    - "Debutto di Omaru Polka"
+minato-aqua-first-solo-live:
+  title: "Minato Aqua Anniversary Live «AQUA IRO SUPER DREAM»"
+  summary: "Aqua tiene un concerto solista per il suo anniversario."
+mano-aloe-graduation:
+  title: "Graduation di Mano Aloe"
+  summary: "Dopo una sospensione di due settimane, Mano Aloe decide di non continuare e fa la graduation da hololive."
+hololive-english-myth-debut:
+  title: "Debutta hololive English -Myth-"
+  summary: "Calliope, Kiara, Ina, Gura e Amelia inaugurano il branch inglese."
+  moments:
+    - "Debutto di Mori Calliope"
+    - "Debutto di Takanashi Kiara"
+    - "Debutto di Ninomae Ina'nis"
+    - "Debutto di Gawr Gura"
+    - "Debutto di Watson Amelia"
+soraz-special-live:
+  title: "SorAZ Special Live"
+  summary: "Tokino Sora e AZKi si esibiscono insieme come SorAZ."
+coco-haato-suspension-2020:
+  title: "COVER sospende Coco e Haato per tre settimane"
+  summary: "COVER motiva la sospensione di Kiryu Coco e Akai Haato con il riutilizzo di informazioni riservate e con affermazioni poco rispettose verso gli abitanti di alcune regioni. Entrambe tornano il 19 ottobre, dopo che l'azienda ha ammesso lacune nelle linee guida e nella comunicazione interna."
+gawr-gura-1m:
+  title: "Gawr Gura raggiunge 1 milione di iscritti"
+  summary: "Poche settimane dopo il debutto, Gawr Gura è la prima in hololive production a superare il milione di iscritti."
+hololive-china-closure:
+  title: "Chiude hololive China"
+  summary: "COVER annuncia che tutte le talent di hololive China faranno la graduation; il branch chiude entro la fine di dicembre."
+  moments:
+    - "Graduation di Civia"
+    - "Graduation di Artia"
+    - "Graduation di Spade Echo"
+    - "Graduation di Yogiri"
+    - "Graduation di Doris"
+    - "Graduation di Rosalyn"
+hololive-sports-festival-2020:
+  title: "Primo hololive Sports Festival su Minecraft"
+  summary: "Sakura Miko e Ookami Mio organizzano sul server condiviso una giornata sportiva tra la squadra rossa e quella bianca. I bianchi vincono 125 a 110 dopo oltre cinque ore."
+tokino-sora-parallel-time:
+  title: "Tokino Sora 2nd Live «Parallel Time»"
+  summary: "Sora tiene il suo secondo concerto solista, uno show 3D online con una messa in scena pensata per lo streaming, un mese dopo l'album «ON STAGE!»."
+kagami-kira-graduation:
+  title: "Graduation di Kagami Kira"
+  summary: "Kagami Kira conclude le attività per motivi di salute."
+hololive-id-gen2-debut:
+  title: "Debutta la 2ª gen di hololive Indonesia"
+  summary: "Ollie, Anya e Reine arrivano in tre giorni consecutivi."
+  moments:
+    - "Debutto di Kureiji Ollie"
+    - "Debutto di Anya Melfissa"
+    - "Debutto di Pavolia Reine"
+azki-6th-live:
+  title: "AZKi 6th live «Re:Creating world»"
+  summary: "AZKi tiene il 6º concerto solista del periodo INNK Music."
+hololive-2nd-fes-beyond-the-stage:
+  title: "hololive 2nd fes. «Beyond the Stage»"
+  summary: "Il secondo concerto con tutto il gruppo si svolge nell'arco di due giorni."
+hololive-gen5-3d-debuts:
+  title: "hololive: la 5ª generazione in 3D"
+  summary: "Polka, Botan, Lamy e Nene svelano i loro modelli 3D nei primi mesi del 2021."
+  moments:
+    - "Debutto 3D di Omaru Polka"
+    - "Debutto 3D di Shishiro Botan"
+    - "Debutto 3D di Yukihana Lamy"
+    - "Debutto 3D di Momosuzu Nene"
+gawr-gura-2m:
+  title: "Gawr Gura raggiunge 2 milioni di iscritti"
+  summary: "Gawr Gura supera i due milioni di iscritti durante una diretta di Skyrim."
+hololive-official-youtube-1m:
+  title: "Il canale ufficiale hololive a 1 milione"
+  summary: "Il canale YouTube del gruppo supera il milione di iscritti."
+hololive-idol-project-bloom:
+  title: "hololive IDOL PROJECT 1st Live «Bloom,»"
+  summary: "Il progetto idol di hololive tiene il suo primo concerto."
+hololive-alternative-launch:
+  title: "Annunciato hololive Alternative"
+  summary: "Prende il via un progetto che colloca le talent in un mondo immaginario alternativo."
+holo-no-graffiti-100:
+  title: "holo no graffiti arriva all'episodio 100"
+  summary: "La breve serie anime raggiunge il centesimo episodio."
+holoid-entity-voices:
+  title: "hololive Indonesia pubblica «id:entity voices»"
+  summary: "Il branch pubblica un brano cantato da tutte le sue talent."
+azki-7th-live:
+  title: "AZKi 7th live «Stand at the crossroads»"
+  summary: "AZKi tiene il 7º concerto solista del periodo INNK Music."
+hololive-gen1-from-1st:
+  title: "1ª gen: live del 3º anniversario «from 1st»"
+  summary: "La 1ª generazione celebra tre anni di attività con un proprio concerto per l'anniversario."
+kiryu-coco-graduation:
+  title: "Graduation di Kiryu Coco"
+  summary: "A giugno Kiryu Coco annuncia in diretta la sua graduation e il 1º luglio saluta il pubblico con un ultimo concerto."
+  moments:
+    - "Annuncio della graduation"
+    - "Concerto di graduation"
+gawr-gura-3m:
+  title: "Gawr Gura raggiunge 3 milioni di iscritti"
+  summary: "Gawr Gura diventa la prima VTuber a superare i tre milioni di iscritti."
+irys-debut:
+  title: "Debutta IRyS"
+  summary: "IRyS entra in hololive English come VSinger di Project: HOPE."
+hololive-english-council-debut:
+  title: "Debutta hololive English -Council-"
+  summary: "Sana, Fauna, Kronii, Mumei e Baelz formano la seconda ondata di hololive English."
+  moments:
+    - "Debutto di Tsukumo Sana"
+    - "Debutto di Ceres Fauna"
+    - "Debutto di Ouro Kronii"
+    - "Debutto di Nanashi Mumei"
+    - "Debutto di Hakos Baelz"
+hololive-official-shop:
+  title: "Apre l'Official Shop di hololive production"
+  summary: "COVER apre il proprio negozio online ufficiale."
+azki-8th-live:
+  title: "AZKi 8th live «Rewind & Reunion»"
+  summary: "AZKi tiene l'8º concerto solista del periodo INNK Music."
+watame-first-live:
+  title: "Tsunomaki Watame 1st Live «Watame Night Fever!!»"
+  summary: "Watame tiene il suo primo concerto solista allo Zepp Tokyo."
+suisei-first-solo-live:
+  title: "Suisei: live solista «STELLAR into the GALAXY»"
+  summary: "Hoshimachi Suisei si esibisce nel suo primo concerto solista al Toyosu PIT, con AZKi tra gli ospiti."
+hololive-sports-festival-2021:
+  title: "Secondo hololive Sports Festival"
+  summary: "Sakura Miko e Ookami Mio conducono su Minecraft una giornata sportiva tra la squadra rossa e quella bianca, la prima che riunisce le talent giapponesi, indonesiane e inglesi. Vincono i bianchi."
+hololive-fantasy-first-live:
+  title: "hololive Fantasy 1st Live «FAN FUN ISLAND»"
+  summary: "La 3ª generazione tiene il suo primo concerto di gruppo."
+hololive-holox-debut:
+  title: "Debutta holoX, 6ª generazione di hololive"
+  summary: "La Secret Society holoX debutta nell'arco di cinque serate: La+, Lui, Koyori, Chloe e Iroha."
+  moments:
+    - "Debutto di La+ Darknesss"
+    - "Debutto di Takane Lui"
+    - "Debutto di Hakui Koyori"
+    - "Debutto di Sakamata Chloe"
+    - "Debutto di Kazama Iroha"
+holostars-1st-act:
+  title: "HOLOSTARS 1st ACT «JOURNEY to FIND STARS!!»"
+  summary: "HOLOSTARS tiene il suo primo concerto con tutto il gruppo."
+tokino-sora-role-play:
+  title: "Tokino Sora Theatrical Cover Live «Role:Play»"
+  summary: "Tokino Sora tiene un concerto teatrale di cover."
+minato-aqua-second-live:
+  title: "Minato Aqua Live «Aqua Iro in Wonder Land»"
+  summary: "Minato Aqua tiene il suo secondo concerto solista."
+stars-collection-anime:
+  title: "Inizia «stars*collection», anime 3D HOLOSTARS"
+  summary: "HOLOSTARS ottiene una propria breve serie anime in 3D."
+uruha-rushia-contract-termination:
+  title: "Risolto il contratto di Uruha Rushia"
+  summary: "COVER risolve il contratto con Uruha Rushia dopo aver accertato una violazione legata alla fuga di informazioni."
+mori-calliope-2m:
+  title: "Mori Calliope raggiunge 2 milioni di iscritti"
+  summary: "Mori Calliope è la seconda in hololive English a superare i due milioni di iscritti."
+hololive-3rd-fes-link-your-wish:
+  title: "SUPER EXPO 2022 e 3rd fes. «Link Your Wish»"
+  summary: "Il primo expo dedicato a tutta l'azienda si svolge insieme al terzo concerto di hololive, della durata di due giorni."
+hololive-id-gen3-debut:
+  title: "Debutta la 3ª gen di hololive Indonesia"
+  summary: "Zeta, Kaela e Kobo arrivano in tre giorni consecutivi."
+  moments:
+    - "Debutto di Vestia Zeta"
+    - "Debutto di Kaela Kovalskia"
+    - "Debutto di Kobo Kanaeru"
+holostars-uproar-debut:
+  title: "Debutta HOLOSTARS UPROAR!!"
+  summary: "Arriva una nuova unit di HOLOSTARS con Fuma, Uyu, Gamma e Rio."
+  moments:
+    - "Debutto di Yatogami Fuma"
+    - "Debutto di Utsugi Uyu"
+    - "Debutto di Hizaki Gamma"
+    - "Debutto di Minase Rio"
+inonaka-music-disbanded:
+  title: "Chiude INNK Music, AZKi passa a hololive"
+  summary: "L'etichetta INNK Music viene sciolta e AZKi passa a hololive."
+hololive-meet-project:
+  title: "Nasce hololive Meet"
+  summary: "COVER avvia un progetto per portare hololive agli eventi di tutto il mondo."
+holox-3d-debuts:
+  title: "holoX debutta in 3D"
+  summary: "Le cinque componenti della Secret Society holoX debuttano in 3D nel giro di tre settimane."
+  moments:
+    - "Debutto 3D di Kazama Iroha"
+    - "Debutto 3D di Sakamata Chloe"
+    - "Debutto 3D di Hakui Koyori"
+    - "Debutto 3D di Takane Lui"
+    - "Debutto 3D di La+ Darknesss"
+gawr-gura-4m:
+  title: "Gawr Gura raggiunge 4 milioni di iscritti"
+  summary: "Gawr Gura diventa la prima VTuber a superare i quattro milioni di iscritti."
+tsukumo-sana-graduation:
+  title: "Graduation di Tsukumo Sana"
+  summary: "A luglio Tsukumo Sana annuncia la sua graduation e il 31 luglio tiene un'ultima diretta."
+  moments:
+    - "Annuncio della graduation"
+    - "Ultima diretta"
+hololive-error-release:
+  title: "Parte il progetto horror hololive ERROR"
+  summary: "Viene aperto al pubblico un progetto multimediale a tema horror ambientato in una scuola."
+mori-calliope-first-concert:
+  title: "Mori Calliope Major Debut Concert «New Underworld Order»"
+  summary: "Calliope tiene il suo primo concerto solista per celebrare il debutto con un'etichetta major."
+holostars-english-tempus-debut:
+  title: "Debutta HOLOSTARS English -TEMPUS-"
+  summary: "Il branch maschile inglese apre con Altare, Dezmond, Syrios e Vesper."
+  moments:
+    - "Debutto di Regis Altare"
+    - "Debutto di Magni Dezmond"
+    - "Debutto di Axel Syrios"
+    - "Debutto di Noir Vesper"
+houshou-marine-2m:
+  title: "Houshou Marine raggiunge 2 milioni di iscritti"
+  summary: "Houshou Marine è la prima talent di hololive in Giappone a superare i due milioni di iscritti."
+usada-pekora-2m:
+  title: "Usada Pekora raggiunge 2 milioni di iscritti"
+  summary: "Usada Pekora supera i due milioni di iscritti su YouTube."
+hololive-id-7m-total:
+  title: "hololive Indonesia supera 7 milioni di iscritti"
+  summary: "La somma degli iscritti ai canali delle talent indonesiane va oltre i sette milioni."
+hololive-ondo-release:
+  title: "Esce «hololive ondo»"
+  summary: "hololive production pubblica il suo primo ondo, un brano da ballare alle feste popolari."
+hololive-summer-2022-climax-live:
+  title: "hololive Summer 2022: gran finale in 3D"
+  summary: "Il Climax Story Live, un live 3D gratuito sul canale ufficiale, riunisce circa 35 talent in outfit estivi e presenta tre brani originali a tema stagionale."
+holoid-gen1-3d-showcase:
+  title: "hololive Indonesia: la Gen 1 in 3D"
+  summary: "Tre showcase 3D individuali, seguiti da un mini live di gruppo."
+  moments:
+    - "Showcase 3D di Moona Hoshinova"
+    - "Showcase 3D di Airani Iofifteen"
+    - "Showcase 3D di Ayunda Risu"
+    - "Mini live 3D della Gen 1"
+okayu-first-live:
+  title: "Nekomata Okayu 1st Live «Poisonyan Syndrome»"
+  summary: "Okayu tiene il suo primo concerto solista."
+holostars-2nd-act:
+  title: "HOLOSTARS 2nd ACT «GREAT VOYAGE to UNIVERSE!!»"
+  summary: "Il secondo concerto con tutto il gruppo HOLOSTARS."
+shirakami-fubuki-2m:
+  title: "Shirakami Fubuki a 2 milioni di iscritti"
+  summary: "Shirakami Fubuki supera i due milioni di iscritti su YouTube."
+holostars-uproar-3d-debuts:
+  title: "UPROAR!! debutta in 3D"
+  summary: "Rio, Gamma, Uyu e Fuma debuttano con i loro modelli 3D a novembre 2022."
+  moments:
+    - "Debutto 3D di Minase Rio"
+    - "Debutto 3D di Hizaki Gamma"
+    - "Debutto 3D di Utsugi Uyu"
+    - "Debutto 3D di Yatogami Fuma"
+hololive-sports-festival-2022:
+  title: "Terzo hololive Sports Festival"
+  summary: "Sakura Miko e Ookami Mio organizzano di nuovo la giornata sportiva su Minecraft, con Oozora Subaru che aiuta a gestirla mentre gareggia."
+tokino-sora-5th-anniversary-live:
+  title: "Tokino Sora 5th Anniversary Live"
+  summary: "Tokino Sora celebra cinque anni di attività con il concerto «Milky Way of Space and Time»."
+irys-new-design:
+  title: "Nuovo design per IRyS"
+  summary: "IRyS svela il look rinnovato del suo modello Live2D."
+cover-anycolor-joint-response:
+  title: "COVER e ANYCOLOR unite contro la diffamazione"
+  summary: "Le società dietro hololive e NIJISANJI annunciano una risposta comune alle diffamazioni rivolte ai loro talent."
+holostars-english-vanguard-debut:
+  title: "Debutta TEMPUS Vanguard"
+  summary: "Bettel, Flayon, Hakka e Shinri entrano in HOLOSTARS English -TEMPUS-."
+  moments:
+    - "Debutto di Gavis Bettel"
+    - "Debutto di Machina X Flayon"
+    - "Debutto di Banzoin Hakka"
+    - "Debutto di Josuiji Shinri"
+suisei-second-solo-live:
+  title: "Hoshimachi Suisei 2nd Solo Live «Shout in Crisis»"
+  summary: "Suisei torna con il suo secondo concerto solista."
+hololive-id-kimono-outfits:
+  title: "hololive Indonesia svela i nuovi kimono"
+  summary: "Tutte le talent indonesiane presentano i nuovi outfit in kimono nell'arco di tre giorni."
+hololive-en-myth-3d-showcases:
+  title: "hololive English -Myth- debutta in 3D"
+  summary: "Una staffetta di showcase, rinviata a causa del COVID-19, porta sul palco in 3D tutte e cinque le componenti di Myth."
+  moments:
+    - "Debutto 3D di Ninomae Ina'nis"
+    - "Debutto 3D di Takanashi Kiara"
+    - "Debutto 3D di Mori Calliope"
+    - "Debutto 3D di Gawr Gura"
+    - "Debutto 3D di Watson Amelia"
+hololive-4th-fes-our-bright-parade:
+  title: "SUPER EXPO 2023 e 4th fes. «Our Bright Parade»"
+  summary: "Il secondo expo dedicato a tutta l'azienda e il quarto concerto di hololive animano un fine settimana al Makuhari Messe."
+holo-no-graffiti-200:
+  title: "holo no graffiti arriva all'episodio 200"
+  summary: "La breve serie anime raggiunge il duecentesimo episodio."
+cover-stock-exchange-listing:
+  title: "COVER si quota alla Borsa di Tokyo"
+  summary: "COVER Corporation diventa una società quotata in borsa."
+kobo-kanaeru-2m:
+  title: "Kobo Kanaeru raggiunge 2 milioni di iscritti"
+  summary: "Kobo Kanaeru è la prima in hololive Indonesia a superare i due milioni di iscritti."
+cover-second-mocap-studio:
+  title: "COVER completa un 2º studio di motion capture"
+  summary: "Viene annunciato un nuovo studio con oltre 200 videocamere, un set in chroma key e sale di registrazione."
+inugami-korone-2m:
+  title: "Inugami Korone raggiunge 2 milioni di iscritti"
+  summary: "Inugami Korone supera i due milioni di iscritti su YouTube."
+hololive-en-connect-the-world:
+  title: "hololive English 1st Concert «Connect the World»"
+  summary: "Myth, Council e IRyS si esibiscono a Los Angeles con ospiti dal Giappone e dall'Indonesia."
+hololive-gen5-twinkle-4-you:
+  title: "Live della 5ª generazione «Twinkle 4 You»"
+  summary: "La 5ª generazione tiene il suo primo concerto di gruppo."
+holoid-gen2-3d-showcase:
+  title: "hololive Indonesia: la Gen 2 in 3D"
+  summary: "Reine, Ollie e Anya tengono showcase 3D individuali, seguiti da una diretta di gruppo."
+  moments:
+    - "Showcase 3D di Pavolia Reine"
+    - "Showcase 3D di Kureiji Ollie"
+    - "Showcase 3D di Anya Melfissa"
+    - "Mini live 3D della Gen 2"
+hololive-english-advent-debut:
+  title: "Debutta hololive English -Advent-"
+  summary: "Shiori, Bijou, Nerissa e FUWAMOCO formano la terza ondata di hololive English."
+  moments:
+    - "Debutto di Shiori Novella"
+    - "Debutto di Koseki Bijou"
+    - "Debutto di Nerissa Ravencroft"
+    - "Debutto di FUWAMOCO"
+irys-3d-showcase:
+  title: "Showcase 3D di IRyS"
+  summary: "IRyS si esibisce in 3D per la prima volta."
+holoplus-japan-release:
+  title: "L'app holoplus esce in Giappone"
+  summary: "L'app ufficiale per i fan di hololive production viene lanciata in Giappone."
+noir-vesper-magni-dezmond-graduation:
+  title: "Graduation di Noir Vesper e Magni Dezmond"
+  summary: "Dopo un periodo di pausa, i due membri di TEMPUS fanno la graduation senza una diretta d'addio."
+hololive-dev-is-regloss-debut:
+  title: "hololive DEV_IS debutta con ReGLOSS"
+  summary: "Un nuovo branch debutta con Ao, Kanade, Ririka, Raden e Hajime."
+  moments:
+    - "Debutto di Hiodoshi Ao"
+    - "Debutto di Otonose Kanade"
+    - "Debutto di Ichijou Ririka"
+    - "Debutto di Juufuutei Raden"
+    - "Debutto di Todoroki Hajime"
+blue-journey-first-live:
+  title: "Blue Journey 1st Live"
+  summary: "Il progetto musicale Blue Journey tiene il suo primo concerto."
+hololive-en-council-3d-promise:
+  title: "Council debutta in 3D e diventa -Promise-"
+  summary: "Gli showcase 3D individuali portano a una diretta di gruppo in cui Council e IRyS si ritrovano insieme come hololive English -Promise-."
+  moments:
+    - "Showcase 3D di Ceres Fauna"
+    - "Showcase 3D di Ouro Kronii"
+    - "Showcase 3D di Nanashi Mumei"
+    - "Showcase 3D di Hakos Baelz"
+    - "Collab 3D di Council e IRyS: nasce -Promise-"
+hoshimachi-suisei-2m:
+  title: "Hoshimachi Suisei a 2 milioni di iscritti"
+  summary: "Hoshimachi Suisei supera i due milioni di iscritti su YouTube."
+towa-first-solo-live:
+  title: "Tokoyami Towa 1st Solo Live «Break your ×××»"
+  summary: "Towa tiene il suo primo concerto solista."
+holoid-gen3-3d-showcase:
+  title: "hololive Indonesia: la Gen 3 in 3D"
+  summary: "Zeta, Kaela e Kobo tengono showcase 3D individuali, seguiti da una diretta di gruppo."
+  moments:
+    - "Showcase 3D di Vestia Zeta"
+    - "Showcase 3D di Kaela Kovalskia"
+    - "Showcase 3D di Kobo Kanaeru"
+    - "Collab 3D della Gen 3"
+holo-indie-established:
+  title: "COVER lancia holo Indie"
+  summary: "Nasce un'etichetta per pubblicare giochi creati dai fan e basati su hololive."
+suisei-anime-nyc-2023:
+  title: "Suisei: primo concerto negli USA ad Anime NYC"
+  summary: "Hoshimachi Suisei si esibisce al Javits Center di New York, con Mori Calliope come ospite speciale."
+holostars-english-armis-debut:
+  title: "Debutta HOLOSTARS English -ARMIS-"
+  summary: "Jurard, Goldbullet, Octavio e Crimzon formano la seconda unit di HOLOSTARS English."
+  moments:
+    - "Debutto di Jurard T Rexford"
+    - "Debutto di Goldbullet"
+    - "Debutto di Octavio"
+    - "Debutto di Crimzon Ruze"
+pekora-first-solo-live:
+  title: "Usada Pekora 1st Live «Usagi the MEGAMI!!»"
+  summary: "Pekora tiene il suo primo concerto solista all'Ariake Arena."
+r-hololive-1m-members:
+  title: "r/Hololive raggiunge 1 milione di membri"
+  summary: "Il subreddit ufficiale supera il milione di membri."
+vtuber-awards-2023:
+  title: "hololive: Best Organization ai VTuber Awards"
+  summary: "Alla prima edizione dei VTuber Awards, Calliope vince per la musica, Ina per l'arte, Kaela per Minecraft, Fauna per roleplay e ASMR e Kobo per il caos. Premi anche a FUWAMOCO, alla fanbase di Gura e al concerto «Connect the World»."
+hololive-xmas-ar-live-2023:
+  title: "Xmas AR Live «Sweet Happy Holiday»"
+  summary: "Un concerto di Natale allestito in realtà aumentata."
+countdown-live-2023:
+  title: "COUNTDOWN LIVE 2023-2024"
+  summary: "Sessantacinque talent danno il benvenuto al nuovo anno con un concerto online."
+houshou-marine-3m:
+  title: "Houshou Marine raggiunge 3 milioni di iscritti"
+  summary: "Marine diventa la terza VTuber a superare i 3 milioni di iscritti su YouTube, dopo Gawr Gura e Kizuna AI."
+yozora-mel-contract-termination:
+  title: "Risolto il contratto di Yozora Mel"
+  summary: "COVER risolve il contratto con Yozora Mel per una violazione che riguarda informazioni condivise con terzi."
+soraz-major-debut-live:
+  title: "SorAZ Major Debut Live «First Gravity»"
+  summary: "Tokino Sora e AZKi celebrano il debutto major della loro unit SorAZ."
+watame-second-live:
+  title: "Tsunomaki Watame 2nd Live"
+  summary: "Watame tiene il suo secondo concerto solista al Tokyo Garden Theater."
+tempus-hq-3d-showcases:
+  title: "Axel Syrios e Regis Altare debuttano in 3D"
+  summary: "I primi showcase 3D di HOLOSTARS English: Axel Syrios il 3 febbraio, Regis Altare il 10 febbraio, poi una diretta 3D insieme il 17 febbraio."
+cover-usa-announced:
+  title: "COVER annuncia la filiale COVER USA"
+  summary: "La società con sede in California, la prima filiale estera di COVER, nasce per adattare le attività al mercato nordamericano. Diventa operativa a luglio dello stesso anno."
+hololive-5th-fes-capture-the-moment:
+  title: "SUPER EXPO 2024 e 5th fes. «Capture the Moment»"
+  summary: "L'expo annuale e il quinto concerto di hololive si svolgono nell'arco di due giorni al Makuhari Messe."
+uproar-crazy-king-live:
+  title: "UPROAR!!: «Crazy King», live per i 2 anni"
+  summary: "La unit festeggia il suo secondo anno con un live musicale completo e gratuito. Il brano «JACK THE WORLD» segue il 1º aprile."
+tokino-sora-6th-anniversary-party:
+  title: "Tokino Sora 6th Anniversary Party «Keep Shinin'»"
+  summary: "Due spettacoli in un giorno alla Yamano Hall di Tokyo celebrano il sesto anno di attività della prima talent di hololive."
+sakura-miko-2m:
+  title: "Sakura Miko raggiunge 2 milioni di iscritti"
+  summary: "Miko supera i due milioni di iscritti su YouTube durante una rilassata diretta di domande e risposte, meno di tre anni dopo il primo milione."
+hololive-dreamhack-melbourne:
+  title: "Primo concerto hololive in Australia"
+  summary: "Marine, Towa, Ollie, Reine, Calliope e Baelz si esibiscono alla Rod Laver Arena di Melbourne durante DreamHack Melbourne 2024."
+minato-aqua-2m:
+  title: "Minato Aqua raggiunge 2 milioni di iscritti"
+  summary: "Aqua supera i due milioni di iscritti su YouTube in diretta, pochi mesi prima della sua graduation."
+hololive-gamers-fes-2024:
+  title: "hololive GAMERS fes. Cho-Cho-Cho-Cho GAMERS"
+  summary: "Il 25 e 26 maggio hololive GAMERS tiene il suo primo evento dal vivo al First Gymnasium dello Yoyogi National Stadium. Fubuki, Okayu e Korone si esibiscono con le ospiti, mentre Ookami Mio è assente per motivi di salute."
+hololive-gen1-princess-party:
+  title: "1ª gen: live 3D «Princess Party» per i 6 anni"
+  summary: "Aki, Haato, Fubuki e Matsuri festeggiano sei anni insieme con un live 3D e il nuovo brano di unit «Secret Garden»."
+tempus-vanguard-3d-showcases:
+  title: "TEMPUS Vanguard debutta in 3D"
+  summary: "Quattro showcase 3D: Gavis Bettel il 1º giugno, Machina X Flayon l'8 giugno, Banzoin Hakka il 9 giugno e Josuiji Shinri il 15 giugno. Il 16 giugno segue una diretta 3D di gruppo."
+holostars-movin-on:
+  title: "HOLOSTARS 5th Anniversary Live «Movin' On!»"
+  summary: "HOLOSTARS festeggia cinque anni con un concerto di gruppo."
+hololive-english-justice-debut:
+  title: "Debutta hololive English -Justice-"
+  summary: "Elizabeth, Gigi, Cecilia e Raora formano la quarta ondata di hololive English."
+  moments:
+    - "Debutto di Elizabeth Rose Bloodflame"
+    - "Debutto di Gigi Murin"
+    - "Debutto di Cecilia Immergreen"
+    - "Debutto di Raora Panthera"
+hololive-night-dodgers:
+  title: "Prima hololive night al Dodger Stadium"
+  summary: "hololive collabora con i Los Angeles Dodgers per una serata allo stadio di baseball."
+hizaki-gamma-contract-termination:
+  title: "Risolto il contratto di Hizaki Gamma"
+  summary: "COVER risolve il contratto con Hizaki Gamma di UPROAR!!."
+hololive-ark-2024:
+  title: "hololive ARK apre su un server condiviso"
+  summary: "Usada Pekora ospita circa nove giorni di sopravvivenza tra i dinosauri, con oltre 40 talent iscritte prima dell'inizio."
+hololive-en-advent-3d-showcases:
+  title: "hololive English -Advent- debutta in 3D"
+  summary: "Showcase 3D individuali per ogni componente di Advent, seguiti da una collab di gruppo."
+  moments:
+    - "Debutto 3D di Shiori Novella"
+    - "Debutto 3D di Koseki Bijou"
+    - "Debutto 3D di Nerissa Ravencroft"
+    - "Debutto 3D di Fuwawa Abyssgard"
+    - "Debutto 3D di Mococo Abyssgard"
+azki-major-debut-live-kowairo-entropy:
+  title: "AZKi Major Debut Live «Kowairo Entropy»"
+  summary: "AZKi celebra il suo debutto major con uno spettacolo pomeridiano e uno serale con band dal vivo al KT Zepp Yokohama. Sono in programma altre due date al Toyosu PIT di Tokyo, il 17 e 18 settembre."
+minato-aqua-graduation:
+  title: "Graduation di Minato Aqua"
+  summary: "Ad agosto Minato Aqua annuncia la sua graduation e il 28 agosto tiene un ultimo concerto."
+  moments:
+    - "Annuncio della graduation"
+    - "Concerto di graduation"
+gebyar-hololive-indonesia:
+  title: "Live 3D «Gebyar hololive Indonesia»"
+  summary: "Nel Giorno dell'Indipendenza dell'Indonesia tutte e nove le talent tengono un live 3D di gruppo su YouTube, con nuove uniformi scolastiche 3D e il brano «Senandung Jiwa»."
+holoplus-app-release:
+  title: "L'app holoplus esce in tutto il mondo"
+  summary: "L'app ufficiale per i fan viene distribuita a livello globale."
+hololive-world-tour-soar:
+  title: "1º tour mondiale: «hololive STAGE World Tour '24 -Soar!-»"
+  summary: "hololive porta in giro il suo primo tour mondiale di concerti 3D, con partenza da New York."
+hololive-en-breaking-dimensions:
+  title: "hololive English 2nd Concert «Breaking Dimensions»"
+  summary: "Myth, Promise e Advent si esibiscono per due giorni a Brooklyn, con ospiti dal Giappone e dall'Indonesia."
+botan-guinness-record:
+  title: "Shishiro Botan stabilisce un Guinness World Record"
+  summary: "Il progetto «Menya Botan» di Botan compone il suo nome con 33.138 Cup Noodles: è la frase più grande mai realizzata con cibi confezionati."
+hololive-en-enigmatic-recollection:
+  title: "ENigmatic Recollection"
+  summary: "Su un server Minecraft moddato, hololive English porta avanti per una settimana una storia roleplay che coinvolge l'intero branch."
+hololive-gen0-ray-of-jewelry:
+  title: "Live 3D «Ray of Jewelry» della generazione 0"
+  summary: "Le cinque componenti della generazione 0 condividono un live 3D nel giorno in cui hololive production compie sette anni."
+hologta-2024:
+  title: "holoGTA riunisce il gruppo in una città di GTA"
+  summary: "Sakura Miko e Hoshimachi Suisei ospitano una settimana di roleplay in un GTA5 modificato, con le talent nei panni di polizia, gang, medici e cittadini fino al 23 settembre."
+watson-amelia-conclusion:
+  title: "Watson Amelia conclude le attività sul canale"
+  summary: "Amelia annuncia la fine delle dirette regolari e, dopo un'ultima diretta il 30 settembre, diventa affiliate."
+  moments:
+    - "Annuncio"
+    - "Ultima diretta"
+hololive-official-card-game-launch:
+  title: "Esce hololive OFFICIAL CARD GAME"
+  summary: "Il gioco di carte collezionabili ufficiale arriva in vendita in Giappone con il primo booster, «Blooming Radiance»."
+regloss-3d-debut-live:
+  title: "ReGLOSS tiene il suo live 3D"
+  summary: "ReGLOSS si esibisce in 3D e svela nuovi outfit."
+jftc-recommendation-cover:
+  title: "Raccomandazione dell'antitrust giapponese a COVER"
+  summary: "La Commissione per il commercio equo del Giappone rileva che alcuni subappaltatori hanno dovuto rifare lavori già consegnati senza compenso aggiuntivo e, con una raccomandazione ufficiale, chiede all'azienda di risarcirli e di evitare che accada di nuovo."
+sakura-miko-first-live:
+  title: "Sakura Miko 1st Live «flower fantasista!»"
+  summary: "Miko tiene il suo primo concerto solista all'Ariake Arena."
+flow-glow-debut:
+  title: "Debutta FLOW GLOW"
+  summary: "Arriva la seconda unit di hololive DEV_IS, con Riona, Niko, Su, Chihaya e Vivi."
+  moments:
+    - "Debutto di Isaki Riona"
+    - "Debutto di Koganei Niko"
+    - "Debutto di Mizumiya Su"
+    - "Debutto di Rindo Chihaya"
+    - "Debutto di Kikirara Vivi"
+suisei-spectra-of-nova-tour:
+  title: "Suisei Live Tour «Spectra of Nova»"
+  summary: "Suisei parte per il suo primo tour di concerti, in tre sedi."
+bibbidiba-100m-views:
+  title: "BIBBIDIBA supera 100 milioni di visualizzazioni"
+  summary: "Il brano originale di Suisei diventa il primo video hololive a raggiungere i 100 milioni di visualizzazioni."
+pekora-game-awards-nomination:
+  title: "Usada Pekora in nomination ai The Game Awards 2024"
+  summary: "Pekora è tra i cinque nomi in lizza per il premio Content Creator of the Year, unica VTuber della categoria."
+sakamata-chloe-conclusion:
+  title: "Sakamata Chloe conclude le attività sul canale"
+  summary: "COVER annuncia che da gennaio 2025 Chloe lascerà le attività regolari e rimarrà come affiliate."
+  moments:
+    - "Annuncio"
+    - "Ultime attività"
+marine-first-live:
+  title: "Houshou Marine 1st Live «Ahoy!!»"
+  summary: "Marine tiene il suo primo concerto solista nell'arco di due giorni."
+promise-musical-broken-promise:
+  title: "-Promise- presenta il musical «The Broken Promise»"
+  summary: "Tutte e cinque le componenti recitano in un musical in 3D creato per il primo anniversario della unit."
+vtuber-awards-2024-english:
+  title: "FUWAMOCO: VTuber of the Year ai VTuber Awards"
+  summary: "hololive English raccoglie diversi premi, con Miss VTuber per Kiara, la miglior arte per Raora, la più caotica per Gigi e due categorie per Fauna."
+countdown-live-2024:
+  title: "COUNTDOWN LIVE 2024-2025"
+  summary: "I talent salutano l'arrivo del nuovo anno con un concerto online."
+ceres-fauna-graduation:
+  title: "Graduation di Ceres Fauna"
+  summary: "Ceres Fauna di -Promise- conclude le attività."
+holox-3rd-anniversary-3d-live:
+  title: "Live 3D per il 3º anniversario di holoX"
+  summary: "holoX trasmette un live 3D per il suo terzo anniversario, una settimana prima che Sakamata Chloe concluda le attività regolari."
+suisei-budokan-supernova:
+  title: "Suisei al Nippon Budokan: «SuperNova»"
+  summary: "Suisei realizza un obiettivo a lungo inseguito con un concerto solista al Nippon Budokan."
+hololive-minecraft-new-world:
+  title: "Apre un nuovo mondo Minecraft di hololive"
+  summary: "Un nuovo server condiviso offre a veterane e nuove arrivate un punto di partenza comune. Resta aperto fino al 2 marzo e quel mese domina gli ascolti del mondo VTuber."
+fubuki-first-solo-live:
+  title: "Shirakami Fubuki 1st Solo Live «ANTHEM»"
+  summary: "Fubuki tiene il suo primo concerto solista."
+shirogane-noel-2m:
+  title: "Shirogane Noel raggiunge 2 milioni di iscritti"
+  summary: "Il canale di Noel supera i 2 milioni di iscritti su YouTube durante una diretta serale di canto."
+mori-calliope-grimoire:
+  title: "Mori Calliope 2nd Solo Concert «Grimoire»"
+  summary: "Calliope si esibisce all'Hollywood Palladium di Los Angeles."
+hololive-6th-fes-color-rise-harmony:
+  title: "SUPER EXPO 2025 e 6th fes. «Color Rise Harmony»"
+  summary: "Il sesto concerto di hololive si tiene al Makuhari Messe insieme all'expo annuale."
+armis-3d-showcases:
+  title: "HOLOSTARS English -ARMIS- debutta in 3D"
+  summary: "Quattro showcase 3D: Crimzon Ruze il 9 marzo, Goldbullet il 16 marzo, Jurard T Rexford il 23 marzo e Octavio il 28 marzo. La diretta di gruppo della unit segue il 5 aprile."
+kaela-redebut:
+  title: "Redebut di Kaela Kovalskia con nuovo design"
+  summary: "Per il suo terzo anniversario Kaela svela una nuova illustrazione principale e un nuovo modello Live2D, annunciati da COVER una settimana prima."
+mori-calliope-expo-2025:
+  title: "Mori Calliope all'apertura di Expo 2025"
+  summary: "Calliope partecipa al segmento «Festival» della cerimonia di apertura dell'esposizione universale di Osaka, Kansai, accanto ad attori kabuki e altri musicisti."
+holoearth-version-1:
+  title: "Holoearth esce dalla beta con la versione 1.0.0"
+  summary: "Il metaverso gratuito per PC viene pubblicato in versione completa, insieme a un marketplace in cui gli utenti vendono articoli di moda e sticker per la chat di loro creazione."
+murasaki-shion-graduation:
+  title: "Graduation di Murasaki Shion"
+  summary: "Murasaki Shion, della 2ª generazione, conclude le attività."
+nanashi-mumei-graduation:
+  title: "Graduation di Nanashi Mumei"
+  summary: "Nanashi Mumei di -Promise- conclude le attività."
+gawr-gura-graduation:
+  title: "Graduation di Gawr Gura"
+  summary: "Gawr Gura di -Myth- conclude le attività."
+houshou-marine-4m:
+  title: "Houshou Marine raggiunge 4 milioni di iscritti"
+  summary: "Durante una diretta a oltranza dedicata al traguardo, Marine diventa la seconda VTuber a raggiungere i 4 milioni di iscritti su YouTube dopo Gawr Gura."
+nekomata-okayu-2m:
+  title: "Nekomata Okayu raggiunge 2 milioni di iscritti"
+  summary: "Okayu supera i due milioni di iscritti su YouTube, un giorno dopo l'uscita del suo secondo album e due settimane prima del suo secondo live."
+okayu-second-live:
+  title: "Nekomata Okayu 2nd Live"
+  summary: "Okayu torna sul palco alla Pia Arena MM."
+hololive-gen1-7th-anniversary-live:
+  title: "Live 3D per il 7º anniversario della 1ª gen"
+  summary: "La 1ª generazione celebra sette anni con un altro live 3D di gruppo e presenta un nuovo brano di unit sulla vita da idol virtuali."
+hololive-gamers-fes-2025:
+  title: "hololive GAMERS fes. Cho-Cho-Cho-Cho GAMERS 2"
+  summary: "hololive GAMERS torna per altri due giorni, il 5 e 6 luglio, questa volta alla Saitama Super Arena, con la partecipazione di otto ospiti di hololive."
+hololive-night-2025-dodgers:
+  title: "Ina, IRyS e Bijou alla 2ª hololive night"
+  summary: "Ina, IRyS e Bijou guidano il coro del settimo inning al Dodger Stadium, YAGOO effettua il primo lancio e dopo la partita dallo stadio va in onda una diretta VTuber."
+hololive-world-tour-synchronize:
+  title: "Secondo tour mondiale: «-Synchronize!-»"
+  summary: "hololive STAGE World Tour '25 si apre a Sydney e tocca diverse città."
+hololive-records-established:
+  title: "COVER fonda l'etichetta hololive RECORDS"
+  summary: "L'azienda riunisce la musica dei suoi talent sotto un'etichetta interna dedicata, presentata con un teaser sul canale ufficiale."
+hololive-en-justice-3d-showcases:
+  title: "hololive English -Justice- debutta in 3D"
+  summary: "Quattro showcase 3D individuali portano a una collab di Justice in diretta."
+  moments:
+    - "Debutto 3D di Elizabeth Rose Bloodflame"
+    - "Debutto 3D di Gigi Murin"
+    - "Debutto 3D di Cecilia Immergreen"
+    - "Debutto 3D di Raora Panthera"
+kanata-first-solo-live:
+  title: "Amane Kanata 1st Solo Live «LOCK ON»"
+  summary: "Kanata tiene il suo primo concerto solista all'Ariake Arena."
+hololive-en-all-for-one:
+  title: "hololive English 3rd Concert «All for One»"
+  summary: "hololive English si esibisce per due giorni al Radio City Music Hall di New York."
+suisei-forbes-30-under-30:
+  title: "Suisei nella 30 UNDER 30 di Forbes JAPAN"
+  summary: "Forbes JAPAN include Hoshimachi Suisei nella sua selezione 2025 di trenta persone sotto i trent'anni."
+mio-first-live:
+  title: "Ookami Mio 1st Live «Our Sparkle»"
+  summary: "Mio tiene il suo primo concerto solista alla Pia Arena MM."
+holostars-english-everglow:
+  title: "«EVERGLOW», concerto 3D di HOLOSTARS English"
+  summary: "Tutti i membri di HOLOSTARS English si esibiscono insieme in un concerto 3D online, «Light of Elysium»."
+tokino-sora-8th-anniversary-party:
+  title: "Tokino Sora 8th Anniversary Party «Starry Bloomin'»"
+  summary: "Per due serate, il 1º e il 2 ottobre, Sora trasforma il CLUB CITTA' di Kanagawa in una pista da ballo per festeggiare otto anni di attività."
+hiodoshi-ao-graduation:
+  title: "Graduation di Hiodoshi Ao"
+  summary: "Hiodoshi Ao di ReGLOSS fa la graduation senza una diretta d'addio."
+promise-2nd-anniversary-concert:
+  title: "-Promise-: «Promise 2 You» per i 2 anni"
+  summary: "IRyS, Kronii e Baelz festeggiano i due anni della unit con un concerto online gratuito, proiettato anche nei cinema di Taipei e Kaohsiung."
+hololive-fanclub-launch:
+  title: "Apre il nuovo hololive FANCLUB"
+  summary: "COVER lancia un fan club ad abbonamento annuale che offre, tra i vantaggi, l'accesso anticipato ai biglietti dei concerti. Il precedente servizio di fan club smette di accettare nuovi membri e rinnovi il 31 marzo 2026."
+holoan-news-program:
+  title: "Al via le dirette dei volti di holoAN"
+  summary: "Il programma di notizie e varietà holoAN ha ora volti dedicati alla conduzione, a cominciare da Izuki Michiru."
+  moments:
+    - "Debutto di Izuki Michiru"
+    - "Debutto di Hanazono Sayaka"
+    - "Debutto di Kazeshiro Yuki"
+towa-second-live:
+  title: "Tokoyami Towa 2nd Live «SHINier»"
+  summary: "Towa tiene il suo secondo concerto solista."
+hololive-id-chromatic-future:
+  title: "hololive Indonesia 5th Anniversary «Chromatic Future»"
+  summary: "hololive Indonesia tiene il suo primo concerto in presenza."
+miko-the-game-awards-nomination:
+  title: "Miko in nomination ai The Game Awards 2025"
+  summary: "Ai The Game Awards, Sakura Miko è tra i nomi in lizza per il premio Content Creator of the Year."
+azki-solo-live-departure:
+  title: "AZKi Solo Live «Departure»"
+  summary: "AZKi tiene un concerto solista."
+flow-glow-3d-debut-live:
+  title: "Live di debutto 3D di FLOW GLOW"
+  summary: "FLOW GLOW si esibisce in 3D per la prima volta."
+regloss-first-live-flashpoint:
+  title: "ReGLOSS 1st Live «Flashpoint»"
+  summary: "ReGLOSS tiene il suo primo concerto."
+amane-kanata-graduation:
+  title: "Graduation di Amane Kanata"
+  summary: "Amane Kanata, della 4ª generazione, conclude le attività."
+countdown-live-2025:
+  title: "COUNTDOWN LIVE 2025-2026"
+  summary: "Sessanta talent interpretano brani originali in uno show gratuito preregistrato che accompagna l'arrivo del nuovo anno sul canale ufficiale."
+tokino-sora-new-year-party-2026:
+  title: "Tokino Sora New Year's Party «Dreams in Motion»"
+  summary: "Tokino Sora apre l'anno con un party dal vivo."
+hololive-gen3-live-2026:
+  title: "Live della 3ª generazione «Kyururun Daisakusen»"
+  summary: "La 3ª generazione tiene un concerto di gruppo di due giorni."
+suisei-supernova-reboot:
+  title: "Hoshimachi Suisei Live «SuperNova: REBOOT»"
+  summary: "Suisei rivisita «SuperNova» in un nuovo concerto solista."
+hololive-7th-fes-ridin-on-dreams:
+  title: "SUPER EXPO 2026 e 7th fes. «Ridin' on Dreams»"
+  summary: "Tre giorni di expo e concerti al Makuhari Messe."
+suisei-studio-stellar:
+  title: "Nasce Studio STELLAR, l'agenzia di Suisei"
+  summary: "Per crescere come artista, Hoshimachi Suisei passa a una nuova struttura di supporto, con un'agenzia personale."
+takanashi-kiara-ninomae-inanis-concert:
+  title: "Concerto di Kiara e Ina a Los Angeles"
+  summary: "Takanashi Kiara e Ninomae Ina'nis sono le protagoniste di due serate al Wiltern."
+holostars-management-change:
+  title: "COVER cambia la gestione di HOLOSTARS"
+  summary: "COVER annuncia la fine delle attività di gruppo organizzate dall'azienda per i 12 membri giapponesi. Il supporto si concentra ora sulle attività individuali, con limiti per brani, merchandise e accesso agli studi."
+shishiro-cup-offline-2026:
+  title: "La Shishiro Cup dal vivo allo Yokohama BUNTAI"
+  summary: "La quarta edizione del torneo di Street Fighter 6 di Shishiro Botan diventa un evento in presenza di due giorni con sfide a squadre."
+hololive-harajuku-shop:
+  title: "Apre un negozio ufficiale a Harajuku"
+  summary: "hololive production apre un negozio permanente a Harajuku, Tokyo."
+holox-first-mission:
+  title: "holoX Live «First MISSION»"
+  summary: "La Secret Society holoX tiene un proprio concerto."
+mekpark-launch:
+  title: "COVER lancia il progetto per talent mekPark"
+  summary: "Ogni unit, formata da tre trainee e un director, ha fino a due anni per arrivare al debutto professionale, con una valutazione basata su fiducia, coinvolgimento e soprattutto sostegno dei fan."
+hololive-special-day-albirex-singapore:
+  title: "hololive Special Day con l'Albirex a Singapore"
+  summary: "Miko, Polka, Kobo e Calliope sono i volti di una partita a tema della Singapore Premier League con l'Albirex Niigata al Jurong East Stadium, nell'ambito dei 60 anni di relazioni tra Giappone e Singapore."
+oozora-subaru-2m:
+  title: "Oozora Subaru raggiunge 2 milioni di iscritti"
+  summary: "Subaru supera i due milioni di iscritti su YouTube durante una diretta dedicata al traguardo, circa cinque anni dopo il primo milione."
+holostars-six-members-conclude:
+  title: "Sei membri di HOLOSTARS concludono le dirette"
+  summary: "Dopo il cambio di gestione di HOLOSTARS, sei membri concludono le attività di streaming tra giugno e luglio."
+  moments:
+    - "Hanasaki Miyabi"
+    - "Kishido Temma"
+    - "Rikka"
+    - "Arurandeisu"
+    - "Minase Rio"
+    - "Kageyama Shien"
+holoearth-service-ends:
+  title: "Chiude il servizio di Holoearth"
+  summary: "COVER interrompe Holoearth, il suo progetto di mondo virtuale."
+hololive-en-serendipity:
+  title: "hololive English 4th Concert «Serendipity»"
+  summary: "Sette unit speciali si esibiscono in due serate allo Shrine Auditorium di Los Angeles."
+hololive-dreams-release:
+  title: "Esce il gioco per cellulari «hololive Dreams»"
+  summary: "Viene pubblicato il primo gioco ufficiale per smartphone, realizzato da QualiArts e COVER."
+nene-first-live:
+  title: "Momosuzu Nene 1st Live"
+  summary: "Nene tiene il suo primo concerto solista."
+luckyfes-2026-marine-baelz:
+  title: "Baelz e Marine in chiusura al LuckyFes"
+  summary: "Hakos Baelz e Houshou Marine, alla loro prima apparizione al festival all'aperto di Ibaraki, chiudono la giornata sul WING STAGE."
+raden-forbes-30-under-30:
+  title: "Raden nella 30 UNDER 30 di Forbes JAPAN"
+  summary: "Raden entra nella lista 2026 della rivista: è il secondo anno consecutivo con una talent di hololive, dopo Hoshimachi Suisei."
+hololive-unified-brand:
+  title: "Un unico brand hololive per regioni e gruppi"
+  summary: "hololive Indonesia, English e DEV_IS si riuniscono sotto un unico brand hololive. La trasmissione hololive Next svela anche un nuovo logo, un primo anime TV e hololive raku, un'app di streaming per i talent."
+suisei-arena-tour-once-upon-a-stellar:
+  title: "Suisei Arena Tour 2026 «Once Upon a Stellar»"
+  summary: "Suisei apre il suo tour nelle arene con due serate alla K-Arena Yokohama. Il tour prosegue a Kobe e Nagoya e si chiude a Fukuoka il 12 novembre."
+asobi-mawari-tai-debut:
+  title: "Debutta ASOBI★MAWARI-TAI!"
+  summary: "La prima nuova unit di hololive in quasi due anni arriva con Mela, Sopia, Tsuzuri e Kyoko."
+  moments:
+    - "Debutto di Achichi Mela"
+    - "Debutto di Sorashina Sopia"
+    - "Debutto di Suzuna Tsuzuri"
+    - "Debutto di Hyakuto Kyoko"
+nepox-ariake-arena:
+  title: "5ª gen x holoX: «Nepox!» all'Ariake Arena"
+  summary: "Le due unit tengono il loro primo evento congiunto in presenza, in due giorni, con circa 20.000 persone in totale. Il loro brano congiunto è «Watcha Gatcha !!!!!!!!»."
+irys-first-concert:
+  title: "IRyS 1st Concert «HOPE ||: Beyond the Stars»"
+  summary: "IRyS sale sul palco a Tokyo per il suo primo concerto solista."
+sakura-miko-second-live:
+  title: "Sakura Miko 2nd Live «Blooming Parade!!»"
+  summary: "Miko tiene il suo secondo concerto solista."
+tokino-sora-9th-anniversary-party:
+  title: "Tokino Sora 9th Anniversary Party «Everyday of Light»"
+  summary: "Tokino Sora festeggia nove anni con un party dal vivo."
+suisei-major-debut-announcement:
+  title: "Suisei: debutto major con Echoes di Sony Music"
+  summary: "Alla tappa finale del tour a Fukuoka, Suisei rivela il suo debutto major con l'etichetta Echoes di Sony Music e un accordo con l'agenzia di talenti WME."
+hololive-school-festival-2026:
+  title: "hololive Wachawacha School Festival"
+  summary: "Un nuovo evento di varietà di due giorni alla Keio Arena Tokyo sostituisce il formato del concerto con gare, filmati girati in esterna e un coro di gruppo."
+regloss-ar-live-x-rechord:
+  title: "ReGLOSS AR Live «X-ReCHORD»"
+  summary: "ReGLOSS si esibisce in un concerto in realtà aumentata."
+hakos-baelz-first-concert:
+  title: "Hakos Baelz 1st Concert «REGALIA»"
+  summary: "Hakos Baelz tiene il suo primo concerto solista alla Kanadevia Hall."
+takane-lui-first-live:
+  title: "Takane Lui 1st Live «REBELLION»"
+  summary: "Takane Lui tiene il suo primo concerto solista."
+suisei-tuki-joint-live:
+  title: "Suisei e tuki. insieme alla K-Arena Yokohama"
+  summary: "tuki., che canta e scrive le proprie canzoni, e Hoshimachi Suisei tengono alla K-Arena Yokohama il concerto congiunto «Hoshifuru Bansankai», per una sola serata."
+pekora-top3-youtube-gaming-2026:
+  title: "Pekora terza al mondo su YouTube Gaming nel 2026"
+  summary: "Streams Charts attribuisce a Pekora circa 37 milioni di ore guardate nel 2026: terzo posto nel mondo e primo posto tra gli streamer giapponesi."
+hakui-koyori-first-live:
+  title: "Hakui Koyori 1st Live «Dream Spark»"
+  summary: "Koyori tiene il suo primo concerto solista."
+hololive-gen0-merry-go-home:
+  title: "Generazione 0: live di Natale «Merry Go Home»"
+  summary: "La sera di Natale la generazione 0 si riunisce per il suo primo live 3D di gruppo in due anni, gratuito sul canale ufficiale di hololive."
+hololive-official-youtube-3m:
+  title: "Il canale ufficiale hololive a 3 milioni"
+  summary: "Il canale YouTube principale raggiunge il terzo milione di iscritti circa tre anni e nove mesi dopo aver superato il secondo."
+countdown-live-2026:
+  title: "COUNTDOWN LIVE 2026-2027"
+  summary: "Una trasmissione di Capodanno di dodici ore porta al concerto del countdown e alla votazione finale per i migliori brani hololive del 2026."

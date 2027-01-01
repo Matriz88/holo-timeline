@@ -1,0 +1,1080 @@
+cover-corporation-founded:
+  title: "カバー株式会社設立"
+  summary: "のちにホロライブを生み出すことになる会社が、日本で設立されました。"
+ping-pong-league-release:
+  title: "カバー、『Ping Pong League』を配信"
+  summary: "VTuber事業が形になる前のカバーが、VR卓球ゲームをSteamで配信しました。"
+tokino-sora-debut:
+  title: "ときのそら、デビュー"
+  summary: "ホロライブ最初のメンバーとして、ときのそらが初配信を行いました。"
+hololive-app-release:
+  title: "ホロライブアプリ配信開始"
+  summary: "カバーがホロライブ初のスマートフォンアプリを公開しました。"
+tokino-sora-10k:
+  title: "ときのそら、登録者1万人突破"
+  summary: "ホロライブ最初のメンバーが、YouTubeのチャンネル登録者数1万人を突破しました。"
+roboco-debut:
+  title: "ロボ子さん、デビュー"
+  summary: "ロボ子さんがホロライブ2人目のタレントとして加わりました。"
+tokino-sora-100k:
+  title: "ときのそら、登録者10万人突破"
+  summary: "デビューから半年で、ときのそらがYouTubeのチャンネル登録者数10万人を突破しました。"
+suisei-independent-debut:
+  title: "星街すいせい、個人勢としてデビュー"
+  summary: "星街すいせいが個人VTuberとして活動を始めました。事務所への加入は、その1年以上後のことです。"
+hololive-gen1-debut:
+  title: "ホロライブ1期生デビュー"
+  summary: "5月に夜空メルが1期生の先陣を切り、6月上旬にはフブキ、まつり、アキ、はあと、Hitomi Chrisが続きました。"
+  moments:
+    - "夜空メル デビュー"
+    - "白上フブキ デビュー"
+    - "夏色まつり デビュー"
+    - "アキ・ローゼンタール デビュー"
+    - "赤井はあと デビュー"
+    - "Hitomi Chris デビュー"
+hitomi-chris-contract-end:
+  title: "Hitomi Chris、契約解除"
+  summary: "デビューから数週間で、カバーはHitomi Chrisとの契約を解除しました。"
+sakura-miko-debut:
+  title: "さくらみこ、デビュー"
+  summary: "さくらみこが、カバーがマネジメントする個人VTuberとして活動を始めました。"
+hololive-gen2-debut:
+  title: "ホロライブ2期生デビュー"
+  summary: "8月から9月にかけて、あくあ、シオン、あやめ、ちょこ、スバルの5人が加わりました。"
+  moments:
+    - "湊あくあ デビュー"
+    - "紫咲シオン デビュー"
+    - "百鬼あやめ デビュー"
+    - "癒月ちょこ デビュー"
+    - "大空スバル デビュー"
+hololive-gen1-3d-debuts:
+  title: "ホロライブ1期生の3Dお披露目"
+  summary: "2018年のフブキを皮切りに、はあと、メル、まつり、アキの3Dモデルが2019年中に実装されました。"
+  moments:
+    - "白上フブキ 3Dお披露目"
+    - "赤井はあと 3Dお披露目"
+    - "夜空メル 3Dお披露目"
+    - "夏色まつり 3Dお披露目"
+    - "アキ・ローゼンタール 3Dお披露目"
+azki-debut:
+  title: "AZKi、デビュー"
+  summary: "AZKiが、カバーがマネジメントする音楽中心の個人VTuberとして活動を始めました。"
+hololive-gamers-debut:
+  title: "ホロライブゲーマーズ結成"
+  summary: "白上フブキをリーダーとするゲームユニットが結成され、2人目のメンバーとして大神ミオがデビューしました。"
+sakura-miko-joins-hololive:
+  title: "さくらみこ、ホロライブに加入"
+  summary: "さくらみこが、個人としての活動からホロライブに移りました。"
+cover-bilibili-partnership:
+  title: "カバー、bilibiliと正式契約"
+  summary: "この契約により、ホロライブは中国のプラットフォームに進出し、公式チャンネルとタレント個別チャンネルの開設、字幕付き動画の公開、同時配信を展開することになりました。"
+tokino-sora-major-debut:
+  title: "ときのそら、『Dreaming!』でメジャーデビュー"
+  summary: "デビューから約1年半、そらはビクターエンタテインメントに所属し、オリジナル曲15曲を収録した1stアルバム『Dreaming!』をリリースしました。"
+hololive-gamers-okayu-korone:
+  title: "おかゆ・ころねがゲーマーズに加入"
+  summary: "猫又おかゆと戌神ころねが1週間違いで加わり、ゲーマーズの顔ぶれがそろいました。"
+  moments:
+    - "猫又おかゆ デビュー"
+    - "戌神ころね デビュー"
+hololive-gen2-3d-debuts:
+  title: "ホロライブ2期生の3Dお披露目"
+  summary: "2019年春、あくあ、スバル、シオン、あやめ、ちょこが3Dモデルをお披露目しました。"
+  moments:
+    - "湊あくあ 3Dお披露目"
+    - "大空スバル 3Dお披露目"
+    - "紫咲シオン 3Dお披露目"
+    - "百鬼あやめ 3Dお披露目"
+    - "癒月ちょこ 3Dお披露目"
+holo-no-graffiti-first-episode:
+  title: "『ホロのぐらふぃてぃ』放送開始"
+  summary: "ホロライブのタレントが登場する3Dショートアニメの第1話が公開されました。"
+inonaka-music-established:
+  title: "イノナカミュージック設立"
+  summary: "音楽レーベルが立ち上がり、星街すいせいとAZKiが最初の所属アーティストになりました。"
+azki-1st-live:
+  title: "AZKi 1stワンマンライブ「The Shitest Start」"
+  summary: "AZKiがイノナカミュージック時代の1stソロライブを開催しました。"
+holostars-announced:
+  title: "ホロスターズ始動を発表"
+  summary: "カバーは、ホロライブと並んで活動する男性VTuberグループ「ホロスターズ」を発表し、最初のメンバーのオーディションを開始しました。"
+holostars-gen1-debut:
+  title: "ホロスターズ1期生デビュー"
+  summary: "6月にみやび、キラ、イヅルの3人で始動し、10月までに朱雀、アルランディス、律可が続きました。"
+  moments:
+    - "花咲みやび デビュー"
+    - "鏡見キラ デビュー"
+    - "奏手イヅル デビュー"
+    - "薬師寺朱雀 デビュー"
+    - "アルランディス デビュー"
+    - "律可 デビュー"
+hololive-gamers-3d-debuts:
+  title: "ホロライブゲーマーズの3Dお披露目"
+  summary: "ミオ、ころね、おかゆの3Dモデルが実装されました。"
+  moments:
+    - "大神ミオ 3Dお披露目"
+    - "戌神ころね 3Dお披露目"
+    - "猫又おかゆ 3Dお披露目"
+hololive-official-fan-club:
+  title: "ホロライブ公式ファンクラブ開設"
+  summary: "ファンクラブ会員向けのホロライブチャンネルが、ニコニコに開設されました。"
+hololive-gen3-debut:
+  title: "ホロライブ3期生デビュー"
+  summary: "7月から8月にかけて、ぺこら、るしあ、フレア、ノエル、マリンが加わりました。"
+  moments:
+    - "兎田ぺこら デビュー"
+    - "潤羽るしあ デビュー"
+    - "不知火フレア デビュー"
+    - "白銀ノエル デビュー"
+    - "宝鐘マリン デビュー"
+azki-2nd-live:
+  title: "AZKi 2ndワンマンライブ「A GOODDAY TO DiE」"
+  summary: "AZKiがイノナカミュージック時代の2ndソロライブを開催しました。"
+azki-3rd-live:
+  title: "AZKi 3rdワンマンライブ「レペゼンエンタス」"
+  summary: "AZKiがイノナカミュージック時代の3rdソロライブを開催しました。"
+hololive-china-debut:
+  title: "ホロライブ中国1期生デビュー"
+  summary: "夜霧が中国ブランチの第一陣となり、11月にCivia、2020年1月に黒桃影が加わりました。"
+  moments:
+    - "夜霧 デビュー"
+    - "Civia デビュー"
+    - "黒桃影 デビュー"
+tokino-sora-first-solo-concert:
+  title: "ときのそら1stワンマンライブ「Dream!」"
+  summary: "ときのそらが自身初のソロライブを開催しました。"
+hololive-gen3-3d-debuts:
+  title: "ホロライブ3期生の3Dお披露目"
+  summary: "2019年末のノエルから2020年半ばのフレアまで、3期生が順に3Dの姿を披露しました。"
+  moments:
+    - "白銀ノエル 3Dお披露目"
+    - "潤羽るしあ 3Dお披露目"
+    - "兎田ぺこら 3Dお披露目"
+    - "宝鐘マリン 3Dお披露目"
+    - "不知火フレア 3Dお披露目"
+suisei-joins-hololive:
+  title: "星街すいせい、ホロライブに移籍"
+  summary: "すいせいがイノナカミュージックからホロライブに移籍しました。"
+hololive-production-integration:
+  title: "ホロライブプロダクション誕生"
+  summary: "ホロライブ、イノナカミュージック、ホロスターズの総称が「ホロライブプロダクション」に統一されました。"
+hololy-app-release:
+  title: "アプリ「ホロリー」配信開始"
+  summary: "タレントの活動を追うためのスマートフォンアプリが公開されました。"
+r-hololive-subreddit-created:
+  title: "公式サブレディット r/Hololive 開設"
+  summary: "ホロライブの公式コミュニティがRedditに開設されました。"
+holostars-gen2-debut:
+  title: "ホロスターズ2期生デビュー"
+  summary: "アステル・レダ、岸堂天真、夕刻ロベルが12月中に相次いでデビューしました。"
+  moments:
+    - "アステル・レダ デビュー"
+    - "岸堂天真 デビュー"
+    - "夕刻ロベル デビュー"
+hololive-gen4-debut:
+  title: "ホロライブ4期生デビュー"
+  summary: "12月末にかなた、ココ、わためが活動を始め、1月初めにトワとルーナが続きました。"
+  moments:
+    - "天音かなた デビュー"
+    - "桐生ココ デビュー"
+    - "角巻わため デビュー"
+    - "常闇トワ デビュー"
+    - "姫森ルーナ デビュー"
+azki-4th-live:
+  title: "AZKi 4thワンマンライブ「REPEAT THiS LiFE WiTH U」"
+  summary: "AZKiがイノナカミュージック時代の4thソロライブを開催しました。"
+hololive-1st-fes-nonstop-story:
+  title: "hololive 1st fes.『ノンストップ・ストーリー』"
+  summary: "ホロライブ初の全体ライブが開催されました。"
+suisei-3d-debut:
+  title: "星街すいせいの3Dお披露目"
+  summary: "すいせいが配信で初の公式3Dモデルをお披露目しました。"
+  moments:
+    - "星街すいせい 3Dお披露目"
+yakushiji-suzaku-graduation:
+  title: "薬師寺朱雀、卒業"
+  summary: "ホロスターズ1期生の薬師寺朱雀が活動を終了しました。"
+hololive-china-gen2-debut:
+  title: "ホロライブ中国2期生デビュー"
+  summary: "Doris、Rosalyn、Artiaが中国ブランチに加わりました。"
+  moments:
+    - "Doris デビュー"
+    - "Rosalyn デビュー"
+    - "Artia デビュー"
+hololive-id-gen1-debut:
+  title: "ホロライブインドネシア1期生デビュー"
+  summary: "リス、ムーナ、イオフィの3人でインドネシアブランチが始動しました。"
+  moments:
+    - "アユンダ・リス デビュー"
+    - "ムーナ・ホシノヴァ デビュー"
+    - "アイラニ・イオフィフティーン デビュー"
+fubuki-500k:
+  title: "白上フブキ、登録者50万人突破"
+  summary: "白上フブキがYouTubeのチャンネル登録者数50万人を突破しました。"
+holostars-gen3-debut:
+  title: "ホロスターズ3期生デビュー"
+  summary: "月下カオル、影山シエン、荒咬オウガがホロスターズに加わりました。"
+  moments:
+    - "月下カオル デビュー"
+    - "影山シエン デビュー"
+    - "荒咬オウガ デビュー"
+cover-funding-700m:
+  title: "カバー、約7億円を資金調達"
+  summary: "博報堂DYベンチャーズ、i-nest capital、千葉道場などが新たに出資しました。調達額の一部はみずほ銀行からの借り入れです。累計調達額は約10億円に達しました。"
+r-holostars-subreddit-created:
+  title: "公式サブレディット r/Holostars 開設"
+  summary: "ホロスターズの公式コミュニティがRedditに開設されました。"
+holostars-3d-debuts:
+  title: "ホロスターズの3Dお披露目"
+  summary: "2020年の律可を皮切りに、2021年にはロベル、シエン、オウガ、天真、アステルが続きました。"
+  moments:
+    - "律可 3Dお披露目"
+    - "夕刻ロベル 3Dお披露目"
+    - "影山シエン 3Dお披露目"
+    - "荒咬オウガ 3Dお披露目"
+    - "岸堂天真 3Dお披露目"
+    - "アステル・レダ 3Dお披露目"
+hololive-gen4-3d-debuts:
+  title: "ホロライブ4期生の3Dお披露目"
+  summary: "2020年夏、ココ、かなた、わため、ルーナ、トワが相次いで3Dデビューしました。"
+  moments:
+    - "桐生ココ 3Dお披露目"
+    - "天音かなた 3Dお披露目"
+    - "角巻わため 3Dお披露目"
+    - "姫森ルーナ 3Dお披露目"
+    - "常闇トワ 3Dお披露目"
+azki-5th-live:
+  title: "AZKi 5th LIVE「R.I.P AZHOOD」"
+  summary: "AZKiがイノナカミュージック時代の5thソロライブを開催しました。"
+tsukishita-kaoru-contract-end:
+  title: "月下カオル、契約解除"
+  summary: "月下カオルとカバーの契約が解除されました。"
+hololive-gen5-debut:
+  title: "ホロライブ5期生デビュー"
+  summary: "ラミィ、ねね、ぼたん、アロエ、ポルカが5日連続でデビューしました。"
+  moments:
+    - "雪花ラミィ デビュー"
+    - "桃鈴ねね デビュー"
+    - "獅白ぼたん デビュー"
+    - "魔乃アロエ デビュー"
+    - "尾丸ポルカ デビュー"
+minato-aqua-first-solo-live:
+  title: "湊あくあ『あくあ色すーぱー☆どり～む♪』"
+  summary: "あくあがソロでのアニバーサリーライブを開催しました。"
+mano-aloe-graduation:
+  title: "魔乃アロエ、卒業"
+  summary: "2週間の謹慎を経て、魔乃アロエは活動を続けないことを決め、ホロライブを卒業しました。"
+hololive-english-myth-debut:
+  title: "ホロライブEnglish -Myth- デビュー"
+  summary: "カリオペ、キアラ、イナ、ぐら、アメリアの5人で英語圏向けブランチが始動しました。"
+  moments:
+    - "森カリオペ デビュー"
+    - "小鳥遊キアラ デビュー"
+    - "一伊那尓栖 デビュー"
+    - "がうる・ぐら デビュー"
+    - "ワトソン・アメリア デビュー"
+soraz-special-live:
+  title: "SorAZ Special Live「刹那的クロニクル」"
+  summary: "ときのそらとAZKiがSorAZとして共演しました。"
+coco-haato-suspension-2020:
+  title: "桐生ココと赤井はあと、3週間の謹慎処分"
+  summary: "カバーは理由として、機密情報の開示と、一部地域の在住者への配慮に欠けた発言を挙げました。同社がガイドラインと社内コミュニケーションの不備を認めたのち、2人は10月19日に活動を再開しました。"
+gawr-gura-1m:
+  title: "がうる・ぐら、登録者100万人突破"
+  summary: "がうる・ぐらがデビューから数週間で、ホロライブプロダクション初のチャンネル登録者数100万人を突破しました。"
+hololive-china-closure:
+  title: "ホロライブ中国、活動終了へ"
+  summary: "カバーは、ホロライブ中国の全メンバーが卒業すると発表しました。同ブランチは12月末までに活動を終えます。"
+  moments:
+    - "Civia 卒業"
+    - "Artia 卒業"
+    - "黒桃影 卒業"
+    - "夜霧 卒業"
+    - "Doris 卒業"
+    - "Rosalyn 卒業"
+hololive-sports-festival-2020:
+  title: "Minecraftで第1回ホロライブ大運動会"
+  summary: "さくらみことと大神ミオが、共有サーバーで紅白対抗の運動会を開きました。5時間を超える熱戦の末、125対110で白組が勝利しました。"
+tokino-sora-parallel-time:
+  title: "ときのそら 2nd Live「Parallel Time」"
+  summary: "そらが2回目のソロライブを、配信向けの演出を施したオンライン3Dライブとして開催しました。アルバム『ON STAGE!』から1か月後のことです。"
+kagami-kira-graduation:
+  title: "鏡見キラ、卒業"
+  summary: "鏡見キラが健康上の懸念を理由に活動を終了しました。"
+hololive-id-gen2-debut:
+  title: "ホロライブインドネシア2期生デビュー"
+  summary: "オリー、アーニャ、レイネが3日連続でデビューしました。"
+  moments:
+    - "クレイジー・オリー デビュー"
+    - "アーニャ・メルフィッサ デビュー"
+    - "パヴォリア・レイネ デビュー"
+azki-6th-live:
+  title: "AZKi 6th LiVE「Re:Creating world」"
+  summary: "AZKiがイノナカミュージック時代の6thソロライブを開催しました。"
+hololive-2nd-fes-beyond-the-stage:
+  title: "hololive 2nd fes.『Beyond the Stage』"
+  summary: "2回目の全体ライブが2日間にわたって開催されました。"
+hololive-gen5-3d-debuts:
+  title: "ホロライブ5期生の3Dお披露目"
+  summary: "2021年の初めに、ポルカ、ぼたん、ラミィ、ねねが3Dモデルをお披露目しました。"
+  moments:
+    - "尾丸ポルカ 3Dお披露目"
+    - "獅白ぼたん 3Dお披露目"
+    - "雪花ラミィ 3Dお披露目"
+    - "桃鈴ねね 3Dお披露目"
+gawr-gura-2m:
+  title: "がうる・ぐら、登録者200万人突破"
+  summary: "がうる・ぐらが『Skyrim』の配信中にチャンネル登録者数200万人を突破しました。"
+hololive-official-youtube-1m:
+  title: "ホロライブ公式チャンネル、登録者100万人"
+  summary: "グループ公式のYouTubeチャンネルが、チャンネル登録者数100万人を突破しました。"
+hololive-idol-project-bloom:
+  title: "hololive IDOL PROJECT 1st Live.『Bloom,』"
+  summary: "ホロライブのアイドルプロジェクトが初のライブを開催しました。"
+hololive-alternative-launch:
+  title: "「ホロライブ・オルタナティブ」発表"
+  summary: "タレントたちを架空の異世界に登場させるプロジェクトが始動しました。"
+holo-no-graffiti-100:
+  title: "『ホロのぐらふぃてぃ』第100話公開"
+  summary: "ショートアニメシリーズが100話に到達しました。"
+holoid-entity-voices:
+  title: "ホロライブインドネシア「id:entity voices」"
+  summary: "インドネシアブランチが、全メンバーで歌う楽曲をリリースしました。"
+azki-7th-live:
+  title: "AZKi 7th LiVE『Stand at the crossroads』"
+  summary: "AZKiがイノナカミュージック時代の7thソロライブを開催しました。"
+hololive-gen1-from-1st:
+  title: "hololive 1st Generation 3rd Anniversary LIVE「from 1st」"
+  summary: "1期生が単独の周年記念ライブで活動3周年を祝いました。"
+kiryu-coco-graduation:
+  title: "桐生ココ、卒業"
+  summary: "桐生ココは6月の配信で卒業を発表し、7月1日の卒業ライブで別れを告げました。"
+  moments:
+    - "卒業発表"
+    - "卒業ライブ"
+gawr-gura-3m:
+  title: "がうる・ぐら、登録者300万人突破"
+  summary: "がうる・ぐらがVTuberとして初めてチャンネル登録者数300万人を突破しました。"
+irys-debut:
+  title: "IRyS、デビュー"
+  summary: "IRySがProject: HOPEのVSingerとしてホロライブEnglishに加わりました。"
+hololive-english-council-debut:
+  title: "ホロライブEnglish -Council- デビュー"
+  summary: "佐命、ファウナ、クロニー、ムメイ、ベールズの5人が、ホロライブEnglishの第2陣としてデビューしました。"
+  moments:
+    - "九十九佐命 デビュー"
+    - "セレス・ファウナ デビュー"
+    - "オーロ・クロニー デビュー"
+    - "七詩ムメイ デビュー"
+    - "ハコス・ベールズ デビュー"
+hololive-official-shop:
+  title: "ホロライブプロダクション公式ショップ開設"
+  summary: "カバーが自社の公式オンラインショップを開設しました。"
+azki-8th-live:
+  title: "AZKi 8th LiVE「Rewind & Reunion」"
+  summary: "AZKiがイノナカミュージック時代の8thソロライブを開催しました。"
+watame-first-live:
+  title: "角巻わため 1st Live「わためぇ Night Fever!!」"
+  summary: "わためがZepp Tokyoで自身初のソロライブを開催しました。"
+suisei-first-solo-live:
+  title: "星街すいせいソロライブ「STELLAR into the GALAXY」"
+  summary: "星街すいせいが豊洲PITで自身初のソロライブを開催しました。ゲストにはAZKiも出演しました。"
+hololive-sports-festival-2021:
+  title: "第2回ホロライブ大運動会"
+  summary: "さくらみことと大神ミオがMinecraftで紅白対抗の運動会を主催しました。日本、インドネシア、英語圏のメンバーがそろって参加したのはこれが初めてで、白組が勝利しました。"
+hololive-fantasy-first-live:
+  title: "hololive Fantasy 1st Live「FAN FUN ISLAND」"
+  summary: "3期生がユニットとして初のライブを開催しました。"
+hololive-holox-debut:
+  title: "6期生「秘密結社holoX」デビュー"
+  summary: "秘密結社holoXのラプラス、ルイ、こより、クロヱ、いろはが、5夜にわたって順にデビューしました。"
+  moments:
+    - "ラプラス・ダークネス デビュー"
+    - "鷹嶺ルイ デビュー"
+    - "博衣こより デビュー"
+    - "沙花叉クロヱ デビュー"
+    - "風真いろは デビュー"
+holostars-1st-act:
+  title: "HOLOSTARS 1st ACT「JOURNEY to FIND STARS!!」"
+  summary: "ホロスターズがグループ全体として初のライブを開催しました。"
+tokino-sora-role-play:
+  title: "ときのそら Theatrical Cover Live「Role:Play」"
+  summary: "ときのそらがカバー曲で構成するシアトリカルライブを開催しました。"
+minato-aqua-second-live:
+  title: "湊あくあ「あくあ色 in わんだ～☆らんど♪」"
+  summary: "湊あくあが2回目のソロライブを開催しました。"
+stars-collection-anime:
+  title: "3Dアニメ「スターズこれくしょん！」開始"
+  summary: "ホロスターズ独自の3Dショートアニメシリーズが始まりました。"
+uruha-rushia-contract-termination:
+  title: "潤羽るしあ、契約解除"
+  summary: "カバーは、情報漏洩を含む契約違反を確認し、潤羽るしあとの契約を解除しました。"
+mori-calliope-2m:
+  title: "森カリオペ、登録者200万人突破"
+  summary: "森カリオペがホロライブEnglishで2人目となるチャンネル登録者数200万人を突破しました。"
+hololive-3rd-fes-link-your-wish:
+  title: "SUPER EXPO 2022 ＆ 3rd fes.「Link Your Wish」"
+  summary: "初の全社規模のエキスポが、2日間にわたるホロライブ3回目の全体ライブとあわせて開催されました。"
+hololive-id-gen3-debut:
+  title: "ホロライブインドネシア3期生デビュー"
+  summary: "ゼータ、カエラ、こぼが3日連続でデビューしました。"
+  moments:
+    - "ベスティア・ゼータ デビュー"
+    - "カエラ・コヴァルスキア デビュー"
+    - "こぼ・かなえる デビュー"
+holostars-uproar-debut:
+  title: "ホロスターズ「UPROAR!!」デビュー"
+  summary: "封魔、烏有、ガンマ、燐央によるホロスターズの新ユニットが登場しました。"
+  moments:
+    - "夜十神封魔 デビュー"
+    - "羽継烏有 デビュー"
+    - "緋崎ガンマ デビュー"
+    - "水無世燐央 デビュー"
+inonaka-music-disbanded:
+  title: "イノナカミュージック終了、AZKiはホロライブへ"
+  summary: "レーベル「イノナカミュージック」が解散し、AZKiはホロライブに移籍しました。"
+hololive-meet-project:
+  title: "「hololive Meet」始動"
+  summary: "カバーは、ホロライブを世界各地のイベントに届けるプロジェクトを開始しました。"
+holox-3d-debuts:
+  title: "秘密結社holoXの3Dお披露目"
+  summary: "秘密結社holoXの5人が、3週間のうちに相次いで3Dデビューしました。"
+  moments:
+    - "風真いろは 3Dお披露目"
+    - "沙花叉クロヱ 3Dお披露目"
+    - "博衣こより 3Dお披露目"
+    - "鷹嶺ルイ 3Dお披露目"
+    - "ラプラス・ダークネス 3Dお披露目"
+gawr-gura-4m:
+  title: "がうる・ぐら、登録者400万人突破"
+  summary: "がうる・ぐらがVTuberとして初めてチャンネル登録者数400万人を突破しました。"
+tsukumo-sana-graduation:
+  title: "九十九佐命、卒業"
+  summary: "九十九佐命は7月に卒業を発表し、7月31日に最後の配信を行いました。"
+  moments:
+    - "卒業発表"
+    - "最後の配信"
+hololive-error-release:
+  title: "ホラーゲーム企画「hololive ERROR」発売"
+  summary: "学園を舞台にしたホラーがテーマのメディア作品が、一般向けに発売されました。"
+mori-calliope-first-concert:
+  title: "森カリオペ Major Debut Concert「New Underworld Order」"
+  summary: "カリオペがメジャーデビューを記念して、自身初のソロライブを開催しました。"
+holostars-english-tempus-debut:
+  title: "ホロスターズEnglish -TEMPUS- デビュー"
+  summary: "アルテア、デズモンド、シリオス、ヴェスパーの4人で、英語圏向けの男性タレントブランチが始動しました。"
+  moments:
+    - "リージス・アルテア デビュー"
+    - "マグニ・デズモンド デビュー"
+    - "アクセル・シリオス デビュー"
+    - "ノワール・ヴェスパー デビュー"
+houshou-marine-2m:
+  title: "宝鐘マリン、登録者200万人突破"
+  summary: "宝鐘マリンが日本のホロライブメンバーで初めて、チャンネル登録者数200万人を突破しました。"
+usada-pekora-2m:
+  title: "兎田ぺこら、登録者200万人突破"
+  summary: "兎田ぺこらがYouTubeのチャンネル登録者数200万人を突破しました。"
+hololive-id-7m-total:
+  title: "ホロライブインドネシア、総登録者700万人突破"
+  summary: "インドネシアメンバーのチャンネル登録者数の合計が700万人を超えました。"
+hololive-ondo-release:
+  title: "「ホロメン音頭」リリース"
+  summary: "ホロライブプロダクション初となる、お祭りで踊る曲「音頭」がリリースされました。"
+hololive-summer-2022-climax-live:
+  title: "ホロライブ・サマー2022、無料3Dライブで閉幕"
+  summary: "「Climax Story Live」では、夏衣装の約35人のメンバーが公式チャンネルに集まり、季節のオリジナル曲3曲を披露しました。"
+holoid-gen1-3d-showcase:
+  title: "ホロライブインドネシア1期生の3Dお披露目"
+  summary: "3人それぞれの3Dお披露目に続き、ユニットでのミニライブが行われました。"
+  moments:
+    - "ムーナ・ホシノヴァ 3Dお披露目"
+    - "アイラニ・イオフィフティーン 3Dお披露目"
+    - "アユンダ・リス 3Dお披露目"
+    - "1期生 3Dミニライブ"
+okayu-first-live:
+  title: "猫又おかゆ 1st Live.『ぽいずにゃ〜しんどろーむ』"
+  summary: "おかゆが自身初のソロライブを開催しました。"
+holostars-2nd-act:
+  title: "HOLOSTARS 2nd ACT「GREAT VOYAGE to UNIVERSE!!」"
+  summary: "ホロスターズ全体としての2回目のライブです。"
+shirakami-fubuki-2m:
+  title: "白上フブキ、登録者200万人突破"
+  summary: "白上フブキがYouTubeのチャンネル登録者数200万人を突破しました。"
+holostars-uproar-3d-debuts:
+  title: "UPROAR!!の3Dお披露目"
+  summary: "2022年11月、燐央、ガンマ、烏有、封魔が3Dモデルをお披露目しました。"
+  moments:
+    - "水無世燐央 3Dお披露目"
+    - "緋崎ガンマ 3Dお披露目"
+    - "羽継烏有 3Dお披露目"
+    - "夜十神封魔 3Dお披露目"
+hololive-sports-festival-2022:
+  title: "第3回ホロライブ大運動会"
+  summary: "さくらみことと大神ミオが再びMinecraftの運動会を企画し、大空スバルも競技に参加しながら運営を手伝いました。"
+tokino-sora-5th-anniversary-live:
+  title: "ときのそら 5th Anniversary Live"
+  summary: "ときのそらがライブ『宇宙(そら)と時空(とき)のミルキーウェイ』で活動5周年を祝いました。"
+irys-new-design:
+  title: "IRyS、新デザインを公開"
+  summary: "IRySがLive2Dモデルの新しいビジュアルをお披露目しました。"
+cover-anycolor-joint-response:
+  title: "カバーとANYCOLOR、誹謗中傷対策で連携"
+  summary: "ホロライブとにじさんじの運営会社が、所属タレントへの誹謗中傷に共同で対応すると発表しました。"
+holostars-english-vanguard-debut:
+  title: "TEMPUS Vanguard デビュー"
+  summary: "ベッテル、フレオン、ハッカ、シンリがホロスターズEnglish -TEMPUS-に加わりました。"
+  moments:
+    - "ガビス・ベッテル デビュー"
+    - "マキナ・X・フレオン デビュー"
+    - "万象院ハッカ デビュー"
+    - "定水寺シンリ デビュー"
+suisei-second-solo-live:
+  title: "星街すいせい 2nd Solo Live「Shout in Crisis」"
+  summary: "すいせいが2回目のソロライブを開催しました。"
+hololive-id-kimono-outfits:
+  title: "ホロライブインドネシア、着物衣装をお披露目"
+  summary: "インドネシアの全メンバーが、3日間にわたって新しい着物衣装を公開しました。"
+hololive-en-myth-3d-showcases:
+  title: "ホロライブEnglish -Myth-の3Dお披露目"
+  summary: "新型コロナウイルス感染症の影響で延期されていたリレー形式のお披露目配信で、Mythの5人全員が3Dのステージに立ちました。"
+  moments:
+    - "一伊那尓栖 3Dお披露目"
+    - "小鳥遊キアラ 3Dお披露目"
+    - "森カリオペ 3Dお披露目"
+    - "がうる・ぐら 3Dお披露目"
+    - "ワトソン・アメリア 3Dお披露目"
+hololive-4th-fes-our-bright-parade:
+  title: "SUPER EXPO 2023 ＆ 4th fes.「Our Bright Parade」"
+  summary: "2回目の全社エキスポとホロライブ4回目の全体ライブが、週末の幕張メッセで開催されました。"
+holo-no-graffiti-200:
+  title: "『ホロのぐらふぃてぃ』第200話公開"
+  summary: "ショートアニメシリーズが200話に到達しました。"
+cover-stock-exchange-listing:
+  title: "カバー、東京証券取引所に上場"
+  summary: "カバー株式会社が上場企業になりました。"
+kobo-kanaeru-2m:
+  title: "こぼ・かなえる、登録者200万人突破"
+  summary: "こぼ・かなえるがホロライブインドネシアで初めて、チャンネル登録者数200万人を突破しました。"
+cover-second-mocap-studio:
+  title: "カバー、第2のモーションキャプチャスタジオ完成"
+  summary: "200台を超えるカメラ、クロマキー撮影用ステージ、レコーディングブースを備えた新スタジオが発表されました。"
+inugami-korone-2m:
+  title: "戌神ころね、登録者200万人突破"
+  summary: "戌神ころねがYouTubeのチャンネル登録者数200万人を突破しました。"
+hololive-en-connect-the-world:
+  title: "hololive English 1st Concert「Connect the World」"
+  summary: "Myth、Council、IRySが、日本とインドネシアからのゲストを迎えてロサンゼルスで公演しました。"
+hololive-gen5-twinkle-4-you:
+  title: "5期生ライブ「Twinkle 4 You」"
+  summary: "5期生が初の単独ライブを開催しました。"
+holoid-gen2-3d-showcase:
+  title: "ホロライブインドネシア2期生の3Dお披露目"
+  summary: "レイネ、オリー、アーニャがそれぞれ3Dお披露目配信を行い、続いて全員での配信が行われました。"
+  moments:
+    - "パヴォリア・レイネ 3Dお披露目"
+    - "クレイジー・オリー 3Dお披露目"
+    - "アーニャ・メルフィッサ 3Dお披露目"
+    - "2期生 3Dミニライブ"
+hololive-english-advent-debut:
+  title: "ホロライブEnglish -Advent- デビュー"
+  summary: "シオリ、ビジュー、ネリッサ、FUWAMOCOが、ホロライブEnglishの第3陣としてデビューしました。"
+  moments:
+    - "シオリ・ノヴェラ デビュー"
+    - "古石ビジュー デビュー"
+    - "ネリッサ・レイヴンクロフト デビュー"
+    - "FUWAMOCO デビュー"
+irys-3d-showcase:
+  title: "IRySの3Dお披露目"
+  summary: "IRySが初めて3Dの姿でパフォーマンスを披露しました。"
+holoplus-japan-release:
+  title: "アプリ「ホロプラス」、日本で配信開始"
+  summary: "ホロライブプロダクションの公式ファンアプリが日本でリリースされました。"
+noir-vesper-magni-dezmond-graduation:
+  title: "ノワール・ヴェスパーとマグニ・デズモンドが卒業"
+  summary: "活動休止を経て、TEMPUSの2人が卒業配信を行わずに卒業しました。"
+hololive-dev-is-regloss-debut:
+  title: "hololive DEV_IS始動、ReGLOSSデビュー"
+  summary: "青、奏、莉々華、らでん、はじめの5人で、新ブランチが始動しました。"
+  moments:
+    - "火威青 デビュー"
+    - "音乃瀬奏 デビュー"
+    - "一条莉々華 デビュー"
+    - "儒烏風亭らでん デビュー"
+    - "轟はじめ デビュー"
+blue-journey-first-live:
+  title: "Blue Journey 1st Live「夜明けのうた」"
+  summary: "音楽プロジェクト「Blue Journey」が初のライブを開催しました。"
+hololive-en-council-3d-promise:
+  title: "Councilが3D化、-Promise-に"
+  summary: "ソロの3Dお披露目配信を経て、全員配信でCouncilとIRySが再集結し、ホロライブEnglish -Promise-となりました。"
+  moments:
+    - "セレス・ファウナ 3Dお披露目"
+    - "オーロ・クロニー 3Dお披露目"
+    - "七詩ムメイ 3Dお披露目"
+    - "ハコス・ベールズ 3Dお披露目"
+    - "CouncilとIRySの3Dコラボ、-Promise-発表"
+hoshimachi-suisei-2m:
+  title: "星街すいせい、登録者200万人突破"
+  summary: "星街すいせいがYouTubeのチャンネル登録者数200万人を突破しました。"
+towa-first-solo-live:
+  title: "常闇トワ 1stソロライブ「Break your ×××」"
+  summary: "トワが自身初のソロライブを開催しました。"
+holoid-gen3-3d-showcase:
+  title: "ホロライブインドネシア3期生の3Dお披露目"
+  summary: "ゼータ、カエラ、こぼがそれぞれ3Dお披露目配信を行い、続いて全員での配信が行われました。"
+  moments:
+    - "ベスティア・ゼータ 3Dお披露目"
+    - "カエラ・コヴァルスキア 3Dお披露目"
+    - "こぼ・かなえる 3Dお披露目"
+    - "3期生 3Dコラボ"
+holo-indie-established:
+  title: "カバー、「holo Indie」を立ち上げ"
+  summary: "ホロライブを題材にしたファンメイドゲームを配信するレーベルが設立されました。"
+suisei-anime-nyc-2023:
+  title: "星街すいせい、Anime NYCで米国初ライブ"
+  summary: "星街すいせいがニューヨークのジャヴィッツ・センターで公演し、森カリオペがスペシャルゲストとして出演しました。"
+holostars-english-armis-debut:
+  title: "ホロスターズEnglish -ARMIS- デビュー"
+  summary: "ジュラルド、ゴールドブレット、オクタビオ、クリムゾンの4人が、ホロスターズEnglishの2組目のユニットとしてデビューしました。"
+  moments:
+    - "ジュラルド・ティー・レクスフォード デビュー"
+    - "ゴールドブレット デビュー"
+    - "オクタビオ デビュー"
+    - "クリムゾン・ルーズ デビュー"
+pekora-first-solo-live:
+  title: "1st兎田ぺこらいぶ「うさぎ the MEGAMI!!」"
+  summary: "ぺこらが有明アリーナで自身初のソロライブを開催しました。"
+r-hololive-1m-members:
+  title: "r/Hololive、メンバー100万人突破"
+  summary: "公式サブレディットのメンバー数が100万人を突破しました。"
+vtuber-awards-2023:
+  title: "ホロライブ、第1回VTuber Awardsで最優秀事務所賞"
+  summary: "カリオペが音楽、イナがアート、カエラがMinecraft、ファウナがロールプレイ・ASMR、こぼがカオスの各部門で受賞しました。FUWAMOCO、ぐらのファンベース、ライブ「Connect the World」も賞を獲得しました。"
+hololive-xmas-ar-live-2023:
+  title: "hololive Xmas AR LIVE『Sweet Happy Holiday』"
+  summary: "AR（拡張現実）で演出されたクリスマスライブです。"
+countdown-live-2023:
+  title: "COUNTDOWN LIVE 2023▷2024"
+  summary: "65人のタレントがオンラインライブで新年を迎えました。"
+houshou-marine-3m:
+  title: "宝鐘マリン、登録者300万人突破"
+  summary: "マリンが、がうる・ぐら、キズナアイに次いで、VTuberとして3人目となるYouTubeチャンネル登録者数300万人突破を果たしました。"
+yozora-mel-contract-termination:
+  title: "夜空メル、契約解除"
+  summary: "カバーは、第三者への情報共有を含む契約違反を理由に、夜空メルとの契約を解除しました。"
+soraz-major-debut-live:
+  title: "SorAZ Major Debut Live「First Gravity」"
+  summary: "ときのそらとAZKiが、ユニット「SorAZ」のメジャーデビューを記念するライブを開催しました。"
+watame-second-live:
+  title: "角巻わため 2nd Live「わためぇ Night Fever!!」"
+  summary: "わためが東京ガーデンシアターで2回目のソロライブを開催しました。"
+tempus-hq-3d-showcases:
+  title: "アクセル・シリオスとリージス・アルテア3D化"
+  summary: "ホロスターズEnglish初の3Dお披露目配信です。2月3日にアクセル・シリオス、2月10日にリージス・アルテアが行い、2月17日には合同3D配信が行われました。"
+cover-usa-announced:
+  title: "カバー初の海外子会社「COVER USA」設立発表"
+  summary: "北米で事業を現地展開するため、カリフォルニアに拠点を置く会社の設立が発表されました。同年7月に営業を開始しました。"
+hololive-5th-fes-capture-the-moment:
+  title: "SUPER EXPO 2024 ＆ 5th fes.「Capture the Moment」"
+  summary: "毎年恒例のエキスポとホロライブ5回目の全体ライブが、幕張メッセで2日間にわたって開催されました。"
+uproar-crazy-king-live:
+  title: "UPROAR!! 2周年記念ライブ「Crazy King」"
+  summary: "ユニットが、無料の本格的な音楽ライブで2周年を祝いました。翌4月1日には楽曲「JACK THE WORLD」が公開されました。"
+tokino-sora-6th-anniversary-party:
+  title: "ときのそら 6th Anniversary Party「Keep Shinin'」"
+  summary: "東京の山野ホールで1日2公演を行い、ホロライブ最初のタレントの活動6周年を記念しました。"
+sakura-miko-2m:
+  title: "さくらみこ、登録者200万人突破"
+  summary: "みこがゆったりした質問コーナー配信の中で、YouTubeのチャンネル登録者数200万人を突破しました。100万人到達から3年弱のことです。"
+hololive-dreamhack-melbourne:
+  title: "メルボルンでホロライブ初の豪州公演"
+  summary: "DreamHack Melbourne 2024の一環として、マリン、トワ、オリー、レイネ、カリオペ、ベールズがロッド・レーバー・アリーナで公演しました。"
+minato-aqua-2m:
+  title: "湊あくあ、登録者200万人突破"
+  summary: "あくあが卒業の数か月前、配信中にYouTubeのチャンネル登録者数200万人を突破しました。"
+hololive-gamers-fes-2024:
+  title: "hololive GAMERS fes. 超超超超ゲーマーズ"
+  summary: "ホロライブゲーマーズ初のリアルイベントが、5月25日と26日に国立代々木競技場第一体育館で開催されました。フブキ、おかゆ、ころねがゲストと共に出演し、大神ミオは体調不良のため欠席しました。"
+hololive-gen1-princess-party:
+  title: "1期生6周年3Dライブ「Princess Party」"
+  summary: "アキ、はあと、フブキ、まつりが、3Dライブと新ユニット曲「Secret Garden」で6周年を祝いました。"
+tempus-vanguard-3d-showcases:
+  title: "TEMPUS Vanguardの3Dお披露目"
+  summary: "3Dお披露目配信は、6月1日にガビス・ベッテル、6月8日にマキナ・X・フレオン、6月9日に万象院ハッカ、6月15日に定水寺シンリが行いました。6月16日には全員での3D配信が続きました。"
+holostars-movin-on:
+  title: "HOLOSTARS 5th Anniversary Live「Movin' On!」"
+  summary: "ホロスターズがグループ全体のライブで5周年を祝いました。"
+hololive-english-justice-debut:
+  title: "ホロライブEnglish -Justice- デビュー"
+  summary: "エリザベス、ジジ、セシリア、ラオーラが、ホロライブEnglishの第4陣としてデビューしました。"
+  moments:
+    - "エリザベス・ローズ・ブラッドフレイム デビュー"
+    - "ジジ・ムリン デビュー"
+    - "セシリア・イマーグリーン デビュー"
+    - "ラオーラ・パンテーラ デビュー"
+hololive-night-dodgers:
+  title: "ドジャー・スタジアムで初の「hololive night」"
+  summary: "ホロライブがロサンゼルス・ドジャースと組み、球場でのコラボナイトを開催しました。"
+hizaki-gamma-contract-termination:
+  title: "緋崎ガンマ、契約解除"
+  summary: "カバーはUPROAR!!の緋崎ガンマとの契約を解除しました。"
+hololive-ark-2024:
+  title: "共有サーバーで「hololive ARK」開幕"
+  summary: "兎田ぺこらが主催する、約9日間の恐竜サバイバル企画です。開始前に40人を超えるメンバーが参加を表明しました。"
+hololive-en-advent-3d-showcases:
+  title: "ホロライブEnglish -Advent-の3Dお披露目"
+  summary: "Adventの全メンバーが個別の3Dお披露目配信を行い、続いてコラボ配信が行われました。"
+  moments:
+    - "シオリ・ノヴェラ 3Dお披露目"
+    - "古石ビジュー 3Dお披露目"
+    - "ネリッサ・レイヴンクロフト 3Dお披露目"
+    - "フワワ・アビスガード 3Dお披露目"
+    - "モココ・アビスガード 3Dお披露目"
+azki-major-debut-live-kowairo-entropy:
+  title: "AZKiメジャーデビューライブ「声音エントロピー」"
+  summary: "AZKiがメジャーデビューを記念し、KT Zepp Yokohamaで生バンドを迎えて昼夜2公演を行いました。9月17日と18日には東京の豊洲PITでの追加2公演も予定されていました。"
+minato-aqua-graduation:
+  title: "湊あくあ、卒業"
+  summary: "湊あくあは8月に卒業を発表し、8月28日に卒業ライブを開催しました。"
+  moments:
+    - "卒業発表"
+    - "卒業ライブ"
+gebyar-hololive-indonesia:
+  title: "3Dライブ「Gebyar hololive Indonesia」"
+  summary: "インドネシアの独立記念日に、所属タレント9人全員がYouTubeで3Dの合同ライブを行い、新しい3D制服と楽曲「Senandung Jiwa」を披露しました。"
+holoplus-app-release:
+  title: "アプリ「ホロプラス」、全世界で配信開始"
+  summary: "公式ファンアプリがグローバルリリースされました。"
+hololive-world-tour-soar:
+  title: "初の世界ツアー「-Soar!-」"
+  summary: "「hololive STAGE World Tour '24 -Soar!-」が始動しました。ホロライブ初の3Dライブ世界ツアーで、皮切りはニューヨーク公演でした。"
+hololive-en-breaking-dimensions:
+  title: "hololive English 2nd Concert「Breaking Dimensions」"
+  summary: "Myth、Promise、Adventが、日本とインドネシアからのゲストと共に、ブルックリンで2日間にわたって公演しました。"
+botan-guinness-record:
+  title: "獅白ぼたん、ギネス世界記録を達成"
+  summary: "ぼたんの「めん屋ぼたん」企画で、33,138個のカップヌードルを並べて自身の名前を描き、包装食品で作った最大の文章としてギネス世界記録に認定されました。"
+hololive-en-enigmatic-recollection:
+  title: "ENigmatic Recollection"
+  summary: "ホロライブEnglishが、MODを導入したMinecraftサーバーで、ブランチ全体による1週間のロールプレイストーリーを展開しました。"
+hololive-gen0-ray-of-jewelry:
+  title: "0期生3Dライブ「Ray of Jewelry」"
+  summary: "ホロライブプロダクションが7周年を迎えた日に、0期生の5人が3Dライブを行いました。"
+hologta-2024:
+  title: "「holoGTA」開催、ひとつの街に集結"
+  summary: "さくらみこと星街すいせいが主催する、MODを導入した『GTA5』での1週間のロールプレイ企画です。9月23日まで、タレントたちが警察、ギャング、医療班、市民を演じました。"
+watson-amelia-conclusion:
+  title: "ワトソン・アメリア、配信活動終了"
+  summary: "アメリアは定期的な配信の終了を発表し、9月30日の最後の配信後も所属タレントとして籍を残しています。"
+  moments:
+    - "発表"
+    - "最後の配信"
+hololive-official-card-game-launch:
+  title: "hololive OFFICIAL CARD GAME発売"
+  summary: "公式トレーディングカードゲームが、第1弾ブースターパック「ブルーミングレディアンス」とともに日本で発売されました。"
+regloss-3d-debut-live:
+  title: "ReGLOSS、3Dライブを開催"
+  summary: "ReGLOSSが3Dでパフォーマンスを披露し、新衣装をお披露目しました。"
+jftc-recommendation-cover:
+  title: "公正取引委員会、カバーに勧告"
+  summary: "公正取引委員会は、下請事業者が追加の代金なしで納品物のやり直しをさせられていたと認定し、同社に補償と再発防止を求めました。"
+sakura-miko-first-live:
+  title: "さくらみこ 1st Live「flower fantasista!」"
+  summary: "みこが有明アリーナで自身初のソロライブを開催しました。"
+flow-glow-debut:
+  title: "FLOW GLOWデビュー"
+  summary: "hololive DEV_ISの2組目のユニットとして、リオナ、ニコ、枢、千速、ヴィヴィの5人が登場しました。"
+  moments:
+    - "響咲リオナ デビュー"
+    - "虎金妃笑虎 デビュー"
+    - "水宮枢 デビュー"
+    - "輪堂千速 デビュー"
+    - "綺々羅々ヴィヴィ デビュー"
+suisei-spectra-of-nova-tour:
+  title: "星街すいせいライブツアー「Spectra of Nova」"
+  summary: "すいせいが3会場を巡る自身初のライブツアーを開始しました。"
+bibbidiba-100m-views:
+  title: "「ビビデバ」、1億回再生突破"
+  summary: "すいせいのオリジナル曲が、ホロライブの動画として初めて再生回数1億回に到達しました。"
+pekora-game-awards-nomination:
+  title: "兎田ぺこら、The Game Awards 2024にノミネート"
+  summary: "ぺこらがContent Creator of the Year部門の5候補の1人に選ばれました。この部門では唯一のVTuberです。"
+sakamata-chloe-conclusion:
+  title: "沙花叉クロヱ、配信活動終了"
+  summary: "カバーは、クロヱが定期的な活動から退き、2025年1月以降も引き続き所属すると発表しました。"
+  moments:
+    - "発表"
+    - "最後の活動"
+marine-first-live:
+  title: "宝鐘マリン「Ahoy!! キミたちみんなパイレーツ♡」"
+  summary: "マリンが自身初のソロライブを2日間にわたって開催しました。"
+promise-musical-broken-promise:
+  title: "-Promise-、ミュージカル「The Broken Promise」初公開"
+  summary: "ユニット結成1周年を記念して制作された3Dミュージカルに、メンバー5人全員が出演しました。"
+vtuber-awards-2024-english:
+  title: "FUWAMOCO、VTuber of the Yearを受賞"
+  summary: "The VTuber AwardsでホロライブEnglishが複数の賞を受賞しました。キアラがMiss VTuber、ラオーラが最優秀アート、ジジが最もカオスなVTuberに選ばれ、ファウナは2部門で受賞しました。"
+countdown-live-2024:
+  title: "COUNTDOWN LIVE 2024▷2025"
+  summary: "タレントたちがオンラインライブで新年を迎えました。"
+ceres-fauna-graduation:
+  title: "セレス・ファウナ、卒業"
+  summary: "-Promise-のセレス・ファウナが活動を終了しました。"
+holox-3rd-anniversary-3d-live:
+  title: "秘密結社holoX 3周年記念3Dライブ"
+  summary: "沙花叉クロヱが定期的な活動を終える1週間前に、秘密結社holoXが3周年の3Dライブを配信しました。"
+suisei-budokan-supernova:
+  title: "星街すいせい 日本武道館Live「SuperNova」"
+  summary: "すいせいが日本武道館でのソロライブという長年の目標を実現しました。"
+hololive-minecraft-new-world:
+  title: "ホロライブの新Minecraftワールド始動"
+  summary: "新しい共有サーバーによって、新人もベテランも同じスタート地点に立ちました。3月2日まで開放され、その月のVTuber配信の視聴を席巻しました。"
+fubuki-first-solo-live:
+  title: "白上フブキ 1stソロライブ「ANTHEM」"
+  summary: "フブキが自身初のソロライブを開催しました。"
+shirogane-noel-2m:
+  title: "白銀ノエル、登録者200万人突破"
+  summary: "夜の歌枠配信中に、ノエルのチャンネルがYouTube登録者数200万人を突破しました。"
+mori-calliope-grimoire:
+  title: "森カリオペ 2nd Solo Concert「Grimoire」"
+  summary: "カリオペがロサンゼルスのハリウッド・パラディアムで公演しました。"
+hololive-6th-fes-color-rise-harmony:
+  title: "SUPER EXPO 2025 ＆ 6th fes.「Color Rise Harmony」"
+  summary: "ホロライブ6回目の全体ライブが、毎年恒例のエキスポとともに幕張メッセで開催されました。"
+armis-3d-showcases:
+  title: "ホロスターズEnglish -ARMIS-の3Dお披露目"
+  summary: "3Dお披露目配信は、3月9日にクリムゾン・ルーズ、3月16日にゴールドブレット、3月23日にジュラルド・ティー・レクスフォード、3月28日にオクタビオが行いました。4月5日にはユニット全員の配信が続きました。"
+kaela-redebut:
+  title: "カエラ・コヴァルスキア、新デザインで「再デビュー」"
+  summary: "3周年の日に、カエラが新しいメインビジュアルとLive2Dモデルをお披露目しました。その1週間前にカバーが告知していました。"
+mori-calliope-expo-2025:
+  title: "森カリオペ、大阪・関西万博の開会式に出演"
+  summary: "カリオペが大阪・関西万博の開会式の祝祭パートに、歌舞伎役者やほかのミュージシャンと並んで登場しました。"
+holoearth-version-1:
+  title: "「ホロアース」正式版Ver.1.0.0リリース"
+  summary: "基本無料のPC向けメタバースが正式リリースされ、ユーザーが自作のファッションアイテムやチャットスタンプを販売できるマーケットプレイスも始まりました。"
+murasaki-shion-graduation:
+  title: "紫咲シオン、卒業"
+  summary: "2期生の紫咲シオンが活動を終了しました。"
+nanashi-mumei-graduation:
+  title: "七詩ムメイ、卒業"
+  summary: "-Promise-の七詩ムメイが活動を終了しました。"
+gawr-gura-graduation:
+  title: "がうる・ぐら、卒業"
+  summary: "-Myth-のがうる・ぐらが活動を終了しました。"
+houshou-marine-4m:
+  title: "宝鐘マリン、登録者400万人突破"
+  summary: "記念の耐久配信で、マリンががうる・ぐらに次ぐVTuber2人目となるYouTubeチャンネル登録者数400万人に到達しました。"
+nekomata-okayu-2m:
+  title: "猫又おかゆ、登録者200万人突破"
+  summary: "2ndアルバムのリリースの翌日、2ndライブの2週間前に、おかゆがYouTubeのチャンネル登録者数200万人を突破しました。"
+okayu-second-live:
+  title: "猫又おかゆ 2nd Live.「ぺるそにゃ～りすぺくと」"
+  summary: "おかゆがぴあアリーナMMのステージに再び立ちました。"
+hololive-gen1-7th-anniversary-live:
+  title: "1期生7周年記念3Dライブ"
+  summary: "1期生が再びユニットでの3Dライブを行って7周年を祝い、バーチャルアイドルとしての日々を歌った新ユニット曲を披露しました。"
+hololive-gamers-fes-2025:
+  title: "hololive GAMERS fes. 超超超超ゲーマーズ2"
+  summary: "ホロライブゲーマーズが、7月5日と6日の2日間、今度はさいたまスーパーアリーナに帰ってきました。ホロライブから8人のゲストが参加しました。"
+hololive-night-2025-dodgers:
+  title: "第2回ドジャース「hololive night」"
+  summary: "イナ、IRyS、ビジューが主役を務め、ドジャー・スタジアムで7回恒例の合唱をリードしました。YAGOOが始球式を行い、試合後には球場からVTuberのライブ配信が行われました。"
+hololive-world-tour-synchronize:
+  title: "第2回世界ツアー「-Synchronize!-」"
+  summary: "「hololive STAGE World Tour '25」がシドニーで開幕し、各地を巡りました。"
+hololive-records-established:
+  title: "カバー、レーベル「hololive RECORDS」を設立"
+  summary: "同社は所属タレントの音楽を自社の専門レーベルに集約することを、公式チャンネルのティザー映像で発表しました。"
+hololive-en-justice-3d-showcases:
+  title: "ホロライブEnglish -Justice-の3Dお披露目"
+  summary: "ソロの3Dお披露目配信4本を経て、Justiceのコラボ配信が行われました。"
+  moments:
+    - "エリザベス・ローズ・ブラッドフレイム 3Dお披露目"
+    - "ジジ・ムリン 3Dお披露目"
+    - "セシリア・イマーグリーン 3Dお披露目"
+    - "ラオーラ・パンテーラ 3Dお披露目"
+kanata-first-solo-live:
+  title: "天音かなた 1stソロライブ「LOCK ON」"
+  summary: "かなたが有明アリーナで自身初のソロライブを開催しました。"
+hololive-en-all-for-one:
+  title: "hololive English 3rd Concert「All for One」"
+  summary: "ホロライブEnglishがニューヨークのラジオシティ・ミュージックホールで2日間にわたって公演しました。"
+suisei-forbes-30-under-30:
+  title: "星街すいせい、Forbes JAPAN 30 UNDER 30に選出"
+  summary: "Forbes JAPANが、2025年の「30歳未満の30人」の1人に星街すいせいを選びました。"
+mio-first-live:
+  title: "大神ミオ 1st Live.「Our Sparkle」"
+  summary: "ミオがぴあアリーナMMで自身初のソロライブを開催しました。"
+holostars-english-everglow:
+  title: "ホロスターズEnglish 3Dコンサート「EVERGLOW: Light of Elysium」"
+  summary: "ホロスターズEnglishの全員が出演するオンライン3Dコンサートが開催されました。"
+tokino-sora-8th-anniversary-party:
+  title: "ときのそら 8th Anniversary Party「Starry Bl∞min'」"
+  summary: "10月1日と2日の2夜、そらが神奈川のCLUB CITTA'をダンスフロアに変え、活動8周年を祝いました。"
+hiodoshi-ao-graduation:
+  title: "火威青、卒業"
+  summary: "ReGLOSSの火威青が、卒業配信を行わずに卒業しました。"
+promise-2nd-anniversary-concert:
+  title: "-Promise- 2周年コンサート「Promise 2 You」"
+  summary: "IRyS、クロニー、ベールズが無料のオンラインコンサートでユニット2周年を祝いました。台北と高雄の映画館でも上映されました。"
+hololive-fanclub-launch:
+  title: "新たな「hololive FANCLUB」開設"
+  summary: "カバーは、ライブチケットの先行受付などを特典とする年会費制のファンクラブを開始しました。従来のファンクラブサービスは、2026年3月31日で新規入会と更新の受付を終了することになりました。"
+holoan-news-program:
+  title: "「holoAN」のアナウンサーが配信開始"
+  summary: "ニュース・バラエティ番組「holoAN」に専属のアナウンサーが加わりました。その第一号が井月みちるです。"
+  moments:
+    - "井月みちる デビュー"
+    - "花園さやか デビュー"
+    - "風白ゆき デビュー"
+towa-second-live:
+  title: "常闇トワ 2nd Live「SHINier」"
+  summary: "トワが2回目のソロライブを開催しました。"
+hololive-id-chromatic-future:
+  title: "hololive ID 5th Anniversary LIVE「Chromatic Future」"
+  summary: "ホロライブインドネシアが初の現地有観客ライブを開催しました。"
+miko-the-game-awards-nomination:
+  title: "さくらみこ、The Game Awards 2025にノミネート"
+  summary: "さくらみこがThe Game AwardsのContent Creator of the Year部門の候補の1人に選ばれました。"
+azki-solo-live-departure:
+  title: "AZKi SOLO LiVE 2025「Departure」"
+  summary: "AZKiがソロライブを開催しました。"
+flow-glow-3d-debut-live:
+  title: "FLOW GLOW 3Dお披露目ライブ"
+  summary: "FLOW GLOWが初めて3Dでパフォーマンスを披露しました。"
+regloss-first-live-flashpoint:
+  title: "ReGLOSS 1st Live「Flashpoint」"
+  summary: "ReGLOSSが初のライブを開催しました。"
+amane-kanata-graduation:
+  title: "天音かなた、卒業"
+  summary: "4期生の天音かなたが活動を終了しました。"
+countdown-live-2025:
+  title: "COUNTDOWN LIVE 2025▷2026"
+  summary: "60人のタレントがオリジナル曲を披露する無料の収録ライブが公式チャンネルで配信され、そのまま新年へとつながりました。"
+tokino-sora-new-year-party-2026:
+  title: "ときのそら New Year’s Party 2026「Dreams in Motion」"
+  summary: "ときのそらがライブパーティーで一年の幕を開けました。"
+hololive-gen3-live-2026:
+  title: "3期生ライブ「#きゅるるん大作戦」"
+  summary: "3期生が2日間にわたる単独ライブを開催しました。"
+suisei-supernova-reboot:
+  title: "星街すいせいライブ「SuperNova: REBOOT」"
+  summary: "すいせいが新たなソロライブで「SuperNova」を再び披露しました。"
+hololive-7th-fes-ridin-on-dreams:
+  title: "SUPER EXPO 2026 ＆ 7th fes.「Ridin' on Dreams」"
+  summary: "幕張メッセで3日間にわたり、エキスポと全体ライブが開催されました。"
+suisei-studio-stellar:
+  title: "星街すいせいの個人事務所「Studio STELLAR」設立"
+  summary: "星街すいせいは、アーティストとしての成長に向けて、個人事務所を軸とする新しい支援体制に移行しました。"
+takanashi-kiara-ninomae-inanis-concert:
+  title: "キアラとイナ、ロサンゼルスで合同コンサート"
+  summary: "小鳥遊キアラと一伊那尓栖が、The Wilternで2夜にわたる公演の主役を務めました。"
+holostars-management-change:
+  title: "カバー、ホロスターズの運営体制を変更"
+  summary: "カバーは、日本の所属タレント12人について、会社主導のグループ活動を終了すると発表しました。支援は個人活動が主軸となり、楽曲、グッズ、スタジオ利用には制限が設けられます。"
+shishiro-cup-offline-2026:
+  title: "「獅白杯」オフライン大会、横浜BUNTAIで開催"
+  summary: "獅白ぼたんが主催する『ストリートファイター6』大会の第4回が、団体戦もある2日間のリアルイベントになりました。"
+hololive-harajuku-shop:
+  title: "原宿に公式ショップがオープン"
+  summary: "ホロライブプロダクションが東京・原宿に常設ショップを開きました。"
+holox-first-mission:
+  title: "秘密結社holoX Live「First MISSION」"
+  summary: "秘密結社holoXが単独ライブを開催しました。"
+mekpark-launch:
+  title: "カバー、タレント育成プロジェクト「mekPark」始動"
+  summary: "練習生3人とディレクターからなるユニットが、最長2年でプロデビューを目指します。審査では信頼、エンゲージメント、そして何よりファンからの応援が重視されます。"
+hololive-special-day-albirex-singapore:
+  title: "シンガポールでアルビレックス新潟と特別イベント"
+  summary: "みこ、ポルカ、こぼ、カリオペが、ジュロン・イースト・スタジアムで行われたシンガポール・プレミアリーグのテーママッチの顔を務めました。日本とシンガポールの外交関係樹立60周年事業の一環です。"
+oozora-subaru-2m:
+  title: "大空スバル、登録者200万人突破"
+  summary: "目標達成を目指す配信の中で、スバルがYouTubeのチャンネル登録者数200万人を突破しました。100万人到達から約5年です。"
+holostars-six-members-conclude:
+  title: "ホロスターズの6人が配信活動終了"
+  summary: "ホロスターズの運営体制の変更を受け、6人が6月から7月にかけて配信活動を終了しました。"
+  moments:
+    - "花咲みやび"
+    - "岸堂天真"
+    - "律可"
+    - "アルランディス"
+    - "水無世燐央"
+    - "影山シエン"
+holoearth-service-ends:
+  title: "「ホロアース」サービス終了"
+  summary: "カバーは、仮想世界プロジェクト「ホロアース」の提供を終了しました。"
+hololive-en-serendipity:
+  title: "hololive English 4th Concert「Serendipity」"
+  summary: "ロサンゼルスのシュライン・オーディトリアムで、7組の特別ユニットが2夜にわたってパフォーマンスを行いました。"
+hololive-dreams-release:
+  title: "スマホゲーム『hololive Dreams』配信開始"
+  summary: "QualiArtsとカバーが制作した、初の公式スマートフォンゲームがリリースされました。"
+nene-first-live:
+  title: "桃鈴ねね 1st Live"
+  summary: "ねねが自身初のソロライブを開催しました。"
+luckyfes-2026-marine-baelz:
+  title: "ハコス・ベールズと宝鐘マリン、LuckyFesでトリ"
+  summary: "2人は茨城の野外フェスに初出演し、WING STAGEでその日のトリを務めました。"
+raden-forbes-30-under-30:
+  title: "らでん、Forbes JAPAN 30 UNDER 30に選出"
+  summary: "らでんが同誌の2026年版に選ばれました。ホロライブのタレントの選出は、星街すいせいに続いて2年連続です。"
+hololive-unified-brand:
+  title: "地域やグループを超え、ひとつのhololiveへ"
+  summary: "ホロライブインドネシア、ホロライブEnglish、DEV_ISが、単一の「hololive」ブランドに統合されました。配信番組「hololive Next」では、新ロゴ、初のTVアニメ、タレント向け配信アプリ「hololive raku」も発表されました。"
+suisei-arena-tour-once-upon-a-stellar:
+  title: "星街すいせいアリーナツアー「Once Upon a Stellar」"
+  summary: "すいせいのアリーナツアーが、Kアリーナ横浜での2公演で開幕しました。神戸、名古屋と続き、11月12日の福岡公演で幕を閉じました。"
+asobi-mawari-tai-debut:
+  title: "アソビ★まわり隊！デビュー"
+  summary: "約2年ぶりとなるホロライブの新ユニットとして、めら、そぴあ、つづり、キョーコの4人が登場しました。"
+  moments:
+    - "熱千めら デビュー"
+    - "宙科そぴあ デビュー"
+    - "鈴鳴つづり デビュー"
+    - "百灯キョーコ デビュー"
+nepox-ariake-arena:
+  title: "5期生×holoX「ねぽっくす！」有明アリーナ開催"
+  summary: "2つのユニットが初の合同リアルイベントを2日間開催し、延べ約2万人を動員しました。合同曲は「Watcha Gatcha!!!!!!!!」です。"
+irys-first-concert:
+  title: "IRyS 1st Concert「HOPE ||: Beyond the Stars」"
+  summary: "IRySが東京で自身初のソロコンサートのステージに立ちました。"
+sakura-miko-second-live:
+  title: "さくらみこ 2nd Live「Blooming Parade!!」"
+  summary: "みこが2回目のソロライブを開催しました。"
+tokino-sora-9th-anniversary-party:
+  title: "ときのそら 9th Anniversary Party「Everyday of Light」"
+  summary: "ときのそらがライブパーティーで活動9周年を祝いました。"
+suisei-major-debut-announcement:
+  title: "星街すいせい、Echoesからのメジャーデビュー発表"
+  summary: "福岡でのツアー最終公演で、すいせいはソニーミュージックのレーベル「Echoes」からのメジャーデビューと、タレントエージェンシーWMEとの契約を発表しました。"
+hololive-school-festival-2026:
+  title: "ホロライブわちゃわちゃ学園祭"
+  summary: "京王アリーナTOKYOで開かれた2日間の新しいバラエティイベントです。ライブ形式に代わって、対決企画、ロケ映像、全員合唱が繰り広げられました。"
+regloss-ar-live-x-rechord:
+  title: "ReGLOSS AR LIVE「X-ReCHORD」"
+  summary: "ReGLOSSがAR（拡張現実）ライブを開催しました。"
+hakos-baelz-first-concert:
+  title: "ハコス・ベールズ 1st Concert「REGALIA」"
+  summary: "ハコス・ベールズがKanadevia Hallで自身初のソロコンサートを開催しました。"
+takane-lui-first-live:
+  title: "鷹嶺ルイ 1stライブ「REBELLION」"
+  summary: "ルイが自身初のソロライブを開催しました。"
+suisei-tuki-joint-live:
+  title: "星街すいせいとtuki.、Kアリーナ横浜で共演"
+  summary: "シンガーソングライターのtuki.と星街すいせいが、Kアリーナ横浜で一夜限りの対バンライブ「星降る晩餐会」を開催しました。"
+pekora-top3-youtube-gaming-2026:
+  title: "兎田ぺこら、2026年YouTube Gamingで世界3位"
+  summary: "Streams Chartsの集計で、ぺこらの2026年の総視聴時間は約3700万時間でした。世界3位、日本の配信者では1位です。"
+hakui-koyori-first-live:
+  title: "博衣こより 1st Live「Dream Spark」"
+  summary: "こよりが自身初のソロライブを開催しました。"
+hololive-gen0-merry-go-home:
+  title: "0期生クリスマス3Dライブ「Merry Go Home」"
+  summary: "クリスマスの夜、0期生が2年ぶりに集結し、ユニットでの3Dライブをホロライブ公式チャンネルで無料配信しました。"
+hololive-official-youtube-3m:
+  title: "ホロライブ公式チャンネル、登録者300万人"
+  summary: "メインのYouTubeチャンネルが、200万人突破から約3年9か月で登録者300万人に到達しました。"
+countdown-live-2026:
+  title: "COUNTDOWN LIVE 2026▷2027"
+  summary: "12時間の年越し特番を経て、カウントダウンライブと、2026年のベストホロライブ楽曲を決める決選投票が行われました。"

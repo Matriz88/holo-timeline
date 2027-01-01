@@ -92,7 +92,7 @@ events:
     date: "2025-03-09"
     title: "HOLOSTARS English -ARMIS- goes 3D"
     summary: "Four 3D showcases: Crimzon Ruze on March 9, Goldbullet on March 16, Jurard T Rexford on March 23 and Octavio on March 28. The unit's group stream follows on April 5."
-    type: debut
+    type: live
     branch: holostars-english
     talents: [jurard-t-rexford, goldbullet, octavio, crimzon-ruze]
     highlight: true

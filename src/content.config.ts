@@ -85,4 +85,9 @@ const translations = defineCollection({
   ),
 });
 
-export const collections = { branches, talents, years, translations };
+const names = defineCollection({
+  loader: glob({ pattern: '*.yaml', base: './src/i18n/names' }),
+  schema: z.record(z.string(), z.string()),
+});
+
+export const collections = { branches, talents, years, translations, names };

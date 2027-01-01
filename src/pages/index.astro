@@ -2,35 +2,22 @@
 import '@fontsource/dela-gothic-one/400.css';
 import '@fontsource/zen-kaku-gothic-new/400.css';
 import '@fontsource/zen-kaku-gothic-new/700.css';
-import { i18n } from 'astro:config/client';
-import { getEntry } from 'astro:content';
-import EventDialog from '../../components/EventDialog.astro';
-import Filters from '../../components/Filters.astro';
-import Logo from '../../components/Logo.astro';
-import Scrubber from '../../components/Scrubber.astro';
-import Stage from '../../components/Stage.astro';
-import ThemeToggle from '../../components/ThemeToggle.astro';
-import { translateEvent } from '../../i18n/format';
-import { useUi } from '../../i18n/ui';
-import { loadTimeline } from '../../lib/load';
-import { SCHEME_KEY } from '../../lib/theme';
-import { laneOrder } from '../../lib/timeline';
-import '../../styles/global.css';
+import EventDialog from '../components/EventDialog.astro';
+import Filters from '../components/Filters.astro';
+import LanguageSelect from '../components/LanguageSelect.astro';
+import Logo from '../components/Logo.astro';
+import Scrubber from '../components/Scrubber.astro';
+import Stage from '../components/Stage.astro';
+import ThemeToggle from '../components/ThemeToggle.astro';
+import { splitSlots } from '../i18n/format';
+import { DEFAULT_LOCALE, LANG_KEY, LOCALES } from '../i18n/locales';
+import { t } from '../i18n/ui';
+import { loadTimeline } from '../lib/load';
+import { SCHEME_KEY } from '../lib/theme';
+import { laneOrder } from '../lib/timeline';
+import '../styles/global.css';
 
-export function getStaticPaths() {
-  const locales = i18n!.locales.map((l) => (typeof l === 'string' ? l : l.path));
-  return locales.map((lang) => ({
-    params: { locale: lang === i18n!.defaultLocale ? undefined : lang },
-    props: { lang, locales },
-  }));
-}
-
-const { lang, locales } = Astro.props;
-const t = useUi(lang);
-const { events: raw, talents, branches } = await loadTimeline();
-const translations =
-  lang === i18n!.defaultLocale ? undefined : (await getEntry('translations', lang))?.data;
-const events = raw.map((event) => translateEvent(event, translations?.[event.id]));
+const { events, talents, branches } = await loadTimeline();
 const list = [...branches.values()];
 const lanes = laneOrder(list).map((id) => branches.get(id)!);
 const featured = new Set(events.flatMap((e) => [...e.talents, ...e.moments.flatMap((m) => m.talents)]));
@@ -44,37 +31,41 @@ const talentGroups = lanes
   .filter((group) => group.talents.length > 0);
 
 const base = import.meta.env.BASE_URL.replace(/\/?$/, '/');
-const localeUrl = (l: string) => (l === i18n!.defaultLocale ? base : `${base}${l}/`);
-const pageUrl = new URL(localeUrl(lang), Astro.site).href;
+const pageUrl = new URL(base, Astro.site).href;
 const shareImage = new URL(`${base}og.png`, Astro.site).href;
 ---
 
 <!doctype html>
-<html lang={lang}>
+<html lang={DEFAULT_LOCALE}>
   <head>
     <meta charset="utf-8" />
     <meta name="viewport" content="width=device-width, initial-scale=1" />
-    <meta name="description" content={t('siteDescription')} />
+    <meta name="description" content={t('siteDescription')} data-i18n-attr="content:siteDescription" />
     <meta name="color-scheme" content="light dark" />
-    <script is:inline define:vars={{ key: SCHEME_KEY }}>
+    <script is:inline define:vars={{ key: SCHEME_KEY, langKey: LANG_KEY, locales: LOCALES.slice(1) }}>
       document.documentElement.classList.add('js');
       try {
         const saved = localStorage.getItem(key);
         if (saved === 'light' || saved === 'dark') {
           document.querySelector('meta[name="color-scheme"]').content = saved;
         }
+        // Hides the English page until the saved language is in, or for 3 seconds at most.
+        if (locales.includes(localStorage.getItem(langKey))) {
+          document.documentElement.classList.add('translating');
+          setTimeout(() => document.documentElement.classList.remove('translating'), 3000);
+        }
       } catch {}
     </script>
     <meta name="theme-color" content="#eaf6fb" media="(prefers-color-scheme: light)" data-scheme="light" />
     <meta name="theme-color" content="#0e1729" media="(prefers-color-scheme: dark)" data-scheme="dark" />
-    <title>{t('siteTitle')}</title>
+    <title data-i18n="siteTitle">{t('siteTitle')}</title>
     <link rel="canonical" href={pageUrl} />
     <meta property="og:type" content="website" />
     <meta property="og:site_name" content={t('siteTitle')} />
     <meta property="og:title" content={t('siteTitle')} />
     <meta property="og:description" content={t('siteDescription')} />
     <meta property="og:url" content={pageUrl} />
-    <meta property="og:locale" content={t('ogLocale')} />
+    <meta property="og:locale" content="en_US" />
     <meta property="og:image" content={shareImage} />
     <meta property="og:image:type" content="image/png" />
     <meta property="og:image:width" content="1200" />
@@ -88,21 +79,10 @@ const shareImage = new URL(`${base}og.png`, Astro.site).href;
       <h1>
         <Logo alt={`${t('siteTitlePrefix')}${t('siteTitleName')}`} />
       </h1>
-      {
-        locales.length > 1 && (
-          <nav aria-label={t('languageSelector')}>
-            {locales.map((l) => (
-              <a href={localeUrl(l)} lang={l} aria-current={l === lang ? 'page' : undefined}>
-                {useUi(l)('languageName')}
-              </a>
-            ))}
-          </nav>
-        )
-      }
       <div class="controls">
-        <ThemeToggle lang={lang} />
+        <LanguageSelect />
+        <ThemeToggle />
         <Filters
-          lang={lang}
           branches={lanes}
           types={['debut', 'live', 'milestone', 'media', 'company', 'departure']}
           talentGroups={talentGroups}
@@ -110,25 +90,31 @@ const shareImage = new URL(`${base}og.png`, Astro.site).href;
       </div>
     </header>
 
-    <Stage lang={lang} events={events} talents={talents} branches={branches} />
-    <Scrubber lang={lang} events={events} branches={branches} />
+    <Stage events={events} talents={talents} branches={branches} />
+    <Scrubber events={events} branches={branches} />
 
     <footer>
       <p>
-        {t('footer.disclaimer')}{' '}
-        {t('footer.credits')}{' '}
-        <a href="https://hololive.wiki/wiki/Hololive_Production/History">{t('footer.wiki')}</a>,{' '}
-        {t('footer.license')}{' '}
-        <a href="https://creativecommons.org/licenses/by-sa/4.0/" rel="license">CC BY-SA 4.0</a>.{' '}
-        {t('footer.rewritten')}
+        <span data-i18n="footer.disclaimer">{t('footer.disclaimer')}</span>{' '}
+        <span data-i18n-rich="footer.credits">
+          {splitSlots(t('footer.credits')).map((part, i) => {
+            if (i % 2 === 0) return part;
+            return part === 'wiki' ? (
+              <a href="https://hololive.wiki/wiki/Hololive_Production/History" data-slot="wiki" data-i18n="footer.wiki">{t('footer.wiki')}</a>
+            ) : (
+              <a href="https://creativecommons.org/licenses/by-sa/4.0/" rel="license" data-slot="license">CC BY-SA 4.0</a>
+            );
+          })}
+        </span>
       </p>
     </footer>
 
-    <EventDialog lang={lang} />
+    <EventDialog />
 
     <script>
-      import '../../scripts/theme';
-      import '../../scripts/player';
+      import '../scripts/theme';
+      import '../scripts/player';
+      import '../scripts/language';
     </script>
   </body>
 </html>

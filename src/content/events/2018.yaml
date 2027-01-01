@@ -2,8 +2,8 @@ year: 2018
 events:
   - id: roboco-debut
     date: "2018-03-04"
-    title: "Roboco debuts"
-    summary: "Roboco-san joins as the second talent of hololive."
+    title: "Robocosan debuts"
+    summary: "Robocosan joins as the second talent of hololive."
     type: debut
     branch: hololive
     talents: [roboco-san]

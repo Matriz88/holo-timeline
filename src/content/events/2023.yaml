@@ -219,6 +219,14 @@ events:
     sources:
       - "https://hololive.hololivepro.com/en/news/20230814-01-41/"
       - "https://hololive.wiki/wiki/Hololive_Production/History"
+  - id: holoplus-japan-release
+    date: "2023-08-29"
+    title: "The holoplus app is released in Japan"
+    summary: "The official hololive production fan app launches in Japan."
+    type: media
+    branch: hololive-production
+    sources:
+      - "https://hololive.hololivepro.com/news/20240430-01-261/"
   - id: noir-vesper-magni-dezmond-graduation
     date: "2023-08-31"
     title: "Noir Vesper and Magni Dezmond graduate"

@@ -1,15 +1,13 @@
 ---
-import { useUi } from '../i18n/ui';
+import { t } from '../i18n/ui';
 import { chapters, densityLayers, densityPath, laneOrder, type Branch } from '../lib/timeline';
 
 interface Props {
-  lang: string;
   events: { date: string; branch: string }[];
   branches: Map<string, Branch & { color: string }>;
 }
 
-const { lang, events, branches } = Astro.props;
-const t = useUi(lang);
+const { events, branches } = Astro.props;
 const dates = events.map((e) => e.date);
 const layers = densityLayers(events, laneOrder([...branches.values()]), dates);
 ---
@@ -21,6 +19,7 @@ const layers = densityLayers(events, laneOrder([...branches.values()]), dates);
     role="slider"
     tabindex="0"
     aria-label={t('timeline')}
+    data-i18n-attr="aria-label:timeline"
     aria-valuemin="0"
     aria-valuemax={events.length - 1}
     aria-valuenow="0"
