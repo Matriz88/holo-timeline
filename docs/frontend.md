@@ -5,24 +5,25 @@
 The whole history works like a video, and the visitor holds the playback bar. **Only the visitor moves the timeline.**
 
 ```
-DESKTOP                                          UP TO 700px
-┌────────────────────────────────────────┐       ┌───────────────────┐
-│ Logo        lang  theme  filters  repo │       │ Logo  lang ☾ filt │
-├────────────────────────────────────────┤       ├───────────────────┤
-│       2019         2020        (years) │       │ ┊┊   ┌──────────┐ │
-│      ┌────┐      ★┌──────┐             │       │ ┊●───┤  frame   │ │
-│      └──┬─┘       └──┬───┘   (frames)  │       │ ┊┊   └──────────┘ │
-│ ════════●════════════●═══════ (rails)  │       │ ┊┊   ┌──────────┐ │
-│ ───────────●──────┴──┴──────           │       │ ┊┊●──┤  frame   │ │
-│          ┌──┴─┐                        │       │ ┊┊   └──────────┘ │
-│          └────┘            ↔ scroll    │       │ rails    ↕ scroll │
-├────────────────────────────────────────┤       ├───────────────────┤
-│ ⏮ ⏭  ● date  title of current event    │       │ ⏮ ⏭  ● title      │
-│ ▁▂▅▇▅▃▂▃▆▇▆▄▂          (density)      │       │ ▁▂▅▇▅▃▂           │
-│ ━━━━ ━━━━ ●━━━ ━━━━     (year chapters)│       │ ━━ ━━ ●━ ━━       │
-├────────────────────────────────────────┤       ├───────────────────┤
-│ footer: disclaimer, credits            │       │ footer            │
-└────────────────────────────────────────┘       └───────────────────┘
+DESKTOP                                        UP TO 700px
++------------------------------------------+   +----------------------+
+| header: logo, language, theme, filters   |   | header               |
++------------------------------------------+   +----------------------+
+| stage              scrolls left to right |   | stage   scrolls down |
+|                                          |   |                      |
+|   2019            2020     <- years      |   |  | |   [  frame  ]   |
+|      [ frame ]           [ frame ]       |   |  | o---[         ]   |
+|          |                   |           |   |  | |                 |
+|   =======o===================o====       |   |  | |   [  frame  ]   |
+|   ============o=========== <- rails      |   |  | | o-[         ]   |
+|               |                          |   |  | |                 |
+|           [ frame ]                      |   |  rails               |
++------------------------------------------+   +----------------------+
+| scrubber: previous, next, current event  |   | scrubber             |
+|           density curve, year chapters   |   |                      |
++------------------------------------------+   +----------------------+
+| footer                                   |   | footer               |
++------------------------------------------+   +----------------------+
 ```
 
 On screens wider than 900px, an intro panel with the year span sits at the start of the stage, left of the first frame.
@@ -50,10 +51,10 @@ A timeline in hololive style, with both a light and a dark theme.
 
 ```
      highlight                      every other event
-   ★┌──────────────┐              ┌──────────┐      ┌───────┐
-    │              │              │   0.88   │      │ 0.66  │
-    │              │              └──────────┘      └───────┘
-    └──────────────┘              Zen Kaku bold, size picked by frameSize(id)
+   *+--------------+              +----------+      +-------+
+    |              |              |   0.88   |      | 0.66  |
+    |              |              +----------+      +-------+
+    +--------------+              Zen Kaku bold, size picked by frameSize(id)
     Dela Gothic One title         for rhythm, unrelated to importance
 ```
 
