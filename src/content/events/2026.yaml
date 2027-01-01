@@ -326,7 +326,7 @@ events:
     title: "ReGLOSS AR Live \"X-ReCHORD\""
     summary: "ReGLOSS performs a concert in augmented reality."
     type: live
-    branch: hololive-dev-is
+    branch: hololive
     talents: [otonose-kanade, ichijou-ririka, juufuutei-raden, todoroki-hajime]
     image: "https://hololive.hololivepro.com/wp-content/uploads/2026/09/260912_main.webp"
     sources:
