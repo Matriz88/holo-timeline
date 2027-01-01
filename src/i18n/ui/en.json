@@ -22,7 +22,7 @@
   "type.company": "Company",
   "footer.disclaimer": "Unofficial fan site, not affiliated with COVER Corp. Official images and videos belong to COVER Corporation and will be removed on request: {issues}.",
   "footer.issues": "open a GitHub issue",
-  "footer.credits": "Event history based on {wiki}, under {license}. Texts have been rewritten.",
+  "footer.credits": "The timeline is based on {wiki}. Its texts have been rewritten and are available under {license}.",
   "footer.wiki": "Hololive Production/History (Hololive Fan Wiki)",
   "intro": "The story of hololive, in one timeline.",
   "introHint": "Scroll or drag the bar below.",

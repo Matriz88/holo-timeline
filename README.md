@@ -70,4 +70,4 @@ Much of the history was researched with the help of the [hololive wiki](https://
 
 ## License
 
-The code and the timeline text are released under the [MIT License](LICENSE). The license only covers this project's own work. COVER Corporation's names, logos, images and videos still belong to them.
+The code is released under the [MIT License](LICENSE). The timeline texts and their translations are released under [CC BY-SA 4.0](LICENSE-CONTENT.md). These licenses only cover this project's own work. COVER Corporation's names, logos, images and videos still belong to them.

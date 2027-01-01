@@ -22,7 +22,7 @@
   "type.company": "회사",
   "footer.disclaimer": "COVER Corp.와 무관한 비공식 팬 사이트입니다. 공식 이미지와 영상은 COVER Corporation에 귀속되며, 요청 시 삭제합니다: {issues}.",
   "footer.issues": "GitHub 이슈 등록",
-  "footer.credits": "연혁 참고 자료: {wiki} (라이선스: {license}). 글은 새로 작성했습니다.",
+  "footer.credits": "타임라인은 {wiki} 문서를 바탕으로 합니다. 글은 다시 다듬었으며 {license} 라이선스로 이용할 수 있습니다.",
   "footer.wiki": "Hololive Production/History (Hololive Fan Wiki)",
   "intro": "타임라인 하나로 보는 hololive 이야기.",
   "introHint": "스크롤하거나 아래 막대를 드래그하세요.",

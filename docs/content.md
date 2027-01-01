@@ -190,7 +190,7 @@ flowchart TD
 
 This applies to dates, names, URLs and video ids. Community sources include the [hololive wiki](https://hololive.wiki).
 
-Write each `title`, `summary` and `moments[].title` in English, in your own words: don't copy any sentence from the wiki or any other source, especially since wiki text is licensed CC BY-SA 4.0.
+Write each `title`, `summary` and `moments[].title` in English, in your own words: don't copy any sentence from the wiki or any other source, especially since wiki text is licensed CC BY-SA 4.0. The event texts and their translations are released under CC BY-SA 4.0 too: see [LICENSE-CONTENT.md](../LICENSE-CONTENT.md).
 
 Leave out rumours, accusations, personal data, talents' real identities and news that hasn't been announced yet.
 

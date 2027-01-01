@@ -152,7 +152,7 @@ If you work with a coding assistant, you can ask it to follow [these steps](.age
 - In the description, say what you added and paste any extra link that helps verify it.
 - Keep it to one topic, such as one talent or one year.
 
-Contributions are released under the project's [MIT License](LICENSE).
+Code contributions are released under the [MIT License](LICENSE). Contributions to events and their translations are released under [CC BY-SA 4.0](LICENSE-CONTENT.md).
 
 ## Translations
 

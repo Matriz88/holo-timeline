@@ -2,6 +2,7 @@
   "name": "holo-timeline",
   "type": "module",
   "private": true,
+  "license": "SEE LICENSE IN README.md",
   "packageManager": "yarn@4.19.0",
   "scripts": {
     "dev": "astro dev",

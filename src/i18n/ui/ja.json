@@ -22,7 +22,7 @@
   "type.company": "会社・運営",
   "footer.disclaimer": "非公式のファンサイトで、カバー株式会社とは関係ありません。公式の画像と動画はカバー株式会社に帰属し、ご要望があれば削除します：{issues}。",
   "footer.issues": "GitHubのIssueで連絡",
-  "footer.credits": "出来事の情報は{wiki}をもとにしています（ライセンス：{license}）。文章は書き直しています。",
+  "footer.credits": "年表は{wiki}をもとにしています。文章は再構成したもので、{license}ライセンスで利用できます。",
   "footer.wiki": "Hololive Production/History（Hololive Fan Wiki）",
   "intro": "ホロライブの歩みを、ひとつの年表に。",
   "introHint": "スクロールするか、下のバーをドラッグしてください。",
