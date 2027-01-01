@@ -29,6 +29,7 @@ On Windows, run them from a path with an uppercase drive letter (`D:\...`): with
 - Events, branches, talents, sources, images: [docs/content.md](docs/content.md)
 - Components, styles, scripts, timeline calculations: [docs/frontend.md](docs/frontend.md)
 - Interface text, translations, date formatting: [docs/i18n.md](docs/i18n.md)
+- A talent's `image` (and its line in `faces.yaml`): [.agents/skills/talent-face/SKILL.md](.agents/skills/talent-face/SKILL.md)
 
 ## Always
 

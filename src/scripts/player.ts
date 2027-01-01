@@ -171,7 +171,7 @@ function showPeek(e: PointerEvent) {
   if (li !== peeked) {
     peeked = li;
     const thumb = $('.frame', li).cloneNode(true) as HTMLElement;
-    $<HTMLImageElement>('img', thumb)?.setAttribute('loading', 'eager');
+    for (const img of $$('img', thumb)) img.setAttribute('loading', 'eager');
     $('.peek-media').replaceChildren(thumb);
     watchImages(peek);
     $('.peek-date').textContent = li.dataset.label!;
@@ -411,7 +411,7 @@ function fill(li: HTMLLIElement) {
     showCover(video);
   } else {
     const frame = $('.frame', li).cloneNode(true) as HTMLElement;
-    $<HTMLImageElement>('img', frame)?.setAttribute('loading', 'eager');
+    for (const img of $$('img', frame)) img.setAttribute('loading', 'eager');
     media.replaceChildren(frame);
     watchImages(media);
   }

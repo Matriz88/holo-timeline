@@ -67,6 +67,7 @@ events:
     type: company
     branch: holostars
     talents: [hanasaki-miyabi, kanade-izuru, arurandeisu, rikka, astel-leda, kishido-temma, yukoku-roberu, kageyama-shien, aragami-oga, yatogami-fuma, utsugi-uyu, minase-rio]
+    wholeCast: true
     sources:
       - "https://cover-corp.com/en/news/detail/c2026040301"
       - "https://cover-corp.com/news/detail/c2026040301"

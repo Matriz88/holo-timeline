@@ -42,6 +42,14 @@ const talents = defineCollection({
   }),
 });
 
+// In percent of the artwork's width.
+const faces = defineCollection({
+  loader: file('src/data/faces.yaml'),
+  schema: z
+    .object({ x: z.number(), eyes: z.number(), chin: z.number() })
+    .refine(({ eyes, chin }) => chin > eyes, 'chin must be below the eyes'),
+});
+
 const moment = z.object({
   date,
   title: z.string().max(80),
@@ -61,6 +69,7 @@ const event = z.object({
   moments: z.array(moment).default([]),
   highlight: z.boolean().default(false),
   sensitive: z.boolean().default(false),
+  wholeCast: z.boolean().default(false),
   youtube: youtube.optional(),
   image: officialImage.optional(),
   sources: z.array(z.url()).min(1),
@@ -88,4 +97,4 @@ const names = defineCollection({
   schema: z.record(z.string(), z.string()),
 });
 
-export const collections = { branches, talents, years, translations, names };
+export const collections = { branches, talents, faces, years, translations, names };

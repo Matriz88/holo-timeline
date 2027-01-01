@@ -2,7 +2,7 @@
 import { formatDate } from '../i18n/format';
 import { DEFAULT_LOCALE } from '../i18n/locales';
 import { t } from '../i18n/ui';
-import { frameSize, imageCandidates, type TimelineEvent } from '../lib/timeline';
+import { castOf, frameSize, groupPortraits, imageCandidates, type Face, type TimelineEvent } from '../lib/timeline';
 import EventImage from './EventImage.astro';
 
 interface Talent {
@@ -10,6 +10,7 @@ interface Talent {
   url?: string | undefined;
   image?: string | undefined;
   icon?: string | undefined;
+  face?: Face | undefined;
 }
 
 interface Props {
@@ -22,10 +23,14 @@ interface Props {
 
 const { event, index, lane, branch, talents } = Astro.props;
 const videoUrl = (id: string) => `https://www.youtube.com/watch?v=${id}`;
-const cast = [...new Set([...event.talents, ...event.moments.flatMap((m) => m.talents)])];
+const cast = castOf(event);
 const embed = (id: string | undefined) => (event.sensitive ? undefined : id);
 const video = embed(event.youtube ?? event.moments.find((m) => m.youtube)?.youtube);
 const images = imageCandidates(event, (id) => talents.get(id)?.image);
+const group = groupPortraits(event, (id) => {
+  const { image, face } = talents.get(id)!;
+  return image && face ? { src: image, face } : undefined;
+});
 const avatarOf = (id: string) => (event.sensitive ? undefined : (talents.get(id)?.icon ?? talents.get(id)?.image));
 const official = images.length > 0 || cast.some((id) => avatarOf(id));
 const date = formatDate(event.date, DEFAULT_LOCALE);
@@ -85,7 +90,7 @@ const castItem = 'flex items-center gap-2';
       ]}
       href={`#${event.id}`}
     >
-      <EventImage candidates={images} />
+      <EventImage candidates={images} group={group} />
       <time
         class:list={[
           'card-date js:mt-[0.3rem] js:block js:text-[0.8125rem] js:font-bold js:text-soft',

@@ -85,7 +85,7 @@ flowchart LR
 index.astro
 ├── Logo, LanguageSelect, ThemeToggle, Filters, GitHubLink   header
 ├── Stage
-│   └── EventCard ── EventImage
+│   └── EventCard ── EventImage ── PortraitGroup
 ├── Scrubber
 ├── EventDialog
 └── MobileNotice
@@ -298,21 +298,21 @@ A frame takes the first image that loads:
 flowchart TD
     A["event.image"] -- "missing or fails" --> B["event.youtube thumbnail"]
     B -- "missing or fails" --> C["first youtube in moments[]"]
-    C -- "missing or fails" --> S{"only one talent,<br/>moments[] included?"}
-    S -- yes --> D["that talent's image"]
-    S -- no --> E["branch colour with the logo's mark"]
+    C -- "missing or fails" --> S{"how many talents,<br/>moments[] included?"}
+    S -- one --> D["that talent's image"]
+    S -- several --> G["their images side by side"]
+    S -- none --> E["branch colour with the logo's mark"]
     D -- "missing or fails" --> E
+    G -- "all missing or failing" --> E
 ```
-
-A portrait stands for an event only when the event is about that one talent:
 
 ```
 talents: [azki]                          AZKi's portrait
 talents: [], moments[].talents: [azki]   AZKi's portrait
-talents: [omaru-polka, takane-lui]       the site's mark, with both in the card's talent list
+talents: [omaru-polka, takane-lui]       both, side by side
 ```
 
-For an event with several talents, look for an official group picture of that very event. Don't go looking for one when the event is a farewell, a suspension or a change of management.
+For an event with several talents, still look for an official group picture of that very event, since it comes first. Don't go looking for one when the event is a farewell, a suspension or a change of management.
 
 The last step is the `before:frame-mark` layer in `EventImage.astro`, large and faint in a corner, always there under the image. When that's all there is, the media area in the dialog becomes a low band.
 
@@ -321,6 +321,31 @@ A sensitive event has no candidates and no portraits in its cast, so it always s
 An external image can vanish at any time, so move on to the next one and don't leave a gap. Use `loading="lazy"` and fixed dimensions.
 
 An image taller than it is wide, such as a poster, is cut from the top. Don't put CSS filters on any of them.
+
+### Several talents
+
+`groupPortraits` in `lib/timeline.ts` picks the portraits and `PortraitGroup.astro` draws them. The card, the preview on the bar and the dialog share that markup, and the width of each frame decides how many columns it shows:
+
+```
+frame at least 160px      120 to 160px           under 120px
++----+----+----+----+     +-----+-----+-----+    +-------+-------+
+| 1  | 2  | 3  | 4  |     |  1  |  2  |  4  |    |   1   |   4   |
+|    |    |    | +4 |     |     |     | +5  |    |       |   +6  |
++----+----+----+----+     +-----+-----+-----+    +-------+-------+
+nepox-ariake-arena: 8 talents
+```
+
+| Rule | Detail |
+| --- | --- |
+| Which four | spread along the cast, first and last included, among the talents with an `image` |
+| `+N` | every talent not on screen, including those without an `image`. Bottom right, below the faces |
+| A portrait fails to load | its column goes, the others share the room and `+N` goes up |
+| `departure`, or `wholeCast: true` | only if the cast is four at most and all of it fits with a portrait. Otherwise the mark, without `+N` |
+| `sensitive` | nobody |
+
+The group is the last resort: when the event has a picture or a video, it waits in a `<template>` that `scripts/images.ts` unpacks once all of those have failed.
+
+Each artwork is framed differently, so `portraitStyle` scales and moves it using [faces.yaml](content.md#talent): the eyes sit at 36% of the frame's height and the chin 12% below them. Scaling is the same on both axes and the column does the cropping.
 
 ### YouTube thumbnails
 

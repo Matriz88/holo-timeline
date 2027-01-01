@@ -8,6 +8,7 @@ src/
 ├── content/events/YEAR.yaml   events, one file per year (2022.yaml is a good model)
 ├── data/branches.yaml         branches
 ├── data/talents.yaml          talents
+├── data/faces.yaml            where the face is in each talent's artwork
 └── lib/load.ts                cross-file checks
 ```
 
@@ -61,6 +62,7 @@ events:
 | `moments[]` | no | each with `date`, `title`, `talents[]`, `youtube`, `youtubeExternal` |
 | `highlight` | no | large frame, see [what goes in](#what-goes-in) |
 | `sensitive` | no | `false` unless it is one of the [sensitive events](#sensitive-events) |
+| `wholeCast` | no | `true` for a change of management: the frame shows [everyone or nobody](frontend.md#several-talents) |
 | `youtube` | no | 11-character video id |
 | `image` | no | URL on an [allowed host](#images) |
 
@@ -113,6 +115,17 @@ airani-iofifteen:
 | `url` | official profile on `hololivepro.com` or a subdomain. Open it before adding it. If there is no live page, leave `url` out | cast list |
 | `image` | `pr-img` full artwork. When the original is wider than 768px, take the `-768xHEIGHT` copy, because a larger one looks grainy when the browser shrinks it | frames |
 | `icon` | `megane` small avatar | event card |
+
+Every talent with an `image` also needs a line in `faces.yaml`, so that faces line up when a frame shows several talents:
+
+```yaml
+airani-iofifteen: { x: 53, eyes: 16.5, chin: 20.5 }
+```
+
+| To get the line | Use |
+| --- | --- |
+| by hand | [tools/face.html](../tools/face.html), opened in a browser: paste the image address and click the eyes, then the chin |
+| with a coding assistant | the [talent-face skill](../.agents/skills/talent-face/SKILL.md), which also explains the three numbers |
 
 ## What goes in
 
@@ -193,7 +206,7 @@ hololive-official-cardgame.com                          (and their subdomains)
 images.microcms-assets.io/assets/6368857617454c2591b02acff18e76bb/   COVER's archive
 ```
 
-Use event artwork, and don't use logos. If no official site has the image, leave `image` out, and the frame falls back to the video, the talent or the site's own mark.
+Use event artwork, and don't use logos. If no official site has the image, leave `image` out, and the frame falls back to the video, the talents or the site's own mark.
 
 COVER's archive resizes on request, so don't link a multi-megabyte original:
 

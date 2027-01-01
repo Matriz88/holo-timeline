@@ -119,6 +119,14 @@ talent-name:
 
 `url` is optional: add it only if the official profile page exists.
 
+If you also add an `image`, add the talent's line to [src/data/faces.yaml](src/data/faces.yaml) too, or the build fails. To get it:
+
+1. Open [tools/face.html](tools/face.html) in your browser. If you haven't cloned the repository, downloading that one file is enough.
+2. Paste the image address, click halfway between the eyes, then click the chin.
+3. Copy the line into `faces.yaml`.
+
+If you work with a coding assistant, you can ask it to follow [these steps](.agents/skills/talent-face/SKILL.md).
+
 ### 6. Open the pull request
 
 - Title it after the change, for example `Add Takane Lui 1st Live`.

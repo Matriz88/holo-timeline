@@ -1,11 +1,13 @@
 ---
-import type { ImageCandidate } from '../lib/timeline';
+import type { Group, ImageCandidate } from '../lib/timeline';
+import PortraitGroup from './PortraitGroup.astro';
 
 interface Props {
   candidates: ImageCandidate[];
+  group?: Group | undefined;
 }
 
-const { candidates } = Astro.props;
+const { candidates, group } = Astro.props;
 const [first, ...rest] = candidates;
 ---
 
@@ -30,4 +32,13 @@ const [first, ...rest] = candidates;
       loading="lazy"
     />
   )}
+  {/* In a template, so the portraits load only once every picture of the event has failed. */}
+  {group &&
+    (first ? (
+      <template>
+        <PortraitGroup group={group} />
+      </template>
+    ) : (
+      <PortraitGroup group={group} />
+    ))}
 </span>

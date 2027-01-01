@@ -1,0 +1,404 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>Talent face</title>
+    <style>
+      :root {
+        color-scheme: light dark;
+        --accent: light-dark(#0b6aa8, #6cc4f5);
+        --soft: light-dark(#eaf4fb, #1c2a40);
+        --line: light-dark(#c5d5e2, #3a4a63);
+        --mark: #ff2d46;
+      }
+      body {
+        max-width: 56rem;
+        margin: 0 auto;
+        padding: 1rem;
+        font-family: system-ui, sans-serif;
+        line-height: 1.5;
+      }
+      h1 {
+        margin-bottom: 0.25rem;
+      }
+      input,
+      button {
+        box-sizing: border-box;
+        padding: 0.5rem 0.75rem;
+        border: 1px solid var(--line);
+        border-radius: 6px;
+        font: inherit;
+      }
+      button {
+        cursor: pointer;
+      }
+      label {
+        display: block;
+        font-weight: bold;
+      }
+      small {
+        display: block;
+        font-weight: normal;
+        opacity: 0.75;
+      }
+      .steps {
+        display: flex;
+        flex-wrap: wrap;
+        gap: 0.5rem;
+        padding: 0;
+        list-style: none;
+        counter-reset: step;
+      }
+      .steps li {
+        flex: 1 1 10rem;
+        padding: 0.4rem 0.6rem;
+        border: 2px solid var(--line);
+        border-radius: 8px;
+        counter-increment: step;
+        opacity: 0.55;
+      }
+      .steps li::before {
+        content: counter(step) '. ';
+        font-weight: bold;
+      }
+      .steps li.done {
+        opacity: 1;
+      }
+      .steps li.done::before {
+        content: '✓ ';
+      }
+      .steps li.current {
+        border-color: var(--accent);
+        background: var(--soft);
+        font-weight: bold;
+        opacity: 1;
+      }
+      .now {
+        padding: 0.75rem 1rem;
+        border-left: 6px solid var(--accent);
+        background: var(--soft);
+        font-size: 1.25rem;
+        font-weight: bold;
+      }
+      .fields {
+        display: grid;
+        gap: 0.75rem;
+      }
+      .fields input {
+        width: 100%;
+      }
+      .work {
+        display: flex;
+        flex-wrap: wrap;
+        align-items: flex-start;
+        gap: 1.5rem;
+        margin-top: 1.25rem;
+      }
+      .artwork {
+        position: relative;
+        flex: 1 1 20rem;
+        max-width: 38rem;
+        aspect-ratio: 4 / 3;
+        overflow: hidden;
+        container-type: inline-size;
+        border-radius: 8px;
+        background: #a9cbe3;
+      }
+      .artwork img {
+        display: block;
+        width: 100%;
+        cursor: crosshair;
+      }
+      .dot {
+        position: absolute;
+        left: calc(var(--x) * 1cqw);
+        top: calc(var(--y) * 1cqw);
+        width: 10px;
+        height: 10px;
+        border: 2px solid #fff;
+        border-radius: 50%;
+        background: var(--mark);
+        translate: -50% -50%;
+        pointer-events: none;
+      }
+      .side {
+        flex: 0 1 14rem;
+      }
+      .side p {
+        margin-top: 0;
+      }
+      .column {
+        position: relative;
+        width: 160px;
+        height: 360px;
+        overflow: hidden;
+        container-type: size;
+        border-radius: 8px;
+        background: #1c6f96;
+      }
+      .column img {
+        position: absolute;
+        max-width: none;
+        aspect-ratio: 1 / 2.3;
+        object-fit: contain;
+        object-position: top;
+      }
+      .guide {
+        position: absolute;
+        left: 0;
+        right: 0;
+        border-top: 2px solid var(--mark);
+      }
+      .guide span {
+        position: absolute;
+        top: 0;
+        left: 0;
+        padding: 0 0.3rem;
+        background: var(--mark);
+        color: #fff;
+        font-size: 0.75rem;
+      }
+      .result {
+        margin-top: 1.25rem;
+        padding: 1rem;
+        border: 2px solid var(--accent);
+        border-radius: 8px;
+      }
+      .line {
+        display: flex;
+        flex-wrap: wrap;
+        gap: 0.5rem;
+      }
+      .line input {
+        flex: 1 1 16rem;
+        font-family: ui-monospace, monospace;
+      }
+      details {
+        margin-top: 1.25rem;
+      }
+      .numbers {
+        display: flex;
+        flex-wrap: wrap;
+        gap: 0.75rem;
+      }
+      .numbers input {
+        display: block;
+        width: 6rem;
+      }
+      [hidden] {
+        display: none !important;
+      }
+    </style>
+  </head>
+  <body>
+    <h1>Talent face</h1>
+    <p>
+      The timeline puts several talents side by side and lines up their faces. This page tells it where the face is in
+      one artwork.
+    </p>
+
+    <ol class="steps">
+      <li>Paste the image</li>
+      <li>Click the eyes</li>
+      <li>Click the chin</li>
+      <li>Copy the line</li>
+    </ol>
+
+    <p id="now" class="now" role="status"></p>
+
+    <div class="fields">
+      <label>
+        Image address
+        <small>In <code>src/data/talents.yaml</code>, find the talent and copy what follows <code>image:</code></small>
+        <input id="url" type="url" placeholder="https://hololive.hololivepro.com/wp-content/uploads/..." />
+      </label>
+      <label>
+        Talent id
+        <small>The first line of the same entry, without the colon</small>
+        <input id="id" placeholder="talent-name" autocomplete="off" spellcheck="false" />
+      </label>
+    </div>
+
+    <div id="work" class="work" hidden>
+      <div class="artwork">
+        <img id="art" alt="The artwork to click on" />
+        <span id="eyesDot" class="dot" hidden></span>
+        <span id="chinDot" class="dot" hidden></span>
+      </div>
+
+      <div id="guide" class="side">
+        <p>Where to click:</p>
+        <svg viewBox="0 0 120 130" width="160" role="img" aria-label="First between the eyes, then on the chin">
+          <path d="M20 55a40 40 0 0 1 80 0c0 30-22 55-40 55S20 85 20 55Z" fill="none" stroke="currentColor" />
+          <path d="M34 58q8-9 16 0M70 58q8-9 16 0M50 88q10 7 20 0" fill="none" stroke="currentColor" />
+          <g fill="#ff2d46">
+            <circle cx="60" cy="58" r="9" />
+            <circle cx="60" cy="110" r="9" />
+          </g>
+          <g fill="#fff" font-size="12" font-weight="bold" text-anchor="middle">
+            <text x="60" y="62">1</text>
+            <text x="60" y="114">2</text>
+          </g>
+        </svg>
+      </div>
+
+      <div id="preview" class="side" hidden>
+        <p>How the timeline will show it:</p>
+        <div class="column">
+          <img id="portrait" alt="The portrait as the timeline shows it" />
+          <span id="eyeLine" class="guide"><span>eyes</span></span>
+          <span id="chinLine" class="guide"><span>chin</span></span>
+        </div>
+      </div>
+    </div>
+
+    <div id="result" class="result" hidden>
+      <label for="line">Add this line to <code>src/data/faces.yaml</code></label>
+      <div class="line">
+        <input id="line" readonly />
+        <button id="copy" type="button">Copy</button>
+        <button id="again" type="button">Start over</button>
+      </div>
+    </div>
+
+    <details>
+      <summary>Adjust the numbers by hand</summary>
+      <p>All three are percentages of the artwork's width, from its top left corner.</p>
+      <div class="numbers">
+        <label>x <small>middle of face</small><input id="x" type="number" step="0.5" /></label>
+        <label>eyes <small>down to the eyes</small><input id="eyes" type="number" step="0.5" /></label>
+        <label>chin <small>down to the chin</small><input id="chin" type="number" step="0.5" /></label>
+      </div>
+    </details>
+
+    <script>
+      // Copied from src/lib/timeline.ts, and a test keeps them equal.
+      const EYE_LINE = 36;
+      const EYE_TO_CHIN = 12;
+
+      const $ = (id) => document.getElementById(id);
+      const half = (value) => Math.round(value * 2) / 2;
+      const read = (id) => ($(id).value === '' ? undefined : Number($(id).value));
+      const steps = document.querySelectorAll('.steps li');
+
+      let image = 'none';
+      let warning = '';
+      // The line stores one x, from the eyes: this one only keeps the chin's dot under the pointer.
+      let chinDotX;
+
+      $('eyeLine').style.top = `${EYE_LINE}%`;
+      $('chinLine').style.top = `${EYE_LINE + EYE_TO_CHIN}%`;
+
+      function mark(dot, x, y) {
+        $(dot).hidden = x === undefined || y === undefined;
+        $(dot).style.setProperty('--x', x);
+        $(dot).style.setProperty('--y', y);
+      }
+
+      function instruction(step) {
+        if (image === 'none') return 'Paste the image address in the first box.';
+        if (image === 'loading') return 'Loading the image...';
+        if (image === 'failed') return 'That address did not load an image. Copy it again from talents.yaml.';
+        if (step === 2) return 'Click on the picture, right between the two eyes.';
+        if (step === 3) return 'Now click the very tip of the chin, where the jaw closes. It is lower than it looks.';
+        return 'Check the preview: eyes on the top line, chin on the bottom one. Then copy the line.';
+      }
+
+      function show() {
+        const [x, eyes, chin] = ['x', 'eyes', 'chin'].map(read);
+        const loaded = image === 'loaded';
+        const ready = loaded && x !== undefined && eyes !== undefined && chin > eyes;
+        const step = !loaded ? 1 : eyes === undefined ? 2 : ready ? 4 : 3;
+
+        steps.forEach((item, i) => {
+          item.classList.toggle('current', i + 1 === step);
+          item.classList.toggle('done', i + 1 < step);
+        });
+        $('now').textContent = warning || instruction(step);
+        $('work').hidden = !loaded;
+        $('guide').hidden = ready;
+        $('preview').hidden = !ready;
+        $('result').hidden = !ready;
+        $('copy').textContent = 'Copy';
+        mark('eyesDot', x, eyes);
+        mark('chinDot', chinDotX ?? x, chin);
+        if (!ready) return;
+
+        $('line').value = `${$('id').value.trim() || 'talent-name'}: { x: ${x}, eyes: ${eyes}, chin: ${chin} }`;
+        const width = (EYE_TO_CHIN / (chin - eyes)) * 100;
+        const portrait = $('portrait').style;
+        portrait.width = `${width}cqh`;
+        portrait.left = `calc(50cqw - ${(width * x) / 100}cqh)`;
+        portrait.top = `${EYE_LINE - (width * eyes) / 100}cqh`;
+      }
+
+      function clearPoints() {
+        for (const id of ['x', 'eyes', 'chin']) $(id).value = '';
+        warning = '';
+        chinDotX = undefined;
+      }
+
+      $('url').addEventListener('input', () => {
+        const url = $('url').value.trim();
+        clearPoints();
+        image = url ? 'loading' : 'none';
+        $('art').src = $('portrait').src = url;
+        show();
+      });
+
+      $('art').addEventListener('load', () => {
+        image = 'loaded';
+        show();
+      });
+
+      $('art').addEventListener('error', () => {
+        image = $('url').value.trim() ? 'failed' : 'none';
+        show();
+      });
+
+      $('art').addEventListener('click', (event) => {
+        const x = half((event.offsetX / $('art').clientWidth) * 100);
+        const y = half((event.offsetY / $('art').clientWidth) * 100);
+        const wantsChin = read('eyes') !== undefined && read('chin') === undefined;
+        warning = '';
+        if (!wantsChin) {
+          $('x').value = x;
+          $('eyes').value = y;
+          $('chin').value = '';
+          chinDotX = undefined;
+        } else if (y > read('eyes')) {
+          $('chin').value = y;
+          chinDotX = x;
+        } else {
+          warning = 'The chin is below the eyes. Click on the chin again.';
+        }
+        show();
+      });
+
+      for (const id of ['id', 'x', 'eyes', 'chin']) {
+        $(id).addEventListener('input', () => {
+          warning = '';
+          show();
+        });
+      }
+
+      $('again').addEventListener('click', () => {
+        clearPoints();
+        show();
+      });
+
+      $('copy').addEventListener('click', async () => {
+        $('line').select();
+        try {
+          await navigator.clipboard.writeText($('line').value);
+          $('copy').textContent = 'Copied';
+        } catch {
+          $('now').textContent = 'Copy the selected line with your keyboard.';
+        }
+      });
+
+      show();
+    </script>
+  </body>
+</html>
