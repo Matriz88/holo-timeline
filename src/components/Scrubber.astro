@@ -10,10 +10,30 @@ interface Props {
 const { events, branches } = Astro.props;
 const dates = events.map((e) => e.date);
 const layers = densityLayers(events, laneOrder([...branches.values()]), dates);
+const years = chapters(dates);
+const place = (from: number, to: number) => `left: ${from * 100}%; width: ${(to - from) * 100}%`;
+const skips = [
+  { by: -1, key: 'previousEvent', icon: 'M5 5h3v14H5zM19 5v14L9 12z' },
+  { by: 1, key: 'nextEvent', icon: 'M16 5h3v14h-3zM5 5l10 7-10 7z' },
+] as const;
 ---
 
 <div class="scrubber">
-  <p class="readout" aria-hidden="true"><span class="readout-date"></span> <span class="readout-title"></span></p>
+  <div class="transport">
+    {skips.map(({ by, key, icon }) => (
+      <button
+        type="button"
+        class="skip"
+        data-step={by}
+        aria-label={t(key)}
+        title={t(key)}
+        data-i18n-attr={`aria-label:${key};title:${key}`}
+      >
+        <svg viewBox="0 0 24 24" aria-hidden="true"><path d={icon} /></svg>
+      </button>
+    ))}
+    <p class="readout" aria-hidden="true"><span class="readout-date"></span> <span class="readout-title"></span></p>
+  </div>
   <div
     class="bar"
     role="slider"
@@ -27,20 +47,23 @@ const layers = densityLayers(events, laneOrder([...branches.values()]), dates);
     <svg class="density" viewBox="0 0 1000 100" preserveAspectRatio="none" aria-hidden="true">
       <path d={densityPath(events, dates)} />
     </svg>
-    <div class="played" aria-hidden="true">
-      <svg class="layers" viewBox="0 0 1000 100" preserveAspectRatio="none">
-        {layers.map(({ branch, path }) => (
-          <path data-branch={branch} style={`--branch: ${branches.get(branch)!.color}`} d={path} />
-        ))}
-      </svg>
-    </div>
     <div class="chapters" aria-hidden="true">
-      {chapters(dates).map(({ year, from, to }) => (
-        <span style={`left: ${from * 100}%; width: ${(to - from) * 100}%`}>
+      {years.map(({ year, from, to }) => (
+        <span style={place(from, to)}>
           <span class="long">{year}</span>
           <span class="short">{`’${String(year).slice(2)}`}</span>
         </span>
       ))}
+    </div>
+    <div class="played" aria-hidden="true">
+      <div class="layers">
+        <svg viewBox="0 0 1000 100" preserveAspectRatio="none">
+          {layers.map(({ branch, path }) => (
+            <path data-branch={branch} style={`--branch: ${branches.get(branch)!.color}`} d={path} />
+          ))}
+        </svg>
+        {years.map(({ from, to }) => <span style={place(from, to)} />)}
+      </div>
     </div>
     <div class="playhead" aria-hidden="true"><span></span></div>
   </div>

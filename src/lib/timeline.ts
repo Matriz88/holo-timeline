@@ -127,6 +127,16 @@ export function imageCandidates(
   return candidates;
 }
 
+/** Widths of the ordinary frames, as shares of a highlight. */
+const FRAME_SIZES = [0.66, 0.88];
+
+/** Scattered for variety, and the same for an event on every build and under any filter. */
+export function frameSize(id: string): number {
+  let hash = 0;
+  for (const char of id) hash = (hash * 31 + char.charCodeAt(0)) >>> 0;
+  return FRAME_SIZES[hash % FRAME_SIZES.length]!;
+}
+
 /** Places a date among evenly spaced events, as a fractional event index. */
 function trackScale(dates: readonly string[]): (date: string) => number {
   const range = timeRange(dates);

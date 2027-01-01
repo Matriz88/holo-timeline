@@ -5,6 +5,7 @@ import { t } from '../i18n/ui';
 <dialog
   class="sheet"
   aria-labelledby="sheet-title"
+  autofocus
   data-play-label={t('playVideo')}
   data-show-label={t('showVideo')}
   data-i18n-attr="data-play-label:playVideo;data-show-label:showVideo"
@@ -12,7 +13,7 @@ import { t } from '../i18n/ui';
   <div class="sheet-bar">
     <button type="button" data-browse="-1" data-i18n="previousEvent">{t('previousEvent')}</button>
     <button type="button" data-browse="1" data-i18n="nextEvent">{t('nextEvent')}</button>
-    <button type="button" class="sheet-close" autofocus data-i18n="close">{t('close')}</button>
+    <button type="button" class="sheet-close" data-i18n="close">{t('close')}</button>
   </div>
   <div class="sheet-grid">
     <div class="sheet-media"></div>

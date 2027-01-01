@@ -2,7 +2,7 @@
 import { formatDate } from '../i18n/format';
 import { DEFAULT_LOCALE } from '../i18n/locales';
 import { t } from '../i18n/ui';
-import { imageCandidates, type TimelineEvent } from '../lib/timeline';
+import { frameSize, imageCandidates, type TimelineEvent } from '../lib/timeline';
 import EventImage from './EventImage.astro';
 
 interface Talent {
@@ -30,7 +30,7 @@ const date = formatDate(event.date, DEFAULT_LOCALE);
 <li
   id={event.id}
   class:list={['event', index % 2 ? 'down' : 'up', { big: event.highlight }]}
-  style={`--i: ${index}; --lane: ${lane}; --branch: ${branch.color}`}
+  style={`--i: ${index}; --lane: ${lane}; --branch: ${branch.color}; --size: ${frameSize(event.id)}`}
   data-date={event.date}
   data-label={date}
   data-branch={event.branch}
@@ -40,7 +40,7 @@ const date = formatDate(event.date, DEFAULT_LOCALE);
 >
   <article>
     <a class="card" href={`#${event.id}`}>
-      <EventImage candidates={imageCandidates(event, (id) => talents.get(id)?.image)} label={event.title} />
+      <EventImage candidates={imageCandidates(event, (id) => talents.get(id)?.image)} />
       <time class="card-date" datetime={event.date}>{date}</time>
       <h2 class="card-title">{event.title}</h2>
     </a>

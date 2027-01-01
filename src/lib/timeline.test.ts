@@ -12,6 +12,7 @@ import {
   yearMarks,
   yearPosition,
   dateToPosition,
+  frameSize,
   imageCandidates,
   monthlyDensity,
   positionToDate,
@@ -144,6 +145,17 @@ describe('imageCandidates', () => {
 
   it('is empty when nothing is available', () => {
     expect(imageCandidates(base, portraits)).toEqual([]);
+  });
+});
+
+describe('frameSize', () => {
+  it('gives an event the same size every time', () => {
+    expect(frameSize('tokino-sora-debut')).toBe(frameSize('tokino-sora-debut'));
+  });
+
+  it('spreads events over two sizes', () => {
+    const sizes = new Set(['a', 'b'].map(frameSize));
+    expect(sizes.size).toBe(2);
   });
 });
 

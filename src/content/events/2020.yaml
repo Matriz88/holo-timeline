@@ -15,7 +15,6 @@ events:
     summary: "Suisei reveals a first official 3D model on stream."
     type: live
     branch: hololive
-    highlight: true
     moments:
       - date: "2020-03-01"
         title: "Hoshimachi Suisei 3D debut"
@@ -39,7 +38,6 @@ events:
     summary: "Doris, Rosalyn and Artia join the Chinese branch."
     type: debut
     branch: hololive-china
-    highlight: true
     moments:
       - date: "2020-04-03"
         title: "Doris debut"
@@ -92,7 +90,6 @@ events:
     summary: "Tsukishita Kaoru, Kageyama Shien and Aragami Oga join HOLOSTARS."
     type: debut
     branch: holostars
-    highlight: true
     moments:
       - date: "2020-04-29"
         title: "Tsukishita Kaoru debut"
@@ -130,7 +127,6 @@ events:
     summary: "Rikka is first in 2020; Roberu, Shien, Oga, Temma and Astel follow in 2021."
     type: live
     branch: holostars
-    highlight: true
     moments:
       - date: "2020-06-21"
         title: "Rikka 3D debut"
@@ -169,7 +165,6 @@ events:
     summary: "Coco, Kanata, Watame, Luna and Towa debut in 3D one after another in summer 2020."
     type: live
     branch: hololive
-    highlight: true
     moments:
       - date: "2020-06-27"
         title: "Kiryu Coco 3D debut"
@@ -222,7 +217,6 @@ events:
     summary: "Lamy, Nene, Botan, Aloe and Polka debut on five consecutive days."
     type: debut
     branch: hololive
-    highlight: true
     moments:
       - date: "2020-08-12"
         title: "Yukihana Lamy debut"
@@ -253,7 +247,6 @@ events:
     type: live
     branch: hololive
     talents: [minato-aqua]
-    highlight: true
     sources:
       - "https://hololive.wiki/wiki/Minato_Aqua"
   - id: mano-aloe-graduation
@@ -312,7 +305,6 @@ events:
     type: company
     branch: hololive
     talents: [kiryu-coco, akai-haato]
-    highlight: true
     sources:
       - "https://panora.tokyo/archives/12114"
       - "https://www.j-cast.com/2020/09/28395308.html?p=all"
@@ -324,7 +316,6 @@ events:
     type: milestone
     branch: hololive-english
     talents: [gawr-gura]
-    highlight: true
     sources:
       - "https://twitter.com/i/web/status/1319328921305964544"
       - "https://hololive.wiki/wiki/Hololive_Production/History"
@@ -334,7 +325,6 @@ events:
     summary: "COVER announces that all members of hololive China will graduate; the branch closes by the end of December."
     type: departure
     branch: hololive-china
-    highlight: true
     moments:
       - date: "2020-11-18"
         title: "Civia graduates"
@@ -364,7 +354,6 @@ events:
     type: live
     branch: hololive
     talents: [sakura-miko, ookami-mio]
-    highlight: true
     sources:
       - "https://www.4gamers.com.tw/news/detail/45675/hololive-hold-their-olympic"
       - "https://www.inside-games.jp/article/2021/11/13/135254.html?pickup-text-list=1"
@@ -375,7 +364,6 @@ events:
     type: live
     branch: hololive
     talents: [tokino-sora]
-    highlight: true
     image: "https://static.wikitide.net/hololivewiki/thumb/1/16/Logo_Image_-_ParallelTime%21.png/1200px-Logo_Image_-_ParallelTime%21.png"
     sources:
       - "https://panora.tokyo/archives/11650"
@@ -396,7 +384,6 @@ events:
     summary: "Ollie, Anya and Reine join on three consecutive days."
     type: debut
     branch: hololive-indonesia
-    highlight: true
     moments:
       - date: "2020-12-04"
         title: "Kureiji Ollie debut"
@@ -429,6 +416,5 @@ events:
     summary: "The second all-group concert is held over two days."
     type: live
     branch: hololive
-    highlight: true
     sources:
       - "https://hololive-5th-anniversary.hololivepro.com/en/"

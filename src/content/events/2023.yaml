@@ -6,7 +6,6 @@ events:
     summary: "Bettel, Flayon, Hakka and Shinri join HOLOSTARS English -TEMPUS-."
     type: debut
     branch: holostars-english
-    highlight: true
     moments:
       - date: "2023-01-08"
         title: "Gavis Bettel debut"
@@ -34,7 +33,6 @@ events:
     type: live
     branch: hololive
     talents: [hoshimachi-suisei]
-    highlight: true
     image: "https://hololive.hololivepro.com/wp-content/uploads/2022/11/SiC_KV_design_RGB_01_1080p.jpg"
     sources:
       - "https://hololive.hololivepro.com/en/events/hoshimachi-suisei_shout-in-crisis/"
@@ -54,7 +52,6 @@ events:
     summary: "A showcase relay, postponed by COVID-19, gives all five Myth members their 3D stage."
     type: live
     branch: hololive-english
-    highlight: true
     moments:
       - date: "2023-02-18"
         title: "Ninomae Ina'nis 3D debut"
@@ -80,7 +77,6 @@ events:
     summary: "The second company-wide expo and the fourth hololive concert fill a weekend at Makuhari Messe."
     type: live
     branch: hololive-production
-    highlight: true
     image: https://hololivesuperexpo.hololivepro.com/images/kv/2023main_bana.png
     sources:
       - "https://hololive.hololivepro.com/en/news/20221202-01-15/"
@@ -137,7 +133,6 @@ events:
     summary: "Myth, Council and IRyS perform in Los Angeles with guests from Japan and Indonesia."
     type: live
     branch: hololive-english
-    highlight: true
     image: https://hololive.hololivepro.com/wp-content/uploads/2023/04/low_ConnecttheWorld_KV_1920x1080_RGB_FIX.jpg
     sources:
       - "https://hololive.hololivepro.com/en/news/20230406-01-26/"
@@ -149,7 +144,6 @@ events:
     type: live
     branch: hololive
     talents: [yukihana-lamy, momosuzu-nene, shishiro-botan, omaru-polka]
-    highlight: true
     image: "https://hololive.hololivepro.com/wp-content/uploads/2023/05/Twinkle4You_KV.png"
     sources:
       - "https://hololive.hololivepro.com/en/events/twinkle-4-you/"
@@ -159,7 +153,6 @@ events:
     summary: "Reine, Ollie and Anya hold solo 3D showcases, followed by a group stream."
     type: live
     branch: hololive-indonesia
-    highlight: true
     moments:
       - date: "2023-07-14"
         title: "Pavolia Reine 3D showcase"
@@ -185,7 +178,6 @@ events:
     summary: "Shiori, Bijou, Nerissa and FUWAMOCO form the third wave of hololive English."
     type: debut
     branch: hololive-english
-    highlight: true
     image: https://hololive.hololivepro.com/wp-content/uploads/2023/07/230726_03.png
     moments:
       - date: "2023-07-30"
@@ -214,7 +206,6 @@ events:
     type: live
     branch: hololive-english
     talents: [irys]
-    highlight: true
     youtube: "dR9q_J-8mfM"
     sources:
       - "https://hololive.hololivepro.com/en/news/20230814-01-41/"
@@ -283,7 +274,6 @@ events:
     summary: "Solo 3D showcases lead to a group stream where Council and IRyS are reunited as hololive English -Promise-."
     type: live
     branch: hololive-english
-    highlight: true
     moments:
       - date: "2023-09-17"
         title: "Ceres Fauna 3D showcase"
@@ -325,7 +315,6 @@ events:
     type: live
     branch: hololive
     talents: [tokoyami-towa]
-    highlight: true
     youtube: "WlSJEyV6Emw"
     image: "https://hololive.hololivepro.com/wp-content/uploads/2023/07/230723_sub1.png"
     sources:
@@ -336,7 +325,6 @@ events:
     summary: "Zeta, Kaela and Kobo hold solo 3D showcases, followed by a group stream."
     type: live
     branch: hololive-indonesia
-    highlight: true
     moments:
       - date: "2023-10-15"
         title: "Vestia Zeta 3D showcase"
@@ -371,7 +359,6 @@ events:
     type: live
     branch: hololive-production
     talents: [hoshimachi-suisei, mori-calliope]
-    highlight: true
     image: "https://hololive.hololivepro.com/wp-content/uploads/2023/09/ANYC-Hoshimachi-Suisei.png"
     sources:
       - "https://hololive.hololivepro.com/en/news/20231102-04-2/"
@@ -382,7 +369,6 @@ events:
     summary: "Jurard, Goldbullet, Octavio and Crimzon form the second unit of HOLOSTARS English."
     type: debut
     branch: holostars-english
-    highlight: true
     moments:
       - date: "2023-11-18"
         title: "Jurard T Rexford debut"
@@ -410,7 +396,6 @@ events:
     type: live
     branch: hololive
     talents: [usada-pekora]
-    highlight: true
     image: "https://hololive.hololivepro.com/wp-content/uploads/2023/09/230920_pekolive-KV_FullHD_fix-RGB.png"
     sources:
       - "https://hololive.hololivepro.com/events/1st-usada-pekolive/"
@@ -430,7 +415,6 @@ events:
     type: milestone
     branch: hololive-production
     talents: [mori-calliope, ninomae-inanis, kaela-kovalskia, ceres-fauna, kobo-kanaeru, fuwawa-abyssgard, mococo-abyssgard, gawr-gura]
-    highlight: true
     sources:
       - "https://www.animenewsnetwork.com/feature/2023-12-19/vshojo-ironmouse-is-crowned-vtuber-of-the-year/.205666"
       - "https://en.wikipedia.org/wiki/The_Vtuber_Awards"
@@ -449,7 +433,6 @@ events:
     summary: "Sixty-five talents welcome the new year in an online concert."
     type: live
     branch: hololive-production
-    highlight: true
     youtube: "DzP0jXgOC4I"
     sources:
       - "https://cover-corp.com/en/news/detail/20231102-02"

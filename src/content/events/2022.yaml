@@ -17,7 +17,6 @@ events:
     type: live
     branch: hololive
     talents: [minato-aqua]
-    highlight: true
     image: "https://hololive.hololivepro.com/wp-content/uploads/2021/11/main.png"
     sources:
       - "https://hololive.hololivepro.com/en/events/aqua2ndlive/"
@@ -36,7 +35,6 @@ events:
     type: departure
     branch: hololive
     talents: [uruha-rushia]
-    highlight: true
     sources:
       - "https://cover-corp.com/en/news/detail/20220224b"
       - "https://hololive.wiki/wiki/Hololive_Production/History"
@@ -57,7 +55,6 @@ events:
     summary: "The first company-wide expo takes place together with the two-day third hololive concert."
     type: live
     branch: hololive-production
-    highlight: true
     image: https://hololivesuperexpo.hololivepro.com/images/kv/2022main_bana.png
     sources:
       - "https://hololive-5th-anniversary.hololivepro.com/en/"
@@ -67,7 +64,6 @@ events:
     summary: "Zeta, Kaela and Kobo join on three consecutive days."
     type: debut
     branch: hololive-indonesia
-    highlight: true
     image: https://hololive.hololivepro.com/wp-content/uploads/2022/03/holoID3gen_Press_W1920H1080-1.png
     moments:
       - date: "2022-03-25"
@@ -91,7 +87,6 @@ events:
     summary: "A new HOLOSTARS unit arrives with Fuma, Uyu, Gamma and Rio."
     type: debut
     branch: holostars
-    highlight: true
     moments:
       - date: "2022-03-29"
         title: "Yatogami Fuma debut"
@@ -135,7 +130,6 @@ events:
     summary: "The five members of Secret Society holoX debut in 3D within three weeks."
     type: live
     branch: hololive
-    highlight: true
     moments:
       - date: "2022-06-09"
         title: "Kazama Iroha 3D debut"
@@ -170,7 +164,6 @@ events:
     type: milestone
     branch: hololive-english
     talents: [gawr-gura]
-    highlight: true
     image: https://hololive.hololivepro.com/wp-content/uploads/2022/06/0617_en_main.jpg
     sources:
       - "https://hololive.hololivepro.com/en/news/20220616-02-2/"
@@ -182,7 +175,6 @@ events:
     type: departure
     branch: hololive-english
     talents: [tsukumo-sana]
-    highlight: true
     moments:
       - date: "2022-07-12"
         title: "Graduation announcement"
@@ -209,7 +201,6 @@ events:
     type: live
     branch: hololive-english
     talents: [mori-calliope]
-    highlight: true
     image: "https://hololive.hololivepro.com/wp-content/uploads/2022/05/main_01.jpg"
     sources:
       - "https://hololive.hololivepro.com/en/events/new-underworld-order/"
@@ -293,7 +284,6 @@ events:
     summary: "Three solo 3D showcases, followed by a group mini live."
     type: live
     branch: hololive-indonesia
-    highlight: true
     moments:
       - date: "2022-09-16"
         title: "Moona Hoshinova 3D showcase"
@@ -320,7 +310,6 @@ events:
     type: live
     branch: hololive
     talents: [nekomata-okayu]
-    highlight: true
     youtube: "PQR1ph490UE"
     image: "https://hololive.hololivepro.com/wp-content/uploads/2022/07/0724_main.jpg"
     sources:
@@ -331,7 +320,6 @@ events:
     summary: "The second concert by the whole of HOLOSTARS."
     type: live
     branch: holostars
-    highlight: true
     image: "https://holostars.hololivepro.com/wp-content/uploads/2022/10/0822_main.jpg"
     sources:
       - "https://holostars.hololivepro.com/events/2ndact-holostars/"
@@ -351,7 +339,6 @@ events:
     summary: "Rio, Gamma, Uyu and Fuma debut their 3D models in November 2022."
     type: live
     branch: holostars
-    highlight: true
     moments:
       - date: "2022-11-05"
         title: "Minase Rio 3D debut"
@@ -389,7 +376,6 @@ events:
     type: live
     branch: hololive
     talents: [tokino-sora]
-    highlight: true
     image: "https://hololive.hololivepro.com/wp-content/uploads/2022/10/KeyVisual_YOKO-2-1.jpg"
     sources:
       - "https://hololive.hololivepro.com/events/tokinosora-5th/"

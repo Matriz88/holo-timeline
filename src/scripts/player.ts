@@ -25,7 +25,8 @@ const empty = $('.empty');
 const bar = $('.bar');
 const playhead = $('.playhead');
 const played = $('.played');
-const layers = $<SVGSVGElement>('.layers');
+const layers = $('.layers');
+const skips = $$<HTMLButtonElement>('.skip');
 const peek = $('.peek');
 const side = $('.sheet-side');
 const dialog = $<HTMLDialogElement>('.sheet');
@@ -81,8 +82,14 @@ function render() {
   const title = event ? $('.card-title', event).textContent! : '';
   $('.readout-date').textContent = label;
   $('.readout-title').textContent = title;
-  bar.setAttribute('aria-valuenow', String(event ? shown.indexOf(event) : 0));
+  const index = event ? shown.indexOf(event) : 0;
+  bar.setAttribute('aria-valuemax', String(last));
+  bar.setAttribute('aria-valuenow', String(index));
   bar.setAttribute('aria-valuetext', `${label}, ${title}`);
+  for (const button of skips) {
+    const there = shown[index + Number(button.dataset.step)];
+    button.setAttribute('aria-disabled', String(!there));
+  }
 }
 
 let frame = 0;
@@ -93,7 +100,9 @@ const schedule = () => {
   });
 };
 viewport.addEventListener('scroll', schedule, { passive: true });
-new ResizeObserver(schedule).observe(viewport);
+const resized = new ResizeObserver(schedule);
+resized.observe(viewport);
+resized.observe(bar);
 
 function goTo(index: number, smooth = true) {
   const clamped = Math.min(shown.length - 1, Math.max(0, index));
@@ -109,6 +118,9 @@ narrow.addEventListener('change', () => {
 });
 
 const step = (by: number) => goTo((target ?? currentIndex()) + by);
+for (const button of skips) {
+  button.addEventListener('click', () => step(Number(button.dataset.step)));
+}
 
 stage.addEventListener(
   'wheel',

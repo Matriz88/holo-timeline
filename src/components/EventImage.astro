@@ -3,15 +3,13 @@ import type { ImageCandidate } from '../lib/timeline';
 
 interface Props {
   candidates: ImageCandidate[];
-  label: string;
 }
 
-const { candidates, label } = Astro.props;
+const { candidates } = Astro.props;
 const [first, ...rest] = candidates;
 ---
 
 <span class="frame">
-  <span class="frame-label" aria-hidden="true">{label}</span>
   {
     first && (
       <img

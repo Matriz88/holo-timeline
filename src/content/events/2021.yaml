@@ -6,7 +6,6 @@ events:
     summary: "Polka, Botan, Lamy and Nene reveal their 3D models in early 2021."
     type: live
     branch: hololive
-    highlight: true
     moments:
       - date: "2021-01-10"
         title: "Omaru Polka 3D debut"
@@ -36,7 +35,6 @@ events:
     type: milestone
     branch: hololive-english
     talents: [gawr-gura]
-    highlight: true
     youtube: "Fn_-41k38DE"
     sources:
       - "https://hololive.wiki/wiki/Hololive_Production/History"
@@ -46,7 +44,6 @@ events:
     summary: "The group's own YouTube channel passes one million subscribers."
     type: milestone
     branch: hololive
-    highlight: true
     sources:
       - "https://hololive-5th-anniversary.hololivepro.com/en/"
   - id: hololive-idol-project-bloom
@@ -55,7 +52,6 @@ events:
     summary: "The idol project of hololive holds its first concert."
     type: live
     branch: hololive
-    highlight: true
     sources:
       - "https://hololive-5th-anniversary.hololivepro.com/en/"
   - id: hololive-alternative-launch
@@ -64,7 +60,6 @@ events:
     summary: "A project that places the talents in an alternate fictional world opens."
     type: media
     branch: hololive
-    highlight: true
     sources:
       - "https://hololive-5th-anniversary.hololivepro.com/en/"
   - id: holo-no-graffiti-100
@@ -100,7 +95,6 @@ events:
     summary: "The 1st Generation marks three years with its own anniversary concert."
     type: live
     branch: hololive
-    highlight: true
     image: "https://hololive.hololivepro.com/wp-content/uploads/2021/04/210402_from1st-kv_fix_B.png"
     sources:
       - "https://hololive.hololivepro.com/events/from1st/"
@@ -111,7 +105,6 @@ events:
     type: departure
     branch: hololive
     talents: [kiryu-coco]
-    highlight: true
     moments:
       - date: "2021-06-09"
         title: "Graduation announcement"
@@ -139,7 +132,6 @@ events:
     type: debut
     branch: hololive-english
     talents: [irys]
-    highlight: true
     youtube: "WTU3TIZRUCM"
     sources:
       - "https://hololive-5th-anniversary.hololivepro.com/en/"
@@ -150,7 +142,6 @@ events:
     summary: "Sana, Fauna, Kronii, Mumei and Baelz form the second wave of hololive English."
     type: debut
     branch: hololive-english
-    highlight: true
     moments:
       - date: "2021-08-23"
         title: "Tsukumo Sana debut"
@@ -181,7 +172,6 @@ events:
     summary: "COVER opens its own official online shop."
     type: company
     branch: hololive-production
-    highlight: true
     sources:
       - "https://hololive-5th-anniversary.hololivepro.com/en/"
   - id: azki-8th-live
@@ -201,7 +191,6 @@ events:
     type: live
     branch: hololive
     talents: [tsunomaki-watame]
-    highlight: true
     image: "https://hololive.hololivepro.com/wp-content/uploads/2021/08/watame_event_wnf_img.png"
     sources:
       - "https://hololive.hololivepro.com/en/events/watame1stlive/"
@@ -212,7 +201,6 @@ events:
     type: live
     branch: hololive
     talents: [hoshimachi-suisei]
-    highlight: true
     image: https://hololive.hololivepro.com/wp-content/uploads/2021/09/news_210910_STELLAR-into-the-GALAXY_1.png
     sources:
       - "https://hololive.hololivepro.com/en/news/20210910-1-5/"
@@ -223,7 +211,6 @@ events:
     type: live
     branch: hololive-production
     talents: [sakura-miko, ookami-mio]
-    highlight: true
     youtube: "wks67WHSGDw"
     sources:
       - "https://www.inside-games.jp/article/2021/11/12/135233.html"
@@ -233,7 +220,6 @@ events:
     summary: "The 3rd Generation holds its first live as a group."
     type: live
     branch: hololive
-    highlight: true
     image: "https://hololive.hololivepro.com/wp-content/uploads/2021/09/news_2109020-1_fanfunisland.png"
     sources:
       - "https://hololive.hololivepro.com/en/events/fanfunisland/"
@@ -243,7 +229,6 @@ events:
     summary: "Secret Society holoX debuts over five nights: La+, Lui, Koyori, Chloe and Iroha."
     type: debut
     branch: hololive
-    highlight: true
     image: https://hololive.hololivepro.com/wp-content/uploads/2021/11/news_211126_1_%E7%A7%98%E5%AF%86%E7%B5%90%E7%A4%BEholoX.png
     moments:
       - date: "2021-11-26"
@@ -275,7 +260,6 @@ events:
     summary: "HOLOSTARS holds its first concert as a whole group."
     type: live
     branch: holostars
-    highlight: true
     image: "https://holostars.hololivepro.com/wp-content/uploads/2021/12/holostars_1st_kv_1920_fix_1207update.jpg"
     sources:
       - "https://holostars.hololivepro.com/events/holostars-1st-act%e3%80%8cjourney-to-find-stars%e3%80%8d/"

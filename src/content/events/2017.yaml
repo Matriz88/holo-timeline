@@ -15,8 +15,8 @@ events:
     summary: "Tokino Sora goes live as the very first member of hololive."
     type: debut
     branch: hololive
-    talents: [tokino-sora]
     highlight: true
+    talents: [tokino-sora]
     sources:
       - "https://hololive-5th-anniversary.hololivepro.com/en/"
       - "https://hololive.wiki/wiki/Hololive_Production/History"

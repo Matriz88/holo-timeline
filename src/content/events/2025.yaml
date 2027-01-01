@@ -7,7 +7,6 @@ events:
     type: departure
     branch: hololive-english
     talents: [ceres-fauna]
-    highlight: true
     sources:
       - "https://cover-corp.com/en/news/detail/20241201-01"
       - "https://hololive.wiki/wiki/Hololive_Production/History"
@@ -30,7 +29,6 @@ events:
     type: live
     branch: hololive
     talents: [hoshimachi-suisei]
-    highlight: true
     image: "https://hololive.hololivepro.com/wp-content/uploads/2024/11/supernova_KV.webp"
     sources:
       - "https://hololive.hololivepro.com/events/supernova/"
@@ -50,7 +48,6 @@ events:
     type: live
     branch: hololive
     talents: [shirakami-fubuki]
-    highlight: true
     image: "https://hololive.hololivepro.com/wp-content/uploads/2024/11/fubuki_1stLive_KV.png"
     sources:
       - "https://hololive.hololivepro.com/events/fbkingdom_live/"
@@ -61,7 +58,6 @@ events:
     type: milestone
     branch: hololive
     talents: [shirogane-noel]
-    highlight: true
     youtube: "BZwLFAN7Es4"
     sources:
       - "https://kai-you.net/article/91694"
@@ -73,7 +69,6 @@ events:
     type: live
     branch: hololive-english
     talents: [mori-calliope]
-    highlight: true
     image: "https://hololive.hololivepro.com/wp-content/uploads/2024/11/Grimoire_KV_HD_RGB.jpg"
     sources:
       - "https://hololive.hololivepro.com/en/events/grimoire/"
@@ -83,7 +78,6 @@ events:
     summary: "The sixth hololive concert is held at Makuhari Messe alongside the yearly expo."
     type: live
     branch: hololive-production
-    highlight: true
     image: https://hololivesuperexpo.hololivepro.com/images/kv/2025main_bana.png
     sources:
       - "https://cover-corp.com/en/news/detail/20241024-01"
@@ -95,7 +89,6 @@ events:
     type: live
     branch: holostars-english
     talents: [jurard-t-rexford, goldbullet, octavio, crimzon-ruze]
-    highlight: true
     image: "https://holostars.hololivepro.com/wp-content/uploads/2025/03/armis00.jpg"
     sources:
       - "https://holostars.hololivepro.com/en/news/20250301-01-23/"
@@ -118,7 +111,6 @@ events:
     type: live
     branch: hololive-english
     talents: [mori-calliope]
-    highlight: true
     sources:
       - "https://asobisystem.com/en/?p=57247"
       - "https://virtualyoutuber.fandom.com/wiki/Mori_Calliope"
@@ -138,7 +130,6 @@ events:
     type: departure
     branch: hololive
     talents: [murasaki-shion]
-    highlight: true
     sources:
       - "https://cover-corp.com/en/news/detail/20250306-01"
       - "https://hololive.wiki/wiki/Hololive_Production/History"
@@ -149,7 +140,6 @@ events:
     type: departure
     branch: hololive-english
     talents: [nanashi-mumei]
-    highlight: true
     youtube: "tTABc1SlO8U"
     sources:
       - "https://cover-corp.com/en/news/detail/20250328-01"
@@ -161,7 +151,6 @@ events:
     type: departure
     branch: hololive-english
     talents: [gawr-gura]
-    highlight: true
     sources:
       - "https://cover-corp.com/en/news/detail/20250416-01"
       - "https://hololive.wiki/wiki/Hololive_Production/History"
@@ -172,7 +161,6 @@ events:
     type: milestone
     branch: hololive
     talents: [houshou-marine]
-    highlight: true
     youtube: "X4-FNbcsuHY"
     sources:
       - "https://www.inside-games.jp/article/2025/05/08/167129.html"
@@ -184,7 +172,6 @@ events:
     type: milestone
     branch: hololive
     talents: [nekomata-okayu]
-    highlight: true
     youtube: "MWRk7CSdOo0"
     sources:
       - "https://kai-you.net/article/92421"
@@ -218,7 +205,6 @@ events:
     type: live
     branch: hololive
     talents: [shirakami-fubuki, ookami-mio, nekomata-okayu, inugami-korone]
-    highlight: true
     sources:
       - "https://coveredge.cover-corp.com/en/?p=2897"
       - "https://prtimes.com/main/html/rd/p/000001156.000064643.html"
@@ -230,7 +216,6 @@ events:
     type: live
     branch: hololive-english
     talents: [ninomae-inanis, irys, koseki-bijou]
-    highlight: true
     image: "https://hololive.hololivepro.com/wp-content/uploads/2025/07/250731_main.jpg"
     sources:
       - "https://hololive.hololivepro.com/en/news/20250731-01-353/"
@@ -241,7 +226,6 @@ events:
     summary: "hololive STAGE World Tour '25 opens in Sydney and travels through several cities."
     type: live
     branch: hololive-production
-    highlight: true
     image: https://hololive.hololivepro.com/wp-content/uploads/2025/04/WT2025_1.png
     sources:
       - "https://cover-corp.com/en/news/detail/20250423-01"
@@ -251,7 +235,6 @@ events:
     summary: "The company brings the music of its talents under a dedicated in-house label, introduced with a teaser on the official channel."
     type: company
     branch: hololive-production
-    highlight: true
     youtube: "dqnTJyK-3HY"
     sources:
       - "https://cover-corp.com/en/company"
@@ -262,7 +245,6 @@ events:
     summary: "Four solo 3D showcases lead into a Justice collaboration stream."
     type: live
     branch: hololive-english
-    highlight: true
     moments:
       - date: "2025-08-01"
         title: "Elizabeth Rose Bloodflame 3D debut"
@@ -286,7 +268,6 @@ events:
     type: live
     branch: hololive
     talents: [amane-kanata]
-    highlight: true
     image: "https://hololive.hololivepro.com/wp-content/uploads/2025/05/250531_main.webp"
     sources:
       - "https://hololive.hololivepro.com/events/lock-on/"
@@ -296,7 +277,6 @@ events:
     summary: "hololive English performs for two days at Radio City Music Hall in New York."
     type: live
     branch: hololive-english
-    highlight: true
     image: https://hololive.hololivepro.com/wp-content/uploads/2025/06/250612_holoEN3rd_teaserKV_fix-RGB_01__.jpg
     sources:
       - "https://cover-corp.com/en/news/detail/20250616-01"
@@ -307,7 +287,6 @@ events:
     type: milestone
     branch: hololive
     talents: [hoshimachi-suisei]
-    highlight: true
     sources:
       - "https://www.siliconera.com/hololive-vtuber-hoshimachi-suisei-makes-forbes-japan-30-under-30/"
       - "https://en.wikipedia.org/wiki/Hoshimachi_Suisei"
@@ -319,7 +298,6 @@ events:
     type: live
     branch: hololive
     talents: [ookami-mio]
-    highlight: true
     image: "https://hololive.hololivepro.com/wp-content/uploads/2025/06/250628_main.webp"
     sources:
       - "https://hololive.hololivepro.com/events/our-sparkle/"
@@ -329,7 +307,6 @@ events:
     summary: "All of HOLOSTARS English share an online 3D concert, \"Light of Elysium\"."
     type: live
     branch: holostars-english
-    highlight: true
     sources:
       - "https://cover-corp.com/en/news/detail/20250801-01"
   - id: tokino-sora-8th-anniversary-party
@@ -350,7 +327,6 @@ events:
     type: departure
     branch: hololive-dev-is
     talents: [hiodoshi-ao]
-    highlight: true
     sources:
       - "https://cover-corp.com/en/news/detail/20251003-01"
       - "https://hololive.wiki/wiki/Hololive_Production/History"
@@ -361,7 +337,6 @@ events:
     type: live
     branch: hololive-english
     talents: [irys, ouro-kronii, hakos-baelz]
-    highlight: true
     youtube: "9hMVpcDYS-0"
     sources:
       - "https://www.4gamers.com.tw/news/detail/74598/hololive-english-promise-2nd-anniversary-concert-gamania-vieshow-cinemas"
@@ -409,7 +384,6 @@ events:
     summary: "hololive Indonesia holds its first offline concert."
     type: live
     branch: hololive-indonesia
-    highlight: true
     image: https://hololive.hololivepro.com/wp-content/uploads/2025/08/250817_main.webp
     sources:
       - "https://cover-corp.com/en/news/detail/20250817-01"
@@ -420,7 +394,6 @@ events:
     type: milestone
     branch: hololive
     talents: [sakura-miko]
-    highlight: true
     sources:
       - "https://kai-you.net/article/93905"
       - "https://gameinformer.com/2025/11/17/here-are-the-nominees-for-the-game-awards-2025"
@@ -441,7 +414,6 @@ events:
     type: live
     branch: hololive-dev-is
     talents: [isaki-riona, koganei-niko, mizumiya-su, rindo-chihaya, kikirara-vivi]
-    highlight: true
     youtube: zUI_V1Fea2U
     sources:
       - "https://hololive.wiki/wiki/Isaki_Riona"
@@ -453,7 +425,6 @@ events:
     type: live
     branch: hololive-dev-is
     talents: [otonose-kanade, ichijou-ririka, juufuutei-raden, todoroki-hajime]
-    highlight: true
     youtube: "wlPLYUOmtHE"
     image: "https://hololive.hololivepro.com/wp-content/uploads/2025/09/250913Flashpoint_sub_07.webp"
     sources:
@@ -465,7 +436,6 @@ events:
     type: departure
     branch: hololive
     talents: [amane-kanata]
-    highlight: true
     sources:
       - "https://cover-corp.com/en/news/detail/c2025120201"
       - "https://hololive.wiki/wiki/Hololive_Production/History"

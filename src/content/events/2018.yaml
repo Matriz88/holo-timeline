@@ -7,7 +7,6 @@ events:
     type: debut
     branch: hololive
     talents: [roboco-san]
-    highlight: true
     youtube: "6CY6ydoRaCI"
     sources:
       - "https://hololive-5th-anniversary.hololivepro.com/en/"
@@ -28,7 +27,6 @@ events:
     type: debut
     branch: hololive-production
     talents: [hoshimachi-suisei]
-    highlight: true
     sources:
       - "https://cover-corp.com/en/news/detail/c2026032201"
       - "https://hololive.wiki/wiki/Hololive_Production/History"
@@ -38,7 +36,6 @@ events:
     summary: "Yozora Mel opens the first generation in May; Fubuki, Matsuri, Aki, Haato and Hitomi Chris follow in early June."
     type: debut
     branch: hololive
-    highlight: true
     moments:
       - date: "2018-05-13"
         title: "Yozora Mel debut"
@@ -81,7 +78,6 @@ events:
     type: debut
     branch: hololive-production
     talents: [sakura-miko]
-    highlight: true
     youtube: "lMPhHXJbPEQ"
     sources:
       - "https://hololive.wiki/wiki/Hololive_Production/History"
@@ -91,7 +87,6 @@ events:
     summary: "Five members arrive between August and September: Aqua, Shion, Ayame, Choco and Subaru."
     type: debut
     branch: hololive
-    highlight: true
     moments:
       - date: "2018-08-08"
         title: "Minato Aqua debut"
@@ -120,7 +115,6 @@ events:
     summary: "Fubuki is first in 2018; Haato, Mel, Matsuri and Aki receive their 3D models during 2019."
     type: live
     branch: hololive
-    highlight: true
     moments:
       - date: "2018-10-17"
         title: "Shirakami Fubuki 3D debut"
@@ -152,7 +146,6 @@ events:
     type: debut
     branch: hololive-production
     talents: [azki]
-    highlight: true
     sources:
       - "https://hololive.wiki/wiki/Hololive_Production/History"
   - id: hololive-gamers-debut
@@ -162,7 +155,6 @@ events:
     type: debut
     branch: hololive
     talents: [ookami-mio, shirakami-fubuki]
-    highlight: true
     sources:
       - "https://prtimes.jp/main/html/rd/p/000000011.000030268.html"
       - "https://hololive-5th-anniversary.hololivepro.com/en/"

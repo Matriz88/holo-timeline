@@ -17,7 +17,6 @@ events:
     type: live
     branch: hololive
     talents: [usada-pekora, shiranui-flare, shirogane-noel, houshou-marine]
-    highlight: true
     image: "https://hololive.hololivepro.com/wp-content/uploads/2025/10/251019ohc_main.webp"
     sources:
       - "https://hololive.hololivepro.com/events/operation-heartful-cuties/"
@@ -28,7 +27,6 @@ events:
     type: live
     branch: hololive
     talents: [hoshimachi-suisei]
-    highlight: true
     image: "https://hololive.hololivepro.com/wp-content/uploads/2025/11/251114_main.webp"
     sources:
       - "https://hololive.hololivepro.com/events/supernova-reboot/"
@@ -38,7 +36,6 @@ events:
     summary: "Three days of expo and concerts at Makuhari Messe."
     type: live
     branch: hololive-production
-    highlight: true
     image: https://hololivesuperexpo.hololivepro.com/images/kv/2026main_bana.webp
     sources:
       - "https://cover-corp.com/en/news/detail/20251208-03"
@@ -50,7 +47,6 @@ events:
     type: company
     branch: hololive
     talents: [hoshimachi-suisei]
-    highlight: true
     sources:
       - "https://cover-corp.com/en/news/detail/c2026032201"
       - "https://hololive.wiki/wiki/Hololive_Production/History"
@@ -61,7 +57,6 @@ events:
     type: live
     branch: hololive-english
     talents: [takanashi-kiara, ninomae-inanis]
-    highlight: true
     image: https://hololive.hololivepro.com/wp-content/uploads/2025/11/251124_main.webp
     sources:
       - "https://cover-corp.com/en/news/detail/20251124-01"
@@ -72,7 +67,6 @@ events:
     type: company
     branch: holostars
     talents: [hanasaki-miyabi, kanade-izuru, arurandeisu, rikka, astel-leda, kishido-temma, yukoku-roberu, kageyama-shien, aragami-oga, yatogami-fuma, utsugi-uyu, minase-rio]
-    highlight: true
     sources:
       - "https://cover-corp.com/en/news/detail/c2026040301"
       - "https://cover-corp.com/news/detail/c2026040301"
@@ -84,7 +78,6 @@ events:
     type: live
     branch: hololive
     talents: [shishiro-botan]
-    highlight: true
     image: "https://hololive.hololivepro.com/wp-content/uploads/2026/02/260202_main-1.webp"
     sources:
       - "https://hololive.hololivepro.com/events/shishirohai-offline/"
@@ -106,7 +99,6 @@ events:
     type: live
     branch: hololive
     talents: [la-darknesss, takane-lui, hakui-koyori, kazama-iroha]
-    highlight: true
     image: "https://hololive.hololivepro.com/wp-content/uploads/2026/02/260213_main.jpg"
     sources:
       - "https://hololive.hololivepro.com/events/first-mission/"
@@ -116,7 +108,6 @@ events:
     summary: "Units of three trainees and a director get up to two years to reach a professional debut, judged on trust, engagement and above all fan support."
     type: company
     branch: hololive-production
-    highlight: true
     sources:
       - "https://cover-corp.com/news/detail/c2026050801"
   - id: hololive-special-day-albirex-singapore
@@ -126,7 +117,6 @@ events:
     type: live
     branch: hololive-production
     talents: [sakura-miko, omaru-polka, kobo-kanaeru, mori-calliope]
-    highlight: true
     image: "https://hololive.hololivepro.com/wp-content/uploads/2026/02/KV1_-16th-Feb-2026.webp"
     sources:
       - "https://hololive.hololivepro.com/id/news/20260216-01-375/"
@@ -139,7 +129,6 @@ events:
     type: milestone
     branch: hololive
     talents: [oozora-subaru]
-    highlight: true
     youtube: "WA8ydBh2t8U"
     sources:
       - "https://x.com/hololivetv/status/2056902732875960510"
@@ -150,7 +139,6 @@ events:
     summary: "After a change in how HOLOSTARS is managed, six members end their streaming activities between June and July."
     type: departure
     branch: holostars
-    highlight: true
     moments:
       - date: "2026-06-08"
         title: "Hanasaki Miyabi"
@@ -186,7 +174,6 @@ events:
     summary: "Seven special units perform over two nights at the Shrine Auditorium in Los Angeles."
     type: live
     branch: hololive-english
-    highlight: true
     image: https://hololive.hololivepro.com/wp-content/uploads/2026/04/EN4th_teaser.webp
     sources:
       - "https://cover-corp.com/en/news/detail/20260420-01"
@@ -196,7 +183,6 @@ events:
     summary: "The first official smartphone game, made by QualiArts and COVER, is released."
     type: media
     branch: hololive-production
-    highlight: true
     sources:
       - "https://hololive.hololivepro.com/en/news/20260723-01-401/"
   - id: nene-first-live
@@ -206,7 +192,6 @@ events:
     type: live
     branch: hololive
     talents: [momosuzu-nene]
-    highlight: true
     image: "https://hololive.hololivepro.com/wp-content/uploads/2026/05/260514_main.webp"
     sources:
       - "https://hololive.hololivepro.com/events/nenenenenenenene/"
@@ -217,7 +202,6 @@ events:
     type: live
     branch: hololive-production
     talents: [hakos-baelz, houshou-marine]
-    highlight: true
     sources:
       - "https://barks.jp/news/1082439/"
       - "https://www.oricon.co.jp/pressrelease/2943049/"
@@ -228,7 +212,6 @@ events:
     type: milestone
     branch: hololive-dev-is
     talents: [juufuutei-raden]
-    highlight: true
     sources:
       - "https://kai-you.net/article/96343"
       - "https://seesaawiki.jp/hololivetv/d/%BC%F4%B1%A8%C9%F7%C4%E2%A4%E9%A4%C7%A4%F3"
@@ -249,7 +232,6 @@ events:
     type: live
     branch: hololive
     talents: [hoshimachi-suisei]
-    highlight: true
     image: "https://static.wikitide.net/hololivewiki/thumb/9/9e/Once_Upon_a_Stellar_banner.png/1200px-Once_Upon_a_Stellar_banner.png"
     sources:
       - "https://hoshimachi-suisei-fc.jp/s/hs/page/arena_tour_2026"
@@ -260,7 +242,6 @@ events:
     summary: "The first new hololive unit in nearly two years arrives with Mela, Sopia, Tsuzuri and Kyoko."
     type: debut
     branch: hololive
-    highlight: true
     moments:
       - date: "2026-09-24"
         title: "Achichi Mela debut"
@@ -288,7 +269,6 @@ events:
     type: live
     branch: hololive
     talents: [yukihana-lamy, momosuzu-nene, shishiro-botan, omaru-polka, la-darknesss, takane-lui, hakui-koyori, kazama-iroha]
-    highlight: true
     image: "https://static.wikitide.net/hololivewiki/thumb/2/2f/NepoX_Event_Banner.png/1200px-NepoX_Event_Banner.png"
     sources:
       - "https://www.inside-games.jp/release/prtimes/20260928/309492.html"
@@ -299,7 +279,6 @@ events:
     type: live
     branch: hololive
     talents: [irys]
-    highlight: true
     image: https://hololive.hololivepro.com/wp-content/uploads/2026/07/260711_main.webp
     sources:
       - "https://hololive.hololivepro.com/en/news/20260711-01-395/"
@@ -330,7 +309,6 @@ events:
     type: milestone
     branch: hololive
     talents: [hoshimachi-suisei]
-    highlight: true
     sources:
       - "https://www.thefirsttimes.jp/report/0000917914/"
       - "https://kai-you.net/article/97140"
@@ -361,7 +339,6 @@ events:
     type: live
     branch: hololive
     talents: [hakos-baelz]
-    highlight: true
     image: https://hololive.hololivepro.com/wp-content/uploads/2026/09/260928_main.webp
     sources:
       - "https://hololive.hololivepro.com/en/news/20260928-01-412/"
@@ -372,7 +349,6 @@ events:
     type: live
     branch: hololive
     talents: [takane-lui]
-    highlight: true
     image: "https://hololive.hololivepro.com/wp-content/uploads/2026/10/261005_main.webp"
     sources:
       - "https://hololive.hololivepro.com/events/rebellion/"
@@ -393,7 +369,6 @@ events:
     type: milestone
     branch: hololive
     talents: [usada-pekora]
-    highlight: true
     sources:
       - "https://kai-you.net/article/97510"
   - id: hakui-koyori-first-live
@@ -403,7 +378,6 @@ events:
     type: live
     branch: hololive
     talents: [hakui-koyori]
-    highlight: true
     image: "https://hololive.hololivepro.com/wp-content/uploads/2026/10/261011_main.webp"
     sources:
       - "https://hololive.hololivepro.com/events/dream-spark/"
@@ -424,7 +398,6 @@ events:
     summary: "The main YouTube channel gains its third million about three years and nine months after passing the second."
     type: milestone
     branch: hololive
-    highlight: true
     sources:
       - "https://kai-you.net/article/97568"
   - id: countdown-live-2026

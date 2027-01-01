@@ -7,7 +7,6 @@ events:
     type: milestone
     branch: hololive
     talents: [houshou-marine]
-    highlight: true
     sources:
       - "https://realsound.jp/tech/2024/01/post-1550693.html"
       - "https://en.wikipedia.org/wiki/Houshou_Marine"
@@ -18,7 +17,6 @@ events:
     type: departure
     branch: hololive
     talents: [yozora-mel]
-    highlight: true
     sources:
       - "https://cover-corp.com/en/news/detail/20240116"
       - "https://hololive.wiki/wiki/Hololive_Production/History"
@@ -39,7 +37,6 @@ events:
     type: live
     branch: hololive
     talents: [tsunomaki-watame]
-    highlight: true
     image: "https://hololive.hololivepro.com/wp-content/uploads/2023/11/watame_2ndlive_1920_1080_RGB-1.png"
     sources:
       - "https://hololive.hololivepro.com/events/watame-2nd-live/"
@@ -50,7 +47,6 @@ events:
     type: live
     branch: holostars-english
     talents: [axel-syrios, regis-altare]
-    highlight: true
     image: "https://holostars.hololivepro.com/wp-content/uploads/2024/02/TEMPUS1_3D_press_240130-1.webp"
     sources:
       - "https://holostars.hololivepro.com/en/news/20240201-01-14/"
@@ -61,7 +57,6 @@ events:
     summary: "The California based company is created to localise the business in North America. It starts operating in July of the same year."
     type: company
     branch: hololive-production
-    highlight: true
     sources:
       - "https://cover-corp.com/en/news/detail/20240312-01"
       - "https://cover-corp.com/en/company"
@@ -71,7 +66,6 @@ events:
     summary: "The yearly expo and the fifth hololive concert are held over two days at Makuhari Messe."
     type: live
     branch: hololive-production
-    highlight: true
     image: https://hololivesuperexpo.hololivepro.com/images/kv/2024main_bana.png
     sources:
       - "https://cover-corp.com/en/news/detail/20231017"
@@ -104,7 +98,6 @@ events:
     type: milestone
     branch: hololive
     talents: [sakura-miko]
-    highlight: true
     sources:
       - "https://www.4gamers.com.tw/news/detail/63863/hololive-vtuber--sakuramiko35-recorded-2millions-youtube-subscribers"
       - "https://seesaawiki.jp/hololivetv/d/%C5%D0%CF%BF%BC%D4%BF%F4%C3%A3%C0%AE%C6%FC%B0%EC%CD%F7"
@@ -115,7 +108,6 @@ events:
     type: live
     branch: hololive-production
     talents: [houshou-marine, tokoyami-towa, kureiji-ollie, pavolia-reine, mori-calliope, hakos-baelz]
-    highlight: true
     image: "https://hololive.hololivepro.com/wp-content/uploads/2024/03/20240321_main.webp"
     sources:
       - "https://hololive.hololivepro.com/en/news/20240321-02-11"
@@ -128,7 +120,6 @@ events:
     type: milestone
     branch: hololive
     talents: [minato-aqua]
-    highlight: true
     sources:
       - "https://www.inside-games.jp/article/2024/05/10/155299.html"
       - "https://seesaawiki.jp/hololivetv/d/%C5%D0%CF%BF%BC%D4%BF%F4%C3%A3%C0%AE%C6%FC%B0%EC%CD%F7"
@@ -139,7 +130,6 @@ events:
     type: live
     branch: hololive
     talents: [shirakami-fubuki, nekomata-okayu, inugami-korone]
-    highlight: true
     image: "https://hololive.hololivepro.com/wp-content/uploads/2024/03/240322_main.webp"
     sources:
       - "https://hololivepro.com/news/20240322-01-122/"
@@ -167,7 +157,6 @@ events:
     type: live
     branch: holostars-english
     talents: [gavis-bettel, machina-x-flayon, banzoin-hakka, josuiji-shinri]
-    highlight: true
     image: "https://holostars.hololivepro.com/wp-content/uploads/2024/05/240527_main.png"
     sources:
       - "https://holostars.hololivepro.com/en/news/20240527-01-17/"
@@ -179,7 +168,6 @@ events:
     summary: "HOLOSTARS celebrates five years with a group concert."
     type: live
     branch: holostars
-    highlight: true
     image: "https://holostars.hololivepro.com/wp-content/uploads/2024/03/HOLOSTARS5thlive_main-1.png"
     sources:
       - "https://holostars.hololivepro.com/events/movinon/"
@@ -189,7 +177,6 @@ events:
     summary: "Elizabeth, Gigi, Cecilia and Raora form the fourth wave of hololive English."
     type: debut
     branch: hololive-english
-    highlight: true
     image: https://hololive.hololivepro.com/wp-content/uploads/2024/06/240619_main.webp
     moments:
       - date: "2024-06-22"
@@ -217,7 +204,6 @@ events:
     summary: "hololive teams up with the Los Angeles Dodgers for a night at the ballpark."
     type: milestone
     branch: hololive-production
-    highlight: true
     image: https://hololive.hololivepro.com/wp-content/uploads/2025/07/250731_main.jpg
     sources:
       - "https://hololive.hololivepro.com/en/news/20240601-01-79/"
@@ -247,7 +233,6 @@ events:
     summary: "Individual 3D showcases for every Advent member, followed by a group collaboration."
     type: live
     branch: hololive-english
-    highlight: true
     moments:
       - date: "2024-08-02"
         title: "Shiori Novella 3D debut"
@@ -274,7 +259,6 @@ events:
     type: live
     branch: hololive
     talents: [azki]
-    highlight: true
     image: "https://static.wikitide.net/hololivewiki/thumb/a/a2/AZKi_Major_Debut_Solo_Live_Kowairo_Entropy_banner.jpg/1200px-AZKi_Major_Debut_Solo_Live_Kowairo_Entropy_banner.jpg"
     sources:
       - "https://www.jvcmusic.co.jp/AZKi/kowairoentropy-2024/"
@@ -286,7 +270,6 @@ events:
     type: departure
     branch: hololive
     talents: [minato-aqua]
-    highlight: true
     moments:
       - date: "2024-08-06"
         title: "Graduation announcement"
@@ -305,7 +288,6 @@ events:
     type: live
     branch: hololive-indonesia
     talents: [ayunda-risu, moona-hoshinova, airani-iofifteen, kureiji-ollie, anya-melfissa, pavolia-reine, vestia-zeta, kaela-kovalskia, kobo-kanaeru]
-    highlight: true
     youtube: "ClzYg93BFIA"
     sources:
       - "https://hololive.hololivepro.com/id/news/20240809-01/"
@@ -325,7 +307,6 @@ events:
     summary: "hololive takes its first 3D concert world tour on the road, starting in New York."
     type: live
     branch: hololive-production
-    highlight: true
     image: https://hololive.hololivepro.com/wp-content/uploads/2024/06/Hololive_SOAR_KV_Graphic_WEB.png
     sources:
       - "https://cover-corp.com/en/news/detail/20240611-01"
@@ -335,7 +316,6 @@ events:
     summary: "Myth, Promise and Advent perform for two days in Brooklyn, with guests from Japan and Indonesia."
     type: live
     branch: hololive-english
-    highlight: true
     image: https://hololive.hololivepro.com/wp-content/uploads/2024/06/en2nd_teaserKV_web.jpg
     sources:
       - "https://cover-corp.com/en/news/detail/20240608-01"
@@ -347,7 +327,6 @@ events:
     type: milestone
     branch: hololive
     talents: [shishiro-botan]
-    highlight: true
     sources:
       - "https://www.inside-games.jp/article/2024/08/31/158988.html"
       - "https://ja.wikipedia.org/wiki/%E7%8D%85%E7%99%BD%E3%81%BC%E3%81%9F%E3%82%93"
@@ -379,7 +358,6 @@ events:
     type: live
     branch: hololive
     talents: [sakura-miko, hoshimachi-suisei]
-    highlight: true
     sources:
       - "https://www.inside-games.jp/article/2026/08/14/186194.html"
       - "https://dic.pixiv.net/a/holoGTA"
@@ -390,7 +368,6 @@ events:
     type: departure
     branch: hololive-english
     talents: [watson-amelia]
-    highlight: true
     moments:
       - date: "2024-09-20"
         title: "Announcement"
@@ -418,7 +395,6 @@ events:
     type: live
     branch: hololive-dev-is
     talents: [otonose-kanade, hiodoshi-ao, ichijou-ririka, juufuutei-raden, todoroki-hajime]
-    highlight: true
     youtube: wIYvks57cQA
     sources:
       - "https://hololive.wiki/wiki/Otonose_Kanade"
@@ -428,7 +404,6 @@ events:
     summary: "The authority finds that subcontractors had to redo delivered work without extra pay, and asks the company to compensate them and prevent it from happening again."
     type: company
     branch: hololive-production
-    highlight: true
     sources:
       - "https://www.jftc.go.jp/houdou/pressrelease/2024/oct/241025_cover.html"
   - id: sakura-miko-first-live
@@ -438,7 +413,6 @@ events:
     type: live
     branch: hololive
     talents: [sakura-miko]
-    highlight: true
     image: "https://hololive.hololivepro.com/wp-content/uploads/2024/07/mikolive_KV_fix.webp"
     sources:
       - "https://hololive.hololivepro.com/events/flower-fantasista/"
@@ -448,7 +422,6 @@ events:
     summary: "The second unit of hololive DEV_IS arrives with Riona, Niko, Su, Chihaya and Vivi."
     type: debut
     branch: hololive-dev-is
-    highlight: true
     image: https://hololive.hololivepro.com/wp-content/uploads/2024/11/flowglow_bnr_schedule.webp
     moments:
       - date: "2024-11-09"
@@ -481,7 +454,6 @@ events:
     type: live
     branch: hololive
     talents: [hoshimachi-suisei]
-    highlight: true
     image: "https://hololive.hololivepro.com/wp-content/uploads/2024/09/20240831_main_02.webp"
     sources:
       - "https://hololive.hololivepro.com/events/spectra-of-nova/"
@@ -492,7 +464,6 @@ events:
     type: milestone
     branch: hololive
     talents: [hoshimachi-suisei]
-    highlight: true
     sources:
       - "https://cover-corp.com/en/news/detail/c2026032201"
       - "https://hololive.wiki/wiki/Hololive_Production/History"
@@ -503,7 +474,6 @@ events:
     type: milestone
     branch: hololive
     talents: [usada-pekora]
-    highlight: true
     sources:
       - "https://www.4gamers.com.tw/news/detail/68522/hololive-vtuber-usada-pekora-tga-2024-content-creator-of-the-year-nomination"
       - "https://en.wikipedia.org/wiki/Usada_Pekora"
@@ -514,7 +484,6 @@ events:
     type: departure
     branch: hololive
     talents: [sakamata-chloe]
-    highlight: true
     moments:
       - date: "2024-11-29"
         title: "Announcement"
@@ -533,7 +502,6 @@ events:
     type: live
     branch: hololive
     talents: [houshou-marine]
-    highlight: true
     image: "https://hololive.hololivepro.com/wp-content/uploads/2024/09/0915_main.png"
     sources:
       - "https://hololive.hololivepro.com/events/ahoy-youre-all-pirates/"
@@ -544,7 +512,6 @@ events:
     type: live
     branch: hololive-english
     talents: [irys, ceres-fauna, ouro-kronii, nanashi-mumei, hakos-baelz]
-    highlight: true
     youtube: "Oi0WDyT6xTE"
     sources:
       - "https://www.inside-games.jp/article/2024/10/09/160286.html"
@@ -556,7 +523,6 @@ events:
     type: milestone
     branch: hololive-english
     talents: [fuwawa-abyssgard, mococo-abyssgard, takanashi-kiara, ceres-fauna, gigi-murin, raora-panthera]
-    highlight: true
     sources:
       - "https://kai-you.net/article/91235"
       - "https://en.wikipedia.org/wiki/The_Vtuber_Awards"
@@ -569,7 +535,6 @@ events:
     summary: "Talents see in the new year with an online concert."
     type: live
     branch: hololive-production
-    highlight: true
     youtube: "k8Jjwu3YwPo"
     sources:
       - "https://hololive.wiki/wiki/Hololive_Production/History"

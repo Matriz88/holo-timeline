@@ -36,7 +36,7 @@ function apply(lang: Locale, { ui, events, names }: Dictionary) {
   for (const li of all('.event')) {
     const { title, summary, moments } = events[li.id]!;
     li.dataset.label = formatDate(li.dataset.date!, lang);
-    for (const el of all('.card-title, .frame-label', li)) el.textContent = title;
+    for (const el of all('.card-title', li)) el.textContent = title;
     li.querySelector('.summary')!.textContent = summary;
     all('.moment-title', li).forEach((el, i) => (el.textContent = moments[i]!));
   }
