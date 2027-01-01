@@ -152,6 +152,16 @@ events:
     sources:
       - "https://cover-corp.com/en/news/detail/20250416-01"
       - "https://hololive.wiki/wiki/Hololive_Production/History"
+  - id: hololive-en-enigmatic-recollection-chapter-2
+    date: "2025-05-04"
+    title: "ENigmatic Recollection: The Chains of Fate"
+    summary: "The second chapter of hololive English's Minecraft roleplay takes its heroes back in time to the ancient Kingdom of Libestal."
+    type: media
+    branch: hololive-english
+    youtube: "nWbS_k584mw"
+    sources:
+      - "https://www.youtube.com/watch?v=xb2pi8p9A8U"
+      - "https://www.youtube.com/watch?v=nWbS_k584mw"
   - id: houshou-marine-4m
     date: "2025-05-05"
     title: "Houshou Marine reaches 4 million subscribers"

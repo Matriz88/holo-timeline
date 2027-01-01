@@ -337,7 +337,7 @@ events:
     branch: hololive-english
     image: "https://hololive.hololivepro.com/wp-content/uploads/2025/04/ENreco02_01_EN.webp"
     sources:
-      - "https://hololive.wiki/wiki/Hololive_Production/History"
+      - "https://hololive.hololivepro.com/en/news/20240823-01-97/"
   - id: hololive-gen0-ray-of-jewelry
     date: "2024-09-07"
     title: "0th Generation 3D Live \"Ray of Jewelry\""

@@ -862,6 +862,9 @@ nanashi-mumei-graduation:
 gawr-gura-graduation:
   title: "Graduation von Gawr Gura"
   summary: "Gawr Gura von -Myth- beendet ihre Aktivitäten."
+hololive-en-enigmatic-recollection-chapter-2:
+  title: "ENigmatic Recollection: The Chains of Fate"
+  summary: "Im zweiten Kapitel des Minecraft-Rollenspiels von hololive English reisen die Helden in der Zeit zurück ins alte Königreich Libestal."
 houshou-marine-4m:
   title: "Houshou Marine erreicht 4 Millionen Abonnenten"
   summary: "Während eines eigens dafür angesetzten Ausdauerstreams erreicht Marine nach Gawr Gura als Zweite unter allen VTubern 4 Millionen YouTube-Abonnenten."
@@ -991,6 +994,9 @@ hololive-special-day-albirex-singapore:
 oozora-subaru-2m:
   title: "Oozora Subaru erreicht 2 Millionen Abonnenten"
   summary: "Subaru überschreitet während eines diesem Ziel gewidmeten Streams auf YouTube zwei Millionen Abonnenten, etwa fünf Jahre nach ihrer ersten Million."
+hololive-en-enigmatic-recollection-chapter-3:
+  title: "ENigmatic Recollection: Broken Bonds"
+  summary: "hololive English kehrt für ein drittes Kapitel zu seinem Minecraft-Rollenspiel zurück: Bis zum Finale öffnen sich Tag für Tag neue Dungeons."
 holostars-six-members-conclude:
   title: "Sechs HOLOSTARS-Mitglieder beenden ihre Streams"
   summary: "Nach der Änderung beim Management von HOLOSTARS beenden sechs Mitglieder zwischen Juni und Juli ihre Streaming-Aktivitäten."
@@ -1048,6 +1054,16 @@ tokino-sora-9th-anniversary-party:
 suisei-major-debut-announcement:
   title: "Suisei kündigt Major-Debüt bei Sonys Label Echoes an"
   summary: "Beim Tourfinale in Fukuoka verkündet Suisei ein Major-Debüt beim Sony-Music-Label Echoes und eine Vereinbarung mit der Talentagentur WME."
+hololive-english-shattered-legends:
+  title: "Shattered Legends mit Critical Role"
+  summary: "Nerissa, Calliope, Shiori und Gigi spielen mit Critical Role eine Daggerheart-Kampagne in sechs Folgen unter Spielleiter Matthew Mercer."
+  moments:
+    - "Folge 1: Winds of Change"
+    - "Folge 2: Terror at the Brim"
+    - "Folge 3: A Mysterious History"
+    - "Folge 4: At the Crossroads"
+    - "Folge 5: The Spherical City"
+    - "Folge 6: Together As One"
 hololive-school-festival-2026:
   title: "hololive Wachawacha School Festival"
   summary: "Ein neues zweitägiges Varieté-Event in der Keio Arena Tokyo ersetzt das Konzertformat durch Wettbewerbe, Außenaufnahmen und einen gemeinsamen Chor."

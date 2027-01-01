@@ -134,6 +134,16 @@ events:
     sources:
       - "https://x.com/hololivetv/status/2056902732875960510"
       - "https://kai-you.net/article/95445"
+  - id: hololive-en-enigmatic-recollection-chapter-3
+    date: "2026-05-25"
+    title: "ENigmatic Recollection: Broken Bonds"
+    summary: "hololive English returns to its Minecraft roleplay for a third chapter, with new dungeons opening day by day until the finale."
+    type: media
+    branch: hololive-english
+    youtube: "5I9UZAUW6qc"
+    sources:
+      - "https://www.youtube.com/watch?v=Ti5HYVR5SqQ"
+      - "https://hololive.hololivepro.com/en/special/16206/"
   - id: holostars-six-members-conclude
     date: "2026-06-08"
     title: "Six HOLOSTARS members conclude streaming"
@@ -312,6 +322,36 @@ events:
     sources:
       - "https://www.thefirsttimes.jp/report/0000917914/"
       - "https://kai-you.net/article/97140"
+  - id: hololive-english-shattered-legends
+    date: "2026-11-14"
+    title: "Shattered Legends with Critical Role"
+    summary: "Nerissa, Calliope, Shiori and Gigi play a six-episode Daggerheart campaign with Critical Role, run by Game Master Matthew Mercer."
+    type: media
+    branch: hololive-english
+    talents: [nerissa-ravencroft, mori-calliope, shiori-novella, gigi-murin]
+    youtube: "MZX4T02aGXQ"
+    moments:
+      - date: "2026-11-14"
+        title: "Episode 1: Winds of Change"
+        youtube: "TZro-823L38"
+      - date: "2026-11-21"
+        title: "Episode 2: Terror at the Brim"
+        youtube: "tRnWGzjlqS0"
+      - date: "2026-11-28"
+        title: "Episode 3: A Mysterious History"
+        youtube: "wOompxCQgCQ"
+      - date: "2026-12-05"
+        title: "Episode 4: At the Crossroads"
+        youtube: "yoTaYGcKPcA"
+      - date: "2026-12-12"
+        title: "Episode 5: The Spherical City"
+        youtube: "DS2aMZrkXbg"
+      - date: "2026-12-19"
+        title: "Episode 6: Together As One"
+        youtube: "3tPRkiaIrXQ"
+    sources:
+      - "https://hololive.hololivepro.com/en/news/20261013-01-416/"
+      - "https://hololive.hololivepro.com/en/special/23054/"
   - id: hololive-school-festival-2026
     date: "2026-11-14"
     title: "hololive Wachawacha School Festival"

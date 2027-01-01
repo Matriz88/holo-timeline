@@ -862,6 +862,9 @@ nanashi-mumei-graduation:
 gawr-gura-graduation:
   title: "Gawr Gura 졸업"
   summary: "-Myth-의 Gawr Gura가 활동을 마쳤다."
+hololive-en-enigmatic-recollection-chapter-2:
+  title: "ENigmatic Recollection: The Chains of Fate"
+  summary: "hololive English의 마인크래프트 롤플레이 두 번째 장에서 영웅들은 시간을 거슬러 고대 리베스탈 왕국으로 향한다."
 houshou-marine-4m:
   title: "Houshou Marine, 구독자 400만 명 달성"
   summary: "Marine이 목표 달성을 위한 내구 방송 중에 Gawr Gura에 이어 YouTube 구독자 400만 명을 달성한 두 번째 버튜버가 됐다."
@@ -991,6 +994,9 @@ hololive-special-day-albirex-singapore:
 oozora-subaru-2m:
   title: "Oozora Subaru, 구독자 200만 명 달성"
   summary: "구독자 100만 명 달성 후 약 5년 만에, Subaru가 목표 달성을 위한 방송 중 YouTube 구독자 200만 명을 넘어섰다."
+hololive-en-enigmatic-recollection-chapter-3:
+  title: "ENigmatic Recollection: Broken Bonds"
+  summary: "hololive English가 세 번째 장으로 마인크래프트 롤플레이를 이어 갔으며, 피날레까지 매일 새로운 던전이 열렸다."
 holostars-six-members-conclude:
   title: "HOLOSTARS 멤버 6명 방송 활동 종료"
   summary: "HOLOSTARS 운영 체제 변경 후, 멤버 6명이 6월부터 7월 사이에 방송 활동을 종료했다."
@@ -1048,6 +1054,16 @@ tokino-sora-9th-anniversary-party:
 suisei-major-debut-announcement:
   title: "Suisei, Sony Music Echoes 메이저 데뷔 발표"
   summary: "투어 마지막 공연인 후쿠오카에서 Suisei가 Sony Music 레이블 Echoes를 통한 메이저 데뷔와 탤런트 에이전시 WME와의 계약을 발표했다."
+hololive-english-shattered-legends:
+  title: "Critical Role과 함께하는 Shattered Legends"
+  summary: "Nerissa, Calliope, Shiori, Gigi가 Critical Role과 함께 게임 마스터 Matthew Mercer가 진행하는 6부작 Daggerheart 캠페인을 플레이했다."
+  moments:
+    - "1화 Winds of Change"
+    - "2화 Terror at the Brim"
+    - "3화 A Mysterious History"
+    - "4화 At the Crossroads"
+    - "5화 The Spherical City"
+    - "6화 Together As One"
 hololive-school-festival-2026:
   title: "hololive Wachawacha School Festival"
   summary: "게이오 아레나 도쿄에서 이틀간 열린 새 버라이어티 행사로, 콘서트 형식 대신 경연, 로케 영상, 단체 합창으로 꾸며졌다."

@@ -862,6 +862,9 @@ nanashi-mumei-graduation:
 gawr-gura-graduation:
   title: "がうる・ぐら、卒業"
   summary: "-Myth-のがうる・ぐらが活動を終了しました。"
+hololive-en-enigmatic-recollection-chapter-2:
+  title: "ENigmatic Recollection: The Chains of Fate"
+  summary: "ホロライブEnglishのMinecraftロールプレイ第2章では、主人公たちが時をさかのぼり、古代のリベスタル王国へ向かいます。"
 houshou-marine-4m:
   title: "宝鐘マリン、登録者400万人突破"
   summary: "記念の耐久配信で、マリンががうる・ぐらに次ぐVTuber2人目となるYouTubeチャンネル登録者数400万人に到達しました。"
@@ -991,6 +994,9 @@ hololive-special-day-albirex-singapore:
 oozora-subaru-2m:
   title: "大空スバル、登録者200万人突破"
   summary: "目標達成を目指す配信の中で、スバルがYouTubeのチャンネル登録者数200万人を突破しました。100万人到達から約5年です。"
+hololive-en-enigmatic-recollection-chapter-3:
+  title: "ENigmatic Recollection: Broken Bonds"
+  summary: "ホロライブEnglishのMinecraftロールプレイに第3章が登場。フィナーレに向けて、新たなダンジョンが日ごとに開放されました。"
 holostars-six-members-conclude:
   title: "ホロスターズの6人が配信活動終了"
   summary: "ホロスターズの運営体制の変更を受け、6人が6月から7月にかけて配信活動を終了しました。"
@@ -1048,6 +1054,16 @@ tokino-sora-9th-anniversary-party:
 suisei-major-debut-announcement:
   title: "星街すいせい、Echoesからのメジャーデビュー発表"
   summary: "福岡でのツアー最終公演で、すいせいはソニーミュージックのレーベル「Echoes」からのメジャーデビューと、タレントエージェンシーWMEとの契約を発表しました。"
+hololive-english-shattered-legends:
+  title: "Shattered Legends（Critical Roleコラボ）"
+  summary: "ネリッサ、カリオペ、シオリ、ジジがCritical Roleとともに、ゲームマスターのマシュー・マーサーが進行する全6話のDaggerheartキャンペーンをプレイしました。"
+  moments:
+    - "第1話 Winds of Change"
+    - "第2話 Terror at the Brim"
+    - "第3話 A Mysterious History"
+    - "第4話 At the Crossroads"
+    - "第5話 The Spherical City"
+    - "第6話 Together As One"
 hololive-school-festival-2026:
   title: "ホロライブわちゃわちゃ学園祭"
   summary: "京王アリーナTOKYOで開かれた2日間の新しいバラエティイベントです。ライブ形式に代わって、対決企画、ロケ映像、全員合唱が繰り広げられました。"
