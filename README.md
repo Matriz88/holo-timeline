@@ -1,7 +1,7 @@
 <h1 align="center">
   <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="src/assets/logo-dark.svg">
-    <img src="src/assets/logo.svg" alt="holoTimeline" width="420">
+    <source media="(prefers-color-scheme: dark)" srcset="src/assets/logo-dark-340.webp 1x, src/assets/logo-dark-680.webp 2x">
+    <img src="src/assets/logo-340.webp" srcset="src/assets/logo-340.webp 1x, src/assets/logo-680.webp 2x" alt="holoTimeline" width="340">
   </picture>
 </h1>
 

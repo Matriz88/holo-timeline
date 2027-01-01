@@ -12,7 +12,12 @@ import { translateEvent } from '../../i18n/format';
 import { useUi } from '../../i18n/ui';
 import { loadTimeline } from '../../lib/load';
 import { laneOrder } from '../../lib/timeline';
-import Logo from '../../assets/logo.svg';
+import logo1020 from '../../assets/logo-1020.webp';
+import logo340 from '../../assets/logo-340.webp';
+import logo425 from '../../assets/logo-425.webp';
+import logo510 from '../../assets/logo-510.webp';
+import logo680 from '../../assets/logo-680.webp';
+import logo from '../../assets/logo.svg';
 import '../../styles/global.css';
 
 export function getStaticPaths() {
@@ -61,7 +66,17 @@ const localeUrl = (l: string) => (l === i18n!.defaultLocale ? base : `${base}${l
   <body data-branches={JSON.stringify(list)}>
     <header class="top">
       <h1>
-        <Logo class="logo" role="img" aria-label={`${t('siteTitlePrefix')}${t('siteTitleName')}`} />
+        <picture>
+          <source media="(max-width: 700px)" srcset={logo.src} />
+          <img
+            class="logo"
+            src={logo340.src}
+            srcset={`${logo340.src} 1x, ${logo425.src} 1.25x, ${logo510.src} 1.5x, ${logo680.src} 2x, ${logo1020.src} 3x`}
+            width="340"
+            height="56"
+            alt={`${t('siteTitlePrefix')}${t('siteTitleName')}`}
+          />
+        </picture>
       </h1>
       {
         locales.length > 1 && (

@@ -35,7 +35,7 @@ button {
 
 header.top, footer, .stage { padding: 1rem; }
 h1 { font-family: var(--display); font-weight: 400; margin: 0; }
-.logo { display: block; width: auto; height: 3rem; max-width: 100%; }
+.logo { display: block; width: auto; height: 3.5rem; max-width: 100%; }
 .events { list-style: none; padding: 0; max-width: 40rem; margin: 0 auto; }
 .events > li { margin-bottom: 3rem; }
 .card { display: block; text-decoration: none; }

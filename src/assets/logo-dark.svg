@@ -1,10 +1,10 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 298 48" width="298" height="48" fill="none" stroke-width="4" stroke-linecap="round" stroke-linejoin="round">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="7 0 291 48" width="291" height="48" fill="none" stroke-width="4" stroke-linecap="round" stroke-linejoin="round">
   <!-- Mark: a halo that doubles as a progress ring around a play button. -->
-  <path stroke="#0b82b8" d="M22 5A19 19 0 1 1 5.55 14.5"/>
-  <circle cx="9.8" cy="9.45" r="1.6" fill="#0b82b8"/>
-  <circle cx="15.5" cy="6.15" r="1.6" fill="#0b82b8"/>
-  <circle cx="5.55" cy="14.5" r="4.25" fill="#ff2d46"/>
-  <path fill="#eaf6fb" stroke="#eaf6fb" d="M18 16 30 24 18 32Z"/>
+  <path stroke="#0b82b8" d="M26 4A15 15 0 1 1 13.01 11.5"/>
+  <circle cx="16.36" cy="7.5" r="1.5" fill="#0b82b8"/>
+  <circle cx="20.87" cy="4.9" r="1.5" fill="#0b82b8"/>
+  <circle cx="13.01" cy="11.5" r="3.5" fill="#ff2d46"/>
+  <path fill="#eaf6fb" stroke="#eaf6fb" d="M23 13 32 19 23 25Z"/>
 
   <!-- holo -->
   <g stroke="#0b82b8">
