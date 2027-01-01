@@ -293,6 +293,31 @@ footer {
 footer p {
   margin: 0;
 }
+.repo {
+  display: inline-block;
+  vertical-align: middle;
+  margin: -3px 0 -3px 0.25rem;
+  padding: 3px;
+}
+.repo svg {
+  display: block;
+  width: 1.25rem;
+  height: 1.25rem;
+  fill: currentColor;
+}
+.js .controls .repo {
+  display: grid;
+  place-items: center;
+  width: 2.35rem;
+  margin: 0;
+  padding: 0;
+  background: var(--paper);
+  border: 2px solid var(--ink);
+  border-radius: 999px;
+}
+.js footer .repo {
+  display: none;
+}
 
 .js body {
   height: 100dvh;
@@ -546,9 +571,6 @@ footer p {
   box-shadow: 0 0 0 1px var(--line);
 }
 /* Highlights carry a star as a seal on their corner. */
-.js .big .card {
-  position: relative;
-}
 .js .big .card::after {
   content: "";
   position: absolute;
@@ -563,9 +585,27 @@ footer p {
     center / contain no-repeat;
   filter: drop-shadow(0 3px 4px var(--shadow));
 }
-.js .card:hover .frame,
-.js .is-current .card .frame {
+/* The ring is a layer of its own, so that it fades in and out. */
+.js .card {
+  position: relative;
+}
+.js .card::before {
+  content: "";
+  position: absolute;
+  inset: 0 0 auto;
+  aspect-ratio: 16 / 9;
+  border-radius: 10px;
   box-shadow: 0 0 0 4px var(--branch);
+  opacity: 0;
+  transition: opacity 0.25s;
+}
+.js .is-current .card::before {
+  opacity: 1;
+}
+@media (hover: hover) {
+  .js .card:hover::before {
+    opacity: 1;
+  }
 }
 
 .js article {
@@ -739,7 +779,7 @@ footer p {
 }
 .played {
   position: absolute;
-  inset: 0 0 28px;
+  inset: 0 0 32px;
   overflow: hidden;
   transform: translateX(-100%);
 }
@@ -751,7 +791,7 @@ footer p {
 .layers svg {
   display: block;
   width: 100%;
-  height: calc(100% - 8px);
+  height: calc(100% - 4px);
 }
 .layers path {
   fill: var(--branch);
@@ -759,7 +799,7 @@ footer p {
 .layers span {
   position: absolute;
   bottom: 0;
-  height: 8px;
+  height: 4px;
 }
 /* One segment per year, stopping short of the next. A border stays visible with forced colours. */
 .layers span::before,
@@ -768,9 +808,9 @@ footer p {
   position: absolute;
   inset: 0 3px auto 0;
   box-sizing: border-box;
-  height: 8px;
-  border-top: 8px solid var(--live);
-  border-radius: 4px;
+  height: 4px;
+  border-top: 4px solid var(--live);
+  border-radius: 2px;
 }
 .peek {
   position: absolute;
@@ -840,7 +880,7 @@ footer p {
 .playhead {
   position: absolute;
   top: 0;
-  bottom: 32px;
+  bottom: 34px;
   left: -1px;
   width: 2px;
 }
@@ -1168,12 +1208,20 @@ footer p {
   .js .controls {
     gap: 0.35rem;
   }
+  .js .controls .repo {
+    display: none;
+  }
+  .js footer .repo {
+    display: inline-block;
+  }
   .js .stage {
     --lane-gap: 15px;
     --pill: 14px;
     --step: 220px;
     --pad: 6px;
     --cards: calc(var(--pad) + var(--band) + 10px);
+    /* Only the rails fade: the ring and the star of a card reach left of it. */
+    --faded: calc(var(--pad) + var(--band) + 2px);
     --anchor: 9rem;
   }
   .js .viewport {
@@ -1184,9 +1232,12 @@ footer p {
           #000 calc(var(--anchor) - 2rem),
           rgb(0 0 0 / 0.3) calc(var(--anchor) + 2rem)
         )
-        left top / var(--cards) 100% no-repeat,
-      linear-gradient(#000 0 0) right top / calc(100% - var(--cards)) 100%
+        left top / var(--faded) 100% no-repeat,
+      linear-gradient(#000 0 0) right top / calc(100% - var(--faded)) 100%
         no-repeat;
+  }
+  .js .big .card::after {
+    translate: -15% -40%;
   }
   .js .track {
     overflow: clip;
@@ -1293,6 +1344,7 @@ footer p {
   .sheet,
   .js article,
   .js .frame,
+  .js .card::before,
   .playhead span {
     transition: none;
   }

@@ -4,6 +4,7 @@ import '@fontsource/zen-kaku-gothic-new/400.css';
 import '@fontsource/zen-kaku-gothic-new/700.css';
 import EventDialog from '../components/EventDialog.astro';
 import Filters from '../components/Filters.astro';
+import GitHubLink from '../components/GitHubLink.astro';
 import LanguageSelect from '../components/LanguageSelect.astro';
 import Logo from '../components/Logo.astro';
 import Scrubber from '../components/Scrubber.astro';
@@ -87,6 +88,7 @@ const shareImage = new URL(`${base}og.png`, Astro.site).href;
           types={['debut', 'live', 'milestone', 'media', 'company', 'departure']}
           talentGroups={talentGroups}
         />
+        <GitHubLink />
       </div>
     </header>
 
@@ -106,6 +108,7 @@ const shareImage = new URL(`${base}og.png`, Astro.site).href;
             );
           })}
         </span>
+        <GitHubLink />
       </p>
     </footer>
 

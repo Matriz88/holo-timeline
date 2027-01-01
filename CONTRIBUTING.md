@@ -112,6 +112,8 @@ talent-name:
 - In the description, say what you added and paste any extra link that helps verify it.
 - Keep it to one topic, such as one talent or one year.
 
+Contributions are released under the project's [MIT License](LICENSE).
+
 ## Translations
 
 A new event shows in English in every language until it is translated, so English alone is enough. To translate it, add its `id` to the files in [src/i18n/events](src/i18n/events), with `title`, `summary` and the `moments` titles in order.

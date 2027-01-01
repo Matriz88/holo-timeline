@@ -61,3 +61,7 @@ Built with [Astro](https://astro.build) and published on GitHub Pages.
 This is an unofficial fan project, with no affiliation with COVER Corporation. hololive, HOLOSTARS, the talents and all official images and videos belong to COVER Corporation. Images are loaded from official sites.
 
 Much of the history was researched with the help of the [hololive wiki](https://hololive.wiki/wiki/Hololive_Production/History), the official hololive site and many other online sources.
+
+## License
+
+The code and the timeline text are released under the [MIT License](LICENSE). The license covers only this project's own work: COVER Corporation's names, logos, images and videos remain theirs.

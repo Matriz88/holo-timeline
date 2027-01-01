@@ -1,0 +1,22 @@
+name: CI
+on:
+  pull_request:
+    branches: [main]
+permissions:
+  contents: read
+concurrency:
+  group: ci-${{ github.ref }}
+  cancel-in-progress: true
+jobs:
+  test-build:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v7
+      # Node 26 ships without Corepack.
+      - uses: actions/setup-node@v7
+        with:
+          node-version: 26
+      - run: npm install -g corepack && corepack enable
+      - run: yarn install --immutable
+      - run: yarn test
+      - run: yarn build
