@@ -18,9 +18,12 @@ const option =
 const checkbox = 'm-0 accent-ink';
 ---
 
-<button type="button" popovertarget="filters">
+<button type="button" class="relative" popovertarget="filters">
   <span data-i18n="filters">{t('filters')}</span>{' '}
-  <span class="filters-on inline-block min-w-[1.4rem] rounded-full bg-ink text-[0.8125rem] text-paper" hidden></span>
+  <span
+    class="filters-on inline-block min-w-[1.4rem] rounded-full bg-ink text-[0.8125rem] text-paper narrow:absolute narrow:-top-1.5 narrow:-right-1.5"
+    hidden
+  ></span>
 </button>
 <div
   id="filters"
