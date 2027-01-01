@@ -26,6 +26,8 @@
   "introHint": "スクロールするか、下のバーをドラッグしてください。",
   "timeline": "年表上の位置",
   "close": "閉じる",
+  "mobileNotice": "より快適にご覧いただくには、パソコンでの閲覧をおすすめします。",
+  "mobileNoticeContinue": "このまま続ける",
   "playVideo": "動画を再生",
   "noVideo": "動画はありません",
   "showVideo": "動画を表示",
@@ -36,6 +38,7 @@
   "filters": "絞り込み",
   "branches": "グループ",
   "types": "出来事の種類",
+  "highlightsOnly": "主な出来事のみ",
   "showAll": "すべて表示",
   "noMatches": "条件に一致する出来事はありません。",
   "eventCount": "{total}件中{shown}件を表示"

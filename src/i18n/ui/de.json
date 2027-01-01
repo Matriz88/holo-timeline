@@ -26,6 +26,8 @@
   "introHint": "Scrollen oder die Leiste unten ziehen.",
   "timeline": "Position auf der Zeitleiste",
   "close": "Schließen",
+  "mobileNotice": "Am besten lässt sich diese Seite am Desktop ansehen.",
+  "mobileNoticeContinue": "Trotzdem fortfahren",
   "playVideo": "Video abspielen",
   "noVideo": "Kein Video verfügbar",
   "showVideo": "Video anzeigen",
@@ -36,6 +38,7 @@
   "filters": "Filter",
   "branches": "Ableger",
   "types": "Ereignisarten",
+  "highlightsOnly": "Nur wichtige Ereignisse",
   "showAll": "Alle anzeigen",
   "noMatches": "Keine Ereignisse passen zu diesen Filtern.",
   "eventCount": "{shown} von {total} Ereignissen"

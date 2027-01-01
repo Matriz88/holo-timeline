@@ -1,5 +1,3 @@
-/** Dates are "YYYY", "YYYY-MM" or "YYYY-MM-DD". */
-
 export type EventType = 'debut' | 'departure' | 'live' | 'milestone' | 'media' | 'company';
 
 export interface Moment {
@@ -76,7 +74,6 @@ export function positionToDate(position: number, { start, end }: TimeRange): str
   return new Date(Math.round(time / DAY) * DAY).toISOString().slice(0, 10);
 }
 
-/** `points` are the ascending bar positions of the events on the track. */
 export function trackToBar(track: number, points: readonly number[]): number {
   if (points.length < 2) return points[0] ?? 0;
   const exact = clamp(track) * (points.length - 1);
@@ -127,17 +124,15 @@ export function imageCandidates(
   return candidates;
 }
 
-/** Widths of the ordinary frames, as shares of a highlight. */
 const FRAME_SIZES = [0.66, 0.88];
 
-/** Scattered for variety, and the same for an event on every build and under any filter. */
+// A hash of the id, so an event keeps its size across builds and filters.
 export function frameSize(id: string): number {
   let hash = 0;
   for (const char of id) hash = (hash * 31 + char.charCodeAt(0)) >>> 0;
   return FRAME_SIZES[hash % FRAME_SIZES.length]!;
 }
 
-/** Places a date among evenly spaced events, as a fractional event index. */
 function trackScale(dates: readonly string[]): (date: string) => number {
   const range = timeRange(dates);
   const points = dates.map((d) => dateToPosition(d, range));
@@ -152,10 +147,8 @@ export function trackIndex(date: string, dates: readonly string[]): number {
   return trackScale(dates)(date);
 }
 
-/** Smallest share of the bar for a year, so that its label stays readable. */
 const MIN_YEAR = 0.08;
 
-/** The bar position of each event: all get the same room, except in years with very few. */
 export function barPoints(dates: readonly string[]): number[] {
   const year = (date: string) => date.slice(0, 4);
   const counts = new Map<string, number>();
@@ -201,7 +194,6 @@ export function railSpan(branch: Branch, dates: readonly string[]): { from: numb
 const BEND = 0.8;
 const n = (value: number) => Math.round(value * 1000) / 1000;
 
-/** x is the track coordinate, y the lane (0.5 is the first). Only `visible` branches take a lane. */
 export function railPath(
   branch: Branch,
   branches: readonly Branch[],
@@ -230,7 +222,6 @@ export function railPath(
   return `${birth} L ${n(bendStart)} ${y} ${curve(Math.max(to, bendStart + BEND), y, lane(branch.mergesInto))}`;
 }
 
-/** `from` and `to` are the indexes of the first and last event of the year. */
 export interface YearMark {
   year: string;
   x: number;
@@ -238,7 +229,6 @@ export interface YearMark {
   to: number;
 }
 
-/** Labels are evenly spaced so they never overlap: `yearPosition` keeps them in step with the events. */
 export function yearMarks(dates: readonly string[], gap: number): YearMark[] {
   const marks: YearMark[] = [];
   dates.forEach((date, i) => {
@@ -250,10 +240,8 @@ export function yearMarks(dates: readonly string[], gap: number): YearMark[] {
   return marks;
 }
 
-/** How far a year label may move from the centre while its events go by, in events. */
 const YEAR_DRIFT = 2;
 
-/** The point of the year labels to centre while `index` is the current, fractional, event. */
 export function yearPosition(index: number, marks: readonly YearMark[]): number {
   const stops = marks.flatMap(({ x, from, to }) => {
     const drift = Math.min((to - from) / 2, YEAR_DRIFT);
@@ -299,7 +287,6 @@ function densityScale(events: readonly { date: string }[], dates: readonly strin
   };
 }
 
-/** `dates` are those of every event: the bar keeps its scale when `events` is filtered. */
 export function densityPath(events: readonly { date: string }[], dates: readonly string[]): string {
   const { totals, point } = densityScale(events, dates);
   return `M 0 100 ${totals.map(point).join(' ')} L 1000 100 Z`;

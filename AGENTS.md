@@ -33,6 +33,7 @@ On Windows, run them from a path with an uppercase drive letter (`D:\...`): with
 - **Verified facts only**: unverified items stay out of the data and are listed in your report.
 - **Official images are linked, never stored** in the repository or the build.
 - No personal data or real identities of talents.
+- **Code carries itself.** Write it without comments. Add one only when a reader would otherwise break the code or undo a decision: one line saying why. Explanations for the owner go in the chat reply.
 
 ## Stack
 
@@ -40,7 +41,7 @@ Yarn only, with `nodeLinker: node-modules`; versions are in `package.json`. Node
 
 - Install the latest stable or LTS release. TypeScript stays on 6, because `@astrojs/check` 0.9.12 rejects 7.
 - Audit with `yarn npm audit`, and keep Astro on its current major even when the suggested fix is a downgrade to 5.
-- Plain CSS with variables. Ask before adding any dependency, React and Tailwind included.
+- Styling is Tailwind CSS ([docs/frontend.md](docs/frontend.md)). Ask before adding any dependency, React included.
 
 ## Deploy
 

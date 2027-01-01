@@ -1,12 +1,14 @@
 ---
 import { t } from '../i18n/ui';
+
+const icon = 'size-5 fill-none stroke-current [stroke-width:2.25] [stroke-linecap:round] [stroke-linejoin:round]';
 ---
 
-<button type="button" class="theme-toggle">
-  <svg class="on-light" viewBox="0 0 24 24" role="img" aria-label={t('useDarkTheme')} data-i18n-attr="aria-label:useDarkTheme">
+<button type="button" class="theme-toggle grid w-[2.35rem] place-items-center p-0 narrow:w-[2.1rem]">
+  <svg class:list={[icon, 'dark:hidden']} viewBox="0 0 24 24" role="img" aria-label={t('useDarkTheme')} data-i18n-attr="aria-label:useDarkTheme">
     <path d="M20 14.5A8.5 8.5 0 1 1 9.5 4 8 8 0 0 0 20 14.5Z" />
   </svg>
-  <svg class="on-dark" viewBox="0 0 24 24" role="img" aria-label={t('useLightTheme')} data-i18n-attr="aria-label:useLightTheme">
+  <svg class:list={[icon, 'hidden dark:block']} viewBox="0 0 24 24" role="img" aria-label={t('useLightTheme')} data-i18n-attr="aria-label:useLightTheme">
     <circle cx="12" cy="12" r="4.5" />
     <path d="M12 2v2.5M12 19.5V22M2 12h2.5M19.5 12H22M4.9 4.9l1.8 1.8M17.3 17.3l1.8 1.8M4.9 19.1l1.8-1.8M17.3 6.7l1.8-1.8" />
   </svg>

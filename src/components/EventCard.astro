@@ -25,52 +25,97 @@ const videoUrl = (id: string) => `https://www.youtube.com/watch?v=${id}`;
 const cast = [...new Set([...event.talents, ...event.moments.flatMap((m) => m.talents)])];
 const video = event.youtube ?? event.moments.find((m) => m.youtube)?.youtube;
 const date = formatDate(event.date, DEFAULT_LOCALE);
+const big = event.highlight;
+
+const sectionTitle =
+  'mt-6 mb-2 text-[1rem] font-bold in-[.sheet-side]:m-0 in-[.sheet-side]:px-4 in-[.sheet-side]:pt-3 in-[.sheet-side]:pb-2';
+const momentLink =
+  'in-[.sheet-side]:text-[0.8125rem] in-[.sheet-side]:after:absolute in-[.sheet-side]:after:inset-0';
+const castItem = 'flex items-center gap-2';
 ---
 
 <li
   id={event.id}
-  class:list={['event', index % 2 ? 'down' : 'up', { big: event.highlight }]}
+  class:list={[
+    'event mb-12',
+    'js:absolute js:top-0 js:bottom-0 js:left-[calc(50cqw+var(--i)*var(--step))] js:m-0 js:w-0 js:[&.is-current]:z-1',
+    'js:[--dot:calc(var(--row)+(var(--lane)+0.5)*var(--lane-gap))]',
+    'narrow:js:top-[calc(var(--anchor)+var(--i)*var(--step))] narrow:js:bottom-auto narrow:js:left-0 narrow:js:h-0 narrow:js:w-full',
+    'narrow:js:[--dot:calc(var(--pad)+(var(--lane)+0.5)*var(--lane-gap))]',
+    big
+      ? 'js:[--width:var(--big)] narrow:js:[--width:var(--room)]'
+      : 'js:[--width:max(96px,calc(var(--big)*var(--size)))] narrow:js:[--width:calc(var(--room)*(var(--size)+0.06))]',
+    index % 2 ? 'down' : 'up',
+  ]}
   style={`--i: ${index}; --lane: ${lane}; --branch: ${branch.color}; --size: ${frameSize(event.id)}`}
   data-date={event.date}
   data-label={date}
   data-branch={event.branch}
   data-type={event.type}
+  data-highlight={big ? '' : undefined}
   data-video={video}
   data-talents={cast.join(' ')}
 >
-  <article>
-    <a class="card" href={`#${event.id}`}>
+  <article
+    class:list={[
+      'js:absolute js:w-(--width) js:-translate-x-1/2',
+      'js:in-[.up]:bottom-[calc(100%-var(--row)+14px)] js:in-[.up]:origin-bottom',
+      'js:in-[.down]:top-[calc(var(--row)+var(--band)+14px)] js:in-[.down]:origin-top',
+      'motion-safe:js:transition-[scale] motion-safe:js:duration-250 motion-safe:js:ease-out',
+      big ? 'motion-safe:js:in-[.is-current]:scale-106' : 'motion-safe:js:in-[.is-current]:scale-112',
+      'narrow:js:top-[-1rem] narrow:js:bottom-auto narrow:js:left-(--cards) narrow:js:translate-none narrow:js:in-[.is-current]:scale-none',
+    ]}
+  >
+    <a
+      class:list={[
+        'card block no-underline js:relative js:rounded-[10px]',
+        'js:before:absolute js:before:inset-x-0 js:before:top-0 js:before:aspect-video js:before:rounded-[10px] js:before:opacity-0 js:before:shadow-[0_0_0_4px_var(--branch)]',
+        'motion-safe:js:before:transition-opacity motion-safe:js:before:duration-250',
+        'js:in-[.is-current]:before:opacity-100 hover:js:before:opacity-100',
+        big &&
+          'js:after:seal js:after:absolute js:after:top-0 js:after:left-0 js:after:aspect-square js:after:w-[clamp(28px,calc(var(--width)*0.16),44px)] js:after:-translate-x-[40%] js:after:-translate-y-[40%] js:after:rotate-30 js:after:[filter:drop-shadow(0_3px_4px_var(--color-shadow))] narrow:js:after:-translate-x-[15%]',
+      ]}
+      href={`#${event.id}`}
+    >
       <EventImage candidates={imageCandidates(event, (id) => talents.get(id)?.image)} />
-      <time class="card-date" datetime={event.date}>{date}</time>
-      <h2 class="card-title">{event.title}</h2>
+      <time class="card-date js:mt-[0.3rem] js:block js:text-[0.8125rem] js:font-bold js:text-soft" datetime={event.date}>{date}</time>
+      <h2
+        class:list={[
+          'card-title my-[0.2rem] font-display text-[1.2rem] leading-[1.3] font-normal in-[:lang(de)]:hyphens-auto',
+          'js:m-0 js:line-clamp-2 narrow:js:text-[0.8125rem]',
+          big ? 'js:text-[1.0625rem]' : 'js:font-sans js:text-[0.875rem] js:font-bold',
+        ]}
+      >
+        {event.title}
+      </h2>
     </a>
 
-    <div class="details">
-      <p class="meta">
-        <span class="chip">{branch.name}</span>
+    <div class="details js:hidden">
+      <p class="meta my-2 flex flex-wrap items-center gap-3">
+        <span class="bg-branch-deep rounded-full px-3 py-[0.05rem] font-bold text-white">{branch.name}</span>
         <span data-i18n={`type.${event.type}`}>{t(`type.${event.type}`)}</span>
       </p>
-      <p class="summary">{event.summary}</p>
+      <p class="summary my-[1em] max-w-[62ch] text-[1.125rem]">{event.summary}</p>
       {event.youtube && (
-        <p>
+        <p class="my-[1em]">
           <a href={videoUrl(event.youtube)} target="_blank" rel="noopener" data-video={event.youtube} data-i18n="watch">{t('watch')}</a>
         </p>
       )}
 
       {event.moments.length > 0 && (
         <section>
-          <h3 data-i18n="moments">{t('moments')}</h3>
+          <h3 class={sectionTitle} data-i18n="moments">{t('moments')}</h3>
           <ol class="moments">
             {event.moments.map((m) => (
-              <li>
-                <time datetime={m.date}>{formatDate(m.date, DEFAULT_LOCALE)}</time>
+              <li class="flex flex-wrap gap-x-4 gap-y-1 border-l-4 border-l-(--branch) py-2 pl-4 in-[.sheet-side]:relative in-[.sheet-side]:flex-col in-[.sheet-side]:gap-0 in-[.sheet-side]:px-4 in-[.sheet-side]:has-[a]:hover:bg-page in-[.sheet-side]:data-playing:bg-[color-mix(in_srgb,var(--branch)_16%,var(--color-paper))]">
+                <time class="min-w-[9.5rem] font-bold in-[.sheet-side]:text-[0.8125rem]" datetime={m.date}>{formatDate(m.date, DEFAULT_LOCALE)}</time>
                 <span class="moment-title">{m.title}</span>
                 {m.youtube ? (
-                  <a href={videoUrl(m.youtube)} target="_blank" rel="noopener" data-video={m.youtube} data-i18n="watch">{t('watch')}</a>
+                  <a class={momentLink} href={videoUrl(m.youtube)} target="_blank" rel="noopener" data-video={m.youtube} data-i18n="watch">{t('watch')}</a>
                 ) : m.youtubeExternal ? (
-                  <a href={videoUrl(m.youtubeExternal)} target="_blank" rel="noopener" data-i18n="watch">{t('watch')}</a>
+                  <a class={momentLink} href={videoUrl(m.youtubeExternal)} target="_blank" rel="noopener" data-i18n="watch">{t('watch')}</a>
                 ) : (
-                  <span class="no-video" data-i18n="noVideo">{t('noVideo')}</span>
+                  <span class="text-[0.8125rem] text-soft italic" data-i18n="noVideo">{t('noVideo')}</span>
                 )}
               </li>
             ))}
@@ -80,28 +125,28 @@ const date = formatDate(event.date, DEFAULT_LOCALE);
 
       {cast.length > 0 && (
         <section>
-          <h3 data-i18n="talents">{t('talents')}</h3>
-          <ul class="cast">
+          <h3 class={sectionTitle} data-i18n="talents">{t('talents')}</h3>
+          <ul class="flex flex-wrap gap-x-5 gap-y-3">
             {cast.map((id) => {
               const talent = talents.get(id)!;
               const avatar = talent.icon ?? talent.image;
               const portrait = (
-                <span class="portrait" aria-hidden="true">
-                  <svg viewBox="0 0 56 56">
+                <span class="bg-branch-tint relative size-14 flex-none overflow-hidden rounded-full" aria-hidden="true">
+                  <svg class="size-full fill-[color-mix(in_srgb,var(--branch)_60%,var(--color-paper))]" viewBox="0 0 56 56">
                     <circle cx="28" cy="22" r="11" />
                     <path d="M8 56c0-13 9-20 20-20s20 7 20 20z" />
                   </svg>
                   {avatar && (
-                    <img src={avatar} data-fallbacks="[]" alt="" width="56" height="56" loading="lazy" />
+                    <img class="bg-branch-tint absolute inset-0 size-full object-cover object-top" src={avatar} data-fallbacks="[]" alt="" width="56" height="56" loading="lazy" />
                   )}
                 </span>
               );
               return (
                 <li>
                   {talent.url ? (
-                    <a href={talent.url} target="_blank" rel="noopener">{portrait}<span data-talent={id}>{talent.name}</span></a>
+                    <a class={castItem} href={talent.url} target="_blank" rel="noopener">{portrait}<span data-talent={id}>{talent.name}</span></a>
                   ) : (
-                    <span>{portrait}<span data-talent={id}>{talent.name}</span></span>
+                    <span class={castItem}>{portrait}<span data-talent={id}>{talent.name}</span></span>
                   )}
                 </li>
               );
@@ -111,18 +156,22 @@ const date = formatDate(event.date, DEFAULT_LOCALE);
       )}
 
       <section>
-        <h3 data-i18n="sources">{t('sources')}</h3>
-        <ul class="sources">
+        <h3 class={sectionTitle} data-i18n="sources">{t('sources')}</h3>
+        <ul>
           {event.sources.map((url, i) => (
             <li>
               <a href={url} target="_blank" rel="noopener" data-i18n="source" data-n={i + 1}>{t('source').replace('{n}', String(i + 1))}</a>
-              <span>{new URL(url).hostname.replace(/^www\./, '')}</span>
+              <span class="ml-2 text-[0.875rem] text-soft">{new URL(url).hostname.replace(/^www\./, '')}</span>
             </li>
           ))}
         </ul>
       </section>
     </div>
   </article>
-  <span class="stem" aria-hidden="true"></span>
-  <span class="dot" aria-hidden="true"></span>
+  <span
+    class="hidden js:absolute js:-left-px js:block js:w-0.5 js:bg-(--branch) js:in-[.up]:top-[calc(var(--row)-14px)] js:in-[.up]:h-[calc(var(--dot)-var(--row)+14px)] js:in-[.down]:top-(--dot) js:in-[.down]:h-[calc(var(--row)+var(--band)+14px-var(--dot))] narrow:js:top-[-1px] narrow:js:left-(--dot) narrow:js:h-0.5 narrow:js:w-[calc(var(--cards)-var(--dot))]"
+    aria-hidden="true"></span>
+  <span
+    class="hidden js:absolute js:top-(--dot) js:left-0 js:block js:size-[13px] js:-translate-1/2 js:rounded-full js:border-3 js:border-(--branch) js:bg-paper js:in-[.is-current]:size-[19px] js:in-[.is-current]:border-live narrow:js:top-0 narrow:js:left-(--dot) narrow:js:size-[11px] narrow:js:in-[.is-current]:size-[15px]"
+    aria-hidden="true"></span>
 </li>

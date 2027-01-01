@@ -16,26 +16,39 @@ const skips = [
   { by: -1, key: 'previousEvent', icon: 'M5 5h3v14H5zM19 5v14L9 12z' },
   { by: 1, key: 'nextEvent', icon: 'M16 5h3v14h-3zM5 5l10 7-10 7z' },
 ] as const;
+
+// Drawn with a border, which stays visible with forced colours.
+const segment =
+  'before:absolute before:top-0 before:right-[3px] before:left-0 before:h-1 before:rounded-[2px] before:border-t-4';
 ---
 
-<div class="scrubber">
-  <div class="transport">
+<div class="scrubber hidden js:relative js:block js:px-6 narrow:js:px-3">
+  <div class="mb-[0.35rem] flex items-center gap-[0.35rem]">
     {skips.map(({ by, key, icon }) => (
       <button
         type="button"
-        class="skip"
+        class="skip grid size-[2.1rem] flex-none place-items-center p-0 narrow:size-[1.9rem]"
         data-step={by}
         aria-label={t(key)}
         title={t(key)}
         data-i18n-attr={`aria-label:${key};title:${key}`}
       >
-        <svg viewBox="0 0 24 24" aria-hidden="true"><path d={icon} /></svg>
+        <svg class="size-[1.1rem] fill-current" viewBox="0 0 24 24" aria-hidden="true"><path d={icon} /></svg>
       </button>
     ))}
-    <p class="readout" aria-hidden="true"><span class="readout-date"></span> <span class="readout-title"></span></p>
+    <p
+      class:list={[
+        'ml-2 min-w-0 flex-1 truncate text-[0.875rem] narrow:ml-1 narrow:text-[0.75rem]',
+        'before:mr-3 before:ml-[3px] before:inline-block before:size-[0.6rem] before:rounded-full before:bg-live before:shadow-[0_0_0_3px_color-mix(in_srgb,var(--color-live)_30%,transparent)] has-[.readout-title:empty]:before:hidden',
+      ]}
+      aria-hidden="true"
+    >
+      <span class="readout-date mr-2 font-bold text-soft"></span>
+      <span class="readout-title text-[1rem] font-bold narrow:text-[0.875rem]"></span>
+    </p>
   </div>
   <div
-    class="bar"
+    class="bar group/bar relative h-[90px] cursor-pointer touch-none select-none"
     role="slider"
     tabindex="0"
     aria-label={t('timeline')}
@@ -44,32 +57,43 @@ const skips = [
     aria-valuemax={events.length - 1}
     aria-valuenow="0"
   >
-    <svg class="density" viewBox="0 0 1000 100" preserveAspectRatio="none" aria-hidden="true">
-      <path d={densityPath(events, dates)} />
+    <svg class="density absolute inset-x-0 top-0 bottom-9 h-[calc(100%-36px)] w-full" viewBox="0 0 1000 100" preserveAspectRatio="none" aria-hidden="true">
+      <path class="fill-[color-mix(in_srgb,var(--color-ink)_20%,var(--color-page))]" d={densityPath(events, dates)} />
     </svg>
-    <div class="chapters" aria-hidden="true">
+    <div class="absolute inset-x-0 bottom-0 h-9" aria-hidden="true">
       {years.map(({ year, from, to }) => (
-        <span style={place(from, to)}>
-          <span class="long">{year}</span>
-          <span class="short">{`’${String(year).slice(2)}`}</span>
+        <span
+          class:list={[
+            '@container absolute top-0 h-full pt-5 font-display text-[0.75rem] leading-4 whitespace-nowrap',
+            segment,
+            'before:border-t-[color-mix(in_srgb,var(--color-ink)_28%,var(--color-page))]',
+          ]}
+          style={place(from, to)}
+        >
+          <span class="@max-[2.6rem]:hidden">{year}</span>
+          <span class="hidden @max-[2.6rem]:inline @max-[1.2rem]:hidden">{`’${String(year).slice(2)}`}</span>
         </span>
       ))}
     </div>
-    <div class="played" aria-hidden="true">
-      <div class="layers">
-        <svg viewBox="0 0 1000 100" preserveAspectRatio="none">
+    <div class="played absolute inset-x-0 top-0 bottom-8 overflow-hidden [transform:translateX(-100%)]" aria-hidden="true">
+      <div class="layers relative h-full [transform:translateX(100%)]">
+        <svg class="block h-[calc(100%-4px)] w-full" viewBox="0 0 1000 100" preserveAspectRatio="none">
           {layers.map(({ branch, path }) => (
-            <path data-branch={branch} style={`--branch: ${branches.get(branch)!.color}`} d={path} />
+            <path class="fill-(--branch)" data-branch={branch} style={`--branch: ${branches.get(branch)!.color}`} d={path} />
           ))}
         </svg>
-        {years.map(({ from, to }) => <span style={place(from, to)} />)}
+        {years.map(({ from, to }) => (
+          <span class:list={['absolute bottom-0 h-1', segment, 'before:border-t-live']} style={place(from, to)} />
+        ))}
       </div>
     </div>
-    <div class="playhead" aria-hidden="true"><span></span></div>
+    <div class="playhead absolute top-0 bottom-[34px] -left-px w-0.5" aria-hidden="true">
+      <span class="absolute bottom-[-11px] left-[-10px] size-[22px] rounded-full border-4 border-paper bg-live shadow-[0_0_0_2px_var(--color-live)] group-hover/bar:scale-120 group-active/bar:scale-120 motion-safe:transition-transform motion-safe:duration-150 motion-safe:ease-out"></span>
+    </div>
   </div>
-  <div class="peek" aria-hidden="true" hidden>
-    <span class="peek-media"></span>
-    <span class="peek-date"></span>
-    <span class="peek-title"></span>
+  <div class="peek pointer-events-none absolute bottom-[98px] left-6 w-52 rounded-[14px] border-2 border-ink bg-paper p-[0.4rem]" aria-hidden="true" hidden>
+    <span class="peek-media block"></span>
+    <span class="peek-date mt-1 block text-[0.75rem] font-bold text-soft"></span>
+    <span class="peek-title block text-[0.8125rem] leading-[1.3] font-bold"></span>
   </div>
 </div>

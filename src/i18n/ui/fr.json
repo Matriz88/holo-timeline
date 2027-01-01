@@ -26,6 +26,8 @@
   "introHint": "Faites défiler ou glissez sur la barre ci-dessous.",
   "timeline": "Position dans la chronologie",
   "close": "Fermer",
+  "mobileNotice": "Pour une meilleure expérience, consultez ce site sur ordinateur.",
+  "mobileNoticeContinue": "Continuer quand même",
   "playVideo": "Lire la vidéo",
   "noVideo": "Aucune vidéo",
   "showVideo": "Voir la vidéo",
@@ -36,6 +38,7 @@
   "filters": "Filtres",
   "branches": "Branches",
   "types": "Types d’événements",
+  "highlightsOnly": "Événements majeurs uniquement",
   "showAll": "Tout afficher",
   "noMatches": "Aucun événement ne correspond à ces filtres.",
   "eventCount": "Événements : {shown} sur {total}"

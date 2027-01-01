@@ -204,16 +204,17 @@ function showCount() {
     .replace('{total}', String(all.length));
 }
 
-/** `fromStart` shows the first match, so that a talent's story is read from the beginning. */
 function applyFilters(fromStart = false) {
   const checked = (name: string) =>
     new Set($$<HTMLInputElement>(`input[name="${name}"]:checked`, filters).map((i) => i.value));
   const byBranch = checked('branch');
   const byType = checked('type');
+  const highlightsOnly = checked('highlight').size > 0;
   const anchor = current;
 
   shown = all.filter((li) => {
     const match =
+      (!highlightsOnly || li.dataset.highlight !== undefined) &&
       (byBranch.size === 0 || byBranch.has(li.dataset.branch!)) &&
       (byType.size === 0 || byType.has(li.dataset.type!)) &&
       (!talent.value || li.dataset.talents!.split(' ').includes(talent.value));
@@ -228,8 +229,7 @@ function applyFilters(fromStart = false) {
     li.classList.toggle('down', i % 2 === 1);
   });
 
-  const active = byBranch.size + byType.size + (talent.value ? 1 : 0);
-  // Under a filter, a branch with nothing to show gives up its lane.
+  const active = byBranch.size + byType.size + (talent.value ? 1 : 0) + (highlightsOnly ? 1 : 0);
   const lanes = laneOrder(branches).filter(
     (id) => active === 0 || shown.some((li) => li.dataset.branch === id),
   );
@@ -294,7 +294,6 @@ function saveTalent() {
   history.replaceState(history.state, '', url);
 }
 
-/** An unknown id in the address leaves every talent shown. */
 function restoreTalent() {
   const before = talent.value;
   talent.value = talentInUrl();
@@ -337,10 +336,12 @@ function markPlaying(id: string | undefined) {
 function showCover(id: string) {
   const poster = document.createElement('button');
   poster.type = 'button';
-  poster.className = 'poster';
+  poster.className =
+    'relative rounded-none border-0 bg-shade p-0 before:absolute before:bottom-[calc(1rem+18px)] before:left-[calc(1rem+21px)] before:z-1 before:h-5 before:w-[18px] before:bg-white before:[clip-path:polygon(0_0,100%_50%,0_100%)] after:absolute after:bottom-4 after:left-4 after:size-14 after:rounded-full after:bg-live';
   poster.setAttribute('aria-label', dialog.dataset.playLabel!);
   const img = document.createElement('img');
   img.alt = '';
+  img.className = 'size-full object-cover';
   img.dataset.kind = 'thumbnail';
   img.dataset.fallbacks = JSON.stringify([
     { src: `https://i.ytimg.com/vi/${id}/hqdefault.jpg`, kind: 'thumbnail' },
@@ -502,7 +503,6 @@ dialog.addEventListener('close', () => {
 
 reduced.addEventListener('change', schedule);
 
-/** The texts of the page have changed language: drop every copy taken from them. */
 addEventListener('site:language', () => {
   current?.classList.remove('is-current');
   current = null;

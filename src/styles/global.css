@@ -1,1174 +1,182 @@
-:root {
-  color-scheme: light dark;
-  --bg: light-dark(#eaf6fb, #0e1729);
-  --paper: light-dark(#fff, #18233c);
-  --ink: light-dark(#14213d, #eaf6fb);
-  --soft: color-mix(in srgb, var(--ink) 68%, var(--bg));
-  --line: color-mix(in srgb, var(--ink) 16%, var(--bg));
-  --shadow: light-dark(rgb(20 33 61 / 0.25), rgb(0 0 0 / 0.5));
-  --backdrop: light-dark(rgb(20 33 61 / 0.82), rgb(4 8 16 / 0.82));
-  /* Dark in both schemes: it sits behind white text and video. */
-  --shade: #14213d;
-  --live: #ff2d46;
-  --display: "Dela Gothic One", system-ui, sans-serif;
-  --thumb: color-mix(in srgb, var(--ink) 50%, var(--bg));
+@import 'tailwindcss' source('../');
+@source not '../content';
+@source not '../data';
+@source not '../i18n';
+
+@theme {
+  --color-page: light-dark(#eaf6fb, #0e1729);
+  --color-paper: light-dark(#fff, #18233c);
+  --color-ink: light-dark(#14213d, #eaf6fb);
+  --color-soft: color-mix(in srgb, var(--color-ink) 68%, var(--color-page));
+  --color-line: color-mix(in srgb, var(--color-ink) 16%, var(--color-page));
+  --color-thumb: color-mix(in srgb, var(--color-ink) 50%, var(--color-page));
+  --color-shadow: light-dark(rgb(20 33 61 / 0.25), rgb(0 0 0 / 0.5));
+  --color-backdrop: light-dark(rgb(20 33 61 / 0.82), rgb(4 8 16 / 0.82));
+  --color-shade: #14213d;
+  --color-live: #ff2d46;
+
+  --font-sans: 'Zen Kaku Gothic New', system-ui, sans-serif;
+  --font-display: 'Dela Gothic One', system-ui, sans-serif;
+
+  --ease-out: ease-out;
+  --default-transition-timing-function: ease;
 }
 
-/* The toggle writes its choice in the meta tag; "light dark" follows the system. */
-:root:has(> head > meta[name="color-scheme"][content="light"]) {
-  color-scheme: light;
-  .on-dark {
-    display: none;
-  }
-}
-:root:has(> head > meta[name="color-scheme"][content="dark"]) {
-  color-scheme: dark;
-  .on-light {
-    display: none;
-  }
-}
-:root:has(> head > meta[name="color-scheme"][content="light dark"]) {
-  @media (prefers-color-scheme: light) {
-    .on-dark {
-      display: none;
-    }
+/* The order matters: a later variant wins over an earlier one. */
+@custom-variant js (&:where(.js *));
+@custom-variant dark {
+  &:where(:root:has(> head > meta[name='color-scheme'][content='dark']) *) {
+    @slot;
   }
   @media (prefers-color-scheme: dark) {
-    .on-light {
-      display: none;
+    &:where(:root:has(> head > meta[name='color-scheme'][content='light dark']) *) {
+      @slot;
     }
   }
 }
+@custom-variant wide (@media (min-width: 900px));
+@custom-variant compact (@media (max-width: 900px));
+@custom-variant narrow (@media (max-width: 700px));
 
-* {
-  box-sizing: border-box;
+@utility bg-branch-deep {
+  background-color: color-mix(in srgb, var(--branch) 68%, var(--color-shade));
 }
-[hidden] {
-  display: none !important;
+@utility bg-branch-muted {
+  background-color: color-mix(in srgb, var(--branch) 25%, #56627a);
 }
-
-::-webkit-scrollbar {
-  width: 10px;
-  height: 10px;
+@utility bg-branch-tint {
+  background-color: color-mix(in srgb, var(--branch) 22%, var(--color-paper));
 }
-::-webkit-scrollbar-button {
-  display: none;
-}
-::-webkit-scrollbar-thumb {
-  background: var(--thumb) content-box;
-  border: 2px solid transparent;
-  border-radius: 999px;
-}
-::-webkit-scrollbar-thumb:hover {
-  background-color: var(--soft);
-}
-/* Keeps the thumb clear of the rounded corners. */
-#filters::-webkit-scrollbar-track,
-.sheet::-webkit-scrollbar-track {
-  margin-block: 14px;
-}
-/* Only for Firefox: in Chrome the standard properties switch off the rules above. */
-@supports not selector(::-webkit-scrollbar) {
-  :root {
-    scrollbar-color: var(--thumb) transparent;
-  }
-  #filters,
-  .sheet,
-  .sheet-side > section {
-    scrollbar-width: thin;
-  }
-}
-
-body {
-  margin: 0;
-  background: var(--bg);
-  color: var(--ink);
-  font:
-    1rem/1.5 "Zen Kaku Gothic New",
-    system-ui,
-    sans-serif;
-}
-
-a {
-  color: inherit;
-  text-underline-offset: 0.2em;
-}
-:focus-visible {
-  outline: 3px solid var(--ink);
-  outline-offset: 3px;
-}
-
-button {
-  font: inherit;
-  font-weight: 700;
-  color: inherit;
-  background: var(--paper);
-  border: 2px solid var(--ink);
-  border-radius: 999px;
-  padding: 0.3rem 1rem;
-  cursor: pointer;
-}
-
-header.top,
-footer,
-.stage {
-  padding: 1rem;
-}
-h1 {
-  font-family: var(--display);
-  font-weight: 400;
-  margin: 0;
-}
-.logo {
-  display: block;
-  width: auto;
-  height: 3.5rem;
-  max-width: 100%;
-}
-.events {
-  list-style: none;
-  padding: 0;
-  max-width: 40rem;
-  margin: 0 auto;
-}
-.events > li {
-  margin-bottom: 3rem;
-}
-.card {
-  display: block;
-  text-decoration: none;
-}
-.card-title {
-  font-family: var(--display);
-  font-weight: 400;
-  font-size: 1.2rem;
-  line-height: 1.3;
-  margin: 0.2rem 0;
-}
-.years,
-.rails,
-.rail-name,
-.stem,
-.dot,
-.intro,
-.controls,
-.scrubber,
-.empty {
-  display: none;
-}
-
-.frame {
-  position: relative;
-  display: block;
-  width: 100%;
-  aspect-ratio: 16 / 9;
-  container-type: inline-size;
-  overflow: hidden;
-  border-radius: 10px;
-  background: color-mix(in srgb, var(--branch) 68%, var(--shade));
-}
-/* Under the image: the logo's mark, large and faint in a corner, seen when there is no image. */
-.frame::before {
-  content: "";
-  position: absolute;
-  top: 5%;
-  right: 3cqw;
-  height: 90%;
-  aspect-ratio: 1;
-  opacity: 0.15;
+@utility frame-mark {
   background: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='8 1 36 36' fill='none' stroke='%23fff' stroke-width='4' stroke-linecap='round' stroke-linejoin='round'%3E%3Cpath d='M26 4A15 15 0 1 1 13.01 11.5'/%3E%3Cpath fill='%23fff' d='M23 13 32 19 23 25Z'/%3E%3Cg stroke='none' fill='%23fff'%3E%3Ccircle cx='16.36' cy='7.5' r='1.5'/%3E%3Ccircle cx='20.87' cy='4.9' r='1.5'/%3E%3C/g%3E%3Ccircle cx='13.01' cy='11.5' r='3.5' fill='%23ff2d46' stroke-width='1.5'/%3E%3C/svg%3E")
     center / contain no-repeat;
 }
-.frame img {
-  position: absolute;
-  inset: 0;
-  width: 100%;
-  height: 100%;
-  object-fit: cover;
-  background: inherit;
+@utility seal {
+  background: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32' stroke-linecap='round' stroke-linejoin='round'%3E%3Cpath id='s' fill='%2314213d' stroke='%2314213d' stroke-width='7' d='M16 5l3.5 7.2 7.9 1.1-5.7 5.5 1.4 7.9L16 23l-7.1 3.7 1.4-7.9-5.7-5.5 7.9-1.1Z'/%3E%3Cpath fill='%23ffc629' stroke='%23ffc629' stroke-width='3' d='M16 5l3.5 7.2 7.9 1.1-5.7 5.5 1.4 7.9L16 23l-7.1 3.7 1.4-7.9-5.7-5.5 7.9-1.1Z'/%3E%3Cpath fill='none' stroke='%23fff' stroke-width='1.8' d='M9.5 15l3.8-.6 1.6-3.2'/%3E%3C/svg%3E")
+    center / contain no-repeat;
 }
-.frame img[data-kind="portrait"] {
-  object-position: 50% 0;
-}
-
-[data-type="departure"] .frame img,
-.sheet[data-type="departure"] .sheet-media img {
-  filter: saturate(0.2);
-}
-[data-type="departure"] .frame {
-  background: color-mix(in srgb, var(--branch) 25%, #56627a);
-}
-
-.meta {
-  display: flex;
-  flex-wrap: wrap;
-  align-items: center;
-  gap: 0.75rem;
-  margin: 0.5rem 0;
-}
-.chip {
-  border-radius: 999px;
-  padding: 0.05rem 0.75rem;
-  font-weight: 700;
-  color: #fff;
-  background: color-mix(in srgb, var(--branch) 68%, var(--shade));
-}
-.details h3,
-.sheet h3 {
-  font-size: 1rem;
-  margin: 1.5rem 0 0.5rem;
-}
-.moments,
-.sources,
-.cast {
-  list-style: none;
-  margin: 0;
-  padding: 0;
-}
-.moments li {
-  display: flex;
-  flex-wrap: wrap;
-  gap: 0.25rem 1rem;
-  padding: 0.5rem 0 0.5rem 1rem;
-  border-left: 4px solid var(--branch);
-}
-.moments time {
-  min-width: 9.5rem;
-  font-weight: 700;
-}
-.no-video {
-  color: var(--soft);
-  font-size: 0.8125rem;
-  font-style: italic;
-}
-.cast {
-  display: flex;
-  flex-wrap: wrap;
-  gap: 0.75rem 1.25rem;
-}
-.cast a,
-.cast li > span {
-  display: flex;
-  align-items: center;
-  gap: 0.5rem;
-}
-.portrait {
-  width: 56px;
-  height: 56px;
-  border-radius: 50%;
-  overflow: hidden;
-  position: relative;
-  flex: none;
-  background: color-mix(in srgb, var(--branch) 22%, var(--paper));
-}
-.portrait svg {
-  display: block;
-  width: 100%;
-  height: 100%;
-}
-.portrait svg {
-  fill: color-mix(in srgb, var(--branch) 60%, var(--paper));
-}
-.portrait img {
-  position: absolute;
-  inset: 0;
-  width: 100%;
-  height: 100%;
-  object-fit: cover;
-  object-position: top;
-  background: color-mix(in srgb, var(--branch) 22%, var(--paper));
-}
-.sources span {
-  color: var(--soft);
-  margin-left: 0.5rem;
-  font-size: 0.875rem;
-}
-
-footer {
-  font-size: 0.75rem;
-  line-height: 1.4;
-  color: var(--soft);
-  text-align: center;
-}
-footer p {
-  margin: 0;
-}
-.repo {
-  display: inline-block;
-  vertical-align: middle;
-  margin: -3px 0 -3px 0.25rem;
-  padding: 3px;
-}
-.repo svg {
-  display: block;
-  width: 1.25rem;
-  height: 1.25rem;
-  fill: currentColor;
-}
-.js .controls .repo {
-  display: grid;
-  place-items: center;
-  width: 2.35rem;
-  margin: 0;
-  padding: 0;
-  background: var(--paper);
-  border: 2px solid var(--ink);
-  border-radius: 999px;
-}
-.js footer .repo {
-  display: none;
-}
-
-.js body {
-  height: 100dvh;
-  display: grid;
-  grid-template-columns: minmax(0, 1fr);
-  grid-template-rows: auto minmax(0, 1fr) auto auto;
-  overflow: hidden;
-}
-.js header.top {
-  display: flex;
-  align-items: center;
-  justify-content: space-between;
-  gap: 0.75rem;
-  padding: 0.75rem 1.5rem;
-}
-.js header.top h1 {
-  min-width: 0;
-}
-.js .controls {
-  display: flex;
-  gap: 0.5rem;
-  margin-left: auto;
-}
-.theme-toggle {
-  display: grid;
-  place-items: center;
-  width: 2.35rem;
-  padding: 0;
-}
-.language {
-  font: inherit;
-  font-weight: 700;
-  color: var(--ink);
-  appearance: none;
+@utility select-arrows {
   --arrow-end: 0.9rem;
   background:
     linear-gradient(
         45deg,
         transparent calc(50% - 1px),
-        var(--ink) 0 calc(50% + 1px),
+        var(--color-ink) 0 calc(50% + 1px),
         transparent 0
       )
       right calc(var(--arrow-end) + 5px) center / 6px 6px no-repeat,
     linear-gradient(
         135deg,
         transparent calc(50% - 1px),
-        var(--ink) 0 calc(50% + 1px),
+        var(--color-ink) 0 calc(50% + 1px),
         transparent 0
       )
       right var(--arrow-end) center / 6px 6px no-repeat,
-    var(--paper);
-  border: 2px solid var(--ink);
-  border-radius: 999px;
-  padding: 0.3rem 2.2rem 0.3rem 0.9rem;
-  cursor: pointer;
-}
-@media (forced-colors: active) {
-  .language {
-    appearance: auto;
+    var(--color-paper);
+  @variant narrow {
+    --arrow-end: 0.65rem;
   }
 }
-.translating body {
-  visibility: hidden;
-}
-:lang(ko) body {
-  word-break: keep-all;
-  overflow-wrap: anywhere;
-}
-:lang(de) .card-title,
-:lang(de) .sheet h1 {
-  hyphens: auto;
-}
-.theme-toggle svg {
-  width: 1.25rem;
-  height: 1.25rem;
-  fill: none;
-  stroke: currentColor;
-  stroke-width: 2.25;
-  stroke-linecap: round;
-  stroke-linejoin: round;
-}
-
-.js .stage {
-  position: relative;
-  padding: 0;
-  overflow: clip;
-  container-type: size;
+@utility stage-metrics {
   --lane-gap: 18px;
   --pill: 16px;
   --band: calc(var(--lanes) * var(--lane-gap));
   --half: calc((100cqh - var(--band)) / 2);
-  /* The rails sit below the middle: the cards above need room for the seal of a highlight. */
   --drop: 10px;
   --row: calc(var(--half) + var(--drop));
   --step: clamp(130px, 26cqh, 190px);
   --big: max(
     96px,
-    min(
-      calc(var(--step) * 2 - 20px),
-      calc((var(--half) / 1.06 - 5.5rem) * 16 / 9)
-    )
+    min(calc(var(--step) * 2 - 20px), calc((var(--half) / 1.06 - 5.5rem) * 16 / 9))
   );
+  @variant narrow {
+    --lane-gap: 17px;
+    --pill: 13px;
+    --pad: 6px;
+    --cards: calc(var(--pad) + var(--band) + 24px);
+    --room: calc(100cqw - var(--cards) - 1.25rem);
+    --step: max(220px, calc(var(--room) * 9 / 16 + 5.5rem));
+    --faded: calc(var(--pad) + var(--band) + 2px);
+    --anchor: 9rem;
+  }
 }
-
-.js .viewport {
-  position: absolute;
-  inset: 0;
-  overflow: auto hidden;
-  overscroll-behavior-x: contain;
-  scrollbar-width: none;
+@utility stage-mask {
   mask:
-    linear-gradient(#000 0 0) top / 100% var(--row) no-repeat,
+    linear-gradient(90deg, #000 calc(50% - 2rem), rgb(0 0 0 / 0.3) calc(50% + 2rem)),
     linear-gradient(
-        90deg,
-        #000 calc(50% - 2rem),
-        rgb(0 0 0 / 0.3) calc(50% + 2rem)
-      )
-      left var(--row) / 100% var(--band) no-repeat,
-    linear-gradient(#000 0 0) bottom / 100%
-      calc(100% - var(--row) - var(--band)) no-repeat;
-}
-.js .track {
-  position: relative;
-  /* Open branch lines run past the end: they must not add scroll. */
-  overflow-x: clip;
-  height: 100%;
-  width: calc(100cqw + (var(--count) - 1) * var(--step));
-}
-
-.js .years {
-  display: block;
-  position: absolute;
-  inset: 0;
-  pointer-events: none;
-  --k: 0.55;
-  will-change: transform;
-}
-.js .years span {
-  position: absolute;
-  top: calc(50% + var(--drop));
-  left: calc(50cqw + var(--x) * var(--step) * var(--k));
-  translate: -50% -50%;
-  font-family: var(--display);
-  font-size: min(26cqh, 13rem, 30cqw);
-  line-height: 1;
-  color: color-mix(in srgb, #1fa9e0 9%, var(--bg));
-}
-
-.js .rails {
-  display: block;
-  position: absolute;
-  left: 50cqw;
-  top: var(--row);
-  width: calc((var(--count) - 1) * var(--step));
-  height: var(--band);
-  overflow: visible;
-}
-.rails path {
-  fill: none;
-  stroke: var(--branch);
-  stroke-width: 6px;
-  stroke-linecap: round;
-  vector-effect: non-scaling-stroke;
-}
-
-.js .rail-name {
-  display: block;
-  position: absolute;
-  z-index: 2;
-  top: calc(var(--row) + var(--lane) * var(--lane-gap));
-  left: calc(50cqw + var(--x) * var(--step) + 14px);
-  width: calc((var(--to) - var(--x)) * var(--step) - 14px);
-  min-width: max-content;
-  height: var(--lane-gap);
-  pointer-events: none;
-}
-.js .rail-name span {
-  display: block;
-  position: sticky;
-  left: 0.5rem;
-  width: max-content;
-  margin-top: calc((var(--lane-gap) - var(--pill)) / 2);
-  padding: 0 0.5rem;
-  border-radius: 999px;
-  background: color-mix(in srgb, var(--branch) 68%, var(--shade));
-  color: #fff;
-  font-size: 0.75rem;
-  font-weight: 700;
-  line-height: var(--pill);
-  white-space: nowrap;
-}
-
-.js .events {
-  margin: 0;
-  max-width: none;
-}
-.js .events > li {
-  position: absolute;
-  top: 0;
-  bottom: 0;
-  left: calc(50cqw + var(--i) * var(--step));
-  width: 0;
-  margin: 0;
-  --width: max(96px, calc(var(--big) * var(--size)));
-  --dot: calc(var(--row) + (var(--lane) + 0.5) * var(--lane-gap));
-}
-.js .events > li.big {
-  --width: var(--big);
-}
-.js .details {
-  display: none;
-}
-
-.js article {
-  position: absolute;
-  width: var(--width);
-  translate: -50% 0;
-}
-.js .up article {
-  bottom: calc(100% - var(--row) + 14px);
-}
-.js .down article {
-  top: calc(var(--row) + var(--band) + 14px);
-}
-.js .card {
-  border-radius: 10px;
-}
-.js .card-date {
-  display: block;
-  margin-top: 0.3rem;
-  font-size: 0.8125rem;
-  font-weight: 700;
-  color: var(--soft);
-}
-.js .card-title {
-  margin: 0;
-  font-size: 0.875rem;
-  display: -webkit-box;
-  -webkit-box-orient: vertical;
-  -webkit-line-clamp: 2;
-  overflow: hidden;
-}
-.js .big .card-title {
-  font-size: 1.0625rem;
-}
-.js .events > li:not(.big) .card-title {
-  font-family: inherit;
-  font-weight: 700;
-}
-.js .card .frame {
-  box-shadow: 0 0 0 1px var(--line);
-}
-/* Highlights carry a star as a seal on their corner. */
-.js .big .card::after {
-  content: "";
-  position: absolute;
-  top: 0;
-  left: 0;
-  width: clamp(28px, calc(var(--width) * 0.16), 44px);
-  aspect-ratio: 1;
-  translate: -40% -40%;
-  rotate: 30deg;
-  /* A sticker: navy outline, rounded points and a glint. */
-  background: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32' stroke-linecap='round' stroke-linejoin='round'%3E%3Cpath id='s' fill='%2314213d' stroke='%2314213d' stroke-width='7' d='M16 5l3.5 7.2 7.9 1.1-5.7 5.5 1.4 7.9L16 23l-7.1 3.7 1.4-7.9-5.7-5.5 7.9-1.1Z'/%3E%3Cpath fill='%23ffc629' stroke='%23ffc629' stroke-width='3' d='M16 5l3.5 7.2 7.9 1.1-5.7 5.5 1.4 7.9L16 23l-7.1 3.7 1.4-7.9-5.7-5.5 7.9-1.1Z'/%3E%3Cpath fill='none' stroke='%23fff' stroke-width='1.8' d='M9.5 15l3.8-.6 1.6-3.2'/%3E%3C/svg%3E")
-    center / contain no-repeat;
-  filter: drop-shadow(0 3px 4px var(--shadow));
-}
-/* The ring is a layer of its own, so that it fades in and out. */
-.js .card {
-  position: relative;
-}
-.js .card::before {
-  content: "";
-  position: absolute;
-  inset: 0 0 auto;
-  aspect-ratio: 16 / 9;
-  border-radius: 10px;
-  box-shadow: 0 0 0 4px var(--branch);
-  opacity: 0;
-  transition: opacity 0.25s;
-}
-.js .is-current .card::before {
-  opacity: 1;
-}
-@media (hover: hover) {
-  .js .card:hover::before {
-    opacity: 1;
+      #000 calc(var(--row) - 14px),
+      transparent calc(var(--row) + 6px),
+      transparent calc(var(--row) + var(--band) - 6px),
+      #000 calc(var(--row) + var(--band) + 14px)
+    );
+  @variant narrow {
+    mask:
+      linear-gradient(
+        #000 calc(var(--anchor) - 2rem),
+        rgb(0 0 0 / 0.3) calc(var(--anchor) + 2rem)
+      ),
+      linear-gradient(90deg, transparent var(--faded), #000 calc(var(--cards) - 6px));
   }
 }
 
-.js article {
-  transition: scale 0.25s ease-out;
-}
-.js .up article {
-  transform-origin: 50% 100%;
-}
-.js .down article {
-  transform-origin: 50% 0;
-}
-.js .is-current {
-  z-index: 1;
-}
-.js .is-current article {
-  scale: 1.12;
-}
-.js .is-current.big article {
-  scale: 1.06;
-}
-.js .frame {
-  transition: opacity 0.25s;
-}
-.js .events > li:not(.is-current) .frame {
-  opacity: 0.72;
-}
+@layer base {
+  :root {
+    color-scheme: light dark;
+  }
+  :root:has(> head > meta[name='color-scheme'][content='light']) {
+    color-scheme: light;
+  }
+  :root:has(> head > meta[name='color-scheme'][content='dark']) {
+    color-scheme: dark;
+  }
 
-.js .stem {
-  display: block;
-  position: absolute;
-  left: -1px;
-  width: 2px;
-  background: var(--branch);
-}
-.js .up .stem {
-  top: calc(var(--row) - 14px);
-  height: calc(var(--dot) - var(--row) + 14px);
-}
-.js .down .stem {
-  top: var(--dot);
-  height: calc(var(--row) + var(--band) + 14px - var(--dot));
-}
-.js .dot {
-  display: block;
-  position: absolute;
-  top: var(--dot);
-  left: 0;
-  width: 13px;
-  height: 13px;
-  translate: -50% -50%;
-  border-radius: 50%;
-  border: 3px solid var(--branch);
-  background: var(--paper);
-}
-.js .is-current .dot {
-  width: 19px;
-  height: 19px;
-  border-color: var(--live);
-}
+  a {
+    text-decoration-line: underline;
+    text-underline-offset: 0.2em;
+  }
+  :focus-visible {
+    outline: 3px solid var(--color-ink);
+    outline-offset: 3px;
+  }
+  button {
+    @apply cursor-pointer rounded-full border-2 border-ink bg-paper px-4 py-[0.3rem] font-bold narrow:px-[0.7rem] narrow:py-1 narrow:text-[0.875rem];
+  }
+  button[aria-disabled='true'] {
+    @apply cursor-default opacity-40;
+  }
 
-.js .intro {
-  display: block;
-  position: absolute;
-  left: 2rem;
-  top: 50%;
-  translate: 0 -50%;
-  width: min(30rem, calc(50cqw - var(--big) * 0.56 - 3rem));
-  container-type: inline-size;
-  /* The years pass underneath, at a slower pace: a soft patch of page keeps the text clear. */
-  background: var(--bg);
-  border-radius: 3rem;
-  box-shadow: 0 0 48px 48px var(--bg);
-}
-.intro p {
-  margin: 0 0 0.5rem;
-  font-family: var(--display);
-  font-size: 1.125rem;
-  line-height: 1.5;
-}
-.intro .intro-years {
-  font-size: min(4.5rem, 14cqw);
-  line-height: 1.15;
-  white-space: nowrap;
-}
-.intro .intro-hint {
-  font-family: inherit;
-  color: var(--soft);
-}
-
-.js .empty {
-  display: block;
-  position: absolute;
-  top: 40%;
-  inset-inline: 1rem;
-  text-align: center;
-  font-weight: 700;
-}
-
-.js .scrubber {
-  display: block;
-  position: relative;
-  padding: 0 1.5rem;
-}
-.transport {
-  display: flex;
-  align-items: center;
-  gap: 0.35rem;
-  margin-bottom: 0.35rem;
-}
-.skip {
-  display: grid;
-  flex: none;
-  place-items: center;
-  width: 2.1rem;
-  height: 2.1rem;
-  padding: 0;
-}
-.skip svg {
-  width: 1.1rem;
-  height: 1.1rem;
-  fill: currentColor;
-}
-.readout {
-  flex: 1;
-  min-width: 0;
-  margin: 0 0 0 0.5rem;
-  white-space: nowrap;
-  overflow: hidden;
-  text-overflow: ellipsis;
-  font-size: 0.875rem;
-}
-/* The logo's playhead: now playing. */
-.readout::before {
-  content: "";
-  display: inline-block;
-  width: 0.6rem;
-  height: 0.6rem;
-  margin: 0 0.75rem 0 3px;
-  border-radius: 50%;
-  background: var(--live);
-  box-shadow: 0 0 0 3px color-mix(in srgb, var(--live) 30%, transparent);
-}
-.readout:has(.readout-title:empty)::before {
-  display: none;
-}
-.readout-date {
-  font-weight: 700;
-  color: var(--soft);
-  margin-right: 0.5rem;
-}
-.readout-title {
-  font-size: 1rem;
-  font-weight: 700;
-}
-/* From the top: density, the track cut into one segment per year, the years. */
-.bar {
-  position: relative;
-  height: 90px;
-  cursor: pointer;
-  touch-action: none;
-  user-select: none;
-}
-.density {
-  position: absolute;
-  inset: 0 0 36px;
-  width: 100%;
-  height: calc(100% - 36px);
-}
-.density path {
-  fill: color-mix(in srgb, var(--ink) 20%, var(--bg));
-}
-.played {
-  position: absolute;
-  inset: 0 0 32px;
-  overflow: hidden;
-  transform: translateX(-100%);
-}
-.layers {
-  position: relative;
-  height: 100%;
-  transform: translateX(100%);
-}
-.layers svg {
-  display: block;
-  width: 100%;
-  height: calc(100% - 4px);
-}
-.layers path {
-  fill: var(--branch);
-}
-.layers span {
-  position: absolute;
-  bottom: 0;
-  height: 4px;
-}
-/* One segment per year, stopping short of the next. A border stays visible with forced colours. */
-.layers span::before,
-.chapters > span::before {
-  content: "";
-  position: absolute;
-  inset: 0 3px auto 0;
-  box-sizing: border-box;
-  height: 4px;
-  border-top: 4px solid var(--live);
-  border-radius: 2px;
-}
-.peek {
-  position: absolute;
-  left: 1.5rem;
-  bottom: 98px;
-  width: 13rem;
-  padding: 0.4rem;
-  border: 2px solid var(--ink);
-  border-radius: 14px;
-  background: var(--paper);
-  pointer-events: none;
-}
-.peek-media,
-.peek-date,
-.peek-title {
-  display: block;
-}
-.peek-date {
-  margin-top: 0.25rem;
-  font-size: 0.75rem;
-  font-weight: 700;
-  color: var(--soft);
-}
-.peek-title {
-  font-size: 0.8125rem;
-  font-weight: 700;
-  line-height: 1.3;
-}
-.chapters {
-  position: absolute;
-  inset: auto 0 0;
-  height: 36px;
-}
-.chapters > span {
-  position: absolute;
-  top: 0;
-  height: 100%;
-  padding-top: 20px;
-  font-family: var(--display);
-  font-size: 0.75rem;
-  line-height: 16px;
-  white-space: nowrap;
-  container-type: inline-size;
-}
-.chapters > span::before {
-  border-top-color: color-mix(in srgb, var(--ink) 28%, var(--bg));
-}
-.chapters .short {
-  display: none;
-}
-/* A year with few events gets a narrow chapter: shorten its label, then drop it. */
-@container (max-width: 2.6rem) {
-  .chapters .long {
+  ::-webkit-scrollbar {
+    width: 10px;
+    height: 10px;
+  }
+  ::-webkit-scrollbar-button {
     display: none;
   }
-  .chapters .short {
-    display: inline;
+  ::-webkit-scrollbar-thumb {
+    background: var(--color-thumb) content-box;
+    border: 2px solid transparent;
+    border-radius: 999px;
   }
-}
-@container (max-width: 1.2rem) {
-  .chapters .long,
-  .chapters .short {
-    display: none;
+  ::-webkit-scrollbar-thumb:hover {
+    background-color: var(--color-soft);
   }
-}
-/* The knob is centred on the track. */
-.playhead {
-  position: absolute;
-  top: 0;
-  bottom: 34px;
-  left: -1px;
-  width: 2px;
-}
-.playhead span {
-  position: absolute;
-  bottom: -11px;
-  left: -10px;
-  width: 22px;
-  height: 22px;
-  border-radius: 50%;
-  background: var(--live);
-  border: 4px solid var(--paper);
-  box-shadow: 0 0 0 2px var(--live);
-  transition: transform 0.15s ease-out;
-}
-.bar:hover .playhead span,
-.bar:active .playhead span {
-  transform: scale(1.2);
-}
-.js footer {
-  padding: 0.4rem 1.5rem 0.6rem;
-}
-
-#filters {
-  position: fixed;
-  inset: 4rem 1rem auto auto;
-  margin: 0;
-  width: min(30rem, calc(100vw - 2rem));
-  max-height: calc(100dvh - 5rem);
-  overflow: auto;
-  padding: 1rem 1.25rem;
-  color: var(--ink);
-  background: var(--paper);
-  border: 2px solid var(--ink);
-  border-radius: 16px;
-  box-shadow: 0 16px 40px var(--shadow);
-}
-#filters fieldset {
-  border: 0;
-  margin: 0 0 1rem;
-  padding: 0;
-  display: flex;
-  flex-wrap: wrap;
-  gap: 0.5rem;
-}
-#filters legend {
-  font-weight: 700;
-  margin-bottom: 0.5rem;
-  padding: 0;
-}
-#filters label {
-  display: inline-flex;
-  align-items: center;
-  gap: 0.4rem;
-  padding: 0.2rem 0.75rem;
-  border: 2px solid var(--line);
-  border-radius: 999px;
-  cursor: pointer;
-}
-#filters label:has(:checked) {
-  border-color: var(--ink);
-  background: var(--bg);
-  font-weight: 700;
-}
-#filters label:has(:focus-visible) {
-  outline: 3px solid var(--ink);
-  outline-offset: 2px;
-}
-#filters input {
-  accent-color: var(--ink);
-  margin: 0;
-}
-#filters select {
-  width: 100%;
-  padding: 0.35rem 0.6rem;
-  font: inherit;
-  color: var(--ink);
-  background: var(--paper);
-  border: 2px solid var(--line);
-  border-radius: 10px;
-}
-.swatch {
-  width: 0.8rem;
-  height: 0.8rem;
-  border-radius: 50%;
-  background: var(--branch);
-}
-.filters-foot {
-  display: flex;
-  justify-content: space-between;
-  align-items: center;
-  margin: 0;
-}
-.filters-on {
-  display: inline-block;
-  min-width: 1.4rem;
-  border-radius: 999px;
-  background: var(--ink);
-  color: var(--paper);
-  font-size: 0.8125rem;
-}
-
-.sheet {
-  width: min(56rem, calc(100vw - 2rem));
-  max-height: calc(100dvh - 2rem);
-  padding: 0;
-  border: 1px solid var(--line);
-  border-radius: 18px;
-  background: var(--paper);
-  color: var(--ink);
-  overflow: auto;
-  overscroll-behavior: contain;
-  opacity: 0;
-  transition:
-    opacity 0.2s,
-    display 0.2s allow-discrete,
-    overlay 0.2s allow-discrete;
-}
-.sheet.has-list {
-  width: min(76rem, calc(100vw - 2rem));
-}
-.sheet[open] {
-  opacity: 1;
-}
-/* The dialog takes the focus on opening: the ring is for the controls inside. */
-.sheet:focus-visible {
-  outline: none;
-}
-@starting-style {
-  .sheet[open] {
-    opacity: 0;
+  #filters::-webkit-scrollbar-track,
+  .sheet::-webkit-scrollbar-track {
+    margin-block: 14px;
   }
-}
-.sheet::backdrop {
-  background: var(--backdrop);
-  overflow: hidden;
-  overscroll-behavior: contain;
-}
-
-.sheet-bar {
-  position: sticky;
-  top: 0;
-  z-index: 2;
-  display: flex;
-  gap: 0.5rem;
-  padding: 0.6rem 0.75rem;
-  background: var(--paper);
-}
-.sheet-close {
-  margin-left: auto;
-}
-[aria-disabled="true"] {
-  opacity: 0.4;
-  cursor: default;
-}
-.sheet-grid {
-  display: grid;
-  grid-template-columns: minmax(0, 1fr);
-  grid-template-areas: "media" "side" "text";
-}
-.sheet-media {
-  grid-area: media;
-  aspect-ratio: 16 / 9;
-  max-height: 62dvh;
-  width: 100%;
-  background: var(--shade);
-}
-.sheet-media > * {
-  width: 100%;
-  height: 100%;
-  display: block;
-}
-/* An embed whose scheme differs from the page gets an opaque white canvas while it loads. */
-.sheet-media iframe {
-  border: 0;
-  color-scheme: light;
-}
-.sheet-media .frame {
-  border-radius: 0;
-  aspect-ratio: auto;
-}
-/* With no image and no video, a low band. */
-.sheet-media:has(> .frame):not(:has(img)) {
-  aspect-ratio: auto;
-  height: clamp(6rem, 18dvh, 9rem);
-}
-.poster {
-  position: relative;
-  padding: 0;
-  border: 0;
-  border-radius: 0;
-  background: var(--shade);
-}
-.poster img {
-  width: 100%;
-  height: 100%;
-  object-fit: cover;
-}
-.poster::after {
-  content: "";
-  position: absolute;
-  left: 1rem;
-  bottom: 1rem;
-  width: 56px;
-  height: 56px;
-  border-radius: 50%;
-  background: var(--live);
-}
-.poster::before {
-  content: "";
-  position: absolute;
-  z-index: 1;
-  left: calc(1rem + 21px);
-  bottom: calc(1rem + 18px);
-  width: 18px;
-  height: 20px;
-  background: #fff;
-  clip-path: polygon(0 0, 100% 50%, 0 100%);
-}
-.sheet-side {
-  grid-area: side;
-  position: relative;
-}
-.sheet:not(.has-list) .sheet-side {
-  display: none;
-}
-.sheet-side h3 {
-  margin: 0;
-  padding: 0.75rem 1rem 0.5rem;
-}
-.sheet-side .moments li {
-  position: relative;
-  flex-direction: column;
-  gap: 0;
-  padding: 0.5rem 1rem;
-}
-.sheet-side .moments li:has(a):hover {
-  background: var(--bg);
-}
-.sheet-side .moments li[data-playing] {
-  background: color-mix(in srgb, var(--branch) 16%, var(--paper));
-}
-.sheet-side .moments time {
-  font-size: 0.8125rem;
-}
-.sheet-side .moments a {
-  font-size: 0.8125rem;
-}
-.sheet-side .moments a::after {
-  content: "";
-  position: absolute;
-  inset: 0;
-}
-.sheet-text {
-  grid-area: text;
-  padding: 1.25rem 2rem 2rem;
-}
-.sheet-date {
-  margin: 0;
-  font-weight: 700;
-  color: var(--soft);
-}
-.sheet h1 {
-  font-size: clamp(1.4rem, 3.2vw, 2.1rem);
-  line-height: 1.3;
-}
-.summary {
-  max-width: 62ch;
-  font-size: 1.125rem;
-}
-
-@media (min-width: 900px) {
-  .sheet.has-list .sheet-grid {
-    grid-template-columns: minmax(0, 1fr) 20rem;
-    grid-template-rows: auto 1fr;
-    grid-template-areas: "media side" "text side";
-  }
-  .sheet-side > section {
-    position: absolute;
-    inset: 0;
-    overflow: auto;
+  /* Only for Firefox: in Chrome the standard properties switch off the rules above. */
+  @supports not selector(::-webkit-scrollbar) {
+    :root {
+      scrollbar-color: var(--color-thumb) transparent;
+    }
+    #filters,
+    .sheet,
+    .sheet-side > section {
+      scrollbar-width: thin;
+    }
   }
 }
 
-.morphing .sheet {
-  transition: none;
-  opacity: 1;
-}
 ::view-transition-group(sheet) {
   animation-duration: 0.45s;
   animation-timing-function: cubic-bezier(0.2, 0.8, 0.2, 1);
@@ -1178,177 +186,4 @@ footer p {
   height: 100%;
   object-fit: cover;
   overflow: clip;
-}
-
-@media (max-width: 900px) {
-  .js .intro {
-    display: none;
-  }
-}
-
-@media (max-width: 700px) {
-  .js header.top {
-    padding: 0.6rem 0.75rem;
-  }
-  .logo {
-    height: 1.5rem;
-  }
-  button {
-    padding: 0.25rem 0.7rem;
-    font-size: 0.875rem;
-  }
-  .theme-toggle {
-    width: 2.1rem;
-  }
-  .language {
-    --arrow-end: 0.65rem;
-    padding: 0.25rem 1.7rem 0.25rem 0.65rem;
-    font-size: 0.875rem;
-  }
-  .js .controls {
-    gap: 0.35rem;
-  }
-  .js .controls .repo {
-    display: none;
-  }
-  .js footer .repo {
-    display: inline-block;
-  }
-  .js .stage {
-    --lane-gap: 15px;
-    --pill: 14px;
-    --step: 220px;
-    --pad: 6px;
-    --cards: calc(var(--pad) + var(--band) + 10px);
-    /* Only the rails fade: the ring and the star of a card reach left of it. */
-    --faded: calc(var(--pad) + var(--band) + 2px);
-    --anchor: 9rem;
-  }
-  .js .viewport {
-    overflow: hidden auto;
-    overscroll-behavior-y: contain;
-    mask:
-      linear-gradient(
-          #000 calc(var(--anchor) - 2rem),
-          rgb(0 0 0 / 0.3) calc(var(--anchor) + 2rem)
-        )
-        left top / var(--faded) 100% no-repeat,
-      linear-gradient(#000 0 0) right top / calc(100% - var(--faded)) 100%
-        no-repeat;
-  }
-  .js .big .card::after {
-    translate: -15% -40%;
-  }
-  .js .track {
-    overflow: clip;
-    width: 100%;
-    height: calc(100cqh + (var(--count) - 1) * var(--step));
-  }
-  .js .years span {
-    top: calc(var(--anchor) + var(--x) * var(--step) * var(--k));
-    left: calc(var(--cards) + (100% - var(--cards)) / 2);
-    font-size: 6rem;
-  }
-  /* The same drawing with its axes swapped: time runs downwards. */
-  .js .rails {
-    left: var(--pad);
-    top: var(--anchor);
-    transform-origin: 0 0;
-    transform: matrix(0, 1, 1, 0, 0, 0);
-  }
-  .rails path {
-    stroke-width: 4px;
-  }
-  .js .rail-name {
-    top: calc(var(--anchor) + var(--x) * var(--step) + 14px);
-    left: calc(var(--pad) + var(--lane) * var(--lane-gap));
-    width: var(--lane-gap);
-    min-width: 0;
-    height: calc((var(--to) - var(--x)) * var(--step) - 14px);
-    min-height: max-content;
-  }
-  .js .rail-name span {
-    writing-mode: vertical-rl;
-    top: 0.5rem;
-    left: auto;
-    width: var(--pill);
-    margin: 0 auto;
-    padding: 0.35rem 0;
-    font-size: 0.6875rem;
-  }
-  .js .events > li {
-    top: calc(var(--anchor) + var(--i) * var(--step));
-    bottom: auto;
-    left: 0;
-    width: 100%;
-    height: 0;
-    --width: calc((100cqw - var(--cards) - 0.75rem) * (var(--size) + 0.06));
-    --dot: calc(var(--pad) + (var(--lane) + 0.5) * var(--lane-gap));
-  }
-  .js .events > li.big {
-    --width: calc(100cqw - var(--cards) - 0.75rem);
-  }
-  .js .events article {
-    top: -1rem;
-    bottom: auto;
-    left: var(--cards);
-    translate: none;
-  }
-  .js .is-current.is-current article {
-    scale: none;
-  }
-  .js .events .stem {
-    top: -1px;
-    left: var(--dot);
-    width: calc(var(--cards) - var(--dot));
-    height: 2px;
-  }
-  .js .dot {
-    top: 0;
-    left: var(--dot);
-    width: 11px;
-    height: 11px;
-  }
-  .js .is-current .dot {
-    width: 15px;
-    height: 15px;
-  }
-  .js .card-title,
-  .js .big .card-title {
-    font-size: 0.8125rem;
-  }
-  .skip {
-    width: 1.9rem;
-    height: 1.9rem;
-  }
-  .readout {
-    margin-left: 0.25rem;
-    font-size: 0.75rem;
-  }
-  .readout-title {
-    font-size: 0.875rem;
-  }
-  .js .scrubber {
-    padding: 0 0.75rem;
-  }
-  .js footer {
-    padding: 0.3rem 0.75rem 0.5rem;
-    font-size: 0.6875rem;
-  }
-  .sheet-text {
-    padding: 1rem 1.1rem 1.5rem;
-  }
-}
-
-@media (prefers-reduced-motion: reduce) {
-  .sheet,
-  .js article,
-  .js .frame,
-  .js .card::before,
-  .playhead span {
-    transition: none;
-  }
-  .js .is-current article {
-    scale: none !important;
-  }
 }

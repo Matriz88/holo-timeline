@@ -3,7 +3,7 @@ import { file, glob } from 'astro/loaders';
 import { z } from 'astro/zod';
 
 const OFFICIAL = ['ytimg.com', 'hololivepro.com', 'hololive.tv', 'cover-corp.com', 'hololive-official-cardgame.com'];
-// Shared hosts, limited to the folder of COVER's archive and of the hololive wiki.
+// These hosts also serve other sites, so only one folder of each is allowed.
 const SHARED = [
   ['images.microcms-assets.io', '/assets/6368857617454c2591b02acff18e76bb/'],
   ['static.wikitide.net', '/hololivewiki/'],

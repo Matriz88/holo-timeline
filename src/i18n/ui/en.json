@@ -26,6 +26,8 @@
   "introHint": "Scroll or drag the bar below.",
   "timeline": "Timeline position",
   "close": "Close",
+  "mobileNotice": "For a better experience, view this site on desktop.",
+  "mobileNoticeContinue": "Continue anyway",
   "playVideo": "Play video",
   "noVideo": "No video available",
   "showVideo": "Show video",
@@ -36,6 +38,7 @@
   "filters": "Filters",
   "branches": "Branches",
   "types": "Kinds of events",
+  "highlightsOnly": "Major events only",
   "showAll": "Show all",
   "noMatches": "No events match these filters.",
   "eventCount": "{shown} of {total} events"

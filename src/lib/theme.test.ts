@@ -43,14 +43,14 @@ const contrast = (a: Rgb, b: Rgb) => {
 const mix = (a: Rgb, b: Rgb, share: number) => a.map((v, i) => v * share + b[i]! * (1 - share)) as Rgb;
 
 const pair = (token: string) => {
-  const [, light, dark] = css.match(new RegExp(`--${token}: light-dark\\((#\\w+), (#\\w+)\\)`))!;
+  const [, light, dark] = css.match(new RegExp(`--color-${token}: light-dark\\((#\\w+), (#\\w+)\\)`))!;
   return { light: rgb(light!), dark: rgb(dark!) };
 };
 
-const bg = pair('bg');
+const bg = pair('page');
 const paper = pair('paper');
 const ink = pair('ink');
-const shade = rgb(css.match(/--shade: (#\w+)/)![1]!);
+const shade = rgb(css.match(/--color-shade: (#\w+)/)![1]!);
 const white: Rgb = [255, 255, 255];
 
 const branches = branchesYaml

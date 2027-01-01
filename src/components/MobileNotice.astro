@@ -1,0 +1,14 @@
+---
+import { t } from '../i18n/ui';
+---
+
+<dialog
+  class="mobile-notice m-auto w-[min(22rem,calc(100vw-2rem))] rounded-2xl border-2 border-ink bg-paper p-5 text-center text-ink backdrop:bg-backdrop focus-visible:outline-none"
+  aria-labelledby="mobile-notice-text"
+  autofocus
+>
+  <p id="mobile-notice-text" class="mb-4 font-bold" data-i18n="mobileNotice">{t('mobileNotice')}</p>
+  <form method="dialog">
+    <button data-i18n="mobileNoticeContinue">{t('mobileNoticeContinue')}</button>
+  </form>
+</dialog>

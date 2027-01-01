@@ -7,6 +7,7 @@ import Filters from '../components/Filters.astro';
 import GitHubLink from '../components/GitHubLink.astro';
 import LanguageSelect from '../components/LanguageSelect.astro';
 import Logo from '../components/Logo.astro';
+import MobileNotice from '../components/MobileNotice.astro';
 import Scrubber from '../components/Scrubber.astro';
 import Stage from '../components/Stage.astro';
 import ThemeToggle from '../components/ThemeToggle.astro';
@@ -50,7 +51,6 @@ const shareImage = new URL(`${base}og.png`, Astro.site).href;
         if (saved === 'light' || saved === 'dark') {
           document.querySelector('meta[name="color-scheme"]').content = saved;
         }
-        // Hides the English page until the saved language is in, or for 3 seconds at most.
         if (locales.includes(localStorage.getItem(langKey))) {
           document.documentElement.classList.add('translating');
           setTimeout(() => document.documentElement.classList.remove('translating'), 3000);
@@ -75,12 +75,15 @@ const shareImage = new URL(`${base}og.png`, Astro.site).href;
     <meta name="twitter:card" content="summary_large_image" />
     <link rel="icon" type="image/svg+xml" href={`${base}favicon.svg`} />
   </head>
-  <body data-branches={JSON.stringify(list)}>
-    <header class="top">
-      <h1>
+  <body
+    class="bg-page text-ink js:grid js:h-dvh js:grid-cols-[minmax(0,1fr)] js:grid-rows-[auto_minmax(0,1fr)_auto_auto] js:overflow-hidden in-[.translating]:invisible in-[:lang(ko)]:break-keep in-[:lang(ko)]:wrap-anywhere"
+    data-branches={JSON.stringify(list)}
+  >
+    <header class="p-4 js:flex js:items-center js:justify-between js:gap-3 js:px-6 js:py-3 narrow:js:px-3 narrow:js:py-[0.6rem]">
+      <h1 class="font-display font-normal js:min-w-0">
         <Logo alt={`${t('siteTitlePrefix')}${t('siteTitleName')}`} />
       </h1>
-      <div class="controls">
+      <div class="hidden js:ml-auto js:flex js:gap-2 narrow:js:gap-[0.35rem]">
         <LanguageSelect />
         <ThemeToggle />
         <Filters
@@ -88,14 +91,14 @@ const shareImage = new URL(`${base}og.png`, Astro.site).href;
           types={['debut', 'live', 'milestone', 'media', 'company', 'departure']}
           talentGroups={talentGroups}
         />
-        <GitHubLink />
+        <GitHubLink class="grid w-[2.35rem] place-items-center rounded-full border-2 border-ink bg-paper narrow:js:hidden" />
       </div>
     </header>
 
     <Stage events={events} talents={talents} branches={branches} />
     <Scrubber events={events} branches={branches} />
 
-    <footer>
+    <footer class="p-4 text-center text-[0.75rem] leading-[1.4] text-soft js:px-6 js:pt-[0.4rem] js:pb-[0.6rem] narrow:js:px-3 narrow:js:pt-[0.3rem] narrow:js:pb-2 narrow:js:text-[0.6875rem]">
       <p>
         <span data-i18n="footer.disclaimer">{t('footer.disclaimer')}</span>{' '}
         <span data-i18n-rich="footer.credits">
@@ -108,16 +111,18 @@ const shareImage = new URL(`${base}og.png`, Astro.site).href;
             );
           })}
         </span>
-        <GitHubLink />
+        <GitHubLink class="ml-1 inline-block p-[3px] align-middle js:hidden narrow:js:inline-block" />
       </p>
     </footer>
 
     <EventDialog />
+    <MobileNotice />
 
     <script>
       import '../scripts/theme';
       import '../scripts/player';
       import '../scripts/language';
+      import '../scripts/notice';
     </script>
   </body>
 </html>

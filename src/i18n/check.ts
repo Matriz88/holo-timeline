@@ -39,7 +39,6 @@ export function findTranslationErrors(lang: string, translation: Translation, en
   return errors;
 }
 
-/** Events shown in English, in part or in full. They do not stop the build. */
 export function findUntranslated(events: readonly TimelineEvent[], translations: Record<string, EventTranslation>): string[] {
   return events
     .filter(({ id, moments }) => {

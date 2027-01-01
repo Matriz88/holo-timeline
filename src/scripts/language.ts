@@ -73,9 +73,7 @@ select.addEventListener('change', () => {
   const lang = isLocale(select.value) ? select.value : DEFAULT_LOCALE;
   try {
     localStorage.setItem(LANG_KEY, lang);
-  } catch {
-    // With storage blocked the choice lasts until the page is closed.
-  }
+  } catch {}
   void show(lang);
 });
 

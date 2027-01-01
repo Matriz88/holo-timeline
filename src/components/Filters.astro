@@ -9,15 +9,40 @@ interface Props {
 }
 
 const { branches, types, talentGroups } = Astro.props;
+
+const fieldset = 'mb-4 flex flex-wrap gap-2';
+const legend = 'mb-2 p-0 font-bold';
+const option =
+  'inline-flex cursor-pointer items-center gap-[0.4rem] rounded-full border-2 border-line px-3 py-[0.2rem] has-checked:border-ink has-checked:bg-page has-checked:font-bold has-focus-visible:outline-3 has-focus-visible:outline-offset-2 has-focus-visible:outline-ink';
+const checkbox = 'm-0 accent-ink';
 ---
 
-<button type="button" class="control filters-toggle" popovertarget="filters">
-  <span data-i18n="filters">{t('filters')}</span> <span class="filters-on" hidden></span>
+<button type="button" popovertarget="filters">
+  <span data-i18n="filters">{t('filters')}</span> <span class="filters-on inline-block min-w-[1.4rem] rounded-full bg-ink text-[0.8125rem] text-paper" hidden></span>
 </button>
-<div id="filters" popover data-count={t('eventCount')} data-i18n-attr="data-count:eventCount">
-  <fieldset>
-    <legend data-i18n="talents">{t('talents')}</legend>
-    <select name="talent" aria-label={t('talents')} data-i18n-attr="aria-label:talents" autocomplete="off">
+<div
+  id="filters"
+  class="fixed inset-[4rem_1rem_auto_auto] m-0 max-h-[calc(100dvh-5rem)] w-[min(30rem,calc(100vw-2rem))] overflow-auto rounded-2xl border-2 border-ink bg-paper px-5 py-4 text-ink shadow-[0_16px_40px_var(--color-shadow)]"
+  popover
+  data-count={t('eventCount')}
+  data-i18n-attr="data-count:eventCount"
+>
+  <div class="mb-4">
+    <label class={option}>
+      <input class={checkbox} type="checkbox" name="highlight" />
+      <span class="text-[#ffc629]" aria-hidden="true">★</span>
+      <span data-i18n="highlightsOnly">{t('highlightsOnly')}</span>
+    </label>
+  </div>
+  <fieldset class={fieldset}>
+    <legend class={legend} data-i18n="talents">{t('talents')}</legend>
+    <select
+      class="w-full rounded-[10px] border-2 border-line bg-paper px-[0.6rem] py-[0.35rem] text-ink"
+      name="talent"
+      aria-label={t('talents')}
+      data-i18n-attr="aria-label:talents"
+      autocomplete="off"
+    >
       <option value="" data-i18n="allTalents">{t('allTalents')}</option>
       {talentGroups.map((group) => (
         <optgroup label={group.name}>
@@ -28,26 +53,26 @@ const { branches, types, talentGroups } = Astro.props;
       ))}
     </select>
   </fieldset>
-  <fieldset>
-    <legend data-i18n="branches">{t('branches')}</legend>
+  <fieldset class={fieldset}>
+    <legend class={legend} data-i18n="branches">{t('branches')}</legend>
     {branches.map((b) => (
-      <label style={`--branch: ${b.color}`}>
-        <input type="checkbox" name="branch" value={b.id} />
-        <span class="swatch"></span>
+      <label class={option} style={`--branch: ${b.color}`}>
+        <input class={checkbox} type="checkbox" name="branch" value={b.id} />
+        <span class="size-[0.8rem] rounded-full bg-(--branch)"></span>
         {b.name}
       </label>
     ))}
   </fieldset>
-  <fieldset>
-    <legend data-i18n="types">{t('types')}</legend>
+  <fieldset class={fieldset}>
+    <legend class={legend} data-i18n="types">{t('types')}</legend>
     {types.map((type) => (
-      <label>
-        <input type="checkbox" name="type" value={type} />
+      <label class={option}>
+        <input class={checkbox} type="checkbox" name="type" value={type} />
         <span data-i18n={`type.${type}`}>{t(`type.${type}`)}</span>
       </label>
     ))}
   </fieldset>
-  <p class="filters-foot">
+  <p class="flex items-center justify-between">
     <span class="filters-count" aria-live="polite"></span>
     <button type="button" data-reset data-i18n="showAll">{t('showAll')}</button>
   </p>

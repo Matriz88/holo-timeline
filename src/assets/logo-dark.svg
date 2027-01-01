@@ -1,12 +1,10 @@
 <svg xmlns="http://www.w3.org/2000/svg" viewBox="7 0 291 48" width="291" height="48" fill="none" stroke-width="4" stroke-linecap="round" stroke-linejoin="round">
-  <!-- Mark: a halo that doubles as a progress ring around a play button. -->
   <path stroke="#0b82b8" d="M26 4A15 15 0 1 1 13.01 11.5"/>
   <circle cx="16.36" cy="7.5" r="1.5" fill="#0b82b8"/>
   <circle cx="20.87" cy="4.9" r="1.5" fill="#0b82b8"/>
   <circle cx="13.01" cy="11.5" r="3.5" fill="#ff2d46"/>
   <path fill="#eaf6fb" stroke="#eaf6fb" d="M23 13 32 19 23 25Z"/>
 
-  <!-- holo -->
   <g stroke="#0b82b8">
     <path d="M54 4V34M54 22a8 8 0 0 1 16 0V34"/>
     <circle cx="86" cy="24" r="10"/>
@@ -14,7 +12,6 @@
     <circle cx="122" cy="24" r="10"/>
   </g>
 
-  <!-- Timeline -->
   <g stroke="#eaf6fb">
     <path d="M140 4h16M148 4V34"/>
     <path d="M164 16V34"/>
@@ -26,7 +23,6 @@
     <path d="M276 24h20a10 10 0 1 0-2.93 7.07"/>
   </g>
 
-  <!-- The dots of the two "i" are playheads. -->
   <g fill="#ff2d46">
     <circle cx="164" cy="6" r="3"/>
     <circle cx="246" cy="6" r="3"/>

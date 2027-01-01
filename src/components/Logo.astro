@@ -10,8 +10,8 @@ const files = import.meta.glob<ImageMetadata>('../assets/logo*.{svg,webp}', { ea
 const src = (file: string) => files[`../assets/${file}`]!.src;
 const sizes = { 340: '1x', 425: '1.25x', 510: '1.5x', 680: '2x', 1020: '3x' };
 const logos = [
-  { name: 'logo', visible: 'on-light' },
-  { name: 'logo-dark', visible: 'on-dark' },
+  { name: 'logo', visible: 'dark:hidden' },
+  { name: 'logo-dark', visible: 'hidden dark:inline' },
 ];
 ---
 
@@ -19,7 +19,7 @@ const logos = [
   <picture class={visible}>
     <source media="(max-width: 700px)" srcset={src(`${name}.svg`)} />
     <img
-      class="logo"
+      class="block h-14 w-auto max-w-full narrow:h-6"
       src={src(`${name}-340.webp`)}
       srcset={Object.entries(sizes).map(([width, density]) => `${src(`${name}-${width}.webp`)} ${density}`).join(', ')}
       width="340"

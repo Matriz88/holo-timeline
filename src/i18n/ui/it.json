@@ -26,6 +26,8 @@
   "introHint": "Scorri o trascina la barra in basso.",
   "timeline": "Posizione nella timeline",
   "close": "Chiudi",
+  "mobileNotice": "Per un'esperienza migliore, visita il sito da desktop.",
+  "mobileNoticeContinue": "Continua comunque",
   "playVideo": "Riproduci video",
   "noVideo": "Nessun video disponibile",
   "showVideo": "Mostra video",
@@ -36,6 +38,7 @@
   "filters": "Filtri",
   "branches": "Branch",
   "types": "Tipi di eventi",
+  "highlightsOnly": "Solo eventi principali",
   "showAll": "Mostra tutto",
   "noMatches": "Nessun evento corrisponde a questi filtri.",
   "eventCount": "{shown} di {total} eventi"

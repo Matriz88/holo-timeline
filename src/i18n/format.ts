@@ -17,7 +17,6 @@ export function formatDate(date: string, lang: string): string {
   }).format(Date.UTC(year, month - 1, day));
 }
 
-/** Odd items are the names of the `{slot}` placeholders, even items the text around them. */
 export const splitSlots = (text: string): string[] => text.split(/\{(\w+)\}/);
 
 export function translateEvent(event: TimelineEvent, translation?: EventTranslation): TimelineEvent {

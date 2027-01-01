@@ -9,10 +9,18 @@ const { candidates } = Astro.props;
 const [first, ...rest] = candidates;
 ---
 
-<span class="frame">
+<span
+  class:list={[
+    'frame bg-branch-deep @container relative block aspect-video w-full overflow-hidden rounded-[10px] in-data-[type=departure]:bg-branch-muted',
+    'before:frame-mark before:absolute before:top-[5%] before:right-[3cqw] before:aspect-square before:h-[90%] before:opacity-15',
+    'js:in-[.card]:shadow-[0_0_0_1px_var(--color-line)] js:in-[.event:not(.is-current)]:opacity-72',
+    'motion-safe:js:in-[.card]:transition-opacity motion-safe:js:in-[.card]:duration-250',
+  ]}
+>
   {
     first && (
       <img
+        class="absolute inset-0 size-full object-cover [background:inherit] data-[kind=portrait]:object-top in-data-[type=departure]:saturate-20"
         src={first.src}
         data-kind={first.kind}
         data-fallbacks={JSON.stringify(rest)}

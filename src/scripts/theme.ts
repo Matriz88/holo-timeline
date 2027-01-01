@@ -19,9 +19,7 @@ function save(choice: Scheme | null) {
   try {
     if (choice) localStorage.setItem(SCHEME_KEY, choice);
     else localStorage.removeItem(SCHEME_KEY);
-  } catch {
-    // With storage blocked the choice lasts until the page is closed.
-  }
+  } catch {}
 }
 
 document.querySelector('.theme-toggle')!.addEventListener('click', () => {

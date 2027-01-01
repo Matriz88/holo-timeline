@@ -3,7 +3,12 @@ import { LOCALES } from '../i18n/locales';
 import { t, uiStrings } from '../i18n/ui';
 ---
 
-<select class="language" aria-label={t('languageSelector')} data-i18n-attr="aria-label:languageSelector" autocomplete="off">
+<select
+  class="language select-arrows cursor-pointer appearance-none rounded-full border-2 border-ink py-[0.3rem] pr-[2.2rem] pl-[0.9rem] font-bold text-ink narrow:py-1 narrow:pr-[1.7rem] narrow:pl-[0.65rem] narrow:text-[0.875rem] forced-colors:appearance-auto"
+  aria-label={t('languageSelector')}
+  data-i18n-attr="aria-label:languageSelector"
+  autocomplete="off"
+>
   {LOCALES.map((lang) => (
     <option value={lang} lang={lang}>{uiStrings(lang).languageName}</option>
   ))}

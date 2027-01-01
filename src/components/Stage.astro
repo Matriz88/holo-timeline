@@ -15,38 +15,61 @@ const lanes = laneOrder(list);
 const dates = events.map((e) => e.date);
 const YEAR_GAP = 7.5;
 const span = `${dates[0]?.slice(0, 4)}–${dates.at(-1)?.slice(0, 4)}`;
+const introText = 'mb-2 text-[1.125rem] leading-normal';
 ---
 
-<main class="stage" style={`--count: ${events.length}; --lanes: ${lanes.length}`}>
-  <div class="years" aria-hidden="true" data-gap={YEAR_GAP}>
+<main
+  class="stage js:stage-metrics p-4 js:relative js:overflow-clip js:p-0 js:[container-type:size]"
+  style={`--count: ${events.length}; --lanes: ${lanes.length}`}
+>
+  <div
+    class="years hidden js:pointer-events-none js:absolute js:inset-0 js:block js:will-change-transform js:[--k:0.55] js:*:absolute js:*:top-[calc(50%+var(--drop))] js:*:left-[calc(50cqw+var(--x)*var(--step)*var(--k))] js:*:-translate-1/2 js:*:font-display js:*:text-[min(26cqh,13rem,30cqw)] js:*:leading-none js:*:text-[color-mix(in_srgb,#1fa9e0_9%,var(--color-page))] narrow:js:hidden"
+    aria-hidden="true"
+    data-gap={YEAR_GAP}
+  >
     {yearMarks(dates, YEAR_GAP).map(({ year, x }) => <span style={`--x: ${x}`}>{year}</span>)}
   </div>
-  <div class="viewport" tabindex="-1">
-    <div class="track">
-      <div class="intro">
-        <p class="intro-years">{span}</p>
-        <p data-i18n="intro">{t('intro')}</p>
-        <p class="intro-hint" data-i18n="introHint">{t('introHint')}</p>
+  <div
+    class="viewport js:stage-mask js:scrollbar-none js:absolute js:inset-0 js:overflow-x-auto js:overflow-y-hidden js:overscroll-x-contain narrow:js:overflow-x-hidden narrow:js:overflow-y-auto narrow:js:overscroll-y-contain"
+    tabindex="-1"
+  >
+    <div class="js:relative js:h-full js:w-[calc(100cqw+(var(--count)-1)*var(--step))] js:overflow-x-clip narrow:js:h-[calc(100cqh+(var(--count)-1)*var(--step))] narrow:js:w-full narrow:js:overflow-clip">
+      <div class="hidden js:@container js:absolute js:top-1/2 js:left-8 js:block js:w-[min(30rem,calc(50cqw-var(--big)*0.56-3rem))] js:-translate-y-1/2 js:rounded-[3rem] js:bg-page js:shadow-[0_0_48px_48px_var(--color-page)] compact:js:hidden">
+        <p class="mb-2 font-display text-[min(4.5rem,14cqw)] leading-[1.15] whitespace-nowrap">{span}</p>
+        <p class:list={[introText, 'font-display']} data-i18n="intro">{t('intro')}</p>
+        <p class:list={[introText, 'text-soft']} data-i18n="introHint">{t('introHint')}</p>
       </div>
-      <svg class="rails" viewBox={`0 0 ${events.length - 1} ${lanes.length}`} preserveAspectRatio="none" aria-hidden="true">
+      <svg
+        class="rails hidden js:absolute js:top-(--row) js:left-[50cqw] js:block js:h-(--band) js:w-[calc((var(--count)-1)*var(--step))] js:overflow-visible narrow:js:top-(--anchor) narrow:js:left-(--pad) narrow:js:origin-top-left narrow:js:[transform:matrix(0,1,1,0,0,0)]"
+        viewBox={`0 0 ${events.length - 1} ${lanes.length}`}
+        preserveAspectRatio="none"
+        aria-hidden="true"
+      >
         {list.map((branch) => (
-          <path data-branch={branch.id} style={`--branch: ${branch.color}`} d={railPath(branch, list, dates)} />
+          <path
+            class="fill-none stroke-(--branch) [stroke-width:6px] [stroke-linecap:round] [vector-effect:non-scaling-stroke] narrow:[stroke-width:4px]"
+            data-branch={branch.id}
+            style={`--branch: ${branch.color}`}
+            d={railPath(branch, list, dates)}
+          />
         ))}
       </svg>
       {list.map((branch) => {
         const { from, to } = railSpan(branch, dates);
         return (
           <div
-            class="rail-name"
+            class="rail-name hidden js:pointer-events-none js:absolute js:top-[calc(var(--row)+var(--lane)*var(--lane-gap))] js:left-[calc(50cqw+var(--x)*var(--step)+14px)] js:z-2 js:block js:h-(--lane-gap) js:w-[calc((var(--to)-var(--x))*var(--step)-14px)] js:min-w-max narrow:js:top-[calc(var(--anchor)+var(--x)*var(--step)+14px)] narrow:js:left-[calc(var(--pad)+var(--lane)*var(--lane-gap))] narrow:js:h-[calc((var(--to)-var(--x))*var(--step)-14px)] narrow:js:min-h-max narrow:js:w-(--lane-gap) narrow:js:min-w-0"
             aria-hidden="true"
             data-branch={branch.id}
             style={`--branch: ${branch.color}; --x: ${from}; --to: ${to}; --lane: ${lanes.indexOf(branch.id)}`}
           >
-            <span>{branch.name}</span>
+            <span class="js:bg-branch-deep js:sticky js:left-2 js:mt-[calc((var(--lane-gap)-var(--pill))/2)] js:block js:w-max js:rounded-full js:px-2 js:text-[0.75rem] js:leading-(--pill) js:font-bold js:whitespace-nowrap js:text-white narrow:js:top-2 narrow:js:left-auto narrow:js:mt-0 narrow:js:mr-auto narrow:js:ml-auto narrow:js:w-(--pill) narrow:js:pt-[0.35rem] narrow:js:pr-0 narrow:js:pb-[0.35rem] narrow:js:pl-0 narrow:js:text-[0.6875rem] narrow:js:[writing-mode:vertical-rl]">
+              {branch.name}
+            </span>
           </div>
         );
       })}
-      <ol class="events" aria-label={t('eventList')} data-i18n-attr="aria-label:eventList">
+      <ol class="events mx-auto max-w-[40rem] js:m-0 js:max-w-none" aria-label={t('eventList')} data-i18n-attr="aria-label:eventList">
         {events.map((event, i) => (
           <EventCard
             event={event}
@@ -59,7 +82,7 @@ const span = `${dates[0]?.slice(0, 4)}–${dates.at(-1)?.slice(0, 4)}`;
       </ol>
     </div>
   </div>
-  <p class="empty" hidden>
+  <p class="empty hidden js:absolute js:inset-x-4 js:top-[40%] js:my-4 js:block js:text-center js:font-bold" hidden>
     <span data-i18n="noMatches">{t('noMatches')}</span> <button type="button" data-reset data-i18n="showAll">{t('showAll')}</button>
   </p>
 </main>
