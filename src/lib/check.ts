@@ -10,14 +10,16 @@ export interface CheckInput {
       moments: { talents: string[] }[];
     }[];
   }[];
-  talents: { id: string; branch: string }[];
+  talents: { id: string; branch: string; image?: string | undefined }[];
   branches: { id: string; mergesInto?: string | undefined }[];
+  faces: string[];
 }
 
 const TALENTS_FILE = 'src/data/talents.yaml';
 const BRANCHES_FILE = 'src/data/branches.yaml';
+const FACES_FILE = 'src/data/faces.yaml';
 
-export function findDataErrors({ years, talents, branches }: CheckInput): string[] {
+export function findDataErrors({ years, talents, branches, faces }: CheckInput): string[] {
   const errors: string[] = [];
   const branchIds = new Set(branches.map((b) => b.id));
   const talentIds = new Set(talents.map((t) => t.id));
@@ -32,6 +34,12 @@ export function findDataErrors({ years, talents, branches }: CheckInput): string
     if (!branchIds.has(talent.branch)) {
       errors.push(`${TALENTS_FILE}: talent "${talent.id}" has unknown branch "${talent.branch}"`);
     }
+    if (talent.image && !faces.includes(talent.id)) {
+      errors.push(`${TALENTS_FILE}: talent "${talent.id}" has an image but no face in ${FACES_FILE}`);
+    }
+  }
+  for (const id of faces) {
+    if (!talentIds.has(id)) errors.push(`${FACES_FILE}: unknown talent "${id}"`);
   }
 
   for (const { file, year, events } of years) {

@@ -2,7 +2,15 @@
 import { formatDate } from '../i18n/format';
 import { DEFAULT_LOCALE } from '../i18n/locales';
 import { t } from '../i18n/ui';
-import { frameSize, imageCandidates, type TimelineEvent } from '../lib/timeline';
+import {
+  castOf,
+  frameSize,
+  groupPortraits,
+  imageCandidates,
+  isFarewell,
+  type Face,
+  type TimelineEvent,
+} from '../lib/timeline';
 import EventImage from './EventImage.astro';
 
 interface Talent {
@@ -10,6 +18,7 @@ interface Talent {
   url?: string | undefined;
   image?: string | undefined;
   icon?: string | undefined;
+  face?: Face | undefined;
 }
 
 interface Props {
@@ -22,8 +31,16 @@ interface Props {
 
 const { event, index, lane, branch, talents } = Astro.props;
 const videoUrl = (id: string) => `https://www.youtube.com/watch?v=${id}`;
-const cast = [...new Set([...event.talents, ...event.moments.flatMap((m) => m.talents)])];
-const video = event.youtube ?? event.moments.find((m) => m.youtube)?.youtube;
+const cast = castOf(event);
+const embed = (id: string | undefined) => (event.sensitive ? undefined : id);
+const video = embed(event.youtube ?? event.moments.find((m) => m.youtube)?.youtube);
+const images = imageCandidates(event, (id) => talents.get(id)?.image);
+const group = groupPortraits(event, (id) => {
+  const { image, face } = talents.get(id)!;
+  return image && face ? { src: image, face } : undefined;
+});
+const avatarOf = (id: string) => (event.sensitive ? undefined : (talents.get(id)?.icon ?? talents.get(id)?.image));
+const official = images.length > 0 || cast.some((id) => avatarOf(id));
 const date = formatDate(event.date, DEFAULT_LOCALE);
 const big = event.highlight;
 
@@ -37,7 +54,7 @@ const castItem = 'flex items-center gap-2';
   id={event.id}
   class:list={[
     'event mb-12',
-    'js:absolute js:top-0 js:bottom-0 js:left-[calc(50cqw+var(--i)*var(--step))] js:m-0 js:w-0 js:[&.is-current]:z-1',
+    'js:absolute js:top-0 js:bottom-0 js:left-[calc(50cqw+var(--i)*var(--step))] js:m-0 js:w-0 js:data-far:hidden js:[&.is-current]:z-1',
     'js:[--dot:calc(var(--row)+(var(--lane)+0.5)*var(--lane-gap))]',
     'narrow:js:top-[calc(var(--anchor)+var(--i)*var(--step))] narrow:js:bottom-auto narrow:js:left-0 narrow:js:h-0 narrow:js:w-full',
     'narrow:js:[--dot:calc(var(--pad)+(var(--lane)+0.5)*var(--lane-gap))]',
@@ -51,9 +68,12 @@ const castItem = 'flex items-center gap-2';
   data-label={date}
   data-branch={event.branch}
   data-type={event.type}
+  data-farewell={isFarewell(event.type) ? '' : undefined}
   data-highlight={big ? '' : undefined}
   data-video={video}
   data-talents={cast.join(' ')}
+  data-sensitive={event.sensitive ? '' : undefined}
+  hidden={event.sensitive}
 >
   <article
     class:list={[
@@ -71,12 +91,13 @@ const castItem = 'flex items-center gap-2';
         'js:before:absolute js:before:inset-x-0 js:before:top-0 js:before:aspect-video js:before:rounded-[10px] js:before:opacity-0 js:before:shadow-[0_0_0_4px_var(--branch)]',
         'motion-safe:js:before:transition-opacity motion-safe:js:before:duration-250',
         'js:in-[.is-current]:before:opacity-100 hover:js:before:opacity-100',
+        'js:in-data-farewell:before:shadow-[0_0_0_4px_var(--color-thumb)]',
         big &&
           'js:after:seal js:after:absolute js:after:top-0 js:after:left-0 js:after:aspect-square js:after:w-[clamp(28px,calc(var(--width)*0.16),44px)] js:after:-translate-x-[40%] js:after:-translate-y-[40%] js:after:rotate-30 js:after:[filter:drop-shadow(0_3px_4px_var(--color-shadow))] narrow:js:after:-translate-x-[15%]',
       ]}
       href={`#${event.id}`}
     >
-      <EventImage candidates={imageCandidates(event, (id) => talents.get(id)?.image)} />
+      <EventImage candidates={images} group={group} />
       <time
         class="card-date js:mt-[0.3rem] js:block js:text-[0.8125rem] js:font-bold js:text-soft"
         datetime={event.date}
@@ -92,17 +113,48 @@ const castItem = 'flex items-center gap-2';
       >
         {event.title}
       </h2>
+      {event.sensitive && (
+        <span
+          class:list={[
+            'eye-off hidden js:absolute js:top-0 js:block js:aspect-square js:w-[clamp(28px,calc(var(--width)*0.16),44px)] js:-translate-y-[40%] js:[filter:drop-shadow(0_3px_4px_var(--color-shadow))]',
+            big
+              ? 'js:right-0 js:translate-x-[40%] narrow:js:translate-x-[15%]'
+              : 'js:left-0 js:-translate-x-[40%] narrow:js:-translate-x-[15%]',
+          ]}
+          aria-hidden="true"
+        />
+      )}
     </a>
 
     <div class="details js:hidden">
       <p class="meta my-2 flex flex-wrap items-center gap-3">
-        <span class="bg-branch-deep rounded-full px-3 py-[0.05rem] font-bold text-white">{branch.name}</span>
-        <span data-i18n={`type.${event.type}`}>{t(`type.${event.type}`)}</span>
+        <span class="bg-branch-deep in-data-farewell:bg-branch-muted rounded-full px-3 py-[0.05rem] font-bold text-white">
+          {branch.name}
+        </span>
+        <span
+          class="in-data-farewell:rounded-full in-data-farewell:border-2 in-data-farewell:border-thumb in-data-farewell:px-3 in-data-farewell:text-soft"
+          data-i18n={`type.${event.type}`}
+        >
+          {t(`type.${event.type}`)}
+        </span>
+        {event.sensitive && (
+          <span class="flex items-center gap-1 text-soft">
+            <span class="eye-off size-6" aria-hidden="true" />
+            <span data-i18n="sensitiveEvent">{t('sensitiveEvent')}</span>
+          </span>
+        )}
+        {official && <span class="ml-auto text-[0.875rem] text-soft">© COVER</span>}
       </p>
       <p class="summary my-[1em] max-w-[62ch] text-[1.125rem]">{event.summary}</p>
       {event.youtube && (
         <p class="my-[1em]">
-          <a href={videoUrl(event.youtube)} target="_blank" rel="noopener" data-video={event.youtube} data-i18n="watch">
+          <a
+            href={videoUrl(event.youtube)}
+            target="_blank"
+            rel="noopener"
+            data-video={embed(event.youtube)}
+            data-i18n="watch"
+          >
             {t('watch')}
           </a>
         </p>
@@ -126,7 +178,7 @@ const castItem = 'flex items-center gap-2';
                     href={videoUrl(m.youtube)}
                     target="_blank"
                     rel="noopener"
-                    data-video={m.youtube}
+                    data-video={embed(m.youtube)}
                     data-i18n="watch"
                   >
                     {t('watch')}
@@ -160,7 +212,7 @@ const castItem = 'flex items-center gap-2';
           <ul class="flex flex-wrap gap-x-5 gap-y-3">
             {cast.map((id) => {
               const talent = talents.get(id)!;
-              const avatar = talent.icon ?? talent.image;
+              const avatar = avatarOf(id);
               const portrait = (
                 <span class="bg-branch-tint relative size-14 flex-none overflow-hidden rounded-full" aria-hidden="true">
                   <svg

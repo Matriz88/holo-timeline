@@ -97,6 +97,7 @@ events:
     branch: hololive-production
     highlight: true
     sources:
+      - "https://cover-corp.com/news/detail/20230217_notice_c"
       - "https://twitter.com/achan_UGA/status/1640261311031549953"
       - "https://hololive.wiki/wiki/Hololive_Production/History"
   - id: kobo-kanaeru-2m
@@ -222,7 +223,7 @@ events:
     date: "2023-08-31"
     title: "Noir Vesper and Magni Dezmond graduate"
     summary: "After a hiatus, the two TEMPUS members graduate without a farewell stream."
-    type: departure
+    type: graduation
     branch: holostars-english
     talents: [noir-vesper, magni-dezmond]
     sources:

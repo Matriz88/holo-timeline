@@ -34,7 +34,7 @@ hololive-gen1-debut:
     - "Hitomi Chris デビュー"
 hitomi-chris-contract-end:
   title: "Hitomi Chris、契約解除"
-  summary: "デビューから数週間で、カバーはHitomi Chrisとの契約を解除しました。"
+  summary: "カバーはHitomi Chrisとの契約解除を発表しました。"
 sakura-miko-debut:
   title: "さくらみこ、デビュー"
   summary: "さくらみこが、カバーがマネジメントする個人VTuberとして活動を始めました。"
@@ -247,8 +247,8 @@ azki-5th-live:
   title: "AZKi 5th LIVE「R.I.P AZHOOD」"
   summary: "AZKiがイノナカミュージック時代の5thソロライブを開催しました。"
 tsukishita-kaoru-contract-end:
-  title: "月下カオル、契約解除"
-  summary: "月下カオルとカバーの契約が解除されました。"
+  title: "月下カオル、契約終了"
+  summary: "月下カオルとカバーの契約が終了しました。"
 hololive-gen5-debut:
   title: "ホロライブ5期生デビュー"
   summary: "ラミィ、ねね、ぼたん、アロエ、ポルカが5日連続でデビューしました。"
@@ -263,7 +263,7 @@ minato-aqua-first-solo-live:
   summary: "あくあがソロでのアニバーサリーライブを開催しました。"
 mano-aloe-graduation:
   title: "魔乃アロエ、卒業"
-  summary: "2週間の謹慎を経て、魔乃アロエは活動を続けないことを決め、ホロライブを卒業しました。"
+  summary: "魔乃アロエがホロライブを卒業しました。"
 hololive-english-myth-debut:
   title: "ホロライブEnglish -Myth- デビュー"
   summary: "カリオペ、キアラ、イナ、ぐら、アメリアの5人で英語圏向けブランチが始動しました。"
@@ -277,8 +277,8 @@ soraz-special-live:
   title: "SorAZ Special Live「刹那的クロニクル」"
   summary: "ときのそらとAZKiがSorAZとして共演しました。"
 coco-haato-suspension-2020:
-  title: "桐生ココと赤井はあと、3週間の謹慎処分"
-  summary: "カバーは理由として、機密情報の開示と、一部地域の在住者への配慮に欠けた発言を挙げました。同社がガイドラインと社内コミュニケーションの不備を認めたのち、2人は10月19日に活動を再開しました。"
+  title: "桐生ココと赤井はあと、3週間の活動自粛"
+  summary: "カバーは桐生ココと赤井はあとの3週間の活動自粛を発表しました。2人は10月19日に活動を再開しました。"
 gawr-gura-1m:
   title: "がうる・ぐら、登録者100万人突破"
   summary: "がうる・ぐらがデビューから数週間で、ホロライブプロダクション初のチャンネル登録者数100万人を突破しました。"
@@ -294,13 +294,13 @@ hololive-china-closure:
     - "Rosalyn 卒業"
 hololive-sports-festival-2020:
   title: "Minecraftで第1回ホロライブ大運動会"
-  summary: "さくらみことと大神ミオが、共有サーバーで紅白対抗の運動会を開きました。5時間を超える熱戦の末、125対110で白組が勝利しました。"
+  summary: "さくらみこと大神ミオが、共有サーバーで紅白対抗の運動会を開きました。5時間を超える熱戦の末、125対110で白組が勝利しました。"
 tokino-sora-parallel-time:
   title: "ときのそら 2nd Live「Parallel Time」"
   summary: "そらが2回目のソロライブを、配信向けの演出を施したオンライン3Dライブとして開催しました。アルバム『ON STAGE!』から1か月後のことです。"
 kagami-kira-graduation:
   title: "鏡見キラ、卒業"
-  summary: "鏡見キラが健康上の懸念を理由に活動を終了しました。"
+  summary: "鏡見キラが活動を終了しました。"
 hololive-id-gen2-debut:
   title: "ホロライブインドネシア2期生デビュー"
   summary: "オリー、アーニャ、レイネが3日連続でデビューしました。"
@@ -381,7 +381,7 @@ suisei-first-solo-live:
   summary: "星街すいせいが豊洲PITで自身初のソロライブを開催しました。ゲストにはAZKiも出演しました。"
 hololive-sports-festival-2021:
   title: "第2回ホロライブ大運動会"
-  summary: "さくらみことと大神ミオがMinecraftで紅白対抗の運動会を主催しました。日本、インドネシア、英語圏のメンバーがそろって参加したのはこれが初めてで、白組が勝利しました。"
+  summary: "さくらみこと大神ミオがMinecraftで紅白対抗の運動会を主催しました。日本、インドネシア、英語圏のメンバーがそろって参加したのはこれが初めてで、白組が勝利しました。"
 hololive-fantasy-first-live:
   title: "hololive Fantasy 1st Live「FAN FUN ISLAND」"
   summary: "3期生がユニットとして初のライブを開催しました。"
@@ -408,7 +408,7 @@ stars-collection-anime:
   summary: "ホロスターズ独自の3Dショートアニメシリーズが始まりました。"
 uruha-rushia-contract-termination:
   title: "潤羽るしあ、契約解除"
-  summary: "カバーは、情報漏洩を含む契約違反を確認し、潤羽るしあとの契約を解除しました。"
+  summary: "カバーは潤羽るしあとの契約解除を発表しました。"
 mori-calliope-2m:
   title: "森カリオペ、登録者200万人突破"
   summary: "森カリオペがホロライブEnglishで2人目となるチャンネル登録者数200万人を突破しました。"
@@ -510,7 +510,7 @@ holostars-uproar-3d-debuts:
     - "夜十神封魔 3Dお披露目"
 hololive-sports-festival-2022:
   title: "第3回ホロライブ大運動会"
-  summary: "さくらみことと大神ミオが再びMinecraftの運動会を企画し、大空スバルも競技に参加しながら運営を手伝いました。"
+  summary: "さくらみこと大神ミオが再びMinecraftの運動会を企画し、大空スバルも競技に参加しながら運営を手伝いました。"
 tokino-sora-5th-anniversary-live:
   title: "ときのそら 5th Anniversary Live"
   summary: "ときのそらがライブ『宇宙(そら)と時空(とき)のミルキーウェイ』で活動5周年を祝いました。"
@@ -661,7 +661,7 @@ houshou-marine-3m:
   summary: "マリンが、がうる・ぐら、キズナアイに次いで、VTuberとして3人目となるYouTubeチャンネル登録者数300万人突破を果たしました。"
 yozora-mel-contract-termination:
   title: "夜空メル、契約解除"
-  summary: "カバーは、第三者への情報共有を含む契約違反を理由に、夜空メルとの契約を解除しました。"
+  summary: "カバーは夜空メルとの契約解除を発表しました。"
 soraz-major-debut-live:
   title: "SorAZ Major Debut Live「First Gravity」"
   summary: "ときのそらとAZKiが、ユニット「SorAZ」のメジャーデビューを記念するライブを開催しました。"
@@ -685,7 +685,7 @@ tokino-sora-6th-anniversary-party:
   summary: "東京の山野ホールで1日2公演を行い、ホロライブ最初のタレントの活動6周年を記念しました。"
 sakura-miko-2m:
   title: "さくらみこ、登録者200万人突破"
-  summary: "みこがゆったりした質問コーナー配信の中で、YouTubeのチャンネル登録者数200万人を突破しました。100万人到達から3年弱のことです。"
+  summary: "みこが質問コーナー配信の中で、YouTubeのチャンネル登録者数200万人を突破しました。100万人到達から3年弱のことです。"
 hololive-dreamhack-melbourne:
   title: "メルボルンでホロライブ初の豪州公演"
   summary: "DreamHack Melbourne 2024の一環として、マリン、トワ、オリー、レイネ、カリオペ、ベールズがロッド・レーバー・アリーナで公演しました。"
@@ -694,7 +694,7 @@ minato-aqua-2m:
   summary: "あくあが卒業の数か月前、配信中にYouTubeのチャンネル登録者数200万人を突破しました。"
 hololive-gamers-fes-2024:
   title: "hololive GAMERS fes. 超超超超ゲーマーズ"
-  summary: "ホロライブゲーマーズ初のリアルイベントが、5月25日と26日に国立代々木競技場第一体育館で開催されました。フブキ、おかゆ、ころねがゲストと共に出演し、大神ミオは体調不良のため欠席しました。"
+  summary: "ホロライブゲーマーズ初のリアルイベントが、5月25日と26日に国立代々木競技場第一体育館で開催されました。フブキ、おかゆ、ころねがゲストと共に出演し、大神ミオは欠席しました。"
 hololive-gen1-princess-party:
   title: "1期生6周年3Dライブ「Princess Party」"
   summary: "アキ、はあと、フブキ、まつりが、3Dライブと新ユニット曲「Secret Garden」で6周年を祝いました。"
@@ -717,7 +717,7 @@ hololive-night-dodgers:
   summary: "ホロライブがロサンゼルス・ドジャースと組み、球場でのコラボナイトを開催しました。"
 hizaki-gamma-contract-termination:
   title: "緋崎ガンマ、契約解除"
-  summary: "カバーはUPROAR!!の緋崎ガンマとの契約を解除しました。"
+  summary: "カバーは緋崎ガンマとの契約解除を発表しました。"
 hololive-ark-2024:
   title: "共有サーバーで「hololive ARK」開幕"
   summary: "兎田ぺこらが主催する、約9日間の恐竜サバイバル企画です。開始前に40人を超えるメンバーが参加を表明しました。"
@@ -777,7 +777,7 @@ regloss-3d-debut-live:
   summary: "ReGLOSSが3Dでパフォーマンスを披露し、新衣装をお披露目しました。"
 jftc-recommendation-cover:
   title: "公正取引委員会、カバーに勧告"
-  summary: "公正取引委員会は、下請事業者が追加の代金なしで納品物のやり直しをさせられていたと認定し、同社に補償と再発防止を求めました。"
+  summary: "公正取引委員会は、下請法に基づきカバーに勧告しました。"
 sakura-miko-first-live:
   title: "さくらみこ 1st Live「flower fantasista!」"
   summary: "みこが有明アリーナで自身初のソロライブを開催しました。"
@@ -828,7 +828,7 @@ suisei-budokan-supernova:
   summary: "すいせいが日本武道館でのソロライブという長年の目標を実現しました。"
 hololive-minecraft-new-world:
   title: "ホロライブの新Minecraftワールド始動"
-  summary: "新しい共有サーバーによって、新人もベテランも同じスタート地点に立ちました。3月2日まで開放され、その月のVTuber配信の視聴を席巻しました。"
+  summary: "新しい共有サーバーによって、新人もベテランも同じスタート地点に立ちました。3月2日まで開放されました。"
 fubuki-first-solo-live:
   title: "白上フブキ 1stソロライブ「ANTHEM」"
   summary: "フブキが自身初のソロライブを開催しました。"
@@ -914,7 +914,7 @@ tokino-sora-8th-anniversary-party:
   summary: "10月1日と2日の2夜、そらが神奈川のCLUB CITTA'をダンスフロアに変え、活動8周年を祝いました。"
 hiodoshi-ao-graduation:
   title: "火威青、卒業"
-  summary: "ReGLOSSの火威青が、卒業配信を行わずに卒業しました。"
+  summary: "ReGLOSSの火威青が活動を終了しました。"
 promise-2nd-anniversary-concert:
   title: "-Promise- 2周年コンサート「Promise 2 You」"
   summary: "IRyS、クロニー、ベールズが無料のオンラインコンサートでユニット2周年を祝いました。台北と高雄の映画館でも上映されました。"
@@ -972,7 +972,7 @@ takanashi-kiara-ninomae-inanis-concert:
   summary: "小鳥遊キアラと一伊那尓栖が、The Wilternで2夜にわたる公演の主役を務めました。"
 holostars-management-change:
   title: "カバー、ホロスターズの運営体制を変更"
-  summary: "カバーは、日本の所属タレント12人について、会社主導のグループ活動を終了すると発表しました。支援は個人活動が主軸となり、楽曲、グッズ、スタジオ利用には制限が設けられます。"
+  summary: "カバーは、日本の所属タレント12人について、会社主導のグループ活動を終了し、個人活動を主軸とする方針に移行すると発表しました。"
 shishiro-cup-offline-2026:
   title: "「獅白杯」オフライン大会、横浜BUNTAIで開催"
   summary: "獅白ぼたんが主催する『ストリートファイター6』大会の第4回が、団体戦もある2日間のリアルイベントになりました。"

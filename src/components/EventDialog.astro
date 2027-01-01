@@ -7,6 +7,7 @@ import { t } from '../i18n/ui';
     'sheet m-auto max-h-[calc(100dvh-2rem)] w-[min(56rem,calc(100vw-2rem))] overflow-auto overscroll-contain rounded-[18px] border border-line bg-paper p-0 text-ink [&.has-list]:w-[min(76rem,calc(100vw-2rem))]',
     'opacity-0 transition-[opacity,display,overlay] transition-discrete duration-200 open:opacity-100 starting:open:opacity-0',
     'motion-reduce:transition-none in-[.morphing]:opacity-100 in-[.morphing]:transition-none',
+    'data-farewell:border-2 data-farewell:border-thumb',
     // The dialog takes the focus on opening: the ring is for the controls inside.
     'focus-visible:outline-none backdrop:overflow-hidden backdrop:overscroll-contain backdrop:bg-backdrop',
   ]}
@@ -16,7 +17,8 @@ import { t } from '../i18n/ui';
   data-show-label={t('showVideo')}
   data-i18n-attr="data-play-label:playVideo;data-show-label:showVideo"
 >
-  <div class="sticky top-0 z-2 flex gap-2 bg-paper px-3 py-[0.6rem]">
+  {/* Static while a video is loaded: YouTube allows nothing on top of its player. */}
+  <div class="sticky top-0 z-2 flex gap-2 bg-paper px-3 py-[0.6rem] in-[.sheet:has(iframe)]:static">
     <button type="button" data-browse="-1" data-i18n="previousEvent">
       {t('previousEvent')}
     </button>
@@ -34,7 +36,9 @@ import { t } from '../i18n/ui';
         // An embed whose scheme differs from the page gets an opaque white canvas while it loads.
         '[&_iframe]:border-0 [&_iframe]:scheme-light [&_.frame]:aspect-auto [&_.frame]:rounded-none',
         'has-[>.frame]:not-has-[img]:aspect-auto has-[>.frame]:not-has-[img]:h-[clamp(6rem,18dvh,9rem)]',
-        'in-data-[type=departure]:[&_img]:saturate-20',
+        // YouTube asks for 200px at least, and a 16:9 cover crops nothing but the thumbnail's black bars.
+        'has-[>iframe]:min-h-[200px] has-[>button]:min-h-[200px] has-[>button]:grid has-[>button]:[container-type:size]',
+        '[&>button]:m-auto [&>button]:aspect-video [&>button]:h-auto [&>button]:w-[min(100cqw,177.78cqh)]',
       ]}
     ></div>
     <div class="sheet-side relative hidden [grid-area:side] in-[.has-list]:block wide:*:absolute wide:*:inset-0 wide:*:overflow-auto"></div>

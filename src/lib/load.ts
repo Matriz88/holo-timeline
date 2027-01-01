@@ -3,10 +3,11 @@ import { findDataErrors } from './check';
 import { sortEvents, type TimelineEvent } from './timeline';
 
 export async function loadTimeline() {
-  const [yearEntries, talentEntries, branchEntries] = await Promise.all([
+  const [yearEntries, talentEntries, branchEntries, faceEntries] = await Promise.all([
     getCollection('years'),
     getCollection('talents'),
     getCollection('branches'),
+    getCollection('faces'),
   ]);
 
   const branches = branchEntries.map(({ id, data: { colorDark, ...data } }) => ({
@@ -15,7 +16,8 @@ export async function loadTimeline() {
     color: colorDark ? `light-dark(${data.color}, ${colorDark})` : data.color,
     mergesInto: data.mergesInto?.id,
   }));
-  const talents = talentEntries.map(({ id, data }) => ({ ...data, id, branch: data.branch.id }));
+  const faces = new Map(faceEntries.map(({ id, data }) => [id, data]));
+  const talents = talentEntries.map(({ id, data }) => ({ ...data, id, branch: data.branch.id, face: faces.get(id) }));
   const years = yearEntries.map((entry) => ({
     file: entry.filePath ?? `src/content/events/${entry.id}.yaml`,
     year: entry.data.year,
@@ -27,7 +29,7 @@ export async function loadTimeline() {
     })),
   }));
 
-  const errors = findDataErrors({ years, talents, branches });
+  const errors = findDataErrors({ years, talents, branches, faces: [...faces.keys()] });
   if (errors.length > 0) throw new Error(`Invalid timeline data:\n- ${errors.join('\n- ')}`);
 
   return {

@@ -1,16 +1,21 @@
 ---
 import { t } from '../i18n/ui';
+import { available } from '../lib/filters';
 import { chapters, densityLayers, densityPath, laneOrder, type Branch } from '../lib/timeline';
 
 interface Props {
-  events: { date: string; branch: string }[];
+  events: { date: string; branch: string; sensitive: boolean }[];
   branches: Map<string, Branch & { color: string }>;
 }
 
 const { events, branches } = Astro.props;
-const dates = events.map((e) => e.date);
-const layers = densityLayers(events, laneOrder([...branches.values()]), dates);
-const years = chapters(dates);
+const visible = available(events, false);
+const dates = visible.map((e) => e.date);
+const layers = densityLayers(visible, laneOrder([...branches.values()]), dates);
+const scales = [
+  { name: 'default', years: chapters(dates) },
+  { name: 'sensitive', years: chapters(events.map((e) => e.date)) },
+];
 const place = (from: number, to: number) => `left: ${from * 100}%; width: ${(to - from) * 100}%`;
 const skips = [
   { by: -1, key: 'previousEvent', icon: 'M5 5h3v14H5zM19 5v14L9 12z' },
@@ -56,7 +61,7 @@ const segment =
     aria-label={t('timeline')}
     data-i18n-attr="aria-label:timeline"
     aria-valuemin="0"
-    aria-valuemax={events.length - 1}
+    aria-valuemax={visible.length - 1}
     aria-valuenow="0"
   >
     <svg
@@ -65,21 +70,25 @@ const segment =
       preserveAspectRatio="none"
       aria-hidden="true"
     >
-      <path class="fill-[color-mix(in_srgb,var(--color-ink)_20%,var(--color-page))]" d={densityPath(events, dates)} />
+      <path class="fill-[color-mix(in_srgb,var(--color-ink)_20%,var(--color-page))]" d={densityPath(visible, dates)} />
     </svg>
     <div class="absolute inset-x-0 bottom-0 h-9" aria-hidden="true">
-      {years.map(({ year, from, to }) => (
-        <span
-          class:list={[
-            '@container absolute top-0 h-full pt-5 font-display text-[0.75rem] leading-4 whitespace-nowrap',
-            segment,
-            'before:border-t-[color-mix(in_srgb,var(--color-ink)_28%,var(--color-page))]',
-          ]}
-          style={place(from, to)}
-        >
-          <span class="@max-[2.6rem]:hidden">{year}</span>
-          <span class="hidden @max-[2.6rem]:inline @max-[1.2rem]:hidden">{`’${String(year).slice(2)}`}</span>
-        </span>
+      {scales.map(({ name, years }) => (
+        <div data-scale={name} hidden={name !== 'default'}>
+          {years.map(({ year, from, to }) => (
+            <span
+              class:list={[
+                '@container absolute top-0 h-full pt-5 font-display text-[0.75rem] leading-4 whitespace-nowrap',
+                segment,
+                'before:border-t-[color-mix(in_srgb,var(--color-ink)_28%,var(--color-page))]',
+              ]}
+              style={place(from, to)}
+            >
+              <span class="@max-[2.6rem]:hidden">{year}</span>
+              <span class="hidden @max-[2.6rem]:inline @max-[1.2rem]:hidden">{`’${String(year).slice(2)}`}</span>
+            </span>
+          ))}
+        </div>
       ))}
     </div>
     <div
@@ -97,8 +106,12 @@ const segment =
             />
           ))}
         </svg>
-        {years.map(({ from, to }) => (
-          <span class:list={['absolute bottom-0 h-1', segment, 'before:border-t-live']} style={place(from, to)} />
+        {scales.map(({ name, years }) => (
+          <div data-scale={name} hidden={name !== 'default'}>
+            {years.map(({ from, to }) => (
+              <span class:list={['absolute bottom-0 h-1', segment, 'before:border-t-live']} style={place(from, to)} />
+            ))}
+          </div>
         ))}
       </div>
     </div>

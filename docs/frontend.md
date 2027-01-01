@@ -28,7 +28,7 @@ DESKTOP                                        UP TO 700px
 
 On screens wider than 900px, an intro panel with the year span sits at the start of the stage, left of the first frame.
 
-The footer is always present: unofficial fan site, not affiliated with COVER Corp., rights belong to their owners, wiki credit and licence.
+The footer is always present: unofficial fan site, not affiliated with COVER Corp., official images and videos belong to COVER Corporation and are removed on request (with a link to the repository's issues), wiki credit and licence. The [rights rules](content.md#rights-and-guidelines) apply to every change.
 
 ## Visual direction
 
@@ -43,7 +43,8 @@ A timeline in hololive style, with both a light and a dark theme.
 | Motion | one strong motion, the frame expanding into the event card; the rest is discreet |
 | Scrubber | a video player bar: density with one layer per branch, one chapter per year, the playhead knob, the "now playing" line with previous and next, and a preview of the event under the mouse |
 | Current event | larger frame with a branch-coloured ring, red dot, other frames dimmed; on the scrubber just the knob. Don't draw red lines across the stage or bar |
-| Departures | sober: muted colour, without festive effects |
+| Dimming | other frames at 72% opacity, plus a fade on one side of the stage. Both are deliberate, so keep them when checking the [rights rules](content.md#rights-and-guidelines) |
+| Farewells (`graduation`, `contract-end`) | sober: grey frame and ring, muted background, outlined label, without festive effects. Images keep their own colours |
 | Logo | `src/assets/logo.svg` (lettering as paths) and `logo-dark.svg`, used up to 700px. Wider screens get their WebP copies |
 | Link preview | `public/og.png`, 1200x630, dark logo centred on the dark `page` colour. Render it again when the logo changes |
 
@@ -58,7 +59,18 @@ A timeline in hololive style, with both a light and a dark theme.
     Dela Gothic One title         for rhythm, unrelated to importance
 ```
 
-Only highlights get the gold star sticker (navy outline, without a disc behind it), which straddles the top left corner. On desktop the rails sit `--drop` below the middle to leave room for the star, even below a two-line title.
+Two stickers straddle the top corners of a frame:
+
+```
+event                    left corner       right corner
+highlight                gold star         
+sensitive                crossed-out eye   
+highlight + sensitive    gold star         crossed-out eye
+```
+
+The star has a navy outline and no disc behind it. The eye (`eye-off`) sits on a grey disc, as sober as a farewell, so you can tell [sensitive events](content.md#sensitive-events) apart once they're shown. The same icon appears next to their checkbox in the filters and next to the "Sensitive event" label in the event card.
+
+On desktop the rails sit `--drop` below the middle to leave room for the stickers, even below a two-line title.
 
 ## Structure
 
@@ -78,7 +90,7 @@ flowchart LR
 index.astro
 ├── Logo, LanguageSelect, ThemeToggle, Filters, GitHubLink   header
 ├── Stage
-│   └── EventCard ── EventImage
+│   └── EventCard ── EventImage ── PortraitGroup
 ├── Scrubber
 ├── EventDialog
 └── MobileNotice
@@ -113,6 +125,8 @@ flowchart LR
 
 On desktop a vertical mouse wheel scrolls the stage sideways.
 
+With JavaScript on, only the events within 20 of the current one are drawn (`isNear`). This keeps opening the event card fast, since a modal dialog restyles everything drawn. Browser find and screen readers reach only those events.
+
 Events are evenly spaced, whatever their dates, so dragging the bar scrolls the stage at a constant rate:
 
 ```
@@ -128,7 +142,8 @@ The large years are evenly spaced; `yearPosition` moves their layer so the curre
 
 ```mermaid
 flowchart LR
-    E[all events] --> H{"major only?<br/>keeps highlight"}
+    E[all events] --> X{"sensitive?<br/>only if asked for"}
+    X --> H{"major only?<br/>keeps highlight"}
     H --> B{"branch<br/>any checked"}
     B --> Y{"type<br/>any checked"}
     Y --> T{"talent<br/>event or its moments[]"}
@@ -137,6 +152,18 @@ flowchart LR
 ```
 
 The density curve and the large years follow the filters too. The timeline stays around the current date, unless you pick a talent, in which case it starts from their first event.
+
+[Sensitive events](content.md#sensitive-events) don't just narrow the list like the other filters: they change what the timeline is made of. All the filtering is in `lib/filters.ts`.
+
+| | Box off (default) | Box on |
+| --- | --- | --- |
+| Positions, rails, density, years, totals, previous and next | as if they didn't exist | they count |
+| Page as built | `hidden` on their `li`, so nothing flashes on load | |
+| Link to one of them (`#id`) | ticks the box for that visit | opens it |
+| "Show all" | leaves the box off | leaves the box on |
+| Nothing to show, but hidden events match | a message with a button that ticks the box | |
+
+The scrubber has its year chapters built twice, one set for each state.
 
 The talent filter is kept in the address:
 
@@ -179,6 +206,8 @@ Opening a shared `#id` address skips `pushState`, so closing it uses `replaceSta
 ```
 
 Below 900px the moments move between the video and the text. Picking a moment's video replaces the cover.
+
+An event with an official image, video or talent picture shows "© COVER" next to its branch and type.
 
 ## Styling
 
@@ -225,7 +254,7 @@ The player also rewrites parts of the DOM, which the classes must survive:
 <div class="years js:*:absolute js:*:font-display">
 
 <!-- the player sets transform inline: translate-* would add to it -->
-<div class="played [transform:translateX(-100%)]">
+<div class="played transform-[translateX(-100%)]">
 ```
 
 ## Light and dark
@@ -275,13 +304,54 @@ A frame takes the first image that loads:
 flowchart TD
     A["event.image"] -- "missing or fails" --> B["event.youtube thumbnail"]
     B -- "missing or fails" --> C["first youtube in moments[]"]
-    C -- "missing or fails" --> D["first talent's image"]
-    D -- "missing or fails" --> E["branch colour with the logo's mark"]
+    C -- "missing or fails" --> S{"how many talents,<br/>moments[] included?"}
+    S -- one --> D["that talent's image"]
+    S -- several --> G["their images side by side"]
+    S -- none --> E["branch colour with the logo's mark"]
+    D -- "missing or fails" --> E
+    G -- "all missing or failing" --> E
 ```
+
+```
+talents: [azki]                          AZKi's portrait
+talents: [], moments[].talents: [azki]   AZKi's portrait
+talents: [omaru-polka, takane-lui]       both, side by side
+```
+
+For an event with several talents, still look for an official group picture of that very event, since it comes first. Don't go looking for one when the event is a farewell, a suspension or a change of management.
 
 The last step is the `before:frame-mark` layer in `EventImage.astro`, large and faint in a corner, always there under the image. When that's all there is, the media area in the dialog becomes a low band.
 
+A sensitive event has no candidates and no portraits in its cast, so it always shows that last step.
+
 An external image can vanish at any time, so move on to the next one and don't leave a gap. Use `loading="lazy"` and fixed dimensions.
+
+An image taller than it is wide, such as a poster, is cut from the top. Don't put CSS filters on any of them.
+
+### Several talents
+
+`groupPortraits` in `lib/timeline.ts` picks the portraits and `PortraitGroup.astro` draws them. The card, the preview on the bar and the dialog share that markup, and the width of each frame decides how many columns it shows:
+
+```
+frame at least 160px      120 to 160px           under 120px
++----+----+----+----+     +-----+-----+-----+    +-------+-------+
+| 1  | 2  | 3  | 4  |     |  1  |  2  |  4  |    |   1   |   4   |
+|    |    |    | +4 |     |     |     | +5  |    |       |   +6  |
++----+----+----+----+     +-----+-----+-----+    +-------+-------+
+nepox-ariake-arena: 8 talents
+```
+
+| Rule | Detail |
+| --- | --- |
+| Which four | spread along the cast, first and last included, among the talents with an `image` |
+| `+N` | every talent not on screen, including those without an `image`. Bottom right, below the faces |
+| A portrait fails to load | its column goes, the others share the room and `+N` goes up |
+| `graduation`, `contract-end`, or `wholeCast: true` | only if the cast is four at most and all of it fits with a portrait. Otherwise the mark, without `+N` |
+| `sensitive` | nobody |
+
+The group is the last resort: when the event has a picture or a video, it waits in a `<template>` that `scripts/images.ts` unpacks once all of those have failed.
+
+Each artwork is framed differently, so `portraitStyle` scales and moves it using [faces.yaml](content.md#talent): the eyes sit at 36% of the frame's height and the chin 12% below them. Scaling is the same on both axes and the column does the cropping.
 
 ### YouTube thumbnails
 
@@ -304,3 +374,12 @@ Only create the iframe when the visitor clicks:
 iframe.referrerPolicy = 'strict-origin-when-cross-origin'; // without a referrer: error 153
 iframe.src = `https://www.youtube-nocookie.com/embed/${id}?autoplay=1`;
 ```
+
+YouTube's rules shape the markup around it:
+
+| Rule | How `EventDialog.astro` keeps it |
+| --- | --- |
+| player at least 200x200px, from 320px up and in landscape | `min-h-[200px]` on `.sheet-media` |
+| nothing on top of the player | the header stops being sticky while there is an iframe |
+| thumbnails lose only their black bars | the cover stays 16:9 inside the media box, whatever its shape |
+| the card opens the event, the cover plays the video | frames in the timeline have no play button |

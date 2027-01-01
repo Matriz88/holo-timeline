@@ -14,12 +14,14 @@
   "sources": "出典",
   "source": "出典{n}",
   "type.debut": "デビュー",
-  "type.departure": "卒業・活動終了",
+  "type.graduation": "卒業",
+  "type.contract-end": "契約終了",
   "type.live": "ライブ・3D",
   "type.milestone": "記録・節目",
   "type.media": "リリース",
   "type.company": "会社・運営",
-  "footer.disclaimer": "非公式のファンサイトで、カバー株式会社とは関係ありません。すべての権利は各権利者に帰属します。",
+  "footer.disclaimer": "非公式のファンサイトで、カバー株式会社とは関係ありません。公式の画像と動画はカバー株式会社に帰属し、ご要望があれば削除します：{issues}。",
+  "footer.issues": "GitHubのIssueで連絡",
   "footer.credits": "出来事の情報は{wiki}をもとにしています（ライセンス：{license}）。文章は書き直しています。",
   "footer.wiki": "Hololive Production/History（Hololive Fan Wiki）",
   "intro": "ホロライブの歩みを、ひとつの年表に。",
@@ -41,5 +43,8 @@
   "highlightsOnly": "主な出来事のみ",
   "showAll": "すべて表示",
   "noMatches": "条件に一致する出来事はありません。",
-  "eventCount": "{total}件中{shown}件を表示"
+  "eventCount": "{total}件中{shown}件を表示",
+  "showSensitive": "センシティブな出来事を表示",
+  "sensitiveEvent": "センシティブな出来事",
+  "onlySensitive": "該当する出来事はすべてセンシティブな内容のため、非表示になっています。"
 }

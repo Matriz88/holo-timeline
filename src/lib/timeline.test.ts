@@ -1,5 +1,8 @@
 import { describe, expect, it } from 'vitest';
+import facePage from '../../tools/face.html?raw';
 import {
+  EYE_LINE,
+  EYE_TO_CHIN,
   barPoints,
   barToTrack,
   chapters,
@@ -12,14 +15,26 @@ import {
   yearMarks,
   yearPosition,
   dateToPosition,
+  castOf,
   frameSize,
+  groupPortraits,
+  hiddenCount,
   imageCandidates,
+  portraitStyle,
+  spread,
   monthlyDensity,
   positionToDate,
   sortEvents,
   timeRange,
   trackToBar,
+  isNear,
 } from './timeline';
+
+describe('isNear', () => {
+  it('keeps 20 events on each side of the current one', () => {
+    expect([79, 80, 100, 120, 121].map((index) => isNear(index, 100))).toEqual([false, true, true, true, false]);
+  });
+});
 
 describe('sortEvents', () => {
   it('orders by date, partial dates first, then by id', () => {
@@ -117,7 +132,7 @@ describe('barPoints', () => {
 });
 
 describe('imageCandidates', () => {
-  const base = { moments: [], talents: [], highlight: false };
+  const base = { moments: [], talents: [], highlight: false, sensitive: false };
   const portraits = (id: string) => (id === 'x' ? 'https://hololivepro.com/x.png' : undefined);
 
   it('follows image, video, moment video, talent', () => {
@@ -148,6 +163,117 @@ describe('imageCandidates', () => {
 
   it('is empty when nothing is available', () => {
     expect(imageCandidates(base, portraits)).toEqual([]);
+  });
+
+  it('falls back to the portrait of an only talent, wherever it is listed', () => {
+    const moments = [{ date: '2020', title: 'm', talents: ['x'] }];
+    for (const event of [
+      { ...base, talents: ['x'] },
+      { ...base, moments },
+      { ...base, talents: ['x'], moments },
+    ]) {
+      expect(imageCandidates(event, portraits)).toEqual([{ src: 'https://hololivepro.com/x.png', kind: 'portrait' }]);
+    }
+  });
+
+  it('shows no portrait when several talents are involved', () => {
+    const moments = [{ date: '2020', title: 'm', talents: ['y'] }];
+    expect(imageCandidates({ ...base, talents: ['x', 'y'] }, portraits)).toEqual([]);
+    expect(imageCandidates({ ...base, talents: ['x'], moments }, portraits)).toEqual([]);
+  });
+
+  it('shows no picture for a sensitive event', () => {
+    const event = { ...base, sensitive: true, talents: ['x'], youtube: 'aaaaaaaaaaa' };
+    expect(imageCandidates({ ...event, image: 'https://hololivepro.com/a.png' }, portraits)).toEqual([]);
+  });
+});
+
+describe('castOf', () => {
+  it('lists everyone once, moments included', () => {
+    const moments = [{ date: '2020', title: 'm', talents: ['b', 'c'] }];
+    expect(castOf({ talents: ['a', 'b'], moments })).toEqual(['a', 'b', 'c']);
+  });
+});
+
+describe('spread', () => {
+  const list = (n: number) => Array.from({ length: n }, (_, i) => i);
+
+  it('keeps a short list whole', () => {
+    expect(spread(list(4), 4)).toEqual([0, 1, 2, 3]);
+  });
+
+  it('picks along the whole list, first and last included', () => {
+    expect(spread(list(5), 4)).toEqual([0, 1, 3, 4]);
+    expect(spread(list(8), 4)).toEqual([0, 2, 5, 7]);
+  });
+});
+
+describe('groupPortraits', () => {
+  const face = { x: 50, eyes: 17, chin: 21 };
+  const event = {
+    talents: [] as string[],
+    moments: [],
+    type: 'live' as const,
+    sensitive: false,
+    wholeCast: false,
+  };
+  const of = (talents: string) => ({ ...event, talents: talents.split('') });
+  const portraitOf = (id: string) => (id === id.toLowerCase() ? { src: id, face } : undefined);
+  const shown = (group: ReturnType<typeof groupPortraits>) => group?.portraits.map((p) => p.src).join('');
+
+  it('is for several talents only', () => {
+    expect(groupPortraits(of('a'), portraitOf)).toBeUndefined();
+    expect(shown(groupPortraits(of('ab'), portraitOf))).toBe('ab');
+  });
+
+  it('shows four at most, and counts the whole cast', () => {
+    const group = groupPortraits(of('abcdefgh'), portraitOf)!;
+    expect(shown(group)).toBe('acfh');
+    expect(group.total).toBe(8);
+  });
+
+  it('chooses among the talents with an artwork', () => {
+    const group = groupPortraits(of('AbcdeF'), portraitOf)!;
+    expect(shown(group)).toBe('bcde');
+    expect(group.total).toBe(6);
+    expect(groupPortraits(of('AB'), portraitOf)).toBeUndefined();
+  });
+
+  it('shows nobody for a sensitive event', () => {
+    expect(groupPortraits({ ...of('ab'), sensitive: true }, portraitOf)).toBeUndefined();
+  });
+
+  it.each([{ type: 'graduation' as const }, { type: 'contract-end' as const }, { wholeCast: true }])(
+    'shows everyone or nobody with %o',
+    (change) => {
+      const group = (talents: string) => groupPortraits({ ...of(talents), ...change }, portraitOf);
+      expect(group('abcd')?.whole).toBe(true);
+      expect(group('abcde')).toBeUndefined();
+      expect(group('abC')).toBeUndefined();
+    },
+  );
+});
+
+describe('hiddenCount', () => {
+  it('counts the talents left out of a frame of that size', () => {
+    expect(hiddenCount(8, 4, 4)).toBe(4);
+    expect(hiddenCount(8, 4, 2)).toBe(6);
+    expect(hiddenCount(3, 3, 4)).toBe(0);
+    expect(hiddenCount(8, 3, 4)).toBe(5);
+  });
+});
+
+describe('portraitStyle', () => {
+  it('puts faces of any artwork at the same size and height', () => {
+    expect(portraitStyle({ x: 50, eyes: 15, chin: 18 })).toBe('width: 400cqh; left: calc(50cqw - 200cqh); top: -24cqh');
+    expect(portraitStyle({ x: 40, eyes: 30, chin: 36 })).toBe('width: 200cqh; left: calc(50cqw - 80cqh); top: -24cqh');
+  });
+});
+
+describe('tools/face.html', () => {
+  it('previews a face where the site puts it', () => {
+    expect(facePage).toContain(`const EYE_LINE = ${EYE_LINE};`);
+    expect(facePage).toContain(`const EYE_TO_CHIN = ${EYE_TO_CHIN};`);
   });
 });
 

@@ -8,6 +8,7 @@ const input = (over: Partial<CheckInput> = {}): CheckInput => ({
   years: [{ file, year: 2022, events: [event] }],
   talents: [{ id: 'sora', branch: 'jp' }],
   branches: [{ id: 'jp' }],
+  faces: [],
   ...over,
 });
 
@@ -30,6 +31,13 @@ describe('findDataErrors', () => {
     expect(findDataErrors(withEvent({ branch: 'xx' }))[0]).toContain('unknown branch "xx"');
     expect(findDataErrors(input({ branches: [{ id: 'jp', mergesInto: 'xx' }] }))[0]).toContain('merges into');
     expect(findDataErrors(input({ talents: [{ id: 'sora', branch: 'xx' }] }))[0]).toContain('talent "sora"');
+  });
+
+  it('asks for the face of every artwork, and of known talents only', () => {
+    const talents = [{ id: 'sora', branch: 'jp', image: 'https://hololivepro.com/sora.png' }];
+    expect(findDataErrors(input({ talents }))[0]).toContain('no face');
+    expect(findDataErrors(input({ talents, faces: ['sora'] }))).toEqual([]);
+    expect(findDataErrors(input({ faces: ['nobody'] }))[0]).toContain('unknown talent "nobody"');
   });
 
   it('rejects ids repeated across files', () => {

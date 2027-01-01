@@ -4,10 +4,7 @@ import { z } from 'astro/zod';
 
 const OFFICIAL = ['ytimg.com', 'hololivepro.com', 'hololive.tv', 'cover-corp.com', 'hololive-official-cardgame.com'];
 // These hosts also serve other sites, so only one folder of each is allowed.
-const SHARED = [
-  ['images.microcms-assets.io', '/assets/6368857617454c2591b02acff18e76bb/'],
-  ['static.wikitide.net', '/hololivewiki/'],
-] as const;
+const SHARED = [['images.microcms-assets.io', '/assets/6368857617454c2591b02acff18e76bb/']] as const;
 const officialImage = z.url().refine((u) => {
   const { protocol, hostname, pathname } = new URL(u);
   return (
@@ -15,7 +12,7 @@ const officialImage = z.url().refine((u) => {
     (OFFICIAL.some((d) => hostname === d || hostname.endsWith(`.${d}`)) ||
       SHARED.some(([host, folder]) => hostname === host && pathname.startsWith(folder)))
   );
-}, 'image must be served by an official domain or the hololive wiki');
+}, 'image must be served by an official domain');
 
 const date = z.string().regex(/^\d{4}(-\d{2}(-\d{2})?)?$/);
 const youtube = z.string().regex(/^[\w-]{11}$/);
@@ -45,6 +42,13 @@ const talents = defineCollection({
   }),
 });
 
+const faces = defineCollection({
+  loader: file('src/data/faces.yaml'),
+  schema: z
+    .object({ x: z.number(), eyes: z.number(), chin: z.number() })
+    .refine(({ eyes, chin }) => chin > eyes, 'chin must be below the eyes'),
+});
+
 const moment = z.object({
   date,
   title: z.string().max(80),
@@ -58,11 +62,13 @@ const event = z.object({
   date,
   title: z.string().max(80),
   summary: z.string().max(280),
-  type: z.enum(['debut', 'departure', 'live', 'milestone', 'media', 'company']),
+  type: z.enum(['debut', 'graduation', 'contract-end', 'live', 'milestone', 'media', 'company']),
   branch: reference('branches'),
   talents: z.array(reference('talents')).default([]),
   moments: z.array(moment).default([]),
   highlight: z.boolean().default(false),
+  sensitive: z.boolean().default(false),
+  wholeCast: z.boolean().default(false),
   youtube: youtube.optional(),
   image: officialImage.optional(),
   sources: z.array(z.url()).min(1),
@@ -90,4 +96,4 @@ const names = defineCollection({
   schema: z.record(z.string(), z.string()),
 });
 
-export const collections = { branches, talents, years, translations, names };
+export const collections = { branches, talents, faces, years, translations, names };

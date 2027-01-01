@@ -1,4 +1,6 @@
-export type EventType = 'debut' | 'departure' | 'live' | 'milestone' | 'media' | 'company';
+export type EventType = 'debut' | 'graduation' | 'contract-end' | 'live' | 'milestone' | 'media' | 'company';
+
+export const isFarewell = (type: EventType) => type === 'graduation' || type === 'contract-end';
 
 export interface Moment {
   date: string;
@@ -18,6 +20,8 @@ export interface TimelineEvent {
   talents: string[];
   moments: Moment[];
   highlight: boolean;
+  sensitive: boolean;
+  wholeCast: boolean;
   youtube?: string;
   image?: string;
   sources: string[];
@@ -104,9 +108,10 @@ const thumbnail = (id: string, file: 'hqdefault' | 'maxresdefault'): ImageCandid
 });
 
 export function imageCandidates(
-  event: Pick<TimelineEvent, 'image' | 'youtube' | 'moments' | 'talents' | 'highlight'>,
+  event: Pick<TimelineEvent, 'image' | 'youtube' | 'moments' | 'talents' | 'highlight' | 'sensitive'>,
   talentImage: (id: string) => string | undefined,
 ): ImageCandidate[] {
+  if (event.sensitive) return [];
   const candidates: ImageCandidate[] = [];
   if (event.image) candidates.push({ src: event.image, kind: 'official' });
 
@@ -117,11 +122,68 @@ export function imageCandidates(
     candidates.push(thumbnail(id, 'hqdefault'));
   }
 
-  const firstTalent = event.talents[0] ?? event.moments.flatMap((m) => m.talents)[0];
-  const portrait = firstTalent ? talentImage(firstTalent) : undefined;
+  // One face would misrepresent an event of several talents: groupPortraits covers those.
+  const [talent, ...others] = castOf(event);
+  const portrait = talent && others.length === 0 ? talentImage(talent) : undefined;
   if (portrait) candidates.push({ src: portrait, kind: 'portrait' });
 
   return candidates;
+}
+
+export function castOf(event: Pick<TimelineEvent, 'talents' | 'moments'>): string[] {
+  return [...new Set([...event.talents, ...event.moments.flatMap((m) => m.talents)])];
+}
+
+/** All percentages of the artwork's width, the vertical ones too. */
+export interface Face {
+  x: number;
+  eyes: number;
+  chin: number;
+}
+
+export interface Portrait {
+  src: string;
+  face: Face;
+}
+
+export interface Group {
+  portraits: Portrait[];
+  total: number;
+  whole: boolean;
+}
+
+export const GROUP_SIZES = [4, 3, 2] as const;
+const LARGEST = GROUP_SIZES[0];
+
+export function spread<T>(items: readonly T[], count: number): T[] {
+  if (items.length <= count) return [...items];
+  return Array.from({ length: count }, (_, i) => items[Math.round((i * (items.length - 1)) / (count - 1))]!);
+}
+
+export function groupPortraits(
+  event: Pick<TimelineEvent, 'talents' | 'moments' | 'type' | 'sensitive' | 'wholeCast'>,
+  portraitOf: (id: string) => Portrait | undefined,
+): Group | undefined {
+  const cast = castOf(event);
+  if (event.sensitive || cast.length < 2) return undefined;
+  const found = cast.flatMap((id) => portraitOf(id) ?? []);
+  const whole = isFarewell(event.type) || event.wholeCast;
+  if (found.length === 0 || (whole && (cast.length > LARGEST || found.length < cast.length))) return undefined;
+  return { portraits: spread(found, LARGEST), total: cast.length, whole };
+}
+
+export function hiddenCount(total: number, portraits: number, size: number): number {
+  return total - Math.min(portraits, size);
+}
+
+export const EYE_LINE = 36;
+export const EYE_TO_CHIN = 12;
+
+// In cqh of the portrait's column, so that every face has the same size and height.
+export function portraitStyle({ x, eyes, chin }: Face): string {
+  const width = (EYE_TO_CHIN / (chin - eyes)) * 100;
+  const at = (percent: number) => n((width * percent) / 100);
+  return `width: ${n(width)}cqh; left: calc(50cqw - ${at(x)}cqh); top: ${n(EYE_LINE - at(eyes))}cqh`;
 }
 
 const FRAME_SIZES = [0.66, 0.88];
@@ -131,6 +193,13 @@ export function frameSize(id: string): number {
   let hash = 0;
   for (const char of id) hash = (hash * 31 + char.charCodeAt(0)) >>> 0;
   return FRAME_SIZES[hash % FRAME_SIZES.length]!;
+}
+
+// Steps are 130px at least, so this many events on each side fill any screen.
+const REACH = 20;
+
+export function isNear(index: number, current: number): boolean {
+  return Math.abs(index - current) <= REACH;
 }
 
 function trackScale(dates: readonly string[]): (date: string) => number {

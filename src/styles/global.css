@@ -24,12 +24,13 @@
 
 /* The order matters: a later variant wins over an earlier one. */
 @custom-variant js (&:where(.js *));
+/* Keep `&` outside :where(): `:where(X:has(Y) *)` restyles the whole page on every DOM change. */
 @custom-variant dark {
-  &:where(:root:has(> head > meta[name='color-scheme'][content='dark']) *) {
+  :where(:root:has(> head > meta[name='color-scheme'][content='dark'])) & {
     @slot;
   }
   @media (prefers-color-scheme: dark) {
-    &:where(:root:has(> head > meta[name='color-scheme'][content='light dark']) *) {
+    :where(:root:has(> head > meta[name='color-scheme'][content='light dark'])) & {
       @slot;
     }
   }
@@ -53,6 +54,10 @@
 }
 @utility seal {
   background: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32' stroke-linecap='round' stroke-linejoin='round'%3E%3Cpath id='s' fill='%2314213d' stroke='%2314213d' stroke-width='7' d='M16 5l3.5 7.2 7.9 1.1-5.7 5.5 1.4 7.9L16 23l-7.1 3.7 1.4-7.9-5.7-5.5 7.9-1.1Z'/%3E%3Cpath fill='%23ffc629' stroke='%23ffc629' stroke-width='3' d='M16 5l3.5 7.2 7.9 1.1-5.7 5.5 1.4 7.9L16 23l-7.1 3.7 1.4-7.9-5.7-5.5 7.9-1.1Z'/%3E%3Cpath fill='none' stroke='%23fff' stroke-width='1.8' d='M9.5 15l3.8-.6 1.6-3.2'/%3E%3C/svg%3E")
+    center / contain no-repeat;
+}
+@utility eye-off {
+  background: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32' fill='none' stroke='%23fff' stroke-linecap='round' stroke-linejoin='round'%3E%3Ccircle cx='16' cy='16' r='13' fill='%2356627a' stroke='%2314213d' stroke-width='3'/%3E%3Cpath stroke-width='1.8' d='M7.5 16c2.1-3.7 5-5.5 8.5-5.5s6.4 1.8 8.5 5.5c-2.1 3.7-5 5.5-8.5 5.5S9.6 19.7 7.5 16Z'/%3E%3Ccircle cx='16' cy='16' r='2.4' fill='%23fff' stroke='none'/%3E%3Cpath stroke='%2356627a' stroke-width='4.5' d='M10 9l13 13'/%3E%3Cpath stroke-width='2' d='M9.5 9.5l13 13'/%3E%3C/svg%3E")
     center / contain no-repeat;
 }
 @utility select-arrows {

@@ -7,10 +7,40 @@ Thanks for helping fill the timeline. There are two ways to contribute:
 
 ## Before you start
 
-- **Every fact needs a source.** Official pages come first: hololivepro.com, cover-corp.com, official YouTube channels and X accounts, press releases. If there isn't one, a link to the [hololive wiki](https://hololive.wiki) or another trusted community source is fine.
+- **Every fact needs a source.** Official pages come first: hololivepro.com, cover-corp.com, official YouTube channels and X accounts, press releases. If there isn't one, a link to the [hololive wiki](https://hololive.wiki) or another trusted community source is fine, except for [farewells and sensitive events](#farewells-and-sensitive-events).
 - **Write in English, in your own words.** Don't copy any sentence from the wiki, news sites or other sources.
-- **Keep to public, official activity.** Don't include personal information or talents' real identities.
-- **Stay respectful** when writing about graduations and terminations.
+- **Keep to public, official activity.**
+
+## What doesn't belong here
+
+This applies to events, issues, pull requests and comments alike:
+
+- rumours and speculation
+- talents' real identities
+- personal data, about talents or anyone else
+- accusations against a talent, COVER or anyone else
+- news that hasn't been officially announced yet
+
+## Farewells and sensitive events
+
+Every new `graduation` or `contract-end` event, and every `sensitive` event, needs:
+
+- **an official source**: COVER, hololive or HOLOSTARS sites, their official YouTube channels and X accounts, or a COVER press release;
+- **a neutral text**: what happened and when, with no rumours, guesses or comments.
+
+Without an official source the event isn't added. A wiki or news article isn't enough here.
+
+## Images and videos
+
+Official images and videos belong to COVER Corporation. Its [derivative works guidelines](https://hololivepro.com/en/terms/) don't cover using them as they are, and this project has no permission from COVER, so please follow these rules:
+
+- Link images from official sites. Don't take them from the wiki or other fan sites, and don't add image files to the repository.
+- Use videos from official channels only.
+- Don't add filters, and don't put text over thumbnails.
+- Keep the "© COVER" credit and the footer notice visible.
+- Keep the project non-commercial.
+
+If COVER asks for something to be removed, it comes down right away. The maintainer reads the guidelines again every three months; if you notice that they have changed, please open an issue.
 
 ## Add an event
 
@@ -61,11 +91,12 @@ Copy this block, paste it under `events:` in date order, and change the values. 
 | Type | Used for |
 |---|---|
 | `debut` | Debuts |
-| `departure` | Graduations, contract ends, terminations |
+| `graduation` | Graduations, including a talent who concludes channel activities and stays as an affiliate |
+| `contract-end` | A contract that ends without a graduation, termination included |
 | `live` | Concerts and 3D showcases |
 | `milestone` | Subscriber and view records |
 | `media` | Songs, series, games, outfits |
-| `company` | COVER news, branch launches and closures, transfers |
+| `company` | COVER news, branch launches and closures, transfers, partial conclusions of activities |
 
 **Branches**: `hololive-production`, `hololive`, `hololive-english`, `hololive-indonesia`, `hololive-dev-is`, `hololive-china`, `holostars`, `holostars-english`, `inonaka-music`.
 
@@ -78,8 +109,9 @@ Copy this block, paste it under `events:` in date order, and change the values. 
 ```
 
 - `highlight`: shows a larger card. Use it for major events.
+- `sensitive: true`: only for a contract closed by COVER, a suspension, or a measure from an authority against the company. Graduations are never sensitive. The site hides these events until the visitor asks for them and shows no pictures, so only write what happened and when.
 - `youtube`: the 11 characters after `v=` in the video link. Use videos from official channels only, and check that it is the original stream of that date.
-- `image`: a link to an image on `hololivepro.com`, `hololive.tv`, `cover-corp.com`, `hololive-official-cardgame.com` or `ytimg.com`. Don't add image files to the repository.
+- `image`: a link to an image on `hololivepro.com`, `hololive.tv`, `cover-corp.com`, `hololive-official-cardgame.com`, `ytimg.com` or COVER's folder on `images.microcms-assets.io`. If none of them has it, leave `image` out.
 
 For an event that spans several days, list each day under `moments[]`. The event `date` is the first day.
 
@@ -105,6 +137,14 @@ talent-name:
 ```
 
 `url` is optional: add it only if the official profile page exists.
+
+If you also add an `image`, add the talent's line to [src/data/faces.yaml](src/data/faces.yaml) too, or the build fails. To get it:
+
+1. Open [tools/face.html](tools/face.html) in your browser. If you haven't cloned the repository, downloading that one file is enough.
+2. Paste the image address, click halfway between the eyes, then click the chin.
+3. Copy the line into `faces.yaml`.
+
+If you work with a coding assistant, you can ask it to follow [these steps](.agents/skills/talent-face/SKILL.md).
 
 ### 6. Open the pull request
 

@@ -14,12 +14,14 @@
   "sources": "Sources",
   "source": "Source {n}",
   "type.debut": "Debut",
-  "type.departure": "Graduation / Exit",
+  "type.graduation": "Graduation",
+  "type.contract-end": "Contract end",
   "type.live": "Concert / 3D",
   "type.milestone": "Milestone",
   "type.media": "Release",
   "type.company": "Company",
-  "footer.disclaimer": "Unofficial fan site, not affiliated with COVER Corp. All rights belong to their respective owners.",
+  "footer.disclaimer": "Unofficial fan site, not affiliated with COVER Corp. Official images and videos belong to COVER Corporation and will be removed on request: {issues}.",
+  "footer.issues": "open a GitHub issue",
   "footer.credits": "Event history based on {wiki}, under {license}. Texts have been rewritten.",
   "footer.wiki": "Hololive Production/History (Hololive Fan Wiki)",
   "intro": "The story of hololive, in one timeline.",
@@ -41,5 +43,8 @@
   "highlightsOnly": "Major events only",
   "showAll": "Show all",
   "noMatches": "No events match these filters.",
-  "eventCount": "{shown} of {total} events"
+  "eventCount": "{shown} of {total} events",
+  "showSensitive": "Show sensitive events",
+  "sensitiveEvent": "Sensitive event",
+  "onlySensitive": "Every matching event is sensitive, so it's hidden."
 }

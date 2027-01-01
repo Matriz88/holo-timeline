@@ -1,5 +1,6 @@
 ---
 import { t } from '../i18n/ui';
+import { available } from '../lib/filters';
 import { laneOrder, railPath, railSpan, yearMarks, type Branch, type TimelineEvent } from '../lib/timeline';
 import EventCard from './EventCard.astro';
 
@@ -12,7 +13,8 @@ interface Props {
 const { events, talents, branches } = Astro.props;
 const list = [...branches.values()];
 const lanes = laneOrder(list);
-const dates = events.map((e) => e.date);
+const visible = available(events, false);
+const dates = visible.map((e) => e.date);
 const YEAR_GAP = 7.5;
 const span = `${dates[0]?.slice(0, 4)}–${dates.at(-1)?.slice(0, 4)}`;
 const introText = 'mb-2 text-[1.125rem] leading-normal';
@@ -20,7 +22,7 @@ const introText = 'mb-2 text-[1.125rem] leading-normal';
 
 <main
   class="stage js:stage-metrics p-4 js:relative js:overflow-clip js:p-0 js:[container-type:size]"
-  style={`--count: ${events.length}; --lanes: ${lanes.length}`}
+  style={`--count: ${visible.length}; --lanes: ${lanes.length}`}
 >
   <div
     class="years hidden js:pointer-events-none js:absolute js:inset-0 js:block js:will-change-transform js:[--k:0.55] js:*:absolute js:*:top-[calc(50%+var(--drop))] js:*:left-[calc(50cqw+var(--x)*var(--step)*var(--k))] js:*:-translate-1/2 js:*:font-display js:*:text-[min(26cqh,13rem,30cqw)] js:*:leading-none js:*:text-[color-mix(in_srgb,#1fa9e0_9%,var(--color-page))] narrow:js:hidden"
@@ -47,7 +49,7 @@ const introText = 'mb-2 text-[1.125rem] leading-normal';
       </div>
       <svg
         class="rails hidden js:absolute js:top-(--row) js:left-[50cqw] js:block js:h-(--band) js:w-[calc((var(--count)-1)*var(--step))] js:overflow-visible narrow:js:top-(--anchor) narrow:js:left-(--pad) narrow:js:origin-top-left narrow:js:[transform:matrix(0,1,1,0,0,0)]"
-        viewBox={`0 0 ${events.length - 1} ${lanes.length}`}
+        viewBox={`0 0 ${visible.length - 1} ${lanes.length}`}
         preserveAspectRatio="none"
         aria-hidden="true"
       >
@@ -80,10 +82,10 @@ const introText = 'mb-2 text-[1.125rem] leading-normal';
         aria-label={t('eventList')}
         data-i18n-attr="aria-label:eventList"
       >
-        {events.map((event, i) => (
+        {events.map((event) => (
           <EventCard
             event={event}
-            index={i}
+            index={Math.max(0, visible.indexOf(event))}
             lane={lanes.indexOf(event.branch)}
             branch={branches.get(event.branch)!}
             talents={talents}
@@ -93,9 +95,17 @@ const introText = 'mb-2 text-[1.125rem] leading-normal';
     </div>
   </div>
   <p class="empty hidden js:absolute js:inset-x-4 js:top-[40%] js:my-4 js:block js:text-center js:font-bold" hidden>
-    <span data-i18n="noMatches">{t('noMatches')}</span>{' '}
-    <button type="button" data-reset data-i18n="showAll">
-      {t('showAll')}
-    </button>
+    <span class="no-matches">
+      <span data-i18n="noMatches">{t('noMatches')}</span>{' '}
+      <button type="button" data-reset data-i18n="showAll">
+        {t('showAll')}
+      </button>
+    </span>
+    <span class="only-sensitive" hidden>
+      <span data-i18n="onlySensitive">{t('onlySensitive')}</span>{' '}
+      <button type="button" data-reveal data-i18n="showSensitive">
+        {t('showSensitive')}
+      </button>
+    </span>
   </p>
 </main>

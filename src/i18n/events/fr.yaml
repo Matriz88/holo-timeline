@@ -34,7 +34,7 @@ hololive-gen1-debut:
     - "Débuts de Hitomi Chris"
 hitomi-chris-contract-end:
   title: "Hitomi Chris quitte hololive"
-  summary: "COVER met fin au contrat de Hitomi Chris quelques semaines après ses débuts."
+  summary: "COVER annonce la fin de son contrat avec Hitomi Chris."
 sakura-miko-debut:
   title: "Débuts de Sakura Miko"
   summary: "Sakura Miko commence comme VTubeuse indépendante gérée par COVER."
@@ -248,7 +248,7 @@ azki-5th-live:
   summary: "AZKi donne le 5e concert solo de l’ère INNK Music."
 tsukishita-kaoru-contract-end:
   title: "Tsukishita Kaoru quitte HOLOSTARS"
-  summary: "Tsukishita Kaoru met fin à son contrat avec COVER."
+  summary: "Le contrat entre Tsukishita Kaoru et COVER prend fin."
 hololive-gen5-debut:
   title: "Débuts de la 5e génération hololive"
   summary: "Lamy, Nene, Botan, Aloe et Polka font leurs débuts cinq jours de suite."
@@ -263,7 +263,7 @@ minato-aqua-first-solo-live:
   summary: "Aqua donne un concert anniversaire en solo."
 mano-aloe-graduation:
   title: "Graduation de Mano Aloe"
-  summary: "Après une suspension de deux semaines, Mano Aloe décide de ne pas continuer : c’est sa graduation de hololive."
+  summary: "Mano Aloe quitte hololive avec une graduation."
 hololive-english-myth-debut:
   title: "Débuts de hololive English -Myth-"
   summary: "Calliope, Kiara, Ina, Gura et Amelia ouvrent la branche anglophone."
@@ -278,7 +278,7 @@ soraz-special-live:
   summary: "Tokino Sora et AZKi se produisent ensemble sous le nom de SorAZ."
 coco-haato-suspension-2020:
   title: "COVER suspend Kiryu Coco et Akai Haato trois semaines"
-  summary: "COVER invoque la réutilisation d’informations confidentielles et des propos manquant d’égards envers les habitants de certaines régions. Toutes deux reviennent le 19 octobre, après que l’entreprise a reconnu des lacunes dans ses directives et sa communication interne."
+  summary: "COVER annonce une suspension de trois semaines pour Kiryu Coco et Akai Haato. Toutes deux reviennent le 19 octobre."
 gawr-gura-1m:
   title: "Gawr Gura atteint 1 million d’abonnés"
   summary: "Gawr Gura est le premier talent de hololive production à dépasser le million d’abonnés, quelques semaines après ses débuts."
@@ -300,7 +300,7 @@ tokino-sora-parallel-time:
   summary: "Sora donne son deuxième concert solo, un spectacle 3D en ligne à la mise en scène pensée pour le streaming, un mois après son album ON STAGE!"
 kagami-kira-graduation:
   title: "Graduation de Kagami Kira"
-  summary: "Kagami Kira met fin à ses activités en raison de problèmes de santé."
+  summary: "Kagami Kira met fin à ses activités."
 hololive-id-gen2-debut:
   title: "Débuts de la 2e génération hololive Indonesia"
   summary: "Ollie, Anya et Reine arrivent trois jours de suite."
@@ -408,7 +408,7 @@ stars-collection-anime:
   summary: "HOLOSTARS obtient sa propre courte série d’animation en 3D."
 uruha-rushia-contract-termination:
   title: "Résiliation du contrat d’Uruha Rushia"
-  summary: "COVER résilie son contrat avec Uruha Rushia après avoir constaté un manquement lié à une fuite d’informations."
+  summary: "COVER annonce la résiliation de son contrat avec Uruha Rushia."
 mori-calliope-2m:
   title: "Mori Calliope atteint 2 millions d’abonnés"
   summary: "Mori Calliope est le deuxième membre de hololive English à dépasser les deux millions d’abonnés."
@@ -661,7 +661,7 @@ houshou-marine-3m:
   summary: "Marine devient le troisième VTuber à dépasser les 3 millions d’abonnés sur YouTube, après Gawr Gura et Kizuna AI."
 yozora-mel-contract-termination:
   title: "Résiliation du contrat de Yozora Mel"
-  summary: "COVER résilie son contrat avec Yozora Mel à la suite d’un manquement lié à des informations partagées avec des tiers."
+  summary: "COVER annonce la résiliation de son contrat avec Yozora Mel."
 soraz-major-debut-live:
   title: "SorAZ Major Debut Live « First Gravity »"
   summary: "Tokino Sora et AZKi célèbrent les débuts en major de leur duo SorAZ."
@@ -685,7 +685,7 @@ tokino-sora-6th-anniversary-party:
   summary: "Deux représentations le même jour au Yamano Hall de Tokyo marquent la sixième année d’activité du premier talent de hololive."
 sakura-miko-2m:
   title: "Sakura Miko atteint 2 millions d’abonnés"
-  summary: "Miko dépasse les deux millions d’abonnés sur YouTube pendant un stream détendu de questions-réponses, moins de trois ans après son premier million."
+  summary: "Miko dépasse les deux millions d’abonnés sur YouTube pendant un stream de questions-réponses, moins de trois ans après son premier million."
 hololive-dreamhack-melbourne:
   title: "Premier concert hololive en Australie, à Melbourne"
   summary: "Marine, Towa, Ollie, Reine, Calliope et Baelz se produisent à la Rod Laver Arena pendant la DreamHack Melbourne 2024."
@@ -694,7 +694,7 @@ minato-aqua-2m:
   summary: "Aqua franchit les deux millions d’abonnés sur YouTube en plein stream, quelques mois avant sa graduation."
 hololive-gamers-fes-2024:
   title: "hololive GAMERS fes. Cho-Cho-Cho-Cho GAMERS"
-  summary: "hololive GAMERS organise son premier événement en présentiel les 25 et 26 mai au premier gymnase du Yoyogi National Stadium. Fubuki, Okayu et Korone s’y produisent avec des invitées, tandis qu’Ookami Mio est absente pour raisons de santé."
+  summary: "hololive GAMERS organise son premier événement en présentiel les 25 et 26 mai au premier gymnase du Yoyogi National Stadium. Fubuki, Okayu et Korone s’y produisent avec des invitées, tandis qu’Ookami Mio est absente."
 hololive-gen1-princess-party:
   title: "1re génération : live 3D des 6 ans « Princess Party »"
   summary: "Aki, Haato, Fubuki et Matsuri fêtent ensemble leurs six ans avec un live 3D et la nouvelle chanson de groupe Secret Garden."
@@ -717,7 +717,7 @@ hololive-night-dodgers:
   summary: "hololive s’associe aux Los Angeles Dodgers pour une soirée au stade."
 hizaki-gamma-contract-termination:
   title: "Résiliation du contrat de Hizaki Gamma"
-  summary: "COVER résilie son contrat avec Hizaki Gamma, d’UPROAR!!."
+  summary: "COVER annonce la résiliation de son contrat avec Hizaki Gamma."
 hololive-ark-2024:
   title: "hololive ARK ouvre sur un serveur commun"
   summary: "Usada Pekora organise environ neuf jours de survie parmi les dinosaures, avec plus de 40 membres inscrits avant le début."
@@ -777,7 +777,7 @@ regloss-3d-debut-live:
   summary: "ReGLOSS se produit en 3D et dévoile de nouvelles tenues."
 jftc-recommendation-cover:
   title: "Recommandation de l’antitrust japonais à COVER"
-  summary: "La Commission japonaise de la concurrence constate que des sous-traitants ont dû refaire des travaux déjà livrés sans rémunération supplémentaire, et demande à l’entreprise de les indemniser et d’éviter que cela se reproduise."
+  summary: "La Commission japonaise de la concurrence adresse à COVER une recommandation au titre de la loi sur la sous-traitance."
 sakura-miko-first-live:
   title: "Sakura Miko 1st Live « flower fantasista! »"
   summary: "Miko donne son premier concert solo à l’Ariake Arena."
@@ -828,7 +828,7 @@ suisei-budokan-supernova:
   summary: "Suisei réalise un objectif de longue date avec un concert solo au Nippon Budokan."
 hololive-minecraft-new-world:
   title: "Un nouveau monde Minecraft hololive ouvre"
-  summary: "Un nouveau serveur commun offre le même point de départ aux membres récents comme aux anciens. Il reste ouvert jusqu’au 2 mars et domine l’audience VTuber ce mois-là."
+  summary: "Un nouveau serveur commun offre le même point de départ aux membres récents comme aux anciens. Il reste ouvert jusqu’au 2 mars."
 fubuki-first-solo-live:
   title: "Shirakami Fubuki 1st Solo Live « ANTHEM »"
   summary: "Fubuki donne son premier concert solo."
@@ -914,7 +914,7 @@ tokino-sora-8th-anniversary-party:
   summary: "Sora transforme le CLUB CITTA', à Kanagawa, en piste de danse pendant deux soirs, les 1er et 2 octobre, pour fêter ses huit ans d’activité."
 hiodoshi-ao-graduation:
   title: "Graduation de Hiodoshi Ao"
-  summary: "La graduation de Hiodoshi Ao, de ReGLOSS, a lieu sans stream d’adieu."
+  summary: "Hiodoshi Ao, de ReGLOSS, met fin à ses activités."
 promise-2nd-anniversary-concert:
   title: "-Promise- : concert des 2 ans « Promise 2 You »"
   summary: "IRyS, Kronii et Baelz fêtent les deux ans du groupe avec un concert en ligne gratuit, également projeté dans des cinémas à Taipei et Kaohsiung."
@@ -972,7 +972,7 @@ takanashi-kiara-ninomae-inanis-concert:
   summary: "Takanashi Kiara et Ninomae Ina'nis sont à l’affiche du Wiltern pendant deux soirs."
 holostars-management-change:
   title: "COVER revoit la gestion de HOLOSTARS"
-  summary: "COVER annonce la fin des activités de groupe pilotées par l’entreprise pour les 12 membres japonais. L’accompagnement se recentre sur les activités individuelles, avec des limites concernant les chansons, le merchandising et l’usage des studios."
+  summary: "COVER annonce la fin des activités de groupe pilotées par l’entreprise pour les 12 membres japonais et le passage aux activités individuelles."
 shishiro-cup-offline-2026:
   title: "La Shishiro Cup en présentiel au Yokohama BUNTAI"
   summary: "La quatrième édition du tournoi Street Fighter 6 de Shishiro Botan devient un événement de deux jours avec du public et des combats par équipes."

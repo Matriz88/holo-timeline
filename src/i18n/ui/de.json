@@ -14,12 +14,14 @@
   "sources": "Quellen",
   "source": "Quelle {n}",
   "type.debut": "Debüt",
-  "type.departure": "Graduation / Ausstieg",
+  "type.graduation": "Graduation",
+  "type.contract-end": "Vertragsende",
   "type.live": "Konzert / 3D",
   "type.milestone": "Meilenstein",
   "type.media": "Release",
   "type.company": "Firma",
-  "footer.disclaimer": "Inoffizielle Fanseite ohne Verbindung zur COVER Corp. Alle Rechte liegen bei den jeweiligen Inhabern.",
+  "footer.disclaimer": "Inoffizielle Fanseite ohne Verbindung zur COVER Corp. Offizielle Bilder und Videos gehören der COVER Corporation und werden auf Anfrage entfernt: {issues}.",
+  "footer.issues": "Issue auf GitHub eröffnen",
   "footer.credits": "Die Ereignisgeschichte basiert auf {wiki}, lizenziert unter {license}. Die Texte wurden neu formuliert.",
   "footer.wiki": "Hololive Production/History (Hololive Fan Wiki)",
   "intro": "Die Geschichte von hololive auf einer Zeitleiste.",
@@ -41,5 +43,8 @@
   "highlightsOnly": "Nur wichtige Ereignisse",
   "showAll": "Alle anzeigen",
   "noMatches": "Keine Ereignisse passen zu diesen Filtern.",
-  "eventCount": "{shown} von {total} Ereignissen"
+  "eventCount": "{shown} von {total} Ereignissen",
+  "showSensitive": "Sensible Ereignisse anzeigen",
+  "sensitiveEvent": "Sensibles Ereignis",
+  "onlySensitive": "Alle passenden Ereignisse sind sensibel und deshalb ausgeblendet."
 }

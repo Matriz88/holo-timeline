@@ -13,13 +13,13 @@ events:
   - id: yozora-mel-contract-termination
     date: "2024-01-16"
     title: "Yozora Mel's contract is terminated"
-    summary: "COVER ends its contract with Yozora Mel over a breach involving information shared with third parties."
-    type: departure
+    summary: "COVER announces the termination of its contract with Yozora Mel."
+    type: contract-end
     branch: hololive
     talents: [yozora-mel]
+    sensitive: true
     sources:
       - "https://cover-corp.com/en/news/detail/20240116"
-      - "https://hololive.wiki/wiki/Hololive_Production/History"
   - id: soraz-major-debut-live
     date: "2024-01-27"
     title: "SorAZ Major Debut Live \"First Gravity\""
@@ -50,7 +50,6 @@ events:
     image: "https://holostars.hololivepro.com/wp-content/uploads/2024/02/TEMPUS1_3D_press_240130-1.webp"
     sources:
       - "https://holostars.hololivepro.com/en/news/20240201-01-14/"
-      - "https://virtualyoutuber.fandom.com/wiki/Regis_Altare"
   - id: cover-usa-announced
     date: "2024-03-12"
     title: "COVER announces its first overseas subsidiary, COVER USA"
@@ -89,12 +88,13 @@ events:
     talents: [tokino-sora]
     youtube: "_ijnDeD7FEI"
     sources:
+      - "https://www.youtube.com/watch?v=_ijnDeD7FEI"
       - "https://www.jvcmusic.co.jp/-/Discography/A026407/VIZL-2432.html"
       - "https://seesaawiki.jp/hololivetv/d/%A4%C8%A4%AD%A4%CE%A4%BD%A4%E9"
   - id: sakura-miko-2m
     date: "2024-04-09"
     title: "Sakura Miko reaches 2 million subscribers"
-    summary: "Miko passes two million subscribers on YouTube during a relaxed Q&A stream, less than three years after her first million."
+    summary: "Miko passes two million subscribers on YouTube during a Q&A stream, less than three years after her first million."
     type: milestone
     branch: hololive
     talents: [sakura-miko]
@@ -126,7 +126,7 @@ events:
   - id: hololive-gamers-fes-2024
     date: "2024-05-25"
     title: "hololive GAMERS fes. Cho-Cho-Cho-Cho GAMERS"
-    summary: "hololive GAMERS hold their first in-person event on May 25 and 26 at Yoyogi National Stadium First Gymnasium. Fubuki, Okayu and Korone perform with guests, while Ookami Mio is absent for health reasons."
+    summary: "hololive GAMERS hold their first in-person event on May 25 and 26 at Yoyogi National Stadium First Gymnasium. Fubuki, Okayu and Korone perform with guests, while Ookami Mio is absent."
     type: live
     branch: hololive
     talents: [shirakami-fubuki, nekomata-okayu, inugami-korone]
@@ -160,8 +160,6 @@ events:
     image: "https://holostars.hololivepro.com/wp-content/uploads/2024/05/240527_main.png"
     sources:
       - "https://holostars.hololivepro.com/en/news/20240527-01-17/"
-      - "https://virtualyoutuber.fandom.com/wiki/Gavis_Bettel"
-      - "https://virtualyoutuber.fandom.com/wiki/Machina_X_Flayon"
   - id: holostars-movin-on
     date: "2024-06-08"
     title: "HOLOSTARS 5th Anniversary Live \"Movin' On!\""
@@ -204,17 +202,18 @@ events:
     summary: "hololive teams up with the Los Angeles Dodgers for a night at the ballpark."
     type: milestone
     branch: hololive-production
-    image: https://hololive.hololivepro.com/wp-content/uploads/2025/07/250731_main.jpg
+    image: https://hololive.hololivepro.com/wp-content/uploads/2024/06/PBlue_Banner_2024_10-1.png
     sources:
       - "https://hololive.hololivepro.com/en/news/20240601-01-79/"
       - "https://hololive.hololivepro.com/en/news/20240731-01-92/"
   - id: hizaki-gamma-contract-termination
     date: "2024-07-19"
     title: "Hizaki Gamma's contract is terminated"
-    summary: "COVER ends its contract with Hizaki Gamma of UPROAR!!."
-    type: departure
+    summary: "COVER announces the termination of its contract with Hizaki Gamma."
+    type: contract-end
     branch: holostars
     talents: [hizaki-gamma]
+    sensitive: true
     sources:
       - "https://cover-corp.com/en/news/detail/20240719-01"
   - id: hololive-ark-2024
@@ -259,7 +258,6 @@ events:
     type: live
     branch: hololive
     talents: [azki]
-    image: "https://static.wikitide.net/hololivewiki/thumb/a/a2/AZKi_Major_Debut_Solo_Live_Kowairo_Entropy_banner.jpg/1200px-AZKi_Major_Debut_Solo_Live_Kowairo_Entropy_banner.jpg"
     sources:
       - "https://www.jvcmusic.co.jp/AZKi/kowairoentropy-2024/"
       - "https://realsound.jp/2024/08/post-1758929.html"
@@ -267,7 +265,7 @@ events:
     date: "2024-08-06"
     title: "Minato Aqua graduates"
     summary: "Minato Aqua announces a graduation in August and holds a final live on August 28."
-    type: departure
+    type: graduation
     branch: hololive
     talents: [minato-aqua]
     moments:
@@ -328,6 +326,7 @@ events:
     branch: hololive
     talents: [shishiro-botan]
     sources:
+      - "https://cover-corp.com/news/detail/20240831-01"
       - "https://www.inside-games.jp/article/2024/08/31/158988.html"
       - "https://ja.wikipedia.org/wiki/%E7%8D%85%E7%99%BD%E3%81%BC%E3%81%9F%E3%82%93"
   - id: hololive-en-enigmatic-recollection
@@ -348,6 +347,7 @@ events:
     talents: [tokino-sora, roboco-san, azki, sakura-miko, hoshimachi-suisei]
     youtube: "AUu9pSkkgaY"
     sources:
+      - "https://www.youtube.com/watch?v=AUu9pSkkgaY"
       - "https://dengekionline.com/article/202409/17014"
       - "https://dengekionline.com/article/202409/16359"
       - "https://kai-you.net/article/97453"
@@ -365,7 +365,7 @@ events:
     date: "2024-09-20"
     title: "Watson Amelia concludes channel activities"
     summary: "Amelia announces the end of regular streaming and becomes an affiliate after a final stream on September 30."
-    type: departure
+    type: graduation
     branch: hololive-english
     talents: [watson-amelia]
     moments:
@@ -397,14 +397,17 @@ events:
     talents: [otonose-kanade, hiodoshi-ao, ichijou-ririka, juufuutei-raden, todoroki-hajime]
     youtube: wIYvks57cQA
     sources:
+      - "https://www.youtube.com/watch?v=wIYvks57cQA"
       - "https://hololive.wiki/wiki/Otonose_Kanade"
   - id: jftc-recommendation-cover
     date: "2024-10-25"
     title: "Japan's Fair Trade Commission issues a recommendation to COVER"
-    summary: "The authority finds that subcontractors had to redo delivered work without extra pay, and asks the company to compensate them and prevent it from happening again."
+    summary: "Japan's Fair Trade Commission issues a recommendation to COVER under the Subcontract Act."
     type: company
     branch: hololive-production
+    sensitive: true
     sources:
+      - "https://cover-corp.com/news/detail/20241025-01"
       - "https://www.jftc.go.jp/houdou/pressrelease/2024/oct/241025_cover.html"
   - id: sakura-miko-first-live
     date: "2024-10-26"
@@ -481,7 +484,7 @@ events:
     date: "2024-11-29"
     title: "Sakamata Chloe concludes channel activities"
     summary: "COVER announces that Chloe will step back from regular activities and remain as an affiliate from January 2025."
-    type: departure
+    type: graduation
     branch: hololive
     talents: [sakamata-chloe]
     moments:
@@ -514,8 +517,8 @@ events:
     talents: [irys, ceres-fauna, ouro-kronii, nanashi-mumei, hakos-baelz]
     youtube: "Oi0WDyT6xTE"
     sources:
+      - "https://www.youtube.com/watch?v=Oi0WDyT6xTE"
       - "https://www.inside-games.jp/article/2024/10/09/160286.html"
-      - "https://virtualyoutuber.fandom.com/wiki/Nanashi_Mumei"
   - id: vtuber-awards-2024-english
     date: "2024-12-14"
     title: "FUWAMOCO named VTuber of the Year at the VTuber Awards"
@@ -528,7 +531,6 @@ events:
       - "https://en.wikipedia.org/wiki/The_Vtuber_Awards"
       - "https://en.wikipedia.org/wiki/FUWAMOCO"
       - "https://en.wikipedia.org/wiki/Hololive_Production"
-      - "https://virtualyoutuber.fandom.com/wiki/Raora_Panthera"
   - id: countdown-live-2024
     date: "2024-12-31"
     title: "COUNTDOWN LIVE 2024-2025"
@@ -537,4 +539,6 @@ events:
     branch: hololive-production
     youtube: "k8Jjwu3YwPo"
     sources:
+      - "https://cover-corp.com/news/detail/20241206-01"
+      - "https://www.youtube.com/watch?v=k8Jjwu3YwPo"
       - "https://hololive.wiki/wiki/Hololive_Production/History"

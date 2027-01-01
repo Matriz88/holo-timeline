@@ -14,12 +14,14 @@
   "sources": "Fonti",
   "source": "Fonte {n}",
   "type.debut": "Debutto",
-  "type.departure": "Graduation / Uscita",
+  "type.graduation": "Graduation",
+  "type.contract-end": "Fine contratto",
   "type.live": "Concerto / 3D",
   "type.milestone": "Traguardo",
   "type.media": "Pubblicazione",
   "type.company": "Azienda",
-  "footer.disclaimer": "Sito non ufficiale creato da fan, non affiliato a COVER Corp. Tutti i diritti appartengono ai rispettivi proprietari.",
+  "footer.disclaimer": "Sito non ufficiale creato da fan, non affiliato a COVER Corp. Immagini e video ufficiali appartengono a COVER Corporation e saranno rimossi su richiesta: {issues}.",
+  "footer.issues": "apri una issue su GitHub",
   "footer.credits": "La cronologia degli eventi si basa su {wiki}, con licenza {license}. I testi sono stati riscritti.",
   "footer.wiki": "Hololive Production/History (Hololive Fan Wiki)",
   "intro": "La storia di hololive in un'unica timeline.",
@@ -41,5 +43,8 @@
   "highlightsOnly": "Solo eventi principali",
   "showAll": "Mostra tutto",
   "noMatches": "Nessun evento corrisponde a questi filtri.",
-  "eventCount": "{shown} di {total} eventi"
+  "eventCount": "{shown} di {total} eventi",
+  "showSensitive": "Mostra eventi delicati",
+  "sensitiveEvent": "Evento delicato",
+  "onlySensitive": "Gli eventi che corrispondono sono tutti delicati, quindi sono nascosti."
 }

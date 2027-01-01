@@ -34,7 +34,7 @@ hololive-gen1-debut:
     - "Hitomi Chris 데뷔"
 hitomi-chris-contract-end:
   title: "Hitomi Chris, hololive 떠나"
-  summary: "COVER가 데뷔 몇 주 만에 Hitomi Chris와의 계약을 종료했다."
+  summary: "COVER가 Hitomi Chris와의 계약 종료를 발표했다."
 sakura-miko-debut:
   title: "Sakura Miko 데뷔"
   summary: "Sakura Miko가 COVER 매니지먼트 소속의 개인 버튜버로 활동을 시작했다."
@@ -248,7 +248,7 @@ azki-5th-live:
   summary: "AZKi가 INNK Music 시절의 다섯 번째 솔로 라이브를 열었다."
 tsukishita-kaoru-contract-end:
   title: "Tsukishita Kaoru, HOLOSTARS 떠나"
-  summary: "Tsukishita Kaoru가 COVER와의 계약을 종료했다."
+  summary: "Tsukishita Kaoru와 COVER의 계약이 종료되었다."
 hololive-gen5-debut:
   title: "hololive 5기생 데뷔"
   summary: "Lamy, Nene, Botan, Aloe, Polka가 닷새 연속으로 데뷔했다."
@@ -263,7 +263,7 @@ minato-aqua-first-solo-live:
   summary: "Aqua가 솔로 기념 콘서트를 열었다."
 mano-aloe-graduation:
   title: "Mano Aloe 졸업"
-  summary: "2주간의 활동 정지 후, Mano Aloe가 활동을 이어 가지 않기로 결정하고 hololive를 졸업했다."
+  summary: "Mano Aloe가 hololive를 졸업했다."
 hololive-english-myth-debut:
   title: "hololive English -Myth- 데뷔"
   summary: "Calliope, Kiara, Ina, Gura, Amelia가 영어권 지부의 문을 열었다."
@@ -278,7 +278,7 @@ soraz-special-live:
   summary: "Tokino Sora와 AZKi가 SorAZ로 함께 무대에 섰다."
 coco-haato-suspension-2020:
   title: "Kiryu Coco·Akai Haato 3주 활동 정지"
-  summary: "COVER는 기밀 정보의 재사용과 일부 지역 주민에 대한 배려가 부족한 발언을 사유로 들었다. 회사가 자체 가이드라인과 사내 소통의 미비점을 인정한 뒤, 두 사람은 10월 19일 복귀했다."
+  summary: "COVER가 Kiryu Coco와 Akai Haato의 3주 활동 정지를 발표했다. 두 사람은 10월 19일 복귀했다."
 gawr-gura-1m:
   title: "Gawr Gura, 구독자 100만 명 달성"
   summary: "Gawr Gura가 데뷔 몇 주 만에 hololive production 최초로 구독자 100만 명을 넘어섰다."
@@ -300,7 +300,7 @@ tokino-sora-parallel-time:
   summary: "앨범 ‘ON STAGE!’ 발매 한 달 뒤, Sora가 방송에 맞춰 연출한 온라인 3D 공연으로 두 번째 솔로 콘서트를 열었다."
 kagami-kira-graduation:
   title: "Kagami Kira 졸업"
-  summary: "Kagami Kira가 건강 문제로 활동을 마쳤다."
+  summary: "Kagami Kira가 활동을 마쳤다."
 hololive-id-gen2-debut:
   title: "hololive Indonesia 2기생 데뷔"
   summary: "Ollie, Anya, Reine가 사흘 연속으로 합류했다."
@@ -408,7 +408,7 @@ stars-collection-anime:
   summary: "HOLOSTARS의 3D 단편 애니메이션 시리즈가 시작됐다."
 uruha-rushia-contract-termination:
   title: "Uruha Rushia 계약 해지"
-  summary: "COVER가 정보 유출과 관련된 계약 위반을 확인한 뒤 Uruha Rushia와의 계약을 해지했다."
+  summary: "COVER가 Uruha Rushia와의 계약 해지를 발표했다."
 mori-calliope-2m:
   title: "Mori Calliope, 구독자 200만 명 달성"
   summary: "Mori Calliope가 hololive English에서 두 번째로 구독자 200만 명을 넘어섰다."
@@ -661,7 +661,7 @@ houshou-marine-3m:
   summary: "Marine이 Gawr Gura, Kizuna AI에 이어 YouTube 구독자 300만 명을 넘어선 세 번째 버튜버가 됐다."
 yozora-mel-contract-termination:
   title: "Yozora Mel 계약 해지"
-  summary: "COVER가 제3자와의 정보 공유와 관련된 계약 위반을 이유로 Yozora Mel과의 계약을 해지했다."
+  summary: "COVER가 Yozora Mel과의 계약 해지를 발표했다."
 soraz-major-debut-live:
   title: "SorAZ 메이저 데뷔 라이브 ‘First Gravity’"
   summary: "Tokino Sora와 AZKi가 유닛 SorAZ의 메이저 데뷔를 기념했다."
@@ -685,7 +685,7 @@ tokino-sora-6th-anniversary-party:
   summary: "도쿄 야마노 홀에서 하루 두 차례 공연을 열어 hololive 첫 번째 멤버의 활동 6주년을 기념했다."
 sakura-miko-2m:
   title: "Sakura Miko, 구독자 200만 명 달성"
-  summary: "Miko가 편안한 분위기의 질의응답 방송 중에 YouTube 구독자 200만 명을 넘어섰다. 구독자 100만 명을 달성한 지 3년이 채 되지 않아 이룬 기록이다."
+  summary: "Miko가 질의응답 방송 중에 YouTube 구독자 200만 명을 넘어섰다. 구독자 100만 명을 달성한 지 3년이 채 되지 않아 이룬 기록이다."
 hololive-dreamhack-melbourne:
   title: "hololive, 멜버른에서 첫 호주 콘서트"
   summary: "DreamHack Melbourne 2024 기간 중 Marine, Towa, Ollie, Reine, Calliope, Baelz가 로드 레이버 아레나에서 공연했다."
@@ -694,7 +694,7 @@ minato-aqua-2m:
   summary: "졸업을 몇 달 앞두고, Aqua가 방송 중에 YouTube 구독자 200만 명을 넘어섰다."
 hololive-gamers-fes-2024:
   title: "hololive GAMERS fes. Cho-Cho-Cho-Cho GAMERS"
-  summary: "hololive GAMERS가 5월 25일과 26일 국립 요요기 경기장 제1체육관에서 첫 오프라인 행사를 열었다. Fubuki, Okayu, Korone가 게스트와 함께 공연했고, Ookami Mio는 건강상의 이유로 불참했다."
+  summary: "hololive GAMERS가 5월 25일과 26일 국립 요요기 경기장 제1체육관에서 첫 오프라인 행사를 열었다. Fubuki, Okayu, Korone가 게스트와 함께 공연했고, Ookami Mio는 불참했다."
 hololive-gen1-princess-party:
   title: "1기생 6주년 3D 라이브 ‘Princess Party’"
   summary: "Aki, Haato, Fubuki, Matsuri가 3D 라이브와 새 유닛곡 ‘Secret Garden’으로 함께한 6년을 기념했다."
@@ -717,7 +717,7 @@ hololive-night-dodgers:
   summary: "hololive가 로스앤젤레스 다저스와 손잡고 야구장에서 하룻밤 행사를 열었다."
 hizaki-gamma-contract-termination:
   title: "Hizaki Gamma 계약 해지"
-  summary: "COVER가 UPROAR!!의 Hizaki Gamma와의 계약을 해지했다."
+  summary: "COVER가 Hizaki Gamma와의 계약 해지를 발표했다."
 hololive-ark-2024:
   title: "공유 서버에서 hololive ARK 개막"
   summary: "Usada Pekora의 주최로 약 9일간 공룡 서바이벌이 펼쳐졌으며, 시작 전부터 40명이 넘는 멤버가 참가를 신청했다."
@@ -777,7 +777,7 @@ regloss-3d-debut-live:
   summary: "ReGLOSS가 3D 공연을 펼치며 새 의상을 공개했다."
 jftc-recommendation-cover:
   title: "일본 공정거래위원회, COVER에 권고"
-  summary: "당국은 하청업체가 추가 대금 없이 납품물을 다시 작업해야 했다는 사실을 확인하고, COVER에 해당 업체에 대한 보상과 재발 방지를 요청했다."
+  summary: "일본 공정거래위원회가 하도급법에 따라 COVER에 권고했다."
 sakura-miko-first-live:
   title: "Sakura Miko 1st 라이브 ‘flower fantasista!’"
   summary: "Miko가 아리아케 아레나에서 첫 솔로 콘서트를 열었다."
@@ -828,7 +828,7 @@ suisei-budokan-supernova:
   summary: "Suisei가 닛폰 부도칸에서 솔로 콘서트를 열며 오랜 목표를 이뤘다."
 hololive-minecraft-new-world:
   title: "hololive 새 마인크래프트 월드 오픈"
-  summary: "새로 만든 공유 서버에서 신입과 선배 멤버들이 같은 출발선에 섰다. 서버는 3월 2일까지 운영됐고, 그달 버튜버 시청 지표를 휩쓸었다."
+  summary: "새로 만든 공유 서버에서 신입과 선배 멤버들이 같은 출발선에 섰다. 서버는 3월 2일까지 운영됐다."
 fubuki-first-solo-live:
   title: "Shirakami Fubuki 1st 솔로 라이브 ‘ANTHEM’"
   summary: "Fubuki가 첫 솔로 콘서트를 열었다."
@@ -914,7 +914,7 @@ tokino-sora-8th-anniversary-party:
   summary: "Sora가 활동 8주년을 기념해 10월 1일과 2일 이틀 밤 동안 가나가와의 CLUB CITTA'를 댄스 플로어로 만들었다."
 hiodoshi-ao-graduation:
   title: "Hiodoshi Ao 졸업"
-  summary: "ReGLOSS의 Hiodoshi Ao가 졸업 방송 없이 졸업했다."
+  summary: "ReGLOSS의 Hiodoshi Ao가 활동을 마쳤다."
 promise-2nd-anniversary-concert:
   title: "-Promise- 2주년 콘서트 ‘Promise 2 You’"
   summary: "IRyS, Kronii, Baelz가 무료 온라인 콘서트로 유닛 2주년을 기념했으며, 타이베이와 가오슝의 영화관에서도 상영됐다."
@@ -972,7 +972,7 @@ takanashi-kiara-ninomae-inanis-concert:
   summary: "Takanashi Kiara와 Ninomae Ina'nis가 더 윌턴에서 이틀 밤 동안 공연했다."
 holostars-management-change:
   title: "COVER, HOLOSTARS 운영 체제 변경"
-  summary: "COVER가 일본 멤버 12명의 회사 주도 그룹 활동 종료를 발표했다. 지원은 개인 활동 중심으로 바뀌고, 악곡, 굿즈, 스튜디오 이용에는 제한이 생겼다."
+  summary: "COVER가 일본 멤버 12명의 회사 주도 그룹 활동을 종료하고 개인 활동 중심으로 전환한다고 발표했다."
 shishiro-cup-offline-2026:
   title: "Shishiro Cup, 요코하마 BUNTAI서 오프라인 개최"
   summary: "Shishiro Botan의 Street Fighter 6 대회 제4회가 팀 대항전으로 펼쳐지는 이틀간의 오프라인 행사가 됐다."

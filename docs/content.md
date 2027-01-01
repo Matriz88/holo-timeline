@@ -8,6 +8,7 @@ src/
 ├── content/events/YEAR.yaml   events, one file per year (2022.yaml is a good model)
 ├── data/branches.yaml         branches
 ├── data/talents.yaml          talents
+├── data/faces.yaml            where the face is in each talent's artwork
 └── lib/load.ts                cross-file checks
 ```
 
@@ -60,6 +61,8 @@ events:
 | `talents[]` | no | ids in `talents.yaml` |
 | `moments[]` | no | each with `date`, `title`, `talents[]`, `youtube`, `youtubeExternal` |
 | `highlight` | no | large frame, see [what goes in](#what-goes-in) |
+| `sensitive` | no | `false` unless it is one of the [sensitive events](#sensitive-events) |
+| `wholeCast` | no | `true` for a change of management: the frame shows [everyone or nobody](frontend.md#several-talents) |
 | `youtube` | no | 11-character video id |
 | `image` | no | URL on an [allowed host](#images) |
 
@@ -77,11 +80,14 @@ date: 2019-12-03     # build fails: YAML turns it into a date object
 | `type` | Covers |
 | --- | --- |
 | `debut` | debuts |
-| `departure` | graduation, end of contract, termination |
+| `graduation` | graduations, including a talent who concludes channel activities and stays as an affiliate |
+| `contract-end` | a contract that ends without a graduation, termination included |
 | `live` | concerts, 3D showcases |
 | `media` | series, games, music, outfits |
 | `milestone` | subscriber and view records |
-| `company` | branch launches, closures, mergers, transfers, COVER news |
+| `company` | branch launches, closures, mergers, transfers, partial conclusions of activities, COVER news |
+
+Pick between `graduation` and `contract-end` from the wording of the official announcement.
 
 ## Branch
 
@@ -113,9 +119,20 @@ airani-iofifteen:
 | `image` | `pr-img` full artwork. When the original is wider than 768px, take the `-768xHEIGHT` copy, because a larger one looks grainy when the browser shrinks it | frames |
 | `icon` | `megane` small avatar | event card |
 
+Every talent with an `image` also needs a line in `faces.yaml`, so that faces line up when a frame shows several talents:
+
+```yaml
+airani-iofifteen: { x: 53, eyes: 16.5, chin: 20.5 }
+```
+
+| To get the line | Use |
+| --- | --- |
+| by hand | [tools/face.html](../tools/face.html), opened in a browser: paste the image address and click the eyes, then the chin |
+| with a coding assistant | the [talent-face skill](../.agents/skills/talent-face/SKILL.md), which also explains the three numbers |
+
 ## What goes in
 
-- **Keep the timeline complete**: include every event the wiki lists, and add the major ones it's missing when an official or trusted community source confirms them.
+- **Keep the timeline complete**: include every event the wiki lists, and add the major ones it's missing when an official or trusted community source confirms them. Farewells and sensitive events follow [stricter rules](#farewells-and-sensitive-events).
 - **Use one event per fact**: a generation that debuts over several days is a single event with several `moments[]`.
 - **Save `highlight` for turning points** on the scale of COVER's founding (the company itself, the opening of a branch, the first all-group fes). The other frames get their size automatically, and every event is shown either way.
 
@@ -129,7 +146,38 @@ airani-iofifteen:
       title: "Inugami Korone debut"
 ```
 
+## Sensitive events
+
+```yaml
+- id: yozora-mel-contract-termination
+  type: contract-end
+  sensitive: true
+```
+
+| `sensitive: true` for | Its text says only |
+| --- | --- |
+| a contract closed by COVER | that COVER announced it |
+| a suspension | the suspension, its dates and the return |
+| a measure from an authority against the company | the authority and the subject |
+
+Don't add reasons, blame or other details. Graduations are never sensitive.
+
+The site hides these events until the visitor asks for them, and draws them without portraits, thumbnails or images. Once shown, they carry a [crossed-out eye](frontend.md#frames).
+
+## Farewells and sensitive events
+
+Every new `graduation` or `contract-end` event, and every `sensitive` event, needs both of these:
+
+| Needed | Meaning |
+| --- | --- |
+| An official source | COVER, hololive or HOLOSTARS sites, their official YouTube channels and X accounts, or a COVER press release |
+| A neutral text | what happened and when, with no rumours, guesses or comments |
+
+**Without an official source the event isn't added.** A wiki or news article isn't enough here.
+
 ## Verification
+
+For every other fact:
 
 ```mermaid
 flowchart TD
@@ -144,7 +192,7 @@ This applies to dates, names, URLs and video ids. Community sources include the 
 
 Write each `title`, `summary` and `moments[].title` in English, in your own words: don't copy any sentence from the wiki or any other source, especially since wiki text is licensed CC BY-SA 4.0.
 
-Don't include personal data or talents' real identities. Keep a respectful tone when writing about graduations and terminations.
+Leave out rumours, accusations, personal data, talents' real identities and news that hasn't been announced yet.
 
 ### Videos
 
@@ -159,7 +207,7 @@ flowchart TD
 
 ### Images
 
-**Link official images, don't store them.** No official image file should end up in the repository, `public/`, the Astro cache or the build output.
+**Link official images, don't store them.** No official image file should end up in the repository, `public/`, the Astro cache or the build output. Take them from official sites only, never from the wiki or another fan site.
 
 ```astro
 <img src={event.image} />     <!-- yes: the browser loads it from the host -->
@@ -172,10 +220,34 @@ Hosts the schema accepts:
 ytimg.com  hololivepro.com  hololive.tv  cover-corp.com
 hololive-official-cardgame.com                          (and their subdomains)
 images.microcms-assets.io/assets/6368857617454c2591b02acff18e76bb/   COVER's archive
-static.wikitide.net/hololivewiki/                                    wiki images
 ```
 
-Prefer the official copy of an image. Use event artwork, and don't use logos.
+Use event artwork, and don't use logos. If no official site has the image, leave `image` out, and the frame falls back to the video, the talents or the site's own mark.
+
+COVER's archive resizes on request, so don't link a multi-megabyte original:
+
+```
+.../main.png?w=960&fm=webp
+```
+
+## Rights and guidelines
+
+Official images and videos belong to COVER Corporation. Its [guidelines](https://hololivepro.com/en/terms/) are about derivative works, and using official content as it is doesn't count as one. **So they don't cover the images on this site, and the project has no permission from COVER.**
+
+| Rule | What it means here |
+| --- | --- |
+| Official sources | images from official sites, videos from official hololive, holostars or talent channels |
+| Links only | no official file in the repository or the build |
+| Unaltered | no filters on images, thumbnails or the player, and no text over thumbnails. The highlight star on the frame's corner is the one sticker |
+| Visible credit | "© COVER" on every event card with official material, and the notice in the footer |
+| Removal on request | take the material down as soon as COVER asks |
+| Non-commercial | no ads, donations, sponsors or sales |
+| Periodic check | read the guidelines again every three months |
+
+```
+guidelines last checked    2027-01-01
+revision read              2026-08-31
+```
 
 ## Reading the wiki
 

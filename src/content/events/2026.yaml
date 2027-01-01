@@ -63,10 +63,11 @@ events:
   - id: holostars-management-change
     date: "2026-04-03"
     title: "COVER changes how HOLOSTARS is managed"
-    summary: "COVER announces the end of company-led group activities for the 12 Japanese members. Support shifts to individual activities, with limits on songs, merchandise and studio use."
+    summary: "COVER announces the end of company-led group activities for the 12 Japanese members. Support shifts to individual activities."
     type: company
     branch: holostars
     talents: [hanasaki-miyabi, kanade-izuru, arurandeisu, rikka, astel-leda, kishido-temma, yukoku-roberu, kageyama-shien, aragami-oga, yatogami-fuma, utsugi-uyu, minase-rio]
+    wholeCast: true
     sources:
       - "https://cover-corp.com/en/news/detail/c2026040301"
       - "https://cover-corp.com/news/detail/c2026040301"
@@ -137,8 +138,9 @@ events:
     date: "2026-06-08"
     title: "Six HOLOSTARS members conclude streaming"
     summary: "After a change in how HOLOSTARS is managed, six members end their streaming activities between June and July."
-    type: departure
+    type: company
     branch: holostars
+    wholeCast: true
     moments:
       - date: "2026-06-08"
         title: "Hanasaki Miyabi"
@@ -232,7 +234,6 @@ events:
     type: live
     branch: hololive
     talents: [hoshimachi-suisei]
-    image: "https://static.wikitide.net/hololivewiki/thumb/9/9e/Once_Upon_a_Stellar_banner.png/1200px-Once_Upon_a_Stellar_banner.png"
     sources:
       - "https://hoshimachi-suisei-fc.jp/s/hs/page/arena_tour_2026"
       - "https://www.pashplus.jp/report/502950/"
@@ -269,7 +270,6 @@ events:
     type: live
     branch: hololive
     talents: [yukihana-lamy, momosuzu-nene, shishiro-botan, omaru-polka, la-darknesss, takane-lui, hakui-koyori, kazama-iroha]
-    image: "https://static.wikitide.net/hololivewiki/thumb/2/2f/NepoX_Event_Banner.png/1200px-NepoX_Event_Banner.png"
     sources:
       - "https://www.inside-games.jp/release/prtimes/20260928/309492.html"
   - id: irys-first-concert
@@ -327,7 +327,7 @@ events:
     title: "ReGLOSS AR Live \"X-ReCHORD\""
     summary: "ReGLOSS performs a concert in augmented reality."
     type: live
-    branch: hololive-dev-is
+    branch: hololive
     talents: [otonose-kanade, ichijou-ririka, juufuutei-raden, todoroki-hajime]
     image: "https://hololive.hololivepro.com/wp-content/uploads/2026/09/260912_main.webp"
     sources:
@@ -390,6 +390,7 @@ events:
     talents: [tokino-sora, roboco-san, azki, sakura-miko, hoshimachi-suisei]
     youtube: "OhhdgYVVJ-A"
     sources:
+      - "https://www.youtube.com/watch?v=OhhdgYVVJ-A"
       - "https://holoindex.com/lives/hololive-gen0-3d-live-merry-go-home"
       - "https://kai-you.net/article/97453"
   - id: hololive-official-youtube-3m

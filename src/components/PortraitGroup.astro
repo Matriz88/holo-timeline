@@ -1,0 +1,58 @@
+---
+import { GROUP_SIZES, hiddenCount, portraitStyle, type Group } from '../lib/timeline';
+
+interface Props {
+  group: Group;
+}
+
+const {
+  group: { portraits, total, whole },
+} = Astro.props;
+// Keep these widths equal to the ones that hide columns below, or "+N" miscounts.
+const shownAt = {
+  4: '@max-[160px]:hidden',
+  3: 'hidden @max-[160px]:block @max-[120px]:hidden',
+  2: 'hidden @max-[120px]:block',
+};
+---
+
+<span
+  class:list={[
+    'portrait-group absolute inset-0 block [background:inherit]',
+    '@max-[160px]:data-whole:has-[>span>:nth-child(4)]:hidden @max-[120px]:data-whole:has-[>span>:nth-child(3)]:hidden',
+  ]}
+  data-total={total}
+  data-whole={whole ? '' : undefined}
+  aria-hidden="true"
+>
+  <span class="flex size-full">
+    {portraits.map(({ src, face }) => (
+      <span class="relative block h-full min-w-0 flex-1 overflow-hidden [container-type:size] @max-[160px]:nth-3:nth-last-2:hidden @max-[120px]:not-first:not-last:hidden">
+        <img
+          class="absolute aspect-[1/2.3] max-w-none object-contain object-top"
+          style={portraitStyle(face)}
+          src={src}
+          alt=""
+          loading="lazy"
+          data-portrait
+        />
+      </span>
+    ))}
+  </span>
+  {!whole &&
+    GROUP_SIZES.map((size) => {
+      const count = hiddenCount(total, portraits.length, size);
+      return (
+        <span
+          class:list={[
+            'absolute right-1 bottom-1 rounded-full bg-shade px-[0.4em] text-[clamp(0.6875rem,7cqw,1.25rem)] leading-[1.5] font-bold text-white',
+            shownAt[size],
+          ]}
+          data-size={size}
+          hidden={count === 0}
+        >
+          +{count}
+        </span>
+      );
+    })}
+</span>

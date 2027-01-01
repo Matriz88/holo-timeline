@@ -24,6 +24,10 @@ events:
         talents: [momosuzu-nene]
         youtube: YeUkeAq1Dqg
     sources:
+      - "https://www.youtube.com/watch?v=GnW76d1A3YQ"
+      - "https://www.youtube.com/watch?v=tUJ0atwgQ48"
+      - "https://www.youtube.com/watch?v=nb8fsoN8Wvo"
+      - "https://www.youtube.com/watch?v=YeUkeAq1Dqg"
       - "https://hololive.wiki/wiki/Omaru_Polka"
       - "https://hololive.wiki/wiki/Shishiro_Botan"
       - "https://hololive.wiki/wiki/Yukihana_Lamy"
@@ -70,6 +74,7 @@ events:
     branch: hololive
     youtube: "Hs5wAN_AeBo"
     sources:
+      - "https://www.youtube.com/watch?v=Hs5wAN_AeBo"
       - "https://hololive.wiki/wiki/Hololive_Production/History"
   - id: holoid-entity-voices
     date: "2021-04-06"
@@ -102,7 +107,7 @@ events:
     date: "2021-06-09"
     title: "Kiryu Coco graduates"
     summary: "Kiryu Coco announces a graduation on stream in June and says goodbye with a final live on July 1."
-    type: departure
+    type: graduation
     branch: hololive
     talents: [kiryu-coco]
     moments:
@@ -213,6 +218,7 @@ events:
     talents: [sakura-miko, ookami-mio]
     youtube: "wks67WHSGDw"
     sources:
+      - "https://www.youtube.com/watch?v=wks67WHSGDw"
       - "https://www.inside-games.jp/article/2021/11/12/135233.html"
   - id: hololive-fantasy-first-live
     date: "2021-11-25"
