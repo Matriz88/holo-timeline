@@ -42,7 +42,6 @@ const talents = defineCollection({
   }),
 });
 
-// In percent of the artwork's width.
 const faces = defineCollection({
   loader: file('src/data/faces.yaml'),
   schema: z
@@ -63,7 +62,7 @@ const event = z.object({
   date,
   title: z.string().max(80),
   summary: z.string().max(280),
-  type: z.enum(['debut', 'departure', 'live', 'milestone', 'media', 'company']),
+  type: z.enum(['debut', 'graduation', 'contract-end', 'live', 'milestone', 'media', 'company']),
   branch: reference('branches'),
   talents: z.array(reference('talents')).default([]),
   moments: z.array(moment).default([]),

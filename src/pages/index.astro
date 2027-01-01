@@ -88,7 +88,7 @@ const shareImage = new URL(`${base}og.png`, Astro.site).href;
         <ThemeToggle />
         <Filters
           branches={lanes}
-          types={['debut', 'live', 'milestone', 'media', 'company', 'departure']}
+          types={['debut', 'live', 'milestone', 'media', 'company', 'graduation', 'contract-end']}
           talentGroups={talentGroups}
           sensitiveCount={events.filter((e) => e.sensitive).length}
         />

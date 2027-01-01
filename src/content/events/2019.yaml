@@ -7,6 +7,7 @@ events:
     type: company
     branch: hololive-production
     sources:
+      - "https://cover-corp.com/news/detail/20190108"
       - "https://www.moguravr.com/hololive-bilibili/"
       - "https://en.wikipedia.org/wiki/Hololive_Production"
   - id: tokino-sora-major-debut
@@ -17,6 +18,7 @@ events:
     branch: hololive
     talents: [tokino-sora]
     sources:
+      - "https://cover-corp.com/news/detail/20190110"
       - "https://www.moguravr.com/vtuber-tokino-sora-6/"
       - "https://natalie.mu/music/news/315602"
       - "https://seesaawiki.jp/hololivetv/d/%A4%C8%A4%AD%A4%CE%A4%BD%A4%E9"
@@ -63,6 +65,8 @@ events:
         title: "Yuzuki Choco 3D debut"
         talents: [yuzuki-choco]
     sources:
+      - "https://www.youtube.com/watch?v=BacoqH2e86U"
+      - "https://www.youtube.com/watch?v=OZmYNcs7-wo"
       - "https://hololive.wiki/wiki/Minato_Aqua"
       - "https://hololive.wiki/wiki/Oozora_Subaru"
       - "https://hololive.wiki/wiki/Murasaki_Shion"
@@ -105,6 +109,7 @@ events:
     type: company
     branch: holostars
     sources:
+      - "https://cover-corp.com/news/detail/20190527"
       - "https://www.moguravr.com/holostars-preceding-debut/"
       - "https://en.wikipedia.org/wiki/Hololive_Production"
       - "https://hololive.wiki/wiki/Holostars"
@@ -163,6 +168,8 @@ events:
         title: "Nekomata Okayu 3D debut"
         talents: [nekomata-okayu]
     sources:
+      - "https://www.youtube.com/watch?v=T-4B_hiiRlQ"
+      - "https://www.youtube.com/watch?v=I9m2C_Vx1j4"
       - "https://hololive.wiki/wiki/Ookami_Mio"
       - "https://hololive.wiki/wiki/Inugami_Korone"
       - "https://hololive.wiki/wiki/Nekomata_Okayu"
@@ -276,6 +283,9 @@ events:
         talents: [shiranui-flare]
         youtube: N5G5FlyPt9s
     sources:
+      - "https://www.youtube.com/watch?v=Pt4GlDfYwa0"
+      - "https://www.youtube.com/watch?v=5Nr41M9zk2c"
+      - "https://www.youtube.com/watch?v=N5G5FlyPt9s"
       - "https://hololive.wiki/wiki/Shirogane_Noel"
       - "https://hololive.wiki/wiki/Uruha_Rushia"
       - "https://hololive.wiki/wiki/Usada_Pekora"

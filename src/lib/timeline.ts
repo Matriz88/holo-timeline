@@ -1,4 +1,6 @@
-export type EventType = 'debut' | 'departure' | 'live' | 'milestone' | 'media' | 'company';
+export type EventType = 'debut' | 'graduation' | 'contract-end' | 'live' | 'milestone' | 'media' | 'company';
+
+export const isFarewell = (type: EventType) => type === 'graduation' || type === 'contract-end';
 
 export interface Moment {
   date: string;
@@ -132,7 +134,7 @@ export function castOf(event: Pick<TimelineEvent, 'talents' | 'moments'>): strin
   return [...new Set([...event.talents, ...event.moments.flatMap((m) => m.talents)])];
 }
 
-/** Where the face sits in an artwork, in percent of its width. */
+/** All percentages of the artwork's width, the vertical ones too. */
 export interface Face {
   x: number;
   eyes: number;
@@ -147,14 +149,12 @@ export interface Portrait {
 export interface Group {
   portraits: Portrait[];
   total: number;
-  /** Everyone or nobody. */
   whole: boolean;
 }
 
 export const GROUP_SIZES = [4, 3, 2] as const;
 const LARGEST = GROUP_SIZES[0];
 
-/** Evenly spaced along the list, first and last included. */
 export function spread<T>(items: readonly T[], count: number): T[] {
   if (items.length <= count) return [...items];
   return Array.from({ length: count }, (_, i) => items[Math.round((i * (items.length - 1)) / (count - 1))]!);
@@ -167,12 +167,11 @@ export function groupPortraits(
   const cast = castOf(event);
   if (event.sensitive || cast.length < 2) return undefined;
   const found = cast.flatMap((id) => portraitOf(id) ?? []);
-  const whole = event.type === 'departure' || event.wholeCast;
+  const whole = isFarewell(event.type) || event.wholeCast;
   if (found.length === 0 || (whole && (cast.length > LARGEST || found.length < cast.length))) return undefined;
   return { portraits: spread(found, LARGEST), total: cast.length, whole };
 }
 
-/** The number on the "+N" label, in a frame with room for `size` of the portraits left. */
 export function hiddenCount(total: number, portraits: number, size: number): number {
   return total - Math.min(portraits, size);
 }
@@ -199,7 +198,6 @@ export function frameSize(id: string): number {
 // Steps are 130px at least, so this many events on each side fill any screen.
 const REACH = 20;
 
-/** Whether an event is close enough to the current one to be drawn. */
 export function isNear(index: number, current: number): boolean {
   return Math.abs(index - current) <= REACH;
 }

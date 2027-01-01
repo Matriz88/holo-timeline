@@ -32,7 +32,7 @@ events:
     date: "2022-02-24"
     title: "Uruha Rushia's contract is terminated"
     summary: "COVER announces the termination of its contract with Uruha Rushia."
-    type: departure
+    type: contract-end
     branch: hololive
     talents: [uruha-rushia]
     sensitive: true
@@ -152,6 +152,11 @@ events:
         talents: [la-darknesss]
         youtube: V0Zk55CpFEM
     sources:
+      - "https://www.youtube.com/watch?v=ZQveWRj0u5E"
+      - "https://www.youtube.com/watch?v=MOekZ-g5qJQ"
+      - "https://www.youtube.com/watch?v=yOZxZy1HcJg"
+      - "https://www.youtube.com/watch?v=jYWhdr73i6A"
+      - "https://www.youtube.com/watch?v=V0Zk55CpFEM"
       - "https://hololive.wiki/wiki/Kazama_Iroha"
       - "https://hololive.wiki/wiki/Sakamata_Chloe"
       - "https://hololive.wiki/wiki/Hakui_Koyori"
@@ -172,7 +177,7 @@ events:
     date: "2022-07-12"
     title: "Tsukumo Sana graduates"
     summary: "Tsukumo Sana announces a graduation in July and holds a final stream on July 31."
-    type: departure
+    type: graduation
     branch: hololive-english
     talents: [tsukumo-sana]
     moments:
@@ -193,6 +198,7 @@ events:
     type: media
     branch: hololive-production
     sources:
+      - "https://cover-corp.com/news/detail/20220718"
       - "https://hololive.wiki/wiki/Hololive_Production/History"
   - id: mori-calliope-first-concert
     date: "2022-07-21"
@@ -277,6 +283,8 @@ events:
     branch: hololive
     youtube: "zQuFRSi5ebc"
     sources:
+      - "https://cover-corp.com/news/detail/20220826"
+      - "https://www.youtube.com/watch?v=zQuFRSi5ebc"
       - "https://saiganak.com/ja/news/hololive-summer2022-live-climax-story-live/"
   - id: holoid-gen1-3d-showcase
     date: "2022-09-16"
@@ -355,6 +363,9 @@ events:
         talents: [yatogami-fuma]
         youtube: IyYMElI9t_c
     sources:
+      - "https://cover-corp.com/news/detail/20221031a"
+      - "https://www.youtube.com/watch?v=xg1mBPPZEkw"
+      - "https://www.youtube.com/watch?v=IyYMElI9t_c"
       - "https://hololive.wiki/wiki/Minase_Rio"
       - "https://hololive.wiki/wiki/Hizaki_Gamma"
       - "https://hololive.wiki/wiki/Utsugi_Uyu"
@@ -368,6 +379,7 @@ events:
     talents: [sakura-miko, ookami-mio, oozora-subaru]
     youtube: "-CzNxQIi87c"
     sources:
+      - "https://www.youtube.com/watch?v=-CzNxQIi87c"
       - "https://www.inside-games.jp/article/2022/11/12/141769.html"
   - id: tokino-sora-5th-anniversary-live
     date: "2022-11-19"

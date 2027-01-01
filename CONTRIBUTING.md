@@ -7,10 +7,28 @@ Thanks for helping fill the timeline. There are two ways to contribute:
 
 ## Before you start
 
-- **Every fact needs a source.** Official pages come first: hololivepro.com, cover-corp.com, official YouTube channels and X accounts, press releases. If there isn't one, a link to the [hololive wiki](https://hololive.wiki) or another trusted community source is fine.
+- **Every fact needs a source.** Official pages come first: hololivepro.com, cover-corp.com, official YouTube channels and X accounts, press releases. If there isn't one, a link to the [hololive wiki](https://hololive.wiki) or another trusted community source is fine, except for [farewells and sensitive events](#farewells-and-sensitive-events).
 - **Write in English, in your own words.** Don't copy any sentence from the wiki, news sites or other sources.
-- **Keep to public, official activity.** Don't include personal information or talents' real identities.
-- **Stay respectful** when writing about graduations and terminations.
+- **Keep to public, official activity.**
+
+## What doesn't belong here
+
+This applies to events, issues, pull requests and comments alike:
+
+- rumours and speculation
+- talents' real identities
+- personal data, about talents or anyone else
+- accusations against a talent, COVER or anyone else
+- news that hasn't been officially announced yet
+
+## Farewells and sensitive events
+
+Every new `graduation` or `contract-end` event, and every `sensitive` event, needs:
+
+- **an official source**: COVER, hololive or HOLOSTARS sites, their official YouTube channels and X accounts, or a COVER press release;
+- **a neutral text**: what happened and when, with no rumours, guesses or comments.
+
+Without an official source the event isn't added. A wiki or news article isn't enough here.
 
 ## Images and videos
 
@@ -73,11 +91,12 @@ Copy this block, paste it under `events:` in date order, and change the values. 
 | Type | Used for |
 |---|---|
 | `debut` | Debuts |
-| `departure` | Graduations, contract ends, terminations |
+| `graduation` | Graduations, including a talent who concludes channel activities and stays as an affiliate |
+| `contract-end` | A contract that ends without a graduation, termination included |
 | `live` | Concerts and 3D showcases |
 | `milestone` | Subscriber and view records |
 | `media` | Songs, series, games, outfits |
-| `company` | COVER news, branch launches and closures, transfers |
+| `company` | COVER news, branch launches and closures, transfers, partial conclusions of activities |
 
 **Branches**: `hololive-production`, `hololive`, `hololive-english`, `hololive-indonesia`, `hololive-dev-is`, `hololive-china`, `holostars`, `holostars-english`, `inonaka-music`.
 

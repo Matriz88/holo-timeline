@@ -14,7 +14,8 @@
   "sources": "Fonti",
   "source": "Fonte {n}",
   "type.debut": "Debutto",
-  "type.departure": "Graduation / Uscita",
+  "type.graduation": "Graduation",
+  "type.contract-end": "Fine contratto",
   "type.live": "Concerto / 3D",
   "type.milestone": "Traguardo",
   "type.media": "Pubblicazione",
@@ -44,5 +45,6 @@
   "noMatches": "Nessun evento corrisponde a questi filtri.",
   "eventCount": "{shown} di {total} eventi",
   "showSensitive": "Mostra eventi delicati",
+  "sensitiveEvent": "Evento delicato",
   "onlySensitive": "Gli eventi che corrispondono sono tutti delicati, quindi sono nascosti."
 }

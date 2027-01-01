@@ -44,7 +44,7 @@ A timeline in hololive style, with both a light and a dark theme.
 | Scrubber | a video player bar: density with one layer per branch, one chapter per year, the playhead knob, the "now playing" line with previous and next, and a preview of the event under the mouse |
 | Current event | larger frame with a branch-coloured ring, red dot, other frames dimmed; on the scrubber just the knob. Don't draw red lines across the stage or bar |
 | Dimming | other frames at 72% opacity, plus a fade on one side of the stage. Both are deliberate, so keep them when checking the [rights rules](content.md#rights-and-guidelines) |
-| Departures | sober: grey frame and ring, muted background, outlined label, without festive effects. Images keep their own colours |
+| Farewells (`graduation`, `contract-end`) | sober: grey frame and ring, muted background, outlined label, without festive effects. Images keep their own colours |
 | Logo | `src/assets/logo.svg` (lettering as paths) and `logo-dark.svg`, used up to 700px. Wider screens get their WebP copies |
 | Link preview | `public/og.png`, 1200x630, dark logo centred on the dark `page` colour. Render it again when the logo changes |
 
@@ -59,13 +59,18 @@ A timeline in hololive style, with both a light and a dark theme.
     Dela Gothic One title         for rhythm, unrelated to importance
 ```
 
-Only highlights get the gold star sticker (navy outline, without a disc behind it). On desktop the rails sit `--drop` below the middle to leave room for the star, even below a two-line title.
+Two stickers straddle the top corners of a frame:
 
 ```
-frame shows              star
-official image, talent   straddles the top left corner
-YouTube thumbnail        next to the date, clear of the thumbnail
+event                    left corner       right corner
+highlight                gold star         
+sensitive                crossed-out eye   
+highlight + sensitive    gold star         crossed-out eye
 ```
+
+The star has a navy outline and no disc behind it. The eye (`eye-off`) sits on a grey disc, as sober as a farewell, so you can tell [sensitive events](content.md#sensitive-events) apart once they're shown. The same icon appears next to their checkbox in the filters and next to the "Sensitive event" label in the event card.
+
+On desktop the rails sit `--drop` below the middle to leave room for the stickers, even below a two-line title.
 
 ## Structure
 
@@ -221,7 +226,6 @@ global.css          tokens, variants, @utility blocks too long for a class name,
 | `compact:` | up to 900px |
 | `wide:` | from 900px |
 | `dark:` | dark scheme on screen |
-| `thumbnail:` | inside a card whose frame shows a YouTube thumbnail |
 
 A later declaration in `global.css` wins over an earlier one.
 
@@ -342,7 +346,7 @@ nepox-ariake-arena: 8 talents
 | Which four | spread along the cast, first and last included, among the talents with an `image` |
 | `+N` | every talent not on screen, including those without an `image`. Bottom right, below the faces |
 | A portrait fails to load | its column goes, the others share the room and `+N` goes up |
-| `departure`, or `wholeCast: true` | only if the cast is four at most and all of it fits with a portrait. Otherwise the mark, without `+N` |
+| `graduation`, `contract-end`, or `wholeCast: true` | only if the cast is four at most and all of it fits with a portrait. Otherwise the mark, without `+N` |
 | `sensitive` | nobody |
 
 The group is the last resort: when the event has a picture or a video, it waits in a `<template>` that `scripts/images.ts` unpacks once all of those have failed.

@@ -4,7 +4,7 @@ events:
     date: "2025-01-03"
     title: "Ceres Fauna graduates"
     summary: "Ceres Fauna of -Promise- concludes activities."
-    type: departure
+    type: graduation
     branch: hololive-english
     talents: [ceres-fauna]
     sources:
@@ -35,7 +35,7 @@ events:
   - id: hololive-minecraft-new-world
     date: "2025-02-03"
     title: "A new hololive Minecraft world opens"
-    summary: "A fresh shared server gives newer and veteran members a common start. It stays open until March 2 and dominates VTuber viewing that month."
+    summary: "A fresh shared server gives newer and veteran members a common start. It stays open until March 2."
     type: live
     branch: hololive
     sources:
@@ -92,7 +92,6 @@ events:
     image: "https://holostars.hololivepro.com/wp-content/uploads/2025/03/armis00.jpg"
     sources:
       - "https://holostars.hololivepro.com/en/news/20250301-01-23/"
-      - "https://virtualyoutuber.fandom.com/wiki/Octavio"
   - id: kaela-redebut
     date: "2025-03-26"
     title: "Kaela Kovalskia \"re-debuts\" with a new design"
@@ -113,7 +112,6 @@ events:
     talents: [mori-calliope]
     sources:
       - "https://asobisystem.com/en/?p=57247"
-      - "https://virtualyoutuber.fandom.com/wiki/Mori_Calliope"
   - id: holoearth-version-1
     date: "2025-04-24"
     title: "Holoearth leaves beta with version 1.0.0"
@@ -127,7 +125,7 @@ events:
     date: "2025-04-26"
     title: "Murasaki Shion graduates"
     summary: "Murasaki Shion of 2nd Generation concludes activities."
-    type: departure
+    type: graduation
     branch: hololive
     talents: [murasaki-shion]
     sources:
@@ -137,7 +135,7 @@ events:
     date: "2025-04-28"
     title: "Nanashi Mumei graduates"
     summary: "Nanashi Mumei of -Promise- concludes activities."
-    type: departure
+    type: graduation
     branch: hololive-english
     talents: [nanashi-mumei]
     youtube: "tTABc1SlO8U"
@@ -148,7 +146,7 @@ events:
     date: "2025-05-01"
     title: "Gawr Gura graduates"
     summary: "Gawr Gura of -Myth- concludes activities."
-    type: departure
+    type: graduation
     branch: hololive-english
     talents: [gawr-gura]
     sources:
@@ -323,8 +321,8 @@ events:
   - id: hiodoshi-ao-graduation
     date: "2025-10-03"
     title: "Hiodoshi Ao graduates"
-    summary: "Hiodoshi Ao of ReGLOSS graduates without a farewell stream."
-    type: departure
+    summary: "Hiodoshi Ao of ReGLOSS concludes activities."
+    type: graduation
     branch: hololive-dev-is
     talents: [hiodoshi-ao]
     sources:
@@ -339,6 +337,7 @@ events:
     talents: [irys, ouro-kronii, hakos-baelz]
     youtube: "9hMVpcDYS-0"
     sources:
+      - "https://www.youtube.com/watch?v=9hMVpcDYS-0"
       - "https://www.4gamers.com.tw/news/detail/74598/hololive-english-promise-2nd-anniversary-concert-gamania-vieshow-cinemas"
       - "https://www.4gamers.com.tw/news/detail/74521/hololive-english-promise-2nd-anniversary-merch-taiwan-3d-live-watch-party"
   - id: hololive-fanclub-launch
@@ -416,6 +415,7 @@ events:
     talents: [isaki-riona, koganei-niko, mizumiya-su, rindo-chihaya, kikirara-vivi]
     youtube: zUI_V1Fea2U
     sources:
+      - "https://www.youtube.com/watch?v=zUI_V1Fea2U"
       - "https://hololive.wiki/wiki/Isaki_Riona"
       - "https://hololive.wiki/wiki/Kikirara_Vivi"
   - id: regloss-first-live-flashpoint
@@ -433,7 +433,7 @@ events:
     date: "2025-12-27"
     title: "Amane Kanata graduates"
     summary: "Amane Kanata of 4th Generation concludes activities."
-    type: departure
+    type: graduation
     branch: hololive
     talents: [amane-kanata]
     sources:

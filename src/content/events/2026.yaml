@@ -63,7 +63,7 @@ events:
   - id: holostars-management-change
     date: "2026-04-03"
     title: "COVER changes how HOLOSTARS is managed"
-    summary: "COVER announces the end of company-led group activities for the 12 Japanese members. Support shifts to individual activities, with limits on songs, merchandise and studio use."
+    summary: "COVER announces the end of company-led group activities for the 12 Japanese members. Support shifts to individual activities."
     type: company
     branch: holostars
     talents: [hanasaki-miyabi, kanade-izuru, arurandeisu, rikka, astel-leda, kishido-temma, yukoku-roberu, kageyama-shien, aragami-oga, yatogami-fuma, utsugi-uyu, minase-rio]
@@ -138,8 +138,9 @@ events:
     date: "2026-06-08"
     title: "Six HOLOSTARS members conclude streaming"
     summary: "After a change in how HOLOSTARS is managed, six members end their streaming activities between June and July."
-    type: departure
+    type: company
     branch: holostars
+    wholeCast: true
     moments:
       - date: "2026-06-08"
         title: "Hanasaki Miyabi"
@@ -389,6 +390,7 @@ events:
     talents: [tokino-sora, roboco-san, azki, sakura-miko, hoshimachi-suisei]
     youtube: "OhhdgYVVJ-A"
     sources:
+      - "https://www.youtube.com/watch?v=OhhdgYVVJ-A"
       - "https://holoindex.com/lives/hololive-gen0-3d-live-merry-go-home"
       - "https://kai-you.net/article/97453"
   - id: hololive-official-youtube-3m

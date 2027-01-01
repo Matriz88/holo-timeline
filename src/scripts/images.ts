@@ -37,7 +37,7 @@ const isPlaceholder = (img: HTMLImageElement) => img.dataset.kind === 'thumbnail
 
 const check = (img: HTMLImageElement) => {
   if (img.naturalWidth === 0 || isPlaceholder(img)) return next(img);
-  // A tall poster is cut from the top, where the face is.
+  // A tall poster keeps its top, where the face is.
   if (img.naturalHeight > img.naturalWidth) img.dataset.kind = 'portrait';
 };
 

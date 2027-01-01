@@ -12,7 +12,6 @@ const pathOf = (name) => fileURLToPath(new URL(name, folder));
 const background = '#1c6f96';
 const sky = '#a9cbe3';
 const red = '#ff2d46';
-// The close-up: 20 units of the artwork at 36 pixels each.
 const unit = 36;
 const units = 20;
 const closeSize = units * unit;
@@ -46,7 +45,7 @@ const paper = (width, height, background, layers) =>
 const across = (y, width, style) => `<line x1="0" x2="${width}" y1="${y}" y2="${y}" ${style}/>`;
 const down = (x, height, style) => `<line x1="${x}" x2="${x}" y1="0" y2="${height}" ${style}/>`;
 
-/** A part of the artwork with something drawn over it. x and y are in units of `scale` pixels. */
+/** x and y count units of `scale` pixels, width and height count pixels. */
 async function part(image, { x, y, width, height, scale }, drawing) {
   const crop = await sharp(image)
     .extract({ left: x * scale, top: y * scale, width, height })
@@ -54,7 +53,7 @@ async function part(image, { x, y, width, height, scale }, drawing) {
   return paper(width, height, sky, [{ input: crop }, { input: svg(width, height, drawing) }]).toBuffer();
 }
 
-/** Grid lines numbered in percent of the artwork's width, edged in white to show on dark artwork. */
+/** Lines and numbers are edged in white to show on dark artwork. */
 function grid({ x, y, width, height, scale }, every, label) {
   const lines = [];
   const add = (value, at, vertical) => {
@@ -72,7 +71,6 @@ function grid({ x, y, width, height, scale }, every, label) {
   return lines.join('');
 }
 
-/** The close-up's top left corner, which keeps the face in the upper half. */
 function around(x, eyes, info) {
   const within = (value, most) => Math.max(0, Math.min(most, Math.round(value)));
   return {

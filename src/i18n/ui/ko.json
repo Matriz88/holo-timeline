@@ -14,7 +14,8 @@
   "sources": "출처",
   "source": "출처 {n}",
   "type.debut": "데뷔",
-  "type.departure": "졸업·활동 종료",
+  "type.graduation": "졸업",
+  "type.contract-end": "계약 종료",
   "type.live": "라이브·3D",
   "type.milestone": "기록",
   "type.media": "발매·공개",
@@ -44,5 +45,6 @@
   "noMatches": "조건에 맞는 이벤트가 없습니다.",
   "eventCount": "이벤트 {total}개 중 {shown}개",
   "showSensitive": "민감한 이벤트 보기",
+  "sensitiveEvent": "민감한 이벤트",
   "onlySensitive": "조건에 맞는 이벤트가 모두 민감한 내용이라 숨겨져 있습니다."
 }

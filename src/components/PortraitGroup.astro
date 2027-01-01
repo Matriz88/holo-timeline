@@ -8,7 +8,7 @@ interface Props {
 const {
   group: { portraits, total, whole },
 } = Astro.props;
-// The same widths as the columns hidden below.
+// Keep these widths equal to the ones that hide columns below, or "+N" miscounts.
 const shownAt = {
   4: '@max-[160px]:hidden',
   3: 'hidden @max-[160px]:block @max-[120px]:hidden',

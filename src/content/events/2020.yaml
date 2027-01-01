@@ -21,16 +21,17 @@ events:
         talents: [hoshimachi-suisei]
         youtube: FZnG1t34wCs
     sources:
+      - "https://cover-corp.com/news/detail/20200227"
       - "https://hololive.wiki/wiki/Hoshimachi_Suisei"
   - id: yakushiji-suzaku-graduation
     date: "2020-03-06"
     title: "Yakushiji Suzaku graduates"
     summary: "Yakushiji Suzaku of HOLOSTARS 1st Generation concludes activities."
-    type: departure
+    type: graduation
     branch: holostars
     talents: [yakushiji-suzaku]
     sources:
-      - "https://prtimes.jp/main/html/rd/p/000000232.000030268.html"
+      - "https://cover-corp.com/news/detail/20200302"
       - "https://hololive.wiki/wiki/Hololive_Production/History"
   - id: hololive-china-gen2-debut
     date: "2020-04-03"
@@ -112,6 +113,7 @@ events:
     type: company
     branch: hololive-production
     sources:
+      - "https://cover-corp.com/news/detail/20200507"
       - "https://thebridge.jp/2020/05/cover-jpy700m-funding"
   - id: r-holostars-subreddit-created
     date: "2020-06-13"
@@ -148,11 +150,17 @@ events:
         title: "Kishido Temma 3D debut"
         talents: [kishido-temma]
         youtube: "_TahpWRbMDU"
-      - date: "2021-12-12"
+      - date: "2021-12-07"
         title: "Astel Leda 3D debut"
         talents: [astel-leda]
         youtube: qNRR8cyGMaY
     sources:
+      - "https://www.youtube.com/watch?v=OJWVFa-2ggY"
+      - "https://www.youtube.com/watch?v=c4OSDfUJ0yk"
+      - "https://www.youtube.com/watch?v=FUEHGqqOTFk"
+      - "https://www.youtube.com/watch?v=Hw7WqfV7H0c"
+      - "https://www.youtube.com/watch?v=_TahpWRbMDU"
+      - "https://www.youtube.com/watch?v=qNRR8cyGMaY"
       - "https://hololive.wiki/wiki/Rikka"
       - "https://hololive.wiki/wiki/Yukoku_Roberu"
       - "https://hololive.wiki/wiki/Kageyama_Shien"
@@ -186,6 +194,11 @@ events:
         talents: [tokoyami-towa]
         youtube: UlemRwXYWHg
     sources:
+      - "https://www.youtube.com/watch?v=9a7_lq72xlk"
+      - "https://www.youtube.com/watch?v=ZUW6CcY-Yf0"
+      - "https://www.youtube.com/watch?v=25wGzLctaj0"
+      - "https://cover-corp.com/news/detail/20200716-2"
+      - "https://www.youtube.com/watch?v=UlemRwXYWHg"
       - "https://hololive.wiki/wiki/Kiryu_Coco"
       - "https://hololive.wiki/wiki/Amane_Kanata"
       - "https://hololive.wiki/wiki/Tsunomaki_Watame"
@@ -205,7 +218,7 @@ events:
     date: "2020-07-28"
     title: "Tsukishita Kaoru leaves HOLOSTARS"
     summary: "Tsukishita Kaoru's contract with COVER comes to an end."
-    type: departure
+    type: contract-end
     branch: holostars
     talents: [tsukishita-kaoru]
     sources:
@@ -248,15 +261,17 @@ events:
     branch: hololive
     talents: [minato-aqua]
     sources:
+      - "https://cover-corp.com/news/detail/20200707"
       - "https://hololive.wiki/wiki/Minato_Aqua"
   - id: mano-aloe-graduation
     date: "2020-08-31"
     title: "Mano Aloe graduates"
     summary: "Mano Aloe graduates from hololive."
-    type: departure
+    type: graduation
     branch: hololive
     talents: [mano-aloe]
     sources:
+      - "https://cover-corp.com/news/detail/2570"
       - "https://twitter.com/i/web/status/1300236867040882690"
       - "https://hololive.wiki/wiki/Hololive_Production/History"
   - id: hololive-english-myth-debut
@@ -323,7 +338,7 @@ events:
     date: "2020-11-12"
     title: "hololive China comes to an end"
     summary: "COVER announces that all members of hololive China will graduate; the branch closes by the end of December."
-    type: departure
+    type: graduation
     branch: hololive-china
     moments:
       - date: "2020-11-18"
@@ -345,6 +360,8 @@ events:
         title: "Rosalyn graduates"
         talents: [rosalyn]
     sources:
+      - "https://cover-corp.com/news/detail/20201112"
+      - "https://cover-corp.com/news/detail/20201116"
       - "https://twitter.com/i/web/status/1326807285566382080"
       - "https://hololive.wiki/wiki/Hololive_Production/History"
   - id: hololive-sports-festival-2020
@@ -366,16 +383,18 @@ events:
     talents: [tokino-sora]
     image: "https://images.microcms-assets.io/assets/6368857617454c2591b02acff18e76bb/6359d76df2894e86a569c25311c427d4/main.png?w=960&fm=webp"
     sources:
+      - "https://cover-corp.com/news/detail/20201008"
       - "https://panora.tokyo/archives/11650"
       - "https://seesaawiki.jp/hololivetv/d/%A4%C8%A4%AD%A4%CE%A4%BD%A4%E9"
   - id: kagami-kira-graduation
     date: "2020-11-30"
     title: "Kagami Kira graduates"
-    summary: "Kagami Kira concludes activities because of health concerns."
-    type: departure
+    summary: "Kagami Kira concludes activities."
+    type: graduation
     branch: holostars
     talents: [kagami-kira]
     sources:
+      - "https://cover-corp.com/news/detail/20201117"
       - "https://twitter.com/i/web/status/1328280551975911424"
       - "https://hololive.wiki/wiki/Hololive_Production/History"
   - id: hololive-id-gen2-debut

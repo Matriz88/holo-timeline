@@ -14,7 +14,8 @@
   "sources": "出典",
   "source": "出典{n}",
   "type.debut": "デビュー",
-  "type.departure": "卒業・活動終了",
+  "type.graduation": "卒業",
+  "type.contract-end": "契約終了",
   "type.live": "ライブ・3D",
   "type.milestone": "記録・節目",
   "type.media": "リリース",
@@ -44,5 +45,6 @@
   "noMatches": "条件に一致する出来事はありません。",
   "eventCount": "{total}件中{shown}件を表示",
   "showSensitive": "センシティブな出来事を表示",
+  "sensitiveEvent": "センシティブな出来事",
   "onlySensitive": "該当する出来事はすべてセンシティブな内容のため、非表示になっています。"
 }

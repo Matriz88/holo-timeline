@@ -14,7 +14,8 @@
   "sources": "Sources",
   "source": "Source {n}",
   "type.debut": "Debut",
-  "type.departure": "Graduation / Exit",
+  "type.graduation": "Graduation",
+  "type.contract-end": "Contract end",
   "type.live": "Concert / 3D",
   "type.milestone": "Milestone",
   "type.media": "Release",
@@ -44,5 +45,6 @@
   "noMatches": "No events match these filters.",
   "eventCount": "{shown} of {total} events",
   "showSensitive": "Show sensitive events",
+  "sensitiveEvent": "Sensitive event",
   "onlySensitive": "Every matching event is sensitive, so it's hidden."
 }

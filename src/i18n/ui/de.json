@@ -14,7 +14,8 @@
   "sources": "Quellen",
   "source": "Quelle {n}",
   "type.debut": "Debüt",
-  "type.departure": "Graduation / Ausstieg",
+  "type.graduation": "Graduation",
+  "type.contract-end": "Vertragsende",
   "type.live": "Konzert / 3D",
   "type.milestone": "Meilenstein",
   "type.media": "Release",
@@ -44,5 +45,6 @@
   "noMatches": "Keine Ereignisse passen zu diesen Filtern.",
   "eventCount": "{shown} von {total} Ereignissen",
   "showSensitive": "Sensible Ereignisse anzeigen",
+  "sensitiveEvent": "Sensibles Ereignis",
   "onlySensitive": "Alle passenden Ereignisse sind sensibel und deshalb ausgeblendet."
 }

@@ -12,7 +12,6 @@ const { events, branches } = Astro.props;
 const visible = available(events, false);
 const dates = visible.map((e) => e.date);
 const layers = densityLayers(visible, laneOrder([...branches.values()]), dates);
-// The years are drawn for both states of the sensitive events: the player shows one.
 const scales = [
   { name: 'default', years: chapters(dates) },
   { name: 'sensitive', years: chapters(events.map((e) => e.date)) },

@@ -2,7 +2,15 @@
 import { formatDate } from '../i18n/format';
 import { DEFAULT_LOCALE } from '../i18n/locales';
 import { t } from '../i18n/ui';
-import { castOf, frameSize, groupPortraits, imageCandidates, type Face, type TimelineEvent } from '../lib/timeline';
+import {
+  castOf,
+  frameSize,
+  groupPortraits,
+  imageCandidates,
+  isFarewell,
+  type Face,
+  type TimelineEvent,
+} from '../lib/timeline';
 import EventImage from './EventImage.astro';
 
 interface Talent {
@@ -60,6 +68,7 @@ const castItem = 'flex items-center gap-2';
   data-label={date}
   data-branch={event.branch}
   data-type={event.type}
+  data-farewell={isFarewell(event.type) ? '' : undefined}
   data-highlight={big ? '' : undefined}
   data-video={video}
   data-talents={cast.join(' ')}
@@ -82,21 +91,15 @@ const castItem = 'flex items-center gap-2';
         'js:before:absolute js:before:inset-x-0 js:before:top-0 js:before:aspect-video js:before:rounded-[10px] js:before:opacity-0 js:before:shadow-[0_0_0_4px_var(--branch)]',
         'motion-safe:js:before:transition-opacity motion-safe:js:before:duration-250',
         'js:in-[.is-current]:before:opacity-100 hover:js:before:opacity-100',
-        'js:in-data-[type=departure]:before:shadow-[0_0_0_4px_var(--color-thumb)]',
+        'js:in-data-farewell:before:shadow-[0_0_0_4px_var(--color-thumb)]',
         big &&
           'js:after:seal js:after:absolute js:after:top-0 js:after:left-0 js:after:aspect-square js:after:w-[clamp(28px,calc(var(--width)*0.16),44px)] js:after:-translate-x-[40%] js:after:-translate-y-[40%] js:after:rotate-30 js:after:[filter:drop-shadow(0_3px_4px_var(--color-shadow))] narrow:js:after:-translate-x-[15%]',
-        // Nothing covers a YouTube thumbnail: the star moves next to the date.
-        big && 'js:has-[[data-kind=thumbnail]]:after:hidden',
       ]}
       href={`#${event.id}`}
     >
       <EventImage candidates={images} group={group} />
       <time
-        class:list={[
-          'card-date js:mt-[0.3rem] js:block js:text-[0.8125rem] js:font-bold js:text-soft',
-          big &&
-            'js:thumbnail:after:seal js:thumbnail:after:-my-0.5 js:thumbnail:after:ml-1.5 js:thumbnail:after:inline-block js:thumbnail:after:size-5.5 js:thumbnail:after:rotate-30 js:thumbnail:after:align-middle js:thumbnail:after:[filter:drop-shadow(0_1px_2px_var(--color-shadow))]',
-        ]}
+        class="card-date js:mt-[0.3rem] js:block js:text-[0.8125rem] js:font-bold js:text-soft"
         datetime={event.date}
       >
         {date}
@@ -110,19 +113,36 @@ const castItem = 'flex items-center gap-2';
       >
         {event.title}
       </h2>
+      {event.sensitive && (
+        <span
+          class:list={[
+            'eye-off hidden js:absolute js:top-0 js:block js:aspect-square js:w-[clamp(28px,calc(var(--width)*0.16),44px)] js:-translate-y-[40%] js:[filter:drop-shadow(0_3px_4px_var(--color-shadow))]',
+            big
+              ? 'js:right-0 js:translate-x-[40%] narrow:js:translate-x-[15%]'
+              : 'js:left-0 js:-translate-x-[40%] narrow:js:-translate-x-[15%]',
+          ]}
+          aria-hidden="true"
+        />
+      )}
     </a>
 
     <div class="details js:hidden">
       <p class="meta my-2 flex flex-wrap items-center gap-3">
-        <span class="bg-branch-deep in-data-[type=departure]:bg-branch-muted rounded-full px-3 py-[0.05rem] font-bold text-white">
+        <span class="bg-branch-deep in-data-farewell:bg-branch-muted rounded-full px-3 py-[0.05rem] font-bold text-white">
           {branch.name}
         </span>
         <span
-          class="in-data-[type=departure]:rounded-full in-data-[type=departure]:border-2 in-data-[type=departure]:border-thumb in-data-[type=departure]:px-3 in-data-[type=departure]:text-soft"
+          class="in-data-farewell:rounded-full in-data-farewell:border-2 in-data-farewell:border-thumb in-data-farewell:px-3 in-data-farewell:text-soft"
           data-i18n={`type.${event.type}`}
         >
           {t(`type.${event.type}`)}
         </span>
+        {event.sensitive && (
+          <span class="flex items-center gap-1 text-soft">
+            <span class="eye-off size-6" aria-hidden="true" />
+            <span data-i18n="sensitiveEvent">{t('sensitiveEvent')}</span>
+          </span>
+        )}
         {official && <span class="ml-auto text-[0.875rem] text-soft">© COVER</span>}
       </p>
       <p class="summary my-[1em] max-w-[62ch] text-[1.125rem]">{event.summary}</p>

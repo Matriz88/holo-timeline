@@ -218,7 +218,6 @@ describe('groupPortraits', () => {
     wholeCast: false,
   };
   const of = (talents: string) => ({ ...event, talents: talents.split('') });
-  /** Lowercase talents have an artwork, uppercase ones don't. */
   const portraitOf = (id: string) => (id === id.toLowerCase() ? { src: id, face } : undefined);
   const shown = (group: ReturnType<typeof groupPortraits>) => group?.portraits.map((p) => p.src).join('');
 
@@ -244,12 +243,15 @@ describe('groupPortraits', () => {
     expect(groupPortraits({ ...of('ab'), sensitive: true }, portraitOf)).toBeUndefined();
   });
 
-  it.each([{ type: 'departure' as const }, { wholeCast: true }])('shows everyone or nobody with %o', (change) => {
-    const group = (talents: string) => groupPortraits({ ...of(talents), ...change }, portraitOf);
-    expect(group('abcd')?.whole).toBe(true);
-    expect(group('abcde')).toBeUndefined();
-    expect(group('abC')).toBeUndefined();
-  });
+  it.each([{ type: 'graduation' as const }, { type: 'contract-end' as const }, { wholeCast: true }])(
+    'shows everyone or nobody with %o',
+    (change) => {
+      const group = (talents: string) => groupPortraits({ ...of(talents), ...change }, portraitOf);
+      expect(group('abcd')?.whole).toBe(true);
+      expect(group('abcde')).toBeUndefined();
+      expect(group('abC')).toBeUndefined();
+    },
+  );
 });
 
 describe('hiddenCount', () => {

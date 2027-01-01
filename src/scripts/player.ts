@@ -53,7 +53,7 @@ const dateOf = (li: HTMLLIElement) => li.dataset.date!;
 const reduced = matchMedia('(prefers-reduced-motion: reduce)');
 const narrow = matchMedia('(max-width: 700px)');
 
-/** The events that make up the scale of the bar and the totals: sensitive ones only when asked for. */
+// Ignores the filters: the year labels on the bar are built ahead for this set, and its scale must match them.
 let pool = available(records, false).map((record) => record.li);
 let poolDates = pool.map(dateOf);
 let poolPoints = barPoints(poolDates);
@@ -147,7 +147,7 @@ stage.addEventListener(
   { passive: false },
 );
 
-// scrollend is not everywhere: a gesture also cancels the pending arrow target.
+// Older browsers lack scrollend, so a gesture also cancels the pending arrow target.
 viewport.addEventListener('pointerdown', () => (target = undefined));
 
 function seek(clientX: number) {
@@ -163,7 +163,7 @@ bar.addEventListener('pointerdown', (e) => {
 });
 
 let peeked: HTMLLIElement | undefined;
-// Read once: asking on every move restyles the page twice a frame.
+// Read once: asking after a DOM change forces an extra style pass on every move.
 let peekWidth = 0;
 
 function showPeek(e: PointerEvent) {
@@ -330,7 +330,6 @@ function showSensitive() {
 
 const linked = () => decodeURIComponent(location.hash.slice(1));
 
-/** A link to a hidden event turns the sensitive events on for this visit. */
 function reveal() {
   if (!sensitive.checked && isSensitive(records, linked())) showSensitive();
 }
@@ -341,7 +340,7 @@ filters.addEventListener('change', (e) => {
 });
 for (const button of $$('[data-reset]')) {
   button.addEventListener('click', () => {
-    // "Show all" leaves the sensitive events as the visitor set them.
+    // Sensitive events are opt-in, so even "Show all" leaves that choice to the visitor.
     for (const input of $$<HTMLInputElement>('input:checked', filters)) {
       if (input !== sensitive) input.checked = false;
     }
@@ -392,7 +391,7 @@ function showCover(id: string) {
 
 function fill(li: HTMLLIElement) {
   dialog.style.setProperty('--branch', li.style.getPropertyValue('--branch'));
-  dialog.dataset.type = li.dataset.type!;
+  dialog.toggleAttribute('data-farewell', li.hasAttribute('data-farewell'));
   $('.sheet-date').textContent = li.dataset.label!;
   $('#sheet-title').textContent = $('.card-title', li).textContent;
 

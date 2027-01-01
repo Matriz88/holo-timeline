@@ -14,7 +14,7 @@ const event = (id: string, change: object = {}) => ({
 const events = [
   event('debut'),
   event('fes', { type: 'live', highlight: true }),
-  event('exit', { type: 'departure', sensitive: true }),
+  event('exit', { type: 'contract-end', sensitive: true }),
   event('notice', { branch: 'cover', type: 'company', talents: ['chris'], sensitive: true }),
 ];
 
@@ -60,13 +60,13 @@ describe('link to a sensitive event', () => {
 
 describe('with the other filters', () => {
   it('still applies them to the sensitive events', () => {
-    expect(apply({ sensitive: true, types: new Set(['departure']) }).shown).toEqual(['exit']);
+    expect(apply({ sensitive: true, types: new Set(['contract-end']) }).shown).toEqual(['exit']);
     expect(apply({ sensitive: true, branches: new Set(['cover']) }).shown).toEqual(['notice']);
     expect(apply({ sensitive: true, highlightsOnly: true }).shown).toEqual(['fes']);
   });
 
   it('counts the hidden events that match them', () => {
-    expect(apply({ types: new Set(['departure']) })).toMatchObject({ shown: [], withheld: 1 });
+    expect(apply({ types: new Set(['contract-end']) })).toMatchObject({ shown: [], withheld: 1 });
     expect(apply({ types: new Set(['milestone']) })).toMatchObject({ shown: [], withheld: 0 });
     expect(apply({ highlightsOnly: true }).withheld).toBe(0);
   });

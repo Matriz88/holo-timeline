@@ -300,7 +300,7 @@ tokino-sora-parallel-time:
   summary: "Sora gibt einen Monat nach Erscheinen ihres Albums „ON STAGE!“ ihr zweites Solokonzert, als Online-3D-Show mit einer auf das Streaming zugeschnittenen Inszenierung."
 kagami-kira-graduation:
   title: "Graduation von Kagami Kira"
-  summary: "Kagami Kira beendet seine Aktivitäten aus gesundheitlichen Gründen."
+  summary: "Kagami Kira beendet seine Aktivitäten."
 hololive-id-gen2-debut:
   title: "Debüt der 2. Generation von hololive Indonesia"
   summary: "Ollie, Anya und Reine kommen an drei aufeinanderfolgenden Tagen hinzu."
@@ -685,7 +685,7 @@ tokino-sora-6th-anniversary-party:
   summary: "Zwei Shows an einem Tag in der Yamano Hall in Tokio markieren das sechste Aktivitätsjahr des ersten hololive-Talents."
 sakura-miko-2m:
   title: "Sakura Miko erreicht 2 Millionen Abonnenten"
-  summary: "Miko überschreitet während eines entspannten Q&A-Streams auf YouTube zwei Millionen Abonnenten, weniger als drei Jahre nach ihrer ersten Million."
+  summary: "Miko überschreitet während eines Q&A-Streams auf YouTube zwei Millionen Abonnenten, weniger als drei Jahre nach ihrer ersten Million."
 hololive-dreamhack-melbourne:
   title: "Erstes hololive-Konzert in Australien"
   summary: "Marine, Towa, Ollie, Reine, Calliope und Baelz treten während der DreamHack Melbourne 2024 in der Rod Laver Arena auf."
@@ -694,7 +694,7 @@ minato-aqua-2m:
   summary: "Aqua überschreitet live im Stream auf YouTube zwei Millionen Abonnenten, wenige Monate vor ihrer Graduation."
 hololive-gamers-fes-2024:
   title: "hololive GAMERS fes. Cho-Cho-Cho-Cho GAMERS"
-  summary: "hololive GAMERS veranstalten am 25. und 26. Mai ihr erstes Präsenz-Event in der Sporthalle 1 des Yoyogi National Stadium. Fubuki, Okayu und Korone treten mit Gästen auf; Ookami Mio fehlt aus gesundheitlichen Gründen."
+  summary: "hololive GAMERS veranstalten am 25. und 26. Mai ihr erstes Präsenz-Event in der Sporthalle 1 des Yoyogi National Stadium. Fubuki, Okayu und Korone treten mit Gästen auf; Ookami Mio fehlt."
 hololive-gen1-princess-party:
   title: "1. Generation: 3D-Live „Princess Party“ zum 6. Jubiläum"
   summary: "Aki, Haato, Fubuki und Matsuri feiern gemeinsam ihr sechsjähriges Jubiläum mit einem 3D-Live und dem neuen Unit-Song „Secret Garden“."
@@ -828,7 +828,7 @@ suisei-budokan-supernova:
   summary: "Mit einem Solokonzert im Nippon Budokan erreicht Suisei ein lang gehegtes Ziel."
 hololive-minecraft-new-world:
   title: "Neue hololive-Minecraft-Welt eröffnet"
-  summary: "Ein neuer gemeinsamer Server gibt neueren und erfahrenen Mitgliedern einen gemeinsamen Start. Er bleibt bis zum 2. März offen und dominiert in diesem Monat die VTuber-Zuschauerzahlen."
+  summary: "Ein neuer gemeinsamer Server gibt neueren und erfahrenen Mitgliedern einen gemeinsamen Start. Er bleibt bis zum 2. März offen."
 fubuki-first-solo-live:
   title: "Shirakami Fubuki 1st Solo Live „ANTHEM“"
   summary: "Fubuki gibt ihr erstes Solokonzert."
@@ -914,7 +914,7 @@ tokino-sora-8th-anniversary-party:
   summary: "Sora verwandelt den CLUB CITTA' in Kanagawa an zwei Abenden, am 1. und 2. Oktober, in eine Tanzfläche, um acht Jahre Aktivität zu feiern."
 hiodoshi-ao-graduation:
   title: "Graduation von Hiodoshi Ao"
-  summary: "Hiodoshi Ao von ReGLOSS graduiert ohne Abschiedsstream."
+  summary: "Hiodoshi Ao von ReGLOSS beendet ihre Aktivitäten."
 promise-2nd-anniversary-concert:
   title: "-Promise-: Konzert „Promise 2 You“ zum 2. Jubiläum"
   summary: "IRyS, Kronii und Baelz feiern zwei Jahre der Unit mit einem kostenlosen Onlinekonzert, das auch in Kinos in Taipeh und Kaohsiung gezeigt wird."
@@ -972,7 +972,7 @@ takanashi-kiara-ninomae-inanis-concert:
   summary: "Takanashi Kiara und Ninomae Ina'nis sind an zwei Abenden die Hauptacts im Wiltern."
 holostars-management-change:
   title: "COVER ändert das Management von HOLOSTARS"
-  summary: "COVER kündigt das Ende der vom Unternehmen geleiteten Gruppenaktivitäten für die 12 japanischen Mitglieder an. Die Unterstützung verlagert sich auf Einzelaktivitäten, mit Beschränkungen bei Songs, Merchandise und Studionutzung."
+  summary: "COVER kündigt das Ende der vom Unternehmen geleiteten Gruppenaktivitäten für die 12 japanischen Mitglieder und den Übergang zu Einzelaktivitäten an."
 shishiro-cup-offline-2026:
   title: "Shishiro Cup als Präsenz-Event im Yokohama BUNTAI"
   summary: "Die vierte Ausgabe von Shishiro Botans Street-Fighter-6-Turnier wird zu einem zweitägigen Präsenz-Event mit Teamkämpfen."

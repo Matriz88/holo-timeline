@@ -7,7 +7,7 @@ import { t } from '../i18n/ui';
     'sheet m-auto max-h-[calc(100dvh-2rem)] w-[min(56rem,calc(100vw-2rem))] overflow-auto overscroll-contain rounded-[18px] border border-line bg-paper p-0 text-ink [&.has-list]:w-[min(76rem,calc(100vw-2rem))]',
     'opacity-0 transition-[opacity,display,overlay] transition-discrete duration-200 open:opacity-100 starting:open:opacity-0',
     'motion-reduce:transition-none in-[.morphing]:opacity-100 in-[.morphing]:transition-none',
-    'data-[type=departure]:border-2 data-[type=departure]:border-thumb',
+    'data-farewell:border-2 data-farewell:border-thumb',
     // The dialog takes the focus on opening: the ring is for the controls inside.
     'focus-visible:outline-none backdrop:overflow-hidden backdrop:overscroll-contain backdrop:bg-backdrop',
   ]}
@@ -36,7 +36,7 @@ import { t } from '../i18n/ui';
         // An embed whose scheme differs from the page gets an opaque white canvas while it loads.
         '[&_iframe]:border-0 [&_iframe]:scheme-light [&_.frame]:aspect-auto [&_.frame]:rounded-none',
         'has-[>.frame]:not-has-[img]:aspect-auto has-[>.frame]:not-has-[img]:h-[clamp(6rem,18dvh,9rem)]',
-        // YouTube asks for a player of 200px at least, and a cover cropped by nothing but its black bars.
+        // YouTube asks for 200px at least, and a 16:9 cover crops nothing but the thumbnail's black bars.
         'has-[>iframe]:min-h-[200px] has-[>button]:min-h-[200px] has-[>button]:grid has-[>button]:[container-type:size]',
         '[&>button]:m-auto [&>button]:aspect-video [&>button]:h-auto [&>button]:w-[min(100cqw,177.78cqh)]',
       ]}

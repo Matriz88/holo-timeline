@@ -13,10 +13,10 @@ const [first, ...rest] = candidates;
 
 <span
   class:list={[
-    'frame bg-branch-deep @container relative block aspect-video w-full overflow-hidden rounded-[10px] in-data-[type=departure]:bg-branch-muted',
+    'frame bg-branch-deep @container relative block aspect-video w-full overflow-hidden rounded-[10px] in-data-farewell:bg-branch-muted',
     'before:frame-mark before:absolute before:top-[5%] before:right-[3cqw] before:aspect-square before:h-[90%] before:opacity-15',
     'js:in-[.card]:shadow-[0_0_0_1px_var(--color-line)] js:in-[.event:not(.is-current)]:opacity-72',
-    'js:in-[[data-type=departure]_.card]:shadow-[0_0_0_3px_var(--color-thumb)]',
+    'js:in-[[data-farewell]_.card]:shadow-[0_0_0_3px_var(--color-thumb)]',
     'motion-safe:js:in-[.card]:transition-opacity motion-safe:js:in-[.card]:duration-250',
   ]}
 >

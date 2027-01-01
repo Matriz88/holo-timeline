@@ -80,11 +80,14 @@ date: 2019-12-03     # build fails: YAML turns it into a date object
 | `type` | Covers |
 | --- | --- |
 | `debut` | debuts |
-| `departure` | graduation, end of contract, termination |
+| `graduation` | graduations, including a talent who concludes channel activities and stays as an affiliate |
+| `contract-end` | a contract that ends without a graduation, termination included |
 | `live` | concerts, 3D showcases |
 | `media` | series, games, music, outfits |
 | `milestone` | subscriber and view records |
-| `company` | branch launches, closures, mergers, transfers, COVER news |
+| `company` | branch launches, closures, mergers, transfers, partial conclusions of activities, COVER news |
+
+Pick between `graduation` and `contract-end` from the wording of the official announcement.
 
 ## Branch
 
@@ -129,7 +132,7 @@ airani-iofifteen: { x: 53, eyes: 16.5, chin: 20.5 }
 
 ## What goes in
 
-- **Keep the timeline complete**: include every event the wiki lists, and add the major ones it's missing when an official or trusted community source confirms them.
+- **Keep the timeline complete**: include every event the wiki lists, and add the major ones it's missing when an official or trusted community source confirms them. Farewells and sensitive events follow [stricter rules](#farewells-and-sensitive-events).
 - **Use one event per fact**: a generation that debuts over several days is a single event with several `moments[]`.
 - **Save `highlight` for turning points** on the scale of COVER's founding (the company itself, the opening of a branch, the first all-group fes). The other frames get their size automatically, and every event is shown either way.
 
@@ -147,7 +150,7 @@ airani-iofifteen: { x: 53, eyes: 16.5, chin: 20.5 }
 
 ```yaml
 - id: yozora-mel-contract-termination
-  type: departure
+  type: contract-end
   sensitive: true
 ```
 
@@ -159,9 +162,22 @@ airani-iofifteen: { x: 53, eyes: 16.5, chin: 20.5 }
 
 Don't add reasons, blame or other details. Graduations are never sensitive.
 
-The site hides these events until the visitor asks for them, and draws them without portraits, thumbnails or images.
+The site hides these events until the visitor asks for them, and draws them without portraits, thumbnails or images. Once shown, they carry a [crossed-out eye](frontend.md#frames).
+
+## Farewells and sensitive events
+
+Every new `graduation` or `contract-end` event, and every `sensitive` event, needs both of these:
+
+| Needed | Meaning |
+| --- | --- |
+| An official source | COVER, hololive or HOLOSTARS sites, their official YouTube channels and X accounts, or a COVER press release |
+| A neutral text | what happened and when, with no rumours, guesses or comments |
+
+**Without an official source the event isn't added.** A wiki or news article isn't enough here.
 
 ## Verification
+
+For every other fact:
 
 ```mermaid
 flowchart TD
@@ -176,7 +192,7 @@ This applies to dates, names, URLs and video ids. Community sources include the 
 
 Write each `title`, `summary` and `moments[].title` in English, in your own words: don't copy any sentence from the wiki or any other source, especially since wiki text is licensed CC BY-SA 4.0.
 
-Don't include personal data or talents' real identities. Keep a respectful tone when writing about graduations and terminations.
+Leave out rumours, accusations, personal data, talents' real identities and news that hasn't been announced yet.
 
 ### Videos
 
@@ -222,7 +238,7 @@ Official images and videos belong to COVER Corporation. Its [guidelines](https:/
 | --- | --- |
 | Official sources | images from official sites, videos from official hololive, holostars or talent channels |
 | Links only | no official file in the repository or the build |
-| Unaltered | no filters on images, thumbnails or the player, and no text or stickers over thumbnails |
+| Unaltered | no filters on images, thumbnails or the player, and no text over thumbnails. The highlight star on the frame's corner is the one sticker |
 | Visible credit | "© COVER" on every event card with official material, and the notice in the footer |
 | Removal on request | take the material down as soon as COVER asks |
 | Non-commercial | no ads, donations, sponsors or sales |

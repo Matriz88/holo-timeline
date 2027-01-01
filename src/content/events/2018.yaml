@@ -65,7 +65,7 @@ events:
     date: "2018-06-26"
     title: "Hitomi Chris leaves hololive"
     summary: "COVER announces the end of its contract with Hitomi Chris."
-    type: departure
+    type: contract-end
     branch: hololive
     talents: [hitomi-chris]
     sensitive: true
@@ -81,6 +81,7 @@ events:
     talents: [sakura-miko]
     youtube: "lMPhHXJbPEQ"
     sources:
+      - "https://www.youtube.com/watch?v=lMPhHXJbPEQ"
       - "https://hololive.wiki/wiki/Hololive_Production/History"
   - id: hololive-gen2-debut
     date: "2018-08-08"
@@ -135,6 +136,8 @@ events:
         talents: [aki-rosenthal]
         youtube: 0s5J7dHK5Lo
     sources:
+      - "https://www.youtube.com/watch?v=Ag-RB-z9LWU"
+      - "https://www.youtube.com/watch?v=0s5J7dHK5Lo"
       - "https://hololive.wiki/wiki/Shirakami_Fubuki"
       - "https://hololive.wiki/wiki/Akai_Haato"
       - "https://hololive.wiki/wiki/Yozora_Mel"
@@ -148,6 +151,7 @@ events:
     branch: hololive-production
     talents: [azki]
     sources:
+      - "https://cover-corp.com/news/detail/20181115"
       - "https://hololive.wiki/wiki/Hololive_Production/History"
   - id: hololive-gamers-debut
     date: "2018-12-07"
@@ -167,4 +171,5 @@ events:
     branch: hololive
     talents: [sakura-miko]
     sources:
+      - "https://cover-corp.com/news/detail/20181225-2"
       - "https://hololive.wiki/wiki/Hololive_Production/History"
